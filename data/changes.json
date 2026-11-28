@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T08:13:21-05:00",
+ "generated_at": "2026-11-28T16:50:30-05:00",
  "changes": [
   {
    "at": "2026-11-18T17:21:56-05:00",
@@ -603,6 +603,24 @@
    "to": "vencida",
    "id": "op_aa8036205edf",
    "title": "Concurso DIAN 2676: publican resultados de las pruebas escritas y esta es la fecha límite para reclamar"
+  },
+  {
+   "at": "2026-11-28T16:49:59-05:00",
+   "field": "dates.start",
+   "label": "Fecha de inicio",
+   "from": "2026-05-01",
+   "to": "2024-12-13",
+   "id": "op_d7ffb4553fb5",
+   "title": "Nequi x Farmatodo"
+  },
+  {
+   "at": "2026-11-28T16:49:59-05:00",
+   "field": "urls.participate",
+   "label": "Enlace de participación",
+   "from": "https://www.nequi.com.co/promociones/dogger-y-nequi",
+   "to": "https://www.nequi.com.co/promociones/farmatodo-y-nequi-2",
+   "id": "op_d7ffb4553fb5",
+   "title": "Nequi x Farmatodo"
   }
  ]
 }

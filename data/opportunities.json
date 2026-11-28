@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-28T08:13:21-05:00",
- "count": 204,
+ "generated_at": "2026-11-28T16:50:30-05:00",
+ "count": 209,
  "items": [
   {
    "id": "op_824f3d5cb76a",
@@ -556,7 +556,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-11-27T03:47:25-05:00",
+    "checked_at": "2026-11-28T16:50:19-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -591,8 +591,8 @@
    },
    "discovered_at": "2026-11-25T23:15:19-05:00",
    "updated_at": "2026-11-25T23:15:19-05:00",
-   "last_verified": "2026-11-27T03:47:25-05:00",
-   "last_seen": "2026-11-28T08:12:55-05:00",
+   "last_verified": "2026-11-28T16:50:19-05:00",
+   "last_seen": "2026-11-28T16:49:59-05:00",
    "history": [],
    "priority": {
     "score": 82,
@@ -904,7 +904,7 @@
    "discovered_at": "2026-11-18T16:18:44-05:00",
    "updated_at": "2026-11-18T16:18:44-05:00",
    "last_verified": "2026-11-28T08:13:06-05:00",
-   "last_seen": "2026-11-27T21:48:10-05:00",
+   "last_seen": "2026-11-28T16:49:59-05:00",
    "history": [],
    "priority": {
     "score": 79,
@@ -1192,7 +1192,7 @@
      "El enlace pertenece a un dominio oficial del organizador.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-11-27T03:47:24-05:00",
+    "checked_at": "2026-11-28T16:50:17-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -1233,7 +1233,7 @@
    },
    "discovered_at": "2026-11-20T16:55:46-05:00",
    "updated_at": "2026-11-24T19:52:50-05:00",
-   "last_verified": "2026-11-27T03:47:24-05:00",
+   "last_verified": "2026-11-28T16:50:17-05:00",
    "last_seen": "2026-11-27T03:47:03-05:00",
    "history": [
     {
@@ -1410,7 +1410,7 @@
    "discovered_at": "2026-11-18T17:21:44-05:00",
    "updated_at": "2026-11-18T17:21:44-05:00",
    "last_verified": "2026-11-27T14:35:53-05:00",
-   "last_seen": "2026-11-28T08:12:55-05:00",
+   "last_seen": "2026-11-28T16:49:59-05:00",
    "history": [],
    "priority": {
     "score": 77,
@@ -2510,7 +2510,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-11-27T03:47:36-05:00",
+    "checked_at": "2026-11-28T16:50:28-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -2545,7 +2545,7 @@
    },
    "discovered_at": "2026-11-24T19:52:53-05:00",
    "updated_at": "2026-11-24T19:52:53-05:00",
-   "last_verified": "2026-11-27T03:47:36-05:00",
+   "last_verified": "2026-11-28T16:50:28-05:00",
    "last_seen": "2026-11-27T21:48:10-05:00",
    "history": [],
    "priority": {
@@ -3460,7 +3460,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-11-27T03:47:36-05:00",
+    "checked_at": "2026-11-28T16:50:28-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -3501,7 +3501,7 @@
    },
    "discovered_at": "2026-11-18T16:19:12-05:00",
    "updated_at": "2026-11-18T16:19:12-05:00",
-   "last_verified": "2026-11-27T03:47:36-05:00",
+   "last_verified": "2026-11-28T16:50:28-05:00",
    "last_seen": "2026-11-27T21:48:10-05:00",
    "history": [
     {
@@ -3626,7 +3626,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-11-27T03:47:07-05:00",
+    "checked_at": "2026-11-28T16:50:03-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -3661,7 +3661,7 @@
    },
    "discovered_at": "2026-11-18T16:19:05-05:00",
    "updated_at": "2026-11-18T16:19:05-05:00",
-   "last_verified": "2026-11-27T03:47:07-05:00",
+   "last_verified": "2026-11-28T16:50:03-05:00",
    "last_seen": "2026-11-18T16:19:05-05:00",
    "history": [],
    "priority": {
@@ -4857,7 +4857,7 @@
      "El enlace pertenece a un dominio oficial del organizador.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-11-27T03:47:19-05:00",
+    "checked_at": "2026-11-28T16:50:14-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -4892,7 +4892,7 @@
    },
    "discovered_at": "2026-11-18T16:19:09-05:00",
    "updated_at": "2026-11-18T16:19:09-05:00",
-   "last_verified": "2026-11-27T03:47:19-05:00",
+   "last_verified": "2026-11-28T16:50:14-05:00",
    "last_seen": "2026-11-25T06:28:59-05:00",
    "history": [],
    "priority": {
@@ -5234,7 +5234,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-11-27T03:47:25-05:00",
+    "checked_at": "2026-11-28T16:50:20-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -5269,7 +5269,7 @@
    },
    "discovered_at": "2026-11-18T16:19:10-05:00",
    "updated_at": "2026-11-18T16:19:10-05:00",
-   "last_verified": "2026-11-27T03:47:25-05:00",
+   "last_verified": "2026-11-28T16:50:20-05:00",
    "last_seen": "2026-11-21T15:41:32-05:00",
    "history": [],
    "priority": {
@@ -5562,7 +5562,7 @@
      "El enlace pertenece a un dominio oficial del organizador.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-11-27T03:47:09-05:00",
+    "checked_at": "2026-11-28T16:50:05-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -5597,7 +5597,7 @@
    },
    "discovered_at": "2026-11-18T16:19:06-05:00",
    "updated_at": "2026-11-18T16:19:06-05:00",
-   "last_verified": "2026-11-27T03:47:09-05:00",
+   "last_verified": "2026-11-28T16:50:05-05:00",
    "last_seen": "2026-11-18T16:19:06-05:00",
    "history": [],
    "priority": {
@@ -6381,7 +6381,7 @@
    "discovered_at": "2026-11-25T16:50:27-05:00",
    "updated_at": "2026-11-25T16:50:27-05:00",
    "last_verified": "2026-11-28T08:13:10-05:00",
-   "last_seen": "2026-11-28T08:12:55-05:00",
+   "last_seen": "2026-11-28T16:49:59-05:00",
    "history": [],
    "priority": {
     "score": 72,
@@ -6998,7 +6998,7 @@
    "discovered_at": "2026-11-25T16:50:26-05:00",
    "updated_at": "2026-11-25T16:50:26-05:00",
    "last_verified": "2026-11-28T08:13:08-05:00",
-   "last_seen": "2026-11-28T08:12:55-05:00",
+   "last_seen": "2026-11-28T16:49:59-05:00",
    "history": [],
    "priority": {
     "score": 71,
@@ -7112,7 +7112,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-11-27T03:47:26-05:00",
+    "checked_at": "2026-11-28T16:50:20-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -7147,7 +7147,7 @@
    },
    "discovered_at": "2026-11-25T23:15:20-05:00",
    "updated_at": "2026-11-25T23:15:20-05:00",
-   "last_verified": "2026-11-27T03:47:26-05:00",
+   "last_verified": "2026-11-28T16:50:20-05:00",
    "last_seen": "2026-11-26T18:06:31-05:00",
    "history": [],
    "priority": {
@@ -7261,7 +7261,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-11-27T03:47:25-05:00",
+    "checked_at": "2026-11-28T16:50:20-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -7296,7 +7296,7 @@
    },
    "discovered_at": "2026-11-24T19:52:49-05:00",
    "updated_at": "2026-11-24T19:52:49-05:00",
-   "last_verified": "2026-11-27T03:47:25-05:00",
+   "last_verified": "2026-11-28T16:50:20-05:00",
    "last_seen": "2026-11-25T06:28:59-05:00",
    "history": [],
    "priority": {
@@ -7412,7 +7412,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-11-27T03:47:27-05:00",
+    "checked_at": "2026-11-28T16:50:20-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -7447,8 +7447,8 @@
    },
    "discovered_at": "2026-11-25T23:15:21-05:00",
    "updated_at": "2026-11-25T23:15:21-05:00",
-   "last_verified": "2026-11-27T03:47:27-05:00",
-   "last_seen": "2026-11-28T08:12:55-05:00",
+   "last_verified": "2026-11-28T16:50:20-05:00",
+   "last_seen": "2026-11-28T16:49:59-05:00",
    "history": [],
    "priority": {
     "score": 71,
@@ -7718,7 +7718,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-11-27T03:47:06-05:00",
+    "checked_at": "2026-11-28T16:50:02-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -7753,7 +7753,7 @@
    },
    "discovered_at": "2026-11-18T16:19:04-05:00",
    "updated_at": "2026-11-18T16:19:04-05:00",
-   "last_verified": "2026-11-27T03:47:06-05:00",
+   "last_verified": "2026-11-28T16:50:02-05:00",
    "last_seen": "2026-11-19T08:25:49-05:00",
    "history": [],
    "priority": {
@@ -7789,6 +7789,164 @@
       "points": 10,
       "max": 10,
       "note": "verificada"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_3bbb32c2d2ea",
+   "title": "El Ministerio de Vivienda abrió la convocatoria para ofrecer inmuebles nuevos a hogares afectados por el terremoto",
+   "summary": "La cartera busca ampliar las soluciones habitacionales en cinco departamentos mediante proyectos VIS y VIP terminados, cuya inscripción estará disponible hasta el 10 de diciembre a través del portal institucional",
+   "section": "estado",
+   "category": "vivienda",
+   "tags": [
+    "Convocatorias públicas",
+    "Vivienda"
+   ],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Ministerio de Vivienda",
+    "type": "gobierno",
+    "domain": "minvivienda.gov.co",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": true,
+    "requires_social": false,
+    "requires_activity": true,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "regional",
+    "cities": [
+     "Cali"
+    ]
+   },
+   "requirements": [
+    "La convocatoria está dirigida a personas naturales y jurídicas, nacionales o extranjeras legalmente constituidas en Colombia, incluidas entidades públicas.",
+    "Los proyectos deberán corresponder a viviendas urbanas nuevas, terminadas al 100% y que no hayan sido habitadas.",
+    "También tendrán que contar con las licencias de construcción y una certificación de seguridad y habitabilidad posterior al terremoto, expedida por un ingeniero civil autorizado.",
+    "La inscripción deberá realizarse exclusivamente a través del portal de Minvivienda.",
+    "La cartera informará posteriormente los requisitos y los pasos que deberán cumplir las familias afectadas para participar en la asignación de las viviendas."
+   ],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-11-28T12:14:41-05:00",
+    "start": "2026-08-10",
+    "end": "2026-12-10",
+    "draw": null
+   },
+   "status": "activa",
+   "gov": {
+    "program_status": "abierta",
+    "entity": "Ministerio de Vivienda"
+   },
+   "offer": null,
+   "verification": {
+    "status": "pendiente",
+    "reasons": [
+     "Falta confirmar condiciones en la página oficial."
+    ],
+    "checked_at": "2026-11-28T16:49:59-05:00",
+    "link_ok": null,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.infobae.com/colombia/2026/11/28/el-ministerio-de-vivienda-abrio-la-convocatoria-para-ofrecer-inmuebles-nuevos-a-hogares-afectados-por-el-terremoto/",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://www.infobae.com/resizer/v2/TVMNX73UFREPZKOJKI3SSAR4S4.jpeg?auth=121551c108337090bc929302646073fad63c8092c89956b66780943099a53f5f&smart=true&width=1200&height=630&quality=85"
+   },
+   "sources": [
+    {
+     "url": "https://www.infobae.com/colombia/2026/11/28/el-ministerio-de-vivienda-abrio-la-convocatoria-para-ofrecer-inmuebles-nuevos-a-hogares-afectados-por-el-terremoto/",
+     "name": "Infobae Colombia (feed)",
+     "type": "news",
+     "seen_at": "2026-11-28T16:49:59-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2026-11-28T16:49:59-05:00",
+   "updated_at": "2026-11-28T16:49:59-05:00",
+   "last_verified": "2026-11-28T16:49:59-05:00",
+   "last_seen": "2026-11-28T16:49:59-05:00",
+   "history": [],
+   "priority": {
+    "score": 70,
+    "level": "alta",
+    "breakdown": {
+     "valor": {
+      "points": 18,
+      "max": 25,
+      "note": "valor no publicado (estimado por tipo de premio)"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 8,
+      "max": 15,
+      "note": "registro, actividad"
+     },
+     "vigencia": {
+      "points": 10,
+      "max": 10,
+      "note": "vigente (12 días restantes)"
+     },
+     "cobertura": {
+      "points": 5,
+      "max": 10,
+      "note": "regional"
+     },
+     "credibilidad": {
+      "points": 6,
+      "max": 10,
+      "note": "pendiente"
      },
      "claridad": {
       "points": 1,
@@ -9323,8 +9481,8 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-11-27T14:35:39-05:00",
-    "link_ok": null,
+    "checked_at": "2026-11-28T16:50:29-05:00",
+    "link_ok": true,
     "official_domain": false,
     "terms_found": false,
     "link_failures": 0
@@ -9364,7 +9522,7 @@
    },
    "discovered_at": "2026-11-26T09:00:43-05:00",
    "updated_at": "2026-11-27T14:35:39-05:00",
-   "last_verified": "2026-11-27T14:35:39-05:00",
+   "last_verified": "2026-11-28T16:50:29-05:00",
    "last_seen": "2026-11-28T08:12:55-05:00",
    "history": [
     {
@@ -9514,7 +9672,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-11-27T03:47:27-05:00",
+    "checked_at": "2026-11-28T16:50:20-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -9549,7 +9707,7 @@
    },
    "discovered_at": "2026-11-24T19:52:50-05:00",
    "updated_at": "2026-11-24T19:52:50-05:00",
-   "last_verified": "2026-11-27T03:47:27-05:00",
+   "last_verified": "2026-11-28T16:50:20-05:00",
    "last_seen": "2026-11-27T21:48:10-05:00",
    "history": [],
    "priority": {
@@ -10435,7 +10593,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-11-27T03:47:10-05:00",
+    "checked_at": "2026-11-28T16:50:07-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -10470,7 +10628,7 @@
    },
    "discovered_at": "2026-11-18T16:19:06-05:00",
    "updated_at": "2026-11-18T16:19:06-05:00",
-   "last_verified": "2026-11-27T03:47:10-05:00",
+   "last_verified": "2026-11-28T16:50:07-05:00",
    "last_seen": "2026-11-18T22:36:47-05:00",
    "history": [],
    "priority": {
@@ -10620,7 +10778,7 @@
    "discovered_at": "2026-11-18T17:21:45-05:00",
    "updated_at": "2026-11-18T17:21:45-05:00",
    "last_verified": "2026-11-27T14:35:49-05:00",
-   "last_seen": "2026-11-28T08:12:55-05:00",
+   "last_seen": "2026-11-28T16:49:59-05:00",
    "history": [],
    "priority": {
     "score": 68,
@@ -10650,6 +10808,162 @@
       "points": 10,
       "max": 10,
       "note": "nacional"
+     },
+     "credibilidad": {
+      "points": 6,
+      "max": 10,
+      "note": "pendiente"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_6409fa2d32f3",
+   "title": "En Santander, Sena ofrece 2.850 cupos gratuitos para educación superior: así puede inscribirse",
+   "summary": "Programas técnicos, tecnológicos y de otros niveles son ofrecidos por el Sena, en Santander, disponibles en los ocho centros de formación. La etapa de inscripciones ya se abrió y cerrará la semana entrante. Estas son las carreras que se ofrecen.",
+   "section": "estado",
+   "category": "formacion",
+   "tags": [
+    "Becas y educación",
+    "Convocatorias públicas",
+    "Formación gratuita (SENA y otros)"
+   ],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "SENA",
+    "type": "gobierno",
+    "domain": "sena.edu.co",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": 850,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "explicito",
+    "requires_purchase": false,
+    "requires_registration": true,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "La fuente lo indica: «sin costo»."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "regional",
+    "cities": [
+     "Bucaramanga",
+     "Floridablanca"
+    ]
+   },
+   "requirements": [
+    "Consulte los programas disponibles según su ubicación, así como los requisitos y detalles de esta convocatoria, por medio de la plataforma oficial habilitada en Internet por el Sena ( betowa.sena.edu.co )."
+   ],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-11-28T09:40:16-05:00",
+    "start": null,
+    "end": "2026-12-02",
+    "draw": null
+   },
+   "status": "activa",
+   "gov": {
+    "program_status": "abierta",
+    "entity": "SENA"
+   },
+   "offer": null,
+   "verification": {
+    "status": "pendiente",
+    "reasons": [
+     "Falta confirmar condiciones en la página oficial."
+    ],
+    "checked_at": "2026-11-28T16:49:59-05:00",
+    "link_ok": null,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.vanguardia.com/area-metropolitana/bucaramanga/2026/11/28/en-santander-sena-ofrece-2850-cupos-gratuitos-para-educacion-superior-asi-puede-inscribirse/",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://www.vanguardia.com/resizer/v2/XYTSXQPYWNE5XMH6ZTLQDS6CUA.jpg?auth=624bb60a7c7d963901bc05fc492054d732f2898660be86f3378a973ec72ed3bf&smart=true&width=1200&height=630&quality=70"
+   },
+   "sources": [
+    {
+     "url": "https://www.vanguardia.com/area-metropolitana/bucaramanga/2026/11/28/en-santander-sena-ofrece-2850-cupos-gratuitos-para-educacion-superior-asi-puede-inscribirse/",
+     "name": "Vanguardia (feed)",
+     "type": "news",
+     "seen_at": "2026-11-28T16:49:59-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2026-11-28T16:49:59-05:00",
+   "updated_at": "2026-11-28T16:49:59-05:00",
+   "last_verified": "2026-11-28T16:49:59-05:00",
+   "last_seen": "2026-11-28T16:49:59-05:00",
+   "history": [],
+   "priority": {
+    "score": 68,
+    "level": "media",
+    "breakdown": {
+     "valor": {
+      "points": 11,
+      "max": 25,
+      "note": "valor no publicado (estimado por tipo de premio)"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 13,
+      "max": 15,
+      "note": "registro"
+     },
+     "vigencia": {
+      "points": 10,
+      "max": 10,
+      "note": "vigente (4 días restantes)"
+     },
+     "cobertura": {
+      "points": 5,
+      "max": 10,
+      "note": "regional"
      },
      "credibilidad": {
       "points": 6,
@@ -10892,7 +11206,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-11-27T03:47:05-05:00",
+    "checked_at": "2026-11-28T16:50:01-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -10927,7 +11241,7 @@
    },
    "discovered_at": "2026-11-18T16:19:03-05:00",
    "updated_at": "2026-11-18T16:19:03-05:00",
-   "last_verified": "2026-11-27T03:47:05-05:00",
+   "last_verified": "2026-11-28T16:50:01-05:00",
    "last_seen": "2026-11-19T08:25:49-05:00",
    "history": [],
    "priority": {
@@ -10963,6 +11277,158 @@
       "points": 10,
       "max": 10,
       "note": "verificada"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_45b4ee510f2d",
+   "title": "MinVivienda abre convocatoria para postular viviendas terminadas en cinco departamentos",
+   "summary": "Propietarios, empresas y entidades públicas podrán ofrecer inmuebles nuevos y sin habitar para la reconstrucción tras el sismo del 10 de agosto. Las postulaciones estarán abiertas hasta el 10 de diciembre de 2026.",
+   "section": "estado",
+   "category": "convocatorias",
+   "tags": [
+    "Convocatorias públicas",
+    "Experiencias y visitas"
+   ],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Ministerio de Vivienda",
+    "type": "gobierno",
+    "domain": "minvivienda.gov.co",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": false,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "regional",
+    "cities": []
+   },
+   "requirements": [
+    "¿Qué pasará con las viviendas postuladas? Una vez se habilite la oferta, las familias damnificadas que cumplan los requisitos podrán elegir libremente una vivienda entre las opciones aprobadas."
+   ],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-11-28T10:40:12-05:00",
+    "start": "2026-08-10",
+    "end": "2026-12-18",
+    "draw": null
+   },
+   "status": "activa",
+   "gov": {
+    "program_status": "abierta",
+    "entity": "Ministerio de Vivienda"
+   },
+   "offer": null,
+   "verification": {
+    "status": "pendiente",
+    "reasons": [
+     "Falta confirmar condiciones en la página oficial."
+    ],
+    "checked_at": "2026-11-28T16:50:01-05:00",
+    "link_ok": null,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://caracol.com.co/2026/11/28/minvivienda-abre-convocatoria-para-postular-viviendas-terminadas-en-cinco-departamentos/",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://caracol.com.co/resizer/v2/GXU6NLSM75BZDCIIIQM2L5OICA.jpg?auth=302db0650bfbf1ee4b36f192971646c9814413a63b98e976742db1595d9c1cc8&quality=70&width=1200&height=675&smart=true"
+   },
+   "sources": [
+    {
+     "url": "https://caracol.com.co/2026/11/28/minvivienda-abre-convocatoria-para-postular-viviendas-terminadas-en-cinco-departamentos/",
+     "name": "Caracol Radio (feed)",
+     "type": "news",
+     "seen_at": "2026-11-28T16:50:01-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 0.73,
+    "model": null
+   },
+   "discovered_at": "2026-11-28T16:50:01-05:00",
+   "updated_at": "2026-11-28T16:50:01-05:00",
+   "last_verified": "2026-11-28T16:50:01-05:00",
+   "last_seen": "2026-11-28T16:50:01-05:00",
+   "history": [],
+   "priority": {
+    "score": 68,
+    "level": "media",
+    "breakdown": {
+     "valor": {
+      "points": 9,
+      "max": 25,
+      "note": "valor no publicado"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 15,
+      "max": 15,
+      "note": "pocos requisitos"
+     },
+     "vigencia": {
+      "points": 10,
+      "max": 10,
+      "note": "vigente (20 días restantes)"
+     },
+     "cobertura": {
+      "points": 5,
+      "max": 10,
+      "note": "regional"
+     },
+     "credibilidad": {
+      "points": 6,
+      "max": 10,
+      "note": "pendiente"
      },
      "claridad": {
       "points": 1,
@@ -11058,7 +11524,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-11-27T03:47:20-05:00",
+    "checked_at": "2026-11-28T16:50:15-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -11093,7 +11559,7 @@
    },
    "discovered_at": "2026-11-18T16:19:09-05:00",
    "updated_at": "2026-11-18T16:19:09-05:00",
-   "last_verified": "2026-11-27T03:47:20-05:00",
+   "last_verified": "2026-11-28T16:50:15-05:00",
    "last_seen": "2026-11-27T21:48:10-05:00",
    "history": [],
    "priority": {
@@ -11378,7 +11844,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-11-27T03:47:23-05:00",
+    "checked_at": "2026-11-28T16:50:17-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -11413,7 +11879,7 @@
    },
    "discovered_at": "2026-11-19T22:29:21-05:00",
    "updated_at": "2026-11-19T22:29:21-05:00",
-   "last_verified": "2026-11-27T03:47:23-05:00",
+   "last_verified": "2026-11-28T16:50:17-05:00",
    "last_seen": "2026-11-20T08:04:54-05:00",
    "history": [],
    "priority": {
@@ -11534,7 +12000,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-11-27T03:47:33-05:00",
+    "checked_at": "2026-11-28T16:50:26-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -11569,7 +12035,7 @@
    },
    "discovered_at": "2026-11-24T19:52:52-05:00",
    "updated_at": "2026-11-24T19:52:52-05:00",
-   "last_verified": "2026-11-27T03:47:33-05:00",
+   "last_verified": "2026-11-28T16:50:26-05:00",
    "last_seen": "2026-11-24T19:52:52-05:00",
    "history": [],
    "priority": {
@@ -11750,6 +12216,161 @@
       "points": 6,
       "max": 10,
       "note": "desconocida"
+     },
+     "credibilidad": {
+      "points": 6,
+      "max": 10,
+      "note": "pendiente"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_fea2c7b0ca27",
+   "title": "Abren convocatoria para postular viviendas destinadas a afectados por el sismo",
+   "summary": "MinVivienda informó que personas naturales y jurídicas pueden postular sus ofertas de VIS y VIP para ser adquiridas",
+   "section": "estado",
+   "category": "convocatorias",
+   "tags": [
+    "Convocatorias públicas"
+   ],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Ministerio de Vivienda",
+    "type": "gobierno",
+    "domain": "minvivienda.gov.co",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": false,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "regional",
+    "cities": []
+   },
+   "requirements": [
+    "La postulación de un proyecto no garantiza su selección ni adquisición, pues esta dependerá del cumplimiento de los requisitos y de las etapas previstas en la convocatoria.",
+    "El ministro de Vivienda , Jaime Andrés Beltrán , invitó a las personas y entidades que cuenten con proyectos que cumplan los requisitos a presentar sus ofertas y sumarse a la reconstrucción.",
+    "Los interesados deberán ingresar a https://vivienda.minvivienda.gov.co , seleccionar el tipo de persona o entidad que presenta la oferta, registrar la información del proyecto y de las viviendas, y cargar los…",
+    "Además, deben contar con las licencias de construcción correspondientes y certificación de habitabilidad segura posterior al sismo, suscrita por un ingeniero civil facultado.",
+    "El Ministerio de Viviend a comunicó que informará oportunamente sobre las siguientes etapas dirigidas a los hogares damnificados y los requisitos para participar en el proceso de selección."
+   ],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-11-28T08:13:35-05:00",
+    "start": "2026-08-10",
+    "end": "2026-12-18",
+    "draw": null
+   },
+   "status": "activa",
+   "gov": {
+    "program_status": "abierta",
+    "entity": "Ministerio de Vivienda"
+   },
+   "offer": null,
+   "verification": {
+    "status": "pendiente",
+    "reasons": [
+     "Falta confirmar condiciones en la página oficial."
+    ],
+    "checked_at": "2026-11-28T16:50:00-05:00",
+    "link_ok": null,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.larepublica.co/economia/abren-convocatoria-para-postular-viviendas-destinadas-a-afectados-por-el-sismo-4536087",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://img.lalr.co/cms/2025/04/26124554/beltran.jpg?size=xl&ratio=r40_21&f=jpg"
+   },
+   "sources": [
+    {
+     "url": "https://www.larepublica.co/economia/abren-convocatoria-para-postular-viviendas-destinadas-a-afectados-por-el-sismo-4536087",
+     "name": "La República (feed)",
+     "type": "news",
+     "seen_at": "2026-11-28T16:50:00-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2026-11-28T16:50:00-05:00",
+   "updated_at": "2026-11-28T16:50:00-05:00",
+   "last_verified": "2026-11-28T16:50:00-05:00",
+   "last_seen": "2026-11-28T16:50:00-05:00",
+   "history": [],
+   "priority": {
+    "score": 66,
+    "level": "media",
+    "breakdown": {
+     "valor": {
+      "points": 9,
+      "max": 25,
+      "note": "valor no publicado"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 13,
+      "max": 15,
+      "note": "pocos requisitos"
+     },
+     "vigencia": {
+      "points": 10,
+      "max": 10,
+      "note": "vigente (20 días restantes)"
+     },
+     "cobertura": {
+      "points": 5,
+      "max": 10,
+      "note": "regional"
      },
      "credibilidad": {
       "points": 6,
@@ -12164,8 +12785,8 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-11-27T14:35:39-05:00",
-    "link_ok": null,
+    "checked_at": "2026-11-28T16:50:29-05:00",
+    "link_ok": true,
     "official_domain": false,
     "terms_found": false,
     "link_failures": 0
@@ -12199,8 +12820,8 @@
    },
    "discovered_at": "2026-11-27T14:35:39-05:00",
    "updated_at": "2026-11-27T14:35:39-05:00",
-   "last_verified": "2026-11-27T14:35:39-05:00",
-   "last_seen": "2026-11-28T08:12:55-05:00",
+   "last_verified": "2026-11-28T16:50:29-05:00",
+   "last_seen": "2026-11-28T16:49:59-05:00",
    "history": [],
    "priority": {
     "score": 65,
@@ -12318,7 +12939,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-11-27T03:47:24-05:00",
+    "checked_at": "2026-11-28T16:50:18-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -12353,7 +12974,7 @@
    },
    "discovered_at": "2026-11-18T16:19:09-05:00",
    "updated_at": "2026-11-18T16:19:09-05:00",
-   "last_verified": "2026-11-27T03:47:24-05:00",
+   "last_verified": "2026-11-28T16:50:18-05:00",
    "last_seen": "2026-11-20T08:04:54-05:00",
    "history": [
     {
@@ -12647,7 +13268,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-11-27T03:47:28-05:00",
+    "checked_at": "2026-11-28T16:50:21-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -12682,7 +13303,7 @@
    },
    "discovered_at": "2026-11-24T19:52:50-05:00",
    "updated_at": "2026-11-24T19:52:50-05:00",
-   "last_verified": "2026-11-27T03:47:28-05:00",
+   "last_verified": "2026-11-28T16:50:21-05:00",
    "last_seen": "2026-11-24T19:52:50-05:00",
    "history": [],
    "priority": {
@@ -13117,7 +13738,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-11-27T03:47:30-05:00",
+    "checked_at": "2026-11-28T16:50:24-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -13152,7 +13773,7 @@
    },
    "discovered_at": "2026-11-24T19:52:51-05:00",
    "updated_at": "2026-11-24T19:52:51-05:00",
-   "last_verified": "2026-11-27T03:47:30-05:00",
+   "last_verified": "2026-11-28T16:50:24-05:00",
    "last_seen": "2026-11-25T06:28:59-05:00",
    "history": [],
    "priority": {
@@ -13589,7 +14210,7 @@
      "El enlace respondió correctamente en la última verificación.",
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-11-27T03:47:11-05:00",
+    "checked_at": "2026-11-28T16:50:07-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -13624,7 +14245,7 @@
    },
    "discovered_at": "2026-11-18T16:19:08-05:00",
    "updated_at": "2026-11-18T16:19:08-05:00",
-   "last_verified": "2026-11-27T03:47:11-05:00",
+   "last_verified": "2026-11-28T16:50:07-05:00",
    "last_seen": "2026-11-22T21:54:42-05:00",
    "history": [
     {
@@ -14071,7 +14692,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-11-27T03:47:11-05:00",
+    "checked_at": "2026-11-28T16:50:08-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -14106,7 +14727,7 @@
    },
    "discovered_at": "2026-11-18T16:19:08-05:00",
    "updated_at": "2026-11-18T16:19:08-05:00",
-   "last_verified": "2026-11-27T03:47:11-05:00",
+   "last_verified": "2026-11-28T16:50:08-05:00",
    "last_seen": "2026-11-28T08:12:55-05:00",
    "history": [],
    "priority": {
@@ -14393,7 +15014,7 @@
      "El enlace pertenece a un dominio oficial del organizador.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-11-27T03:47:28-05:00",
+    "checked_at": "2026-11-28T16:50:22-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -14428,7 +15049,7 @@
    },
    "discovered_at": "2026-11-24T19:52:50-05:00",
    "updated_at": "2026-11-24T19:52:50-05:00",
-   "last_verified": "2026-11-27T03:47:28-05:00",
+   "last_verified": "2026-11-28T16:50:22-05:00",
    "last_seen": "2026-11-25T06:28:59-05:00",
    "history": [],
    "priority": {
@@ -14860,7 +15481,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-11-27T03:47:31-05:00",
+    "checked_at": "2026-11-28T16:50:24-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -14895,7 +15516,7 @@
    },
    "discovered_at": "2026-11-24T19:52:51-05:00",
    "updated_at": "2026-11-24T19:52:51-05:00",
-   "last_verified": "2026-11-27T03:47:31-05:00",
+   "last_verified": "2026-11-28T16:50:24-05:00",
    "last_seen": "2026-11-24T19:52:51-05:00",
    "history": [],
    "priority": {
@@ -16077,7 +16698,7 @@
      "Tiene términos y condiciones consultables.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-11-27T03:47:09-05:00",
+    "checked_at": "2026-11-28T16:50:07-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": true,
@@ -16112,8 +16733,8 @@
    },
    "discovered_at": "2026-11-18T16:18:58-05:00",
    "updated_at": "2026-11-18T16:18:58-05:00",
-   "last_verified": "2026-11-27T03:47:09-05:00",
-   "last_seen": "2026-11-28T08:12:55-05:00",
+   "last_verified": "2026-11-28T16:50:07-05:00",
+   "last_seen": "2026-11-28T16:49:59-05:00",
    "history": [],
    "priority": {
     "score": 60,
@@ -17366,7 +17987,7 @@
    "discovered_at": "2026-11-27T21:48:11-05:00",
    "updated_at": "2026-11-27T21:48:11-05:00",
    "last_verified": "2026-11-27T21:48:11-05:00",
-   "last_seen": "2026-11-28T08:12:55-05:00",
+   "last_seen": "2026-11-28T16:49:59-05:00",
    "history": [],
    "priority": {
     "score": 58,
@@ -17782,7 +18403,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-11-27T03:47:29-05:00",
+    "checked_at": "2026-11-28T16:50:22-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -17817,7 +18438,7 @@
    },
    "discovered_at": "2026-11-24T19:52:50-05:00",
    "updated_at": "2026-11-24T19:52:50-05:00",
-   "last_verified": "2026-11-27T03:47:29-05:00",
+   "last_verified": "2026-11-28T16:50:22-05:00",
    "last_seen": "2026-11-25T16:50:24-05:00",
    "history": [],
    "priority": {
@@ -18110,7 +18731,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-11-27T03:47:16-05:00",
+    "checked_at": "2026-11-28T16:50:11-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -18145,7 +18766,7 @@
    },
    "discovered_at": "2026-11-18T16:19:08-05:00",
    "updated_at": "2026-11-18T16:19:08-05:00",
-   "last_verified": "2026-11-27T03:47:16-05:00",
+   "last_verified": "2026-11-28T16:50:11-05:00",
    "last_seen": "2026-11-28T08:12:55-05:00",
    "history": [],
    "priority": {
@@ -18942,184 +19563,7 @@
    "discovered_at": "2026-11-18T16:18:40-05:00",
    "updated_at": "2026-11-18T16:18:40-05:00",
    "last_verified": "2026-11-28T08:13:04-05:00",
-   "last_seen": "2026-11-28T08:12:55-05:00",
-   "history": [],
-   "priority": {
-    "score": 55,
-    "level": "media",
-    "breakdown": {
-     "valor": {
-      "points": 12,
-      "max": 25,
-      "note": "valor publicado 1.000.000 COP"
-     },
-     "gratuidad": {
-      "points": 4,
-      "max": 25,
-      "note": "requiere_compra"
-     },
-     "facilidad": {
-      "points": 12,
-      "max": 15,
-      "note": "pocos requisitos"
-     },
-     "vigencia": {
-      "points": 8,
-      "max": 10,
-      "note": "vigente (33 días restantes)"
-     },
-     "cobertura": {
-      "points": 10,
-      "max": 10,
-      "note": "nacional"
-     },
-     "credibilidad": {
-      "points": 6,
-      "max": 10,
-      "note": "pendiente"
-     },
-     "claridad": {
-      "points": 3,
-      "max": 5,
-      "note": "sin términos enlazados"
-     }
-    }
-   }
-  },
-  {
-   "id": "op_d7ffb4553fb5",
-   "title": "Dogger y Nequi",
-   "summary": "Paga en Dogger con tu Tarjeta Nequi y llévate Big Dogger + gaseosa con 35% OFF. Solo en puntos físicos participantes. 🚨¡Pilas!: avisa al pedir que pagarás con tu Tarjeta Nequi Visa para activar el descuento.",
-   "section": "ofertas",
-   "category": "of_bancarias",
-   "tags": [
-    "Descuentos bancarios",
-    "Supermercados"
-   ],
-   "kind": "Oferta",
-   "organizer": {
-    "name": "Nequi",
-    "type": "billetera",
-    "domain": "nequi.com.co",
-    "known": true
-   },
-   "prize": {
-    "description": null,
-    "value_cop": 1000000,
-    "value_text": "$1.000.000",
-    "value_source": "pagina_oficial",
-    "winners": null,
-    "odds_text": null
-   },
-   "cost": {
-    "type": "requiere_compra",
-    "label": "Requiere compra",
-    "free": false,
-    "certainty": "explicito",
-    "requires_purchase": true,
-    "requires_registration": false,
-    "requires_social": false,
-    "requires_activity": false,
-    "requires_subscription": false,
-    "requires_deposit": false,
-    "purchase_threshold_text": "$200.000",
-    "notes": [
-     "La fuente indica condición de compra: «monto mínimo».",
-     "Monto mínimo mencionado: $200.000."
-    ]
-   },
-   "eligibility": {
-    "who": null,
-    "min_age": 18,
-    "age_text": "mayores de edad",
-    "coverage": "nacional",
-    "cities": [
-     "Medellín",
-     "Barranquilla",
-     "Montería",
-     "Sincelejo",
-     "Soacha",
-     "Envigado",
-     "Bello"
-    ]
-   },
-   "requirements": [
-    "¿Cómo participar? 🚨 Debes avisar antes de pagar que usarás tu Tarjeta Nequi para poder recibir el beneficio.",
-    "Aplica para los puntos de venta de:",
-    "Podrán participar en la Campaña las personas que cumplan con la totalidad de los siguientes requisitos (en adelante los “Clientes” o “Participantes”):",
-    "Tener una cuenta de ahorros o un depósito de bajo monto en Nequi activa.",
-    "Tener una Tarjeta Débito Nequi Visa activa, en su versión física o digital.",
-    "No aplica para pedidos en Rappi ni en Didi Food Aplica para los puntos de venta de:"
-   ],
-   "documents": [],
-   "steps": [
-    "Ve a un punto de venta participante de Dogger.",
-    "Pide tu combo Big Dogger + gaseosa.",
-    "Indica que pagarás con tu Tarjeta Nequi.",
-    "Paga con tu tarjeta Nequi Visa (digital o física). Si tienes Android , puedes pagar con tu tarjeta digital o física. Si tienes iOS , puedes pagar únicamente con tu tarjeta física.",
-    "¡Listo! El descuento se aplica automáticamente en el momento del pago."
-   ],
-   "steps_source": "pagina_oficial",
-   "dates": {
-    "published": null,
-    "start": "2026-05-01",
-    "end": "2026-12-31",
-    "draw": null
-   },
-   "status": "activa",
-   "gov": null,
-   "offer": {
-    "discount_pct": 35,
-    "original_price": null,
-    "promo_price": null,
-    "code": null,
-    "pct_verified": false
-   },
-   "verification": {
-    "status": "pendiente",
-    "reasons": [
-     "El enlace pertenece a un dominio oficial del organizador.",
-     "Proviene de una fuente oficial configurada.",
-     "El enlace respondió correctamente en la última verificación.",
-     "Falta confirmar condiciones en la página oficial."
-    ],
-    "checked_at": "2026-11-28T08:12:59-05:00",
-    "link_ok": true,
-    "official_domain": true,
-    "terms_found": false,
-    "link_failures": 0
-   },
-   "risk": {
-    "level": "bajo",
-    "flags": [],
-    "sensitive_data_warning": false
-   },
-   "urls": {
-    "source": "https://www.nequi.com.co/promociones/dogger-y-nequi",
-    "participate": "https://www.nequi.com.co/promociones/dogger-y-nequi",
-    "terms": null,
-    "official": null,
-    "image": "https://cdn.prod.website-files.com/632b322905e108a14151cbdc/69f8bc4a11a4aa9c5a759993_descuento%20en%20dogger.jpg"
-   },
-   "sources": [
-    {
-     "url": "https://www.nequi.com.co/promociones/dogger-y-nequi",
-     "name": "Nequi · promociones (oficial)",
-     "type": "official",
-     "seen_at": "2026-11-18T16:18:36-05:00"
-    }
-   ],
-   "language": "es",
-   "translated": false,
-   "extraction": {
-    "method": "heuristica",
-    "relevance": 1.0,
-    "model": null
-   },
-   "discovered_at": "2026-11-18T16:18:36-05:00",
-   "updated_at": "2026-11-18T16:18:36-05:00",
-   "last_verified": "2026-11-28T08:12:59-05:00",
-   "last_seen": "2026-11-28T08:12:55-05:00",
+   "last_seen": "2026-11-28T16:49:59-05:00",
    "history": [],
    "priority": {
     "score": 55,
@@ -19747,7 +20191,7 @@
    "discovered_at": "2026-11-18T16:18:39-05:00",
    "updated_at": "2026-11-18T16:18:39-05:00",
    "last_verified": "2026-11-28T08:13:02-05:00",
-   "last_seen": "2026-11-28T08:12:55-05:00",
+   "last_seen": "2026-11-28T16:49:59-05:00",
    "history": [],
    "priority": {
     "score": 55,
@@ -20074,7 +20518,7 @@
    "discovered_at": "2026-11-18T16:18:44-05:00",
    "updated_at": "2026-11-18T16:18:44-05:00",
    "last_verified": "2026-11-28T08:13:13-05:00",
-   "last_seen": "2026-11-28T08:12:55-05:00",
+   "last_seen": "2026-11-28T16:49:59-05:00",
    "history": [],
    "priority": {
     "score": 54,
@@ -20510,7 +20954,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-11-27T03:47:32-05:00",
+    "checked_at": "2026-11-28T16:50:25-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -20545,7 +20989,7 @@
    },
    "discovered_at": "2026-11-24T19:52:51-05:00",
    "updated_at": "2026-11-24T19:52:51-05:00",
-   "last_verified": "2026-11-27T03:47:32-05:00",
+   "last_verified": "2026-11-28T16:50:25-05:00",
    "last_seen": "2026-11-28T08:12:55-05:00",
    "history": [],
    "priority": {
@@ -20584,6 +21028,198 @@
      },
      "claridad": {
       "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_d7ffb4553fb5",
+   "title": "Nequi x Farmatodo",
+   "summary": "¡Compra en Farmatodo y ahorra con Nequi! Recibe 15% de descuento en compras desde $80.000, pagando con tu Tarjeta Nequi Visa y usando el cupón FTD26. ¡Hasta $20.000 de descuento!",
+   "section": "ofertas",
+   "category": "of_bancarias",
+   "tags": [
+    "Descuentos bancarios",
+    "Dinero en efectivo"
+   ],
+   "kind": "Oferta",
+   "organizer": {
+    "name": "Nequi",
+    "type": "billetera",
+    "domain": "nequi.com.co",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": 1000000,
+    "value_text": "$1.000.000",
+    "value_source": "pagina_oficial",
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "requiere_compra",
+    "label": "Requiere compra",
+    "free": false,
+    "certainty": "explicito",
+    "requires_purchase": true,
+    "requires_registration": true,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": "$80.000",
+    "notes": [
+     "La fuente indica condición de compra: «compras desde».",
+     "Monto mínimo mencionado: $80.000."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": 18,
+    "age_text": "mayores de 18 años",
+    "coverage": "nacional",
+    "cities": [
+     "Medellín"
+    ]
+   },
+   "requirements": [
+    "Debes tener más de 18 años, tu Nequi y tu Tarjeta Nequi Visa activos, y estar registrado en Farmatodo.",
+    "No podrán participar los usuarios con su Nequi bloqueado o embargado, en mora por obligaciones con Nequi o que hayan incumplido un contrato con la entidad.",
+    "Podrán participar en la Campaña las personas que cumplan con los siguientes requisitos, además de cualquier otro establecido en estos TyC (en adelante los “Participantes”):",
+    "Ser mayores de 18 años y contar con capacidad legal para participar en la Campaña.",
+    "Tener una cuenta de ahorros o depósito de bajo monto en Nequi activo durante la Vigencia de la Campaña.",
+    "Tener una Tarjeta Nequi Visa activa."
+   ],
+   "documents": [],
+   "steps": [
+    "Ve a un punto de venta participante de Dogger.",
+    "Pide tu combo Big Dogger + gaseosa.",
+    "Indica que pagarás con tu Tarjeta Nequi.",
+    "Paga con tu tarjeta Nequi Visa (digital o física). Si tienes Android , puedes pagar con tu tarjeta digital o física. Si tienes iOS , puedes pagar únicamente con tu tarjeta física.",
+    "¡Listo! El descuento se aplica automáticamente en el momento del pago."
+   ],
+   "steps_source": "pagina_oficial",
+   "dates": {
+    "published": null,
+    "start": "2024-12-13",
+    "end": "2026-12-31",
+    "draw": null
+   },
+   "status": "activa",
+   "gov": null,
+   "offer": {
+    "discount_pct": 15,
+    "original_price": null,
+    "promo_price": null,
+    "code": "FTD26",
+    "pct_verified": false
+   },
+   "verification": {
+    "status": "pendiente",
+    "reasons": [
+     "El enlace pertenece a un dominio oficial del organizador.",
+     "Proviene de una fuente oficial configurada.",
+     "El enlace respondió correctamente en la última verificación.",
+     "Falta confirmar condiciones en la página oficial."
+    ],
+    "checked_at": "2026-11-28T16:49:59-05:00",
+    "link_ok": true,
+    "official_domain": true,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.nequi.com.co/promociones/farmatodo-y-nequi-2",
+    "participate": "https://www.nequi.com.co/promociones/farmatodo-y-nequi-2",
+    "terms": null,
+    "official": null,
+    "image": "https://cdn.prod.website-files.com/632b322905e108a14151cbdc/6a20963d78aff495aa805aba_cr%C3%A9dito%20f%C3%A1cil.webp"
+   },
+   "sources": [
+    {
+     "url": "https://www.nequi.com.co/promociones/dogger-y-nequi",
+     "name": "Nequi · promociones (oficial)",
+     "type": "official",
+     "seen_at": "2026-11-18T16:18:36-05:00"
+    },
+    {
+     "url": "https://www.nequi.com.co/promociones/farmatodo-y-nequi-2",
+     "name": "Nequi · promociones (oficial)",
+     "type": "official",
+     "seen_at": "2026-11-28T16:49:59-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2026-11-18T16:18:36-05:00",
+   "updated_at": "2026-11-28T16:49:59-05:00",
+   "last_verified": "2026-11-28T16:49:59-05:00",
+   "last_seen": "2026-11-28T16:49:59-05:00",
+   "history": [
+    {
+     "at": "2026-11-28T16:49:59-05:00",
+     "field": "dates.start",
+     "label": "Fecha de inicio",
+     "from": "2026-05-01",
+     "to": "2024-12-13"
+    },
+    {
+     "at": "2026-11-28T16:49:59-05:00",
+     "field": "urls.participate",
+     "label": "Enlace de participación",
+     "from": "https://www.nequi.com.co/promociones/dogger-y-nequi",
+     "to": "https://www.nequi.com.co/promociones/farmatodo-y-nequi-2"
+    }
+   ],
+   "priority": {
+    "score": 53,
+    "level": "media",
+    "breakdown": {
+     "valor": {
+      "points": 12,
+      "max": 25,
+      "note": "valor publicado 1.000.000 COP"
+     },
+     "gratuidad": {
+      "points": 4,
+      "max": 25,
+      "note": "requiere_compra"
+     },
+     "facilidad": {
+      "points": 10,
+      "max": 15,
+      "note": "registro"
+     },
+     "vigencia": {
+      "points": 8,
+      "max": 10,
+      "note": "vigente (33 días restantes)"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "nacional"
+     },
+     "credibilidad": {
+      "points": 6,
+      "max": 10,
+      "note": "pendiente"
+     },
+     "claridad": {
+      "points": 3,
       "max": 5,
       "note": "sin términos enlazados"
      }
@@ -20711,7 +21347,7 @@
    "discovered_at": "2026-11-18T16:18:37-05:00",
    "updated_at": "2026-11-18T16:18:37-05:00",
    "last_verified": "2026-11-28T08:13:00-05:00",
-   "last_seen": "2026-11-28T08:12:55-05:00",
+   "last_seen": "2026-11-28T16:49:59-05:00",
    "history": [],
    "priority": {
     "score": 53,
@@ -20877,7 +21513,7 @@
    "discovered_at": "2026-11-18T16:18:38-05:00",
    "updated_at": "2026-11-18T16:18:38-05:00",
    "last_verified": "2026-11-28T08:13:01-05:00",
-   "last_seen": "2026-11-28T08:12:55-05:00",
+   "last_seen": "2026-11-28T16:49:59-05:00",
    "history": [],
    "priority": {
     "score": 53,
@@ -20985,7 +21621,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-11-27T03:47:29-05:00",
+    "checked_at": "2026-11-28T16:50:23-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -21020,7 +21656,7 @@
    },
    "discovered_at": "2026-11-24T19:52:50-05:00",
    "updated_at": "2026-11-24T19:52:50-05:00",
-   "last_verified": "2026-11-27T03:47:29-05:00",
+   "last_verified": "2026-11-28T16:50:23-05:00",
    "last_seen": "2026-11-25T06:28:59-05:00",
    "history": [],
    "priority": {
@@ -21947,7 +22583,7 @@
    "discovered_at": "2026-11-18T16:18:42-05:00",
    "updated_at": "2026-11-18T16:18:42-05:00",
    "last_verified": "2026-11-28T08:13:05-05:00",
-   "last_seen": "2026-11-28T08:12:55-05:00",
+   "last_seen": "2026-11-28T16:49:59-05:00",
    "history": [],
    "priority": {
     "score": 51,
@@ -22119,7 +22755,7 @@
    "discovered_at": "2026-11-26T18:06:31-05:00",
    "updated_at": "2026-11-26T18:06:31-05:00",
    "last_verified": "2026-11-27T21:48:29-05:00",
-   "last_seen": "2026-11-28T08:12:55-05:00",
+   "last_seen": "2026-11-28T16:49:59-05:00",
    "history": [],
    "priority": {
     "score": 50,
@@ -22237,7 +22873,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-11-27T03:47:13-05:00",
+    "checked_at": "2026-11-28T16:50:08-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -22272,7 +22908,7 @@
    },
    "discovered_at": "2026-11-18T16:19:07-05:00",
    "updated_at": "2026-11-18T16:19:07-05:00",
-   "last_verified": "2026-11-27T03:47:13-05:00",
+   "last_verified": "2026-11-28T16:50:08-05:00",
    "last_seen": "2026-11-18T16:19:07-05:00",
    "history": [],
    "priority": {
@@ -23357,7 +23993,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-11-27T03:47:22-05:00",
+    "checked_at": "2026-11-28T16:50:16-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -23392,7 +24028,7 @@
    },
    "discovered_at": "2026-11-19T22:29:20-05:00",
    "updated_at": "2026-11-19T22:29:20-05:00",
-   "last_verified": "2026-11-27T03:47:22-05:00",
+   "last_verified": "2026-11-28T16:50:16-05:00",
    "last_seen": "2026-11-21T07:49:31-05:00",
    "history": [],
    "priority": {
@@ -24548,8 +25184,8 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-11-27T14:35:39-05:00",
-    "link_ok": null,
+    "checked_at": "2026-11-28T16:50:30-05:00",
+    "link_ok": true,
     "official_domain": false,
     "terms_found": false,
     "link_failures": 0
@@ -24583,7 +25219,7 @@
    },
    "discovered_at": "2026-11-27T14:35:39-05:00",
    "updated_at": "2026-11-27T14:35:39-05:00",
-   "last_verified": "2026-11-27T14:35:39-05:00",
+   "last_verified": "2026-11-28T16:50:30-05:00",
    "last_seen": "2026-11-27T14:35:39-05:00",
    "history": [],
    "priority": {
@@ -25181,7 +25817,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-11-27T03:47:13-05:00",
+    "checked_at": "2026-11-28T16:50:09-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -25216,7 +25852,7 @@
    },
    "discovered_at": "2026-11-18T16:19:07-05:00",
    "updated_at": "2026-11-18T16:19:07-05:00",
-   "last_verified": "2026-11-27T03:47:13-05:00",
+   "last_verified": "2026-11-28T16:50:09-05:00",
    "last_seen": "2026-11-18T21:46:59-05:00",
    "history": [],
    "priority": {
@@ -25654,7 +26290,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-11-27T03:47:32-05:00",
+    "checked_at": "2026-11-28T16:50:25-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -25689,7 +26325,7 @@
    },
    "discovered_at": "2026-11-24T19:52:51-05:00",
    "updated_at": "2026-11-24T19:52:51-05:00",
-   "last_verified": "2026-11-27T03:47:32-05:00",
+   "last_verified": "2026-11-28T16:50:25-05:00",
    "last_seen": "2026-11-26T09:00:43-05:00",
    "history": [],
    "priority": {
@@ -25968,7 +26604,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-11-27T03:47:34-05:00",
+    "checked_at": "2026-11-28T16:50:27-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -26003,7 +26639,7 @@
    },
    "discovered_at": "2026-11-24T19:52:51-05:00",
    "updated_at": "2026-11-24T19:52:51-05:00",
-   "last_verified": "2026-11-27T03:47:34-05:00",
+   "last_verified": "2026-11-28T16:50:27-05:00",
    "last_seen": "2026-11-24T19:52:51-05:00",
    "history": [],
    "priority": {
@@ -26279,7 +26915,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-11-27T03:47:18-05:00",
+    "checked_at": "2026-11-28T16:50:13-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -26314,7 +26950,7 @@
    },
    "discovered_at": "2026-11-20T22:17:33-05:00",
    "updated_at": "2026-11-20T22:17:33-05:00",
-   "last_verified": "2026-11-27T03:47:18-05:00",
+   "last_verified": "2026-11-28T16:50:13-05:00",
    "last_seen": "2026-11-20T22:17:33-05:00",
    "history": [],
    "priority": {
@@ -26505,6 +27141,167 @@
       "points": 2,
       "max": 10,
       "note": "no_verificable"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_09b1508444e1",
+   "title": "⏰ ¡Tic-tac, tic-tac! faltan ⚡ Faltan — DÍAS para las mejores ofertas de para ¡La espera terminó! faltan Faltan 00 Hrs : 00 Min : 00 Seg…",
+   "summary": "Black Days Ktronix, el Black Friday de la tecnologia: del 19 de noviembre al 4 de diciembre. Celulares, TV, computadores y audio con descuento.",
+   "section": "ofertas",
+   "category": "of_eventos_comerciales",
+   "tags": [
+    "Temporadas (Black Friday, Día sin IVA…)"
+   ],
+   "mechanics": [],
+   "kind": "Oferta",
+   "organizer": {
+    "name": "Ktronix",
+    "type": "comercio",
+    "domain": "ktronix.com",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "requiere_compra",
+    "label": "Requiere compra",
+    "free": false,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": false,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "Es una oferta comercial: el beneficio aplica sobre una compra."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "desconocida",
+    "cities": []
+   },
+   "requirements": [],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": null,
+    "start": null,
+    "end": null,
+    "draw": null
+   },
+   "status": "sin_confirmar",
+   "gov": null,
+   "offer": {
+    "discount_pct": null,
+    "original_price": null,
+    "promo_price": null,
+    "code": null,
+    "pct_verified": false
+   },
+   "verification": {
+    "status": "pendiente",
+    "reasons": [
+     "El enlace pertenece a un dominio oficial del organizador.",
+     "Proviene de una fuente oficial configurada.",
+     "El enlace respondió correctamente en la última verificación.",
+     "Falta confirmar condiciones en la página oficial."
+    ],
+    "checked_at": "2026-11-28T16:50:00-05:00",
+    "link_ok": true,
+    "official_domain": true,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [
+     {
+      "code": "urgencia",
+      "label": "Usa presión de tiempo excesiva.",
+      "level": "bajo"
+     }
+    ],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.ktronix.com/temporadas/blackdays/c/blackdays",
+    "participate": "https://www.ktronix.com/temporadas/blackdays/c/blackdays",
+    "terms": null,
+    "official": null,
+    "image": "https://www.ktronix.com/medias/capa-1-.svg?context=bWFzdGVyfGltYWdlc3wzMzEwMHxpbWFnZS9zdmcreG1sfGFXMWhaMlZ6TDJoaE1pOW9abVV2T1Rnek16UTFPVE00TkRNMU1DNXpkbWN8ZDlkMjczYzg4ZjMzMGFkYzM3MjI3NTBkZmJmN2I1NmVhMGE3MzQwNzFiOTk0ZWFiMDgyZmFjZTQwZDk0ZmNlYg"
+   },
+   "sources": [
+    {
+     "url": "https://www.ktronix.com/temporadas/blackdays/c/blackdays",
+     "name": "Ktronix · campañas y promociones (oficial)",
+     "type": "official",
+     "seen_at": "2026-11-28T16:50:00-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 0.82,
+    "model": null
+   },
+   "discovered_at": "2026-11-28T16:50:00-05:00",
+   "updated_at": "2026-11-28T16:50:00-05:00",
+   "last_verified": "2026-11-28T16:50:00-05:00",
+   "last_seen": "2026-11-28T16:50:00-05:00",
+   "history": [],
+   "priority": {
+    "score": 42,
+    "level": "baja",
+    "breakdown": {
+     "valor": {
+      "points": 5,
+      "max": 25,
+      "note": "descuento sobre compra"
+     },
+     "gratuidad": {
+      "points": 4,
+      "max": 25,
+      "note": "requiere_compra"
+     },
+     "facilidad": {
+      "points": 15,
+      "max": 15,
+      "note": "pocos requisitos"
+     },
+     "vigencia": {
+      "points": 5,
+      "max": 10,
+      "note": "sin fecha límite publicada"
+     },
+     "cobertura": {
+      "points": 6,
+      "max": 10,
+      "note": "desconocida"
+     },
+     "credibilidad": {
+      "points": 6,
+      "max": 10,
+      "note": "pendiente"
      },
      "claridad": {
       "points": 1,
@@ -27121,7 +27918,7 @@
    "discovered_at": "2026-11-20T08:04:54-05:00",
    "updated_at": "2026-11-20T08:04:54-05:00",
    "last_verified": "2026-11-27T14:36:11-05:00",
-   "last_seen": "2026-11-28T08:12:55-05:00",
+   "last_seen": "2026-11-28T16:49:59-05:00",
    "history": [],
    "priority": {
     "score": 39,
@@ -27390,7 +28187,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-11-27T14:35:40-05:00",
+    "checked_at": "2026-11-28T16:50:30-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -27425,7 +28222,7 @@
    },
    "discovered_at": "2026-11-24T19:52:54-05:00",
    "updated_at": "2026-11-24T19:52:54-05:00",
-   "last_verified": "2026-11-27T14:35:40-05:00",
+   "last_verified": "2026-11-28T16:50:30-05:00",
    "last_seen": "2026-11-26T09:00:43-05:00",
    "history": [],
    "priority": {
@@ -30930,7 +31727,7 @@
    "discovered_at": "2026-11-18T16:18:43-05:00",
    "updated_at": "2026-11-18T16:18:43-05:00",
    "last_verified": "2026-11-25T06:29:41-05:00",
-   "last_seen": "2026-11-28T08:12:55-05:00",
+   "last_seen": "2026-11-28T16:49:59-05:00",
    "history": [
     {
      "at": "2026-11-26T09:01:27-05:00",
@@ -31276,7 +32073,7 @@
    "discovered_at": "2026-11-18T16:18:55-05:00",
    "updated_at": "2026-11-18T16:18:55-05:00",
    "last_verified": "2026-11-19T17:17:31-05:00",
-   "last_seen": "2026-11-28T08:12:55-05:00",
+   "last_seen": "2026-11-28T16:49:59-05:00",
    "history": [
     {
      "at": "2026-11-20T08:04:57-05:00",
@@ -32259,7 +33056,7 @@
    "discovered_at": "2026-11-18T17:21:34-05:00",
    "updated_at": "2026-11-18T17:21:34-05:00",
    "last_verified": "2026-11-25T23:15:42-05:00",
-   "last_seen": "2026-11-28T08:12:55-05:00",
+   "last_seen": "2026-11-28T16:49:59-05:00",
    "history": [
     {
      "at": "2026-11-26T09:01:27-05:00",
