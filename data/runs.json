@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T08:35:14-05:00",
+ "generated_at": "2026-11-29T16:51:34-05:00",
  "runs": [
   {
    "id": "20261118-161736",
@@ -2865,6 +2865,84 @@
    },
    "git_sha": "48191f4",
    "run_url": "https://github.com/Daniel01010101010101/opportunities/actions/runs/46267656360"
+  },
+  {
+   "id": "20261129-164756",
+   "started_at": "2026-11-29T16:47:56-05:00",
+   "finished_at": "2026-11-29T16:51:34-05:00",
+   "duration_s": 217.9,
+   "trigger": "schedule",
+   "category": null,
+   "query": null,
+   "status": "parcial",
+   "sources_checked": 97,
+   "sources_ok": 91,
+   "sources_failed": [
+    {
+     "id": "wp-eje21",
+     "error": "HTTP 403; HTTP 403"
+    }
+   ],
+   "sources_skipped": [
+    {
+     "id": "cse-sorteos",
+     "reason": "requiere los secretos GOOGLE_CSE_KEY y GOOGLE_CSE_CX"
+    },
+    {
+     "id": "brave-gratis",
+     "reason": "requiere el secreto BRAVE_API_KEY"
+    },
+    {
+     "id": "cse-bonos-gasolina",
+     "reason": "requiere los secretos GOOGLE_CSE_KEY y GOOGLE_CSE_CX"
+    },
+    {
+     "id": "brave-sorteos",
+     "reason": "requiere el secreto BRAVE_API_KEY"
+    },
+    {
+     "id": "cse-convocatorias",
+     "reason": "requiere los secretos GOOGLE_CSE_KEY y GOOGLE_CSE_CX"
+    }
+   ],
+   "new": 2,
+   "updated": 0,
+   "unchanged": 0,
+   "discarded": 116,
+   "discard_reasons": {
+    "búsqueda de concursos: el título no anuncia una convocatoria abierta": 39,
+    "noticia antigua (más de 30 días)": 29,
+    "noticia antigua (más de 90 días)": 20,
+    "nota sobre ganadores o resultados, no es una convocatoria abierta": 11,
+    "no aplica en Colombia (no menciona Colombia)": 5,
+    "no aplica en Colombia (medio de otro país (.mx))": 4,
+    "no describe una oportunidad aprovechable": 3,
+    "título sin señales de oportunidad o con señales negativas": 2
+   },
+   "expired": 0,
+   "reverified": 40,
+   "archived": 0,
+   "purged": 0,
+   "http_requests": 174,
+   "robots_blocked": 0,
+   "errors": [
+    "Fuente Eje21: HTTP 403; HTTP 403"
+   ],
+   "llm": {
+    "enabled": false,
+    "model": null,
+    "calls": 0,
+    "errors": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   },
+   "alerts": {
+    "telegram": "no_configurado",
+    "email": "no_configurado",
+    "sent": 0
+   },
+   "git_sha": "48191f4",
+   "run_url": "https://github.com/Daniel01010101010101/opportunities/actions/runs/46314117636"
   }
  ]
 }
