@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T22:31:59-05:00",
+ "generated_at": "2026-11-30T10:46:05-05:00",
  "changes": [
   {
    "at": "2026-11-18T17:21:56-05:00",
@@ -711,6 +711,69 @@
    "to": "activa",
    "id": "op_30105d819c46",
    "title": "Black Friday 2026: cómo acceder a descuentos de hasta el 75% en viajes y hoteles"
+  },
+  {
+   "at": "2026-11-30T10:43:19-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "sin_confirmar",
+   "to": "retirada",
+   "id": "op_0a7509d017d8",
+   "title": "ExpoVivienda 2026: una nueva oportunidad para encontrar casa propia en Bogotá"
+  },
+  {
+   "at": "2026-11-30T10:46:05-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_99090e35ea72",
+   "title": "Cineastas santandereanos podrán postular sus películas al Festival de Cine de Cartagena 2027"
+  },
+  {
+   "at": "2026-11-30T10:46:05-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "proxima",
+   "to": "activa",
+   "id": "op_968a11f4ec66",
+   "title": "El Sena abrió más de 20.000 oportunidades para integrar su Banco de Instructores de 2027: así puede participar"
+  },
+  {
+   "at": "2026-11-30T10:46:05-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_dc649b152ba9",
+   "title": "Factura y Gana Criollo Festival"
+  },
+  {
+   "at": "2026-11-30T10:46:05-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_9f7c96024e07",
+   "title": "Black Friday vuelos nacionales desde $50.000 y descuentos en hoteles en Colombia"
+  },
+  {
+   "at": "2026-11-30T10:46:05-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "proxima",
+   "to": "activa",
+   "id": "op_024951ce62a6",
+   "title": "Black Friday 2026 en Colombia tendrá descuentos de hasta el 76 % y millonarias ventas proyectadas"
+  },
+  {
+   "at": "2026-11-30T10:46:05-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "proxima",
+   "to": "activa",
+   "id": "op_6f6206e7af29",
+   "title": "Descuentos hasta 75 % y horarios extendidos: así se mueve Black Friday en Parque La Colina y más"
   }
  ]
 }

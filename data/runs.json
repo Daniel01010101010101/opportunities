@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T22:31:59-05:00",
+ "generated_at": "2026-11-30T10:46:05-05:00",
  "runs": [
   {
    "id": "20261118-161736",
@@ -3029,6 +3029,116 @@
    },
    "git_sha": "48191f4",
    "run_url": "https://github.com/Daniel01010101010101/opportunities/actions/runs/46347411957"
+  },
+  {
+   "id": "20261130-103735",
+   "started_at": "2026-11-30T10:37:35-05:00",
+   "finished_at": "2026-11-30T10:46:05-05:00",
+   "duration_s": 510.1,
+   "trigger": "schedule",
+   "category": null,
+   "query": null,
+   "status": "parcial",
+   "sources_checked": 98,
+   "sources_ok": 85,
+   "sources_failed": [
+    {
+     "id": "wp-eje21",
+     "error": "HTTP 403; HTTP 403"
+    },
+    {
+     "id": "gd-concursos",
+     "error": "GDELT limitó la consulta (429); se reintentará en la próxima ejecución"
+    },
+    {
+     "id": "wp-periodicodelmeta",
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='www.periodicodelmeta.com', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?search=concurso&per_page=20&orderby=date&ord; ConnectTimeout: HTTPSConnectionPool(host='www.periodicodelmeta.com', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?search=sorteo&per_page=20&orderby=date&order"
+    },
+    {
+     "id": "wp-360radio",
+     "error": "ConnectionError: HTTPSConnectionPool(host='360radio.com.co', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?search=concurso&per_page=20&orderby=date&order=desc&a; ConnectionError: HTTPSConnectionPool(host='360radio.com.co', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?search=sorteo&per_page=20&orderby=date&order=desc&aft"
+    },
+    {
+     "id": "nf-impactotic",
+     "error": "ConnectionError: HTTPSConnectionPool(host='impactotic.co', port=443): Max retries exceeded with url: /feed/ (Caused by NewConnectionError(\"HTTPSConnection(host='impactotic.co', "
+    },
+    {
+     "id": "wp-altotorque",
+     "error": "ConnectionError: HTTPSConnectionPool(host='revistaaltotorque.com', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?search=concurso&per_page=20&orderby=date&order=; ConnectionError: HTTPSConnectionPool(host='revistaaltotorque.com', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?search=sorteo&per_page=20&orderby=date&order=de"
+    },
+    {
+     "id": "wp-colombinews",
+     "error": "ConnectionError: HTTPSConnectionPool(host='colombinews.com.co', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?search=concurso&per_page=20&orderby=date&order=des; ConnectionError: HTTPSConnectionPool(host='colombinews.com.co', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?search=sorteo&per_page=20&orderby=date&order=desc&"
+    },
+    {
+     "id": "wp-demotos",
+     "error": "ConnectionError: HTTPSConnectionPool(host='demotos.com.co', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?search=concurso&per_page=20&orderby=date&order=desc&af; ConnectionError: HTTPSConnectionPool(host='demotos.com.co', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?search=sorteo&per_page=20&orderby=date&order=desc&afte"
+    }
+   ],
+   "sources_skipped": [
+    {
+     "id": "brave-gratis",
+     "reason": "requiere el secreto BRAVE_API_KEY"
+    },
+    {
+     "id": "cse-bonos-gasolina",
+     "reason": "requiere los secretos GOOGLE_CSE_KEY y GOOGLE_CSE_CX"
+    },
+    {
+     "id": "brave-sorteos",
+     "reason": "requiere el secreto BRAVE_API_KEY"
+    },
+    {
+     "id": "cse-sorteos",
+     "reason": "requiere los secretos GOOGLE_CSE_KEY y GOOGLE_CSE_CX"
+    },
+    {
+     "id": "cse-convocatorias",
+     "reason": "requiere los secretos GOOGLE_CSE_KEY y GOOGLE_CSE_CX"
+    }
+   ],
+   "new": 2,
+   "updated": 1,
+   "unchanged": 1,
+   "discarded": 22,
+   "discard_reasons": {
+    "búsqueda de concursos: el título no anuncia una convocatoria abierta": 17,
+    "noticia antigua (más de 90 días)": 2,
+    "nota sobre ganadores o resultados, no es una convocatoria abierta": 1,
+    "no describe una oportunidad aprovechable (señales negativas: asesinad)": 1,
+    "no describe una oportunidad aprovechable (señales negativas: capturad)": 1
+   },
+   "expired": 3,
+   "reverified": 40,
+   "archived": 0,
+   "purged": 0,
+   "http_requests": 163,
+   "robots_blocked": 0,
+   "errors": [
+    "Fuente Eje21: HTTP 403; HTTP 403",
+    "Fuente GDELT · concursos en medios colombianos: GDELT limitó la consulta (429); se reintentará en la próxima ejecución",
+    "Fuente Periódico del Meta: ConnectTimeout: HTTPSConnectionPool(host='www.periodicodelmeta.com', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?search=concurso&per_page=20&orderby=date&ord; ConnectTimeout: HTTPSConnectionPool(host='www.periodicodelmeta.com', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?search=sorteo&per_page=20&orderby=date&order",
+    "Fuente 360 Radio: ConnectionError: HTTPSConnectionPool(host='360radio.com.co', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?search=concurso&per_page=20&orderby=date&order=desc&a; ConnectionError: HTTPSConnectionPool(host='360radio.com.co', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?search=sorteo&per_page=20&orderby=date&order=desc&aft",
+    "Fuente ImpactoTIC (feed): ConnectionError: HTTPSConnectionPool(host='impactotic.co', port=443): Max retries exceeded with url: /feed/ (Caused by NewConnectionError(\"HTTPSConnection(host='impactotic.co', ",
+    "Fuente Revista Alto Torque: ConnectionError: HTTPSConnectionPool(host='revistaaltotorque.com', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?search=concurso&per_page=20&orderby=date&order=; ConnectionError: HTTPSConnectionPool(host='revistaaltotorque.com', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?search=sorteo&per_page=20&orderby=date&order=de",
+    "Fuente Colombinews: ConnectionError: HTTPSConnectionPool(host='colombinews.com.co', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?search=concurso&per_page=20&orderby=date&order=des; ConnectionError: HTTPSConnectionPool(host='colombinews.com.co', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?search=sorteo&per_page=20&orderby=date&order=desc&",
+    "Fuente La Revista De Motos: ConnectionError: HTTPSConnectionPool(host='demotos.com.co', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?search=concurso&per_page=20&orderby=date&order=desc&af; ConnectionError: HTTPSConnectionPool(host='demotos.com.co', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?search=sorteo&per_page=20&orderby=date&order=desc&afte"
+   ],
+   "llm": {
+    "enabled": false,
+    "model": null,
+    "calls": 0,
+    "errors": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   },
+   "alerts": {
+    "telegram": "no_configurado",
+    "email": "no_configurado",
+    "sent": 0
+   },
+   "git_sha": "48191f4",
+   "run_url": "https://github.com/Daniel01010101010101/opportunities/actions/runs/46452392862"
   }
  ]
 }
