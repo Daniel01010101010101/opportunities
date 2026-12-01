@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T10:46:05-05:00",
+ "generated_at": "2026-12-01T02:02:31-05:00",
  "changes": [
   {
    "at": "2026-11-18T17:21:56-05:00",
@@ -774,6 +774,114 @@
    "to": "activa",
    "id": "op_6f6206e7af29",
    "title": "Descuentos hasta 75 % y horarios extendidos: así se mueve Black Friday en Parque La Colina y más"
+  },
+  {
+   "at": "2026-12-01T02:02:03-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "sin_confirmar",
+   "id": "op_80c27997c775",
+   "title": "Anuncian pago de hasta $230.000 en Colombia antes de Navidad: beneficiarios y fechas"
+  },
+  {
+   "at": "2026-12-01T02:02:03-05:00",
+   "field": "verification.status",
+   "label": "Verificación",
+   "from": "no_verificable",
+   "to": "pendiente",
+   "id": "op_80c27997c775",
+   "title": "Anuncian pago de hasta $230.000 en Colombia antes de Navidad: beneficiarios y fechas"
+  },
+  {
+   "at": "2026-12-01T02:02:03-05:00",
+   "field": "prize.value_cop",
+   "label": "Valor",
+   "from": null,
+   "to": 230000,
+   "id": "op_80c27997c775",
+   "title": "Anuncian pago de hasta $230.000 en Colombia antes de Navidad: beneficiarios y fechas"
+  },
+  {
+   "at": "2026-12-01T02:02:31-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_65949d5cdb24",
+   "title": "EU-LAC Digital Accelerator 2026: hasta 10.500 euros para startups de Bogotá"
+  },
+  {
+   "at": "2026-12-01T02:02:31-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_0ba02eadd013",
+   "title": "Premio Vida y Obra 2026 en el Valle del Cauca amplía su convocatoria para reconocer trayectorias culturales"
+  },
+  {
+   "at": "2026-12-01T02:02:31-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_ed618570ffe8",
+   "title": "Medellín abrió más de 500 subsidios de vivienda para familias y jóvenes: los apoyos superan los 30 millones de pesos"
+  },
+  {
+   "at": "2026-12-01T02:02:31-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_90f7dd72bf6d",
+   "title": "Cardique abre convocatoria para premiar iniciativas ambientales en Bolívar"
+  },
+  {
+   "at": "2026-12-01T02:02:31-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_968a11f4ec66",
+   "title": "El Sena abrió más de 20.000 oportunidades para integrar su Banco de Instructores de 2027: así puede participar"
+  },
+  {
+   "at": "2026-12-01T02:02:31-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_52fdb9d1a775",
+   "title": "ANT abre convocatoria en Tolima con apoyo de hasta $750 millones para proyectos productivos"
+  },
+  {
+   "at": "2026-12-01T02:02:31-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "proxima",
+   "to": "activa",
+   "id": "op_f61d4f2a5ea6",
+   "title": "Próximas fechas ICFES 2027 confirmadas: ¿cuándo abren inscripciones pruebas Saber 11 calendario B?"
+  },
+  {
+   "at": "2026-12-01T02:02:31-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_7eeca6bda01a",
+   "title": "Infinix Colombia lanza descuentos de hasta 60% en sus celulares para Black Friday"
+  },
+  {
+   "at": "2026-12-01T02:02:31-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_7a7fa5cb0485",
+   "title": "Bonos increíbles y una avalancha de cashback: 1xBet lanza una promoción especial por el Black Friday"
   }
  ]
 }
