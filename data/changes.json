@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T02:02:31-05:00",
+ "generated_at": "2026-12-02T00:56:59-05:00",
  "changes": [
   {
    "at": "2026-11-18T17:21:56-05:00",
@@ -882,6 +882,96 @@
    "to": "vencida",
    "id": "op_7a7fa5cb0485",
    "title": "Bonos increíbles y una avalancha de cashback: 1xBet lanza una promoción especial por el Black Friday"
+  },
+  {
+   "at": "2026-12-02T00:56:35-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "sin_confirmar",
+   "id": "op_34db6b50af59",
+   "title": "Video | Robo en tienda de celulares en el norte de Barranquilla quedó grabado por gafas y cámaras de seguridad: tres jóvenes armados…"
+  },
+  {
+   "at": "2026-12-02T00:56:35-05:00",
+   "field": "verification.status",
+   "label": "Verificación",
+   "from": "pendiente",
+   "to": "no_verificable",
+   "id": "op_34db6b50af59",
+   "title": "Video | Robo en tienda de celulares en el norte de Barranquilla quedó grabado por gafas y cámaras de seguridad: tres jóvenes armados…"
+  },
+  {
+   "at": "2026-12-02T00:56:36-05:00",
+   "field": "dates.end",
+   "label": "Fecha de finalización",
+   "from": null,
+   "to": "2026-12-10",
+   "id": "op_f54bd67955d6",
+   "title": "Terremoto: Minvivienda abre convocatoria a damnificados para que accedan a vivienda nueva"
+  },
+  {
+   "at": "2026-12-02T00:56:36-05:00",
+   "field": "dates.start",
+   "label": "Fecha de inicio",
+   "from": null,
+   "to": "2026-08-10",
+   "id": "op_f54bd67955d6",
+   "title": "Terremoto: Minvivienda abre convocatoria a damnificados para que accedan a vivienda nueva"
+  },
+  {
+   "at": "2026-12-02T00:56:36-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "sin_confirmar",
+   "to": "activa",
+   "id": "op_f54bd67955d6",
+   "title": "Terremoto: Minvivienda abre convocatoria a damnificados para que accedan a vivienda nueva"
+  },
+  {
+   "at": "2026-12-02T00:56:36-05:00",
+   "field": "urls.participate",
+   "label": "Enlace de participación",
+   "from": null,
+   "to": "https://caracol.com.co/2026/11/29/fundacion-pequeno-corazon-y-manizales-comparte-restauran-vivienda-a-familia-afectada-por-terremoto/",
+   "id": "op_f54bd67955d6",
+   "title": "Terremoto: Minvivienda abre convocatoria a damnificados para que accedan a vivienda nueva"
+  },
+  {
+   "at": "2026-12-02T00:56:37-05:00",
+   "field": "verification.status",
+   "label": "Verificación",
+   "from": "pendiente",
+   "to": "verificada",
+   "id": "op_f54bd67955d6",
+   "title": "Convocatoria Damnificados Vivienda Nueva Sismo"
+  },
+  {
+   "at": "2026-12-02T00:56:37-05:00",
+   "field": "urls.participate",
+   "label": "Enlace de participación",
+   "from": "https://caracol.com.co/2026/11/29/fundacion-pequeno-corazon-y-manizales-comparte-restauran-vivienda-a-familia-afectada-por-terremoto/",
+   "to": "https://subsidiosfonvivienda.minvivienda.gov.co/mvct/postulacion/formulario?convocatoria=convocatoria_damnificados_vivienda_nueva_sismo&83452940cbc30803f65a39766afc5c5c=19e06b41143bc0e0a7b65be39427a734",
+   "id": "op_f54bd67955d6",
+   "title": "Convocatoria Damnificados Vivienda Nueva Sismo"
+  },
+  {
+   "at": "2026-12-02T00:56:59-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_897ff1c54136",
+   "title": "Alcaldía de Chapinero lanza convocatoria ‘Chapinero en Movimiento’ para jóvenes y mujeres en Bogotá"
+  },
+  {
+   "at": "2026-12-02T00:56:59-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "proxima",
+   "to": "activa",
+   "id": "op_f80214625909",
+   "title": "Nequi x Cinemas Procinal y RoyalFilms"
   }
  ]
 }
