@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-02T00:56:59-05:00",
- "count": 237,
+ "generated_at": "2026-12-03T02:42:57-05:00",
+ "count": 240,
  "items": [
   {
    "id": "op_824f3d5cb76a",
@@ -86,11 +86,11 @@
      "El enlace pertenece a un dominio oficial del organizador.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-11-29T16:51:33-05:00",
+    "checked_at": "2026-12-03T02:42:43-05:00",
     "link_ok": false,
     "official_domain": true,
     "terms_found": false,
-    "link_failures": 3
+    "link_failures": 4
    },
    "risk": {
     "level": "bajo",
@@ -121,7 +121,7 @@
    },
    "discovered_at": "2026-11-25T16:50:28-05:00",
    "updated_at": "2026-11-25T16:50:28-05:00",
-   "last_verified": "2026-11-29T16:51:33-05:00",
+   "last_verified": "2026-12-03T02:42:43-05:00",
    "last_seen": "2026-11-26T09:00:43-05:00",
    "history": [],
    "priority": {
@@ -146,7 +146,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (18 días restantes)"
+      "note": "vigente (17 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -302,7 +302,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (16 días restantes)"
+      "note": "vigente (15 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -459,7 +459,7 @@
      "vigencia": {
       "points": 9,
       "max": 10,
-      "note": "vence en 2 día(s): revisar ya"
+      "note": "vence en 1 día(s): revisar ya"
      },
      "cobertura": {
       "points": 10,
@@ -616,7 +616,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (39 días restantes)"
+      "note": "vigente (38 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -745,7 +745,7 @@
    "discovered_at": "2026-12-01T02:02:03-05:00",
    "updated_at": "2026-12-01T02:02:03-05:00",
    "last_verified": "2026-12-01T02:02:03-05:00",
-   "last_seen": "2026-12-02T00:56:34-05:00",
+   "last_seen": "2026-12-03T02:42:34-05:00",
    "history": [],
    "priority": {
     "score": 80,
@@ -900,7 +900,7 @@
    "discovered_at": "2026-12-01T02:02:04-05:00",
    "updated_at": "2026-12-01T02:02:04-05:00",
    "last_verified": "2026-12-01T02:02:04-05:00",
-   "last_seen": "2026-12-02T00:56:34-05:00",
+   "last_seen": "2026-12-03T02:42:34-05:00",
    "history": [],
    "priority": {
     "score": 80,
@@ -924,7 +924,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (92 días restantes)"
+      "note": "vigente (91 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -1017,7 +1017,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-11-29T16:51:29-05:00",
+    "checked_at": "2026-12-03T02:42:38-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -1052,8 +1052,8 @@
    },
    "discovered_at": "2026-11-18T16:18:44-05:00",
    "updated_at": "2026-11-18T16:18:44-05:00",
-   "last_verified": "2026-11-29T16:51:29-05:00",
-   "last_seen": "2026-12-02T00:56:34-05:00",
+   "last_verified": "2026-12-03T02:42:38-05:00",
+   "last_seen": "2026-12-03T02:42:34-05:00",
    "history": [],
    "priority": {
     "score": 79,
@@ -1297,7 +1297,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (8 días restantes)"
+      "note": "vigente (7 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -1394,7 +1394,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-11-29T22:31:38-05:00",
+    "checked_at": "2026-12-03T02:42:52-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -1429,7 +1429,7 @@
    },
    "discovered_at": "2026-11-18T16:19:00-05:00",
    "updated_at": "2026-11-18T16:19:00-05:00",
-   "last_verified": "2026-11-29T22:31:38-05:00",
+   "last_verified": "2026-12-03T02:42:52-05:00",
    "last_seen": "2026-11-19T08:25:49-05:00",
    "history": [],
    "priority": {
@@ -1454,7 +1454,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (43 días restantes)"
+      "note": "vigente (42 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -1642,7 +1642,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (92 días restantes)"
+      "note": "vigente (91 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -1813,7 +1813,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (29 días restantes)"
+      "note": "vigente (28 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -1950,7 +1950,7 @@
    "discovered_at": "2026-11-18T17:21:44-05:00",
    "updated_at": "2026-11-18T17:21:44-05:00",
    "last_verified": "2026-11-30T10:46:05-05:00",
-   "last_seen": "2026-12-02T00:56:34-05:00",
+   "last_seen": "2026-12-03T02:42:34-05:00",
    "history": [],
    "priority": {
     "score": 77,
@@ -2101,7 +2101,7 @@
    "discovered_at": "2026-12-02T00:56:37-05:00",
    "updated_at": "2026-12-02T00:56:37-05:00",
    "last_verified": "2026-12-02T00:56:37-05:00",
-   "last_seen": "2026-12-02T00:56:37-05:00",
+   "last_seen": "2026-12-03T02:42:34-05:00",
    "history": [],
    "priority": {
     "score": 77,
@@ -2258,7 +2258,7 @@
    "discovered_at": "2026-12-02T00:56:38-05:00",
    "updated_at": "2026-12-02T00:56:38-05:00",
    "last_verified": "2026-12-02T00:56:38-05:00",
-   "last_seen": "2026-12-02T00:56:38-05:00",
+   "last_seen": "2026-12-03T02:42:34-05:00",
    "history": [],
    "priority": {
     "score": 77,
@@ -2282,7 +2282,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (29 días restantes)"
+      "note": "vigente (28 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -2477,7 +2477,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (18 días restantes)"
+      "note": "vigente (17 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -2572,7 +2572,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-11-29T22:31:40-05:00",
+    "checked_at": "2026-12-03T02:42:54-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -2607,7 +2607,7 @@
    },
    "discovered_at": "2026-11-18T16:19:02-05:00",
    "updated_at": "2026-11-18T16:19:02-05:00",
-   "last_verified": "2026-11-29T22:31:40-05:00",
+   "last_verified": "2026-12-03T02:42:54-05:00",
    "last_seen": "2026-11-19T08:25:49-05:00",
    "history": [],
    "priority": {
@@ -2632,7 +2632,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (60 días restantes)"
+      "note": "vigente (59 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -2727,7 +2727,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-11-29T22:31:28-05:00",
+    "checked_at": "2026-12-03T02:42:45-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -2762,7 +2762,7 @@
    },
    "discovered_at": "2026-11-18T16:18:56-05:00",
    "updated_at": "2026-11-18T16:18:56-05:00",
-   "last_verified": "2026-11-29T22:31:28-05:00",
+   "last_verified": "2026-12-03T02:42:45-05:00",
    "last_seen": "2026-11-20T08:04:54-05:00",
    "history": [],
    "priority": {
@@ -2787,7 +2787,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (7 días restantes)"
+      "note": "vigente (6 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -2954,7 +2954,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (77 días restantes)"
+      "note": "vigente (76 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -3122,7 +3122,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (9 días restantes)"
+      "note": "vigente (8 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -3222,7 +3222,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-11-29T16:51:30-05:00",
+    "checked_at": "2026-12-03T02:42:39-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -3257,8 +3257,8 @@
    },
    "discovered_at": "2026-11-25T16:50:25-05:00",
    "updated_at": "2026-11-25T16:50:25-05:00",
-   "last_verified": "2026-11-29T16:51:30-05:00",
-   "last_seen": "2026-12-02T00:56:34-05:00",
+   "last_verified": "2026-12-03T02:42:39-05:00",
+   "last_seen": "2026-12-03T02:42:34-05:00",
    "history": [
     {
      "at": "2026-11-26T09:01:27-05:00",
@@ -3290,7 +3290,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (7 días restantes)"
+      "note": "vigente (6 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -3450,7 +3450,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (13 días restantes)"
+      "note": "vigente (12 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -3577,7 +3577,7 @@
    "discovered_at": "2026-12-02T00:56:35-05:00",
    "updated_at": "2026-12-02T00:56:35-05:00",
    "last_verified": "2026-12-02T00:56:35-05:00",
-   "last_seen": "2026-12-02T00:56:35-05:00",
+   "last_seen": "2026-12-03T02:42:34-05:00",
    "history": [],
    "priority": {
     "score": 75,
@@ -3754,7 +3754,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (75 días restantes)"
+      "note": "vigente (74 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -3844,7 +3844,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-11-29T22:31:36-05:00",
+    "checked_at": "2026-12-03T02:42:51-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -3879,8 +3879,8 @@
    },
    "discovered_at": "2026-11-18T16:18:58-05:00",
    "updated_at": "2026-11-18T16:18:58-05:00",
-   "last_verified": "2026-11-29T22:31:36-05:00",
-   "last_seen": "2026-12-02T00:56:34-05:00",
+   "last_verified": "2026-12-03T02:42:51-05:00",
+   "last_seen": "2026-12-03T02:42:34-05:00",
    "history": [],
    "priority": {
     "score": 75,
@@ -3904,7 +3904,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (90 días restantes)"
+      "note": "vigente (89 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -4011,7 +4011,7 @@
      "Tiene términos y condiciones consultables.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-11-29T22:31:35-05:00",
+    "checked_at": "2026-12-03T02:42:50-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": true,
@@ -4046,8 +4046,8 @@
    },
    "discovered_at": "2026-11-18T16:18:57-05:00",
    "updated_at": "2026-11-18T16:18:57-05:00",
-   "last_verified": "2026-11-29T22:31:35-05:00",
-   "last_seen": "2026-12-02T00:56:34-05:00",
+   "last_verified": "2026-12-03T02:42:50-05:00",
+   "last_seen": "2026-12-03T02:42:34-05:00",
    "history": [],
    "priority": {
     "score": 75,
@@ -4223,7 +4223,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (47 días restantes)"
+      "note": "vigente (46 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -4352,7 +4352,7 @@
    "discovered_at": "2026-12-01T02:02:02-05:00",
    "updated_at": "2026-12-01T02:02:02-05:00",
    "last_verified": "2026-12-01T02:02:02-05:00",
-   "last_seen": "2026-12-02T00:56:34-05:00",
+   "last_seen": "2026-12-03T02:42:34-05:00",
    "history": [],
    "priority": {
     "score": 75,
@@ -4811,7 +4811,7 @@
    "discovered_at": "2026-12-02T00:56:39-05:00",
    "updated_at": "2026-12-02T00:56:39-05:00",
    "last_verified": "2026-12-02T00:56:39-05:00",
-   "last_seen": "2026-12-02T00:56:39-05:00",
+   "last_seen": "2026-12-03T02:42:34-05:00",
    "history": [],
    "priority": {
     "score": 74,
@@ -4997,7 +4997,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (29 días restantes)"
+      "note": "vigente (28 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -5087,7 +5087,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-11-29T22:31:32-05:00",
+    "checked_at": "2026-12-03T02:42:47-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -5122,8 +5122,8 @@
    },
    "discovered_at": "2026-11-18T16:18:54-05:00",
    "updated_at": "2026-11-18T16:18:54-05:00",
-   "last_verified": "2026-11-29T22:31:32-05:00",
-   "last_seen": "2026-12-02T00:56:34-05:00",
+   "last_verified": "2026-12-03T02:42:47-05:00",
+   "last_seen": "2026-12-03T02:42:34-05:00",
    "history": [],
    "priority": {
     "score": 74,
@@ -5237,7 +5237,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-11-29T22:31:31-05:00",
+    "checked_at": "2026-12-03T02:42:46-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -5272,8 +5272,8 @@
    },
    "discovered_at": "2026-11-18T16:18:53-05:00",
    "updated_at": "2026-11-18T16:18:53-05:00",
-   "last_verified": "2026-11-29T22:31:31-05:00",
-   "last_seen": "2026-12-02T00:56:34-05:00",
+   "last_verified": "2026-12-03T02:42:46-05:00",
+   "last_seen": "2026-12-03T02:42:34-05:00",
    "history": [],
    "priority": {
     "score": 74,
@@ -5460,7 +5460,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (154 días restantes)"
+      "note": "vigente (153 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -5615,7 +5615,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (82 días restantes)"
+      "note": "vigente (81 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -5703,7 +5703,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-11-29T22:31:29-05:00",
+    "checked_at": "2026-12-03T02:42:45-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -5744,8 +5744,8 @@
    },
    "discovered_at": "2026-11-18T16:18:46-05:00",
    "updated_at": "2026-11-18T16:18:46-05:00",
-   "last_verified": "2026-11-29T22:31:29-05:00",
-   "last_seen": "2026-12-02T00:56:34-05:00",
+   "last_verified": "2026-12-03T02:42:45-05:00",
+   "last_seen": "2026-12-03T02:42:34-05:00",
    "history": [],
    "priority": {
     "score": 73,
@@ -5932,7 +5932,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (69 días restantes)"
+      "note": "vigente (68 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -6627,166 +6627,12 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (8 días restantes)"
+      "note": "vigente (7 días restantes)"
      },
      "cobertura": {
       "points": 5,
       "max": 10,
       "note": "regional"
-     },
-     "credibilidad": {
-      "points": 6,
-      "max": 10,
-      "note": "pendiente"
-     },
-     "claridad": {
-      "points": 1,
-      "max": 5,
-      "note": "sin términos enlazados"
-     }
-    }
-   }
-  },
-  {
-   "id": "op_bceae5747d65",
-   "title": "Hasta el 2 de diciembre estarán abiertas las inscripciones del Sena Atlántico para 2027",
-   "summary": "Los interesados podrán inscribirse gratuitamente en programas técnicos, tecnológicos, operarios y auxiliares en áreas como construcción, industria, agroindustria, tecnología, gastronomía, gestión ambiental, confección y servicios.",
-   "section": "estado",
-   "category": "formacion",
-   "tags": [
-    "Convocatorias públicas",
-    "Formación gratuita (SENA y otros)"
-   ],
-   "mechanics": [],
-   "kind": "Programa público",
-   "organizer": {
-    "name": "SENA",
-    "type": "gobierno",
-    "domain": "sena.edu.co",
-    "known": true
-   },
-   "prize": {
-    "description": null,
-    "value_cop": null,
-    "value_text": null,
-    "value_source": null,
-    "winners": 610,
-    "odds_text": null
-   },
-   "cost": {
-    "type": "gratis_registro",
-    "label": "Gratis con registro",
-    "free": true,
-    "certainty": "inferido",
-    "requires_purchase": null,
-    "requires_registration": true,
-    "requires_social": false,
-    "requires_activity": false,
-    "requires_subscription": false,
-    "requires_deposit": false,
-    "purchase_threshold_text": null,
-    "notes": [
-     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
-    ]
-   },
-   "eligibility": {
-    "who": null,
-    "min_age": null,
-    "age_text": null,
-    "coverage": "bogota",
-    "cities": [
-     "Bogotá"
-    ]
-   },
-   "requirements": [
-    "Allí podrán consultar los programas disponibles, revisar sus requisitos y seleccionar el de su preferencia."
-   ],
-   "documents": [],
-   "steps": [],
-   "steps_source": null,
-   "dates": {
-    "published": "2026-12-01T12:57:42-05:00",
-    "start": null,
-    "end": "2026-12-02",
-    "draw": null
-   },
-   "status": "activa",
-   "gov": {
-    "program_status": "abierta",
-    "entity": "SENA"
-   },
-   "offer": null,
-   "verification": {
-    "status": "pendiente",
-    "reasons": [
-     "Falta confirmar condiciones en la página oficial."
-    ],
-    "checked_at": "2026-12-02T00:56:36-05:00",
-    "link_ok": null,
-    "official_domain": false,
-    "terms_found": false,
-    "link_failures": 0
-   },
-   "risk": {
-    "level": "bajo",
-    "flags": [],
-    "sensitive_data_warning": false
-   },
-   "urls": {
-    "source": "https://www.elheraldo.co/atlantico/2026/12/01/hasta-el-2-de-diciembre-estaran-abiertas-las-inscripciones-del-sena-atlantico-para-2027/",
-    "participate": null,
-    "terms": null,
-    "official": null,
-    "image": "https://www.elheraldo.co/resizer/v2/FFDQHMTI5FBWBF2VDV3YJJOQ6U.jpeg?smart=true&auth=752405316c645a29126c68e6a768b954c6a3d65f620d896d3c4cb46f4ece6ee1&width=1200&height=675"
-   },
-   "sources": [
-    {
-     "url": "https://www.elheraldo.co/atlantico/2026/12/01/hasta-el-2-de-diciembre-estaran-abiertas-las-inscripciones-del-sena-atlantico-para-2027/",
-     "name": "El Heraldo (feed)",
-     "type": "news",
-     "seen_at": "2026-12-02T00:56:36-05:00"
-    }
-   ],
-   "language": "es",
-   "translated": false,
-   "extraction": {
-    "method": "heuristica",
-    "relevance": 1.0,
-    "model": null
-   },
-   "discovered_at": "2026-12-02T00:56:36-05:00",
-   "updated_at": "2026-12-02T00:56:36-05:00",
-   "last_verified": "2026-12-02T00:56:36-05:00",
-   "last_seen": "2026-12-02T00:56:36-05:00",
-   "history": [],
-   "priority": {
-    "score": 72,
-    "level": "alta",
-    "breakdown": {
-     "valor": {
-      "points": 11,
-      "max": 25,
-      "note": "valor no publicado (estimado por tipo de premio)"
-     },
-     "gratuidad": {
-      "points": 22,
-      "max": 25,
-      "note": "gratis_registro"
-     },
-     "facilidad": {
-      "points": 13,
-      "max": 15,
-      "note": "registro"
-     },
-     "vigencia": {
-      "points": 9,
-      "max": 10,
-      "note": "vence en 0 día(s): revisar ya"
-     },
-     "cobertura": {
-      "points": 10,
-      "max": 10,
-      "note": "bogota"
      },
      "credibilidad": {
       "points": 6,
@@ -6873,7 +6719,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-11-29T22:31:34-05:00",
+    "checked_at": "2026-12-03T02:42:49-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -6914,8 +6760,8 @@
    },
    "discovered_at": "2026-11-18T16:18:49-05:00",
    "updated_at": "2026-11-18T16:18:49-05:00",
-   "last_verified": "2026-11-29T22:31:34-05:00",
-   "last_seen": "2026-12-02T00:56:34-05:00",
+   "last_verified": "2026-12-03T02:42:49-05:00",
+   "last_seen": "2026-12-03T02:42:34-05:00",
    "history": [],
    "priority": {
     "score": 72,
@@ -7031,7 +6877,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-11-29T16:51:34-05:00",
+    "checked_at": "2026-12-03T02:42:44-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -7072,8 +6918,8 @@
    },
    "discovered_at": "2026-11-18T16:18:45-05:00",
    "updated_at": "2026-11-18T16:18:45-05:00",
-   "last_verified": "2026-11-29T16:51:34-05:00",
-   "last_seen": "2026-12-02T00:56:34-05:00",
+   "last_verified": "2026-12-03T02:42:44-05:00",
+   "last_seen": "2026-12-03T02:42:34-05:00",
    "history": [],
    "priority": {
     "score": 72,
@@ -7348,7 +7194,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-11-29T16:51:33-05:00",
+    "checked_at": "2026-12-03T02:42:43-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -7383,7 +7229,7 @@
    },
    "discovered_at": "2026-11-25T16:50:27-05:00",
    "updated_at": "2026-11-25T16:50:27-05:00",
-   "last_verified": "2026-11-29T16:51:33-05:00",
+   "last_verified": "2026-12-03T02:42:43-05:00",
    "last_seen": "2026-11-30T10:42:56-05:00",
    "history": [],
    "priority": {
@@ -7504,7 +7350,7 @@
     "reasons": [
      "El enlace pertenece a un dominio oficial del organizador."
     ],
-    "checked_at": "2026-11-29T16:51:34-05:00",
+    "checked_at": "2026-12-03T02:42:44-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -7545,7 +7391,7 @@
    },
    "discovered_at": "2026-11-18T16:19:08-05:00",
    "updated_at": "2026-11-18T16:19:08-05:00",
-   "last_verified": "2026-11-29T16:51:34-05:00",
+   "last_verified": "2026-12-03T02:42:44-05:00",
    "last_seen": "2026-11-22T21:54:42-05:00",
    "history": [],
    "priority": {
@@ -8032,7 +7878,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (28 días restantes)"
+      "note": "vigente (27 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -8128,7 +7974,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-11-29T16:51:30-05:00",
+    "checked_at": "2026-12-03T02:42:40-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -8163,7 +8009,7 @@
    },
    "discovered_at": "2026-11-25T16:50:26-05:00",
    "updated_at": "2026-11-25T16:50:26-05:00",
-   "last_verified": "2026-11-29T16:51:30-05:00",
+   "last_verified": "2026-12-03T02:42:40-05:00",
    "last_seen": "2026-12-01T02:02:01-05:00",
    "history": [],
    "priority": {
@@ -8188,7 +8034,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (136 días restantes)"
+      "note": "vigente (135 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -8343,162 +8189,6 @@
       "points": 10,
       "max": 10,
       "note": "nacional"
-     },
-     "credibilidad": {
-      "points": 6,
-      "max": 10,
-      "note": "pendiente"
-     },
-     "claridad": {
-      "points": 1,
-      "max": 5,
-      "note": "sin términos enlazados"
-     }
-    }
-   }
-  },
-  {
-   "id": "op_8a44666cf32d",
-   "title": "Sena abrió inscripciones para 2027",
-   "summary": "El Servicio Nacional de Aprendizaje (Sena) abrió las inscripciones para su Primera Convocatoria de Formación Presencial y a Distancia de 2027, con más de 60.000 cupos disponibles en diferentes regiones del país. La oferta está dirigida a personas que buscan comenzar una…",
-   "section": "estado",
-   "category": "formacion",
-   "tags": [
-    "Convocatorias públicas",
-    "Formación gratuita (SENA y otros)"
-   ],
-   "mechanics": [],
-   "kind": "Programa público",
-   "organizer": {
-    "name": "SENA",
-    "type": "gobierno",
-    "domain": "sena.edu.co",
-    "known": true
-   },
-   "prize": {
-    "description": null,
-    "value_cop": null,
-    "value_text": null,
-    "value_source": null,
-    "winners": 0,
-    "odds_text": null
-   },
-   "cost": {
-    "type": "gratis_registro",
-    "label": "Gratis con registro",
-    "free": true,
-    "certainty": "inferido",
-    "requires_purchase": null,
-    "requires_registration": true,
-    "requires_social": false,
-    "requires_activity": false,
-    "requires_subscription": false,
-    "requires_deposit": false,
-    "purchase_threshold_text": null,
-    "notes": [
-     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
-    ]
-   },
-   "eligibility": {
-    "who": null,
-    "min_age": null,
-    "age_text": null,
-    "coverage": "bogota",
-    "cities": [
-     "Bogotá"
-    ]
-   },
-   "requirements": [
-    "La oferta está dirigida a personas que buscan comenzar una formación, adquirir nuevas habilidades o prepararse para ingresar al mercado laboral.",
-    "¿Cómo hacer la inscripción en el Sena? Las personas interesadas deberán consultar la oferta académica y realizar su postulación a través de la plataforma oficial Betowa, habilitada por el Servicio Nacional de…",
-    "Allí podrán revisar los requisitos de cada programa, verificar la disponibilidad de cupos y completar el procedimiento de inscripción."
-   ],
-   "documents": [],
-   "steps": [],
-   "steps_source": null,
-   "dates": {
-    "published": "2026-11-27T17:11:16-05:00",
-    "start": "2026-11-26",
-    "end": "2026-12-02",
-    "draw": null
-   },
-   "status": "activa",
-   "gov": {
-    "program_status": "abierta",
-    "entity": "SENA"
-   },
-   "offer": null,
-   "verification": {
-    "status": "pendiente",
-    "reasons": [
-     "Falta confirmar condiciones en la página oficial."
-    ],
-    "checked_at": "2026-12-01T02:02:20-05:00",
-    "link_ok": true,
-    "official_domain": false,
-    "terms_found": false,
-    "link_failures": 0
-   },
-   "risk": {
-    "level": "bajo",
-    "flags": [],
-    "sensitive_data_warning": false
-   },
-   "urls": {
-    "source": "https://www.tolimastereo.com/post/sena-abri%C3%B3-inscripciones-para-2027",
-    "participate": null,
-    "terms": null,
-    "official": null,
-    "image": "https://static.wixstatic.com/media/960c72_04c1f117cd05461ca196d40db566bb4e~mv2.jpg/v1/fill/w_768,h_431,al_c,q_80/960c72_04c1f117cd05461ca196d40db566bb4e~mv2.jpg"
-   },
-   "sources": [
-    {
-     "url": "https://www.tolimastereo.com/post/sena-abrió-inscripciones-para-2027",
-     "name": "Noticias · convocatorias SENA",
-     "type": "news",
-     "seen_at": "2026-11-27T21:48:11-05:00"
-    }
-   ],
-   "language": "es",
-   "translated": false,
-   "extraction": {
-    "method": "heuristica",
-    "relevance": 1.0,
-    "model": null
-   },
-   "discovered_at": "2026-11-27T21:48:11-05:00",
-   "updated_at": "2026-11-27T21:48:11-05:00",
-   "last_verified": "2026-12-01T02:02:20-05:00",
-   "last_seen": "2026-11-27T21:48:11-05:00",
-   "history": [],
-   "priority": {
-    "score": 71,
-    "level": "alta",
-    "breakdown": {
-     "valor": {
-      "points": 11,
-      "max": 25,
-      "note": "valor no publicado (estimado por tipo de premio)"
-     },
-     "gratuidad": {
-      "points": 22,
-      "max": 25,
-      "note": "gratis_registro"
-     },
-     "facilidad": {
-      "points": 12,
-      "max": 15,
-      "note": "registro"
-     },
-     "vigencia": {
-      "points": 9,
-      "max": 10,
-      "note": "vence en 0 día(s): revisar ya"
-     },
-     "cobertura": {
-      "points": 10,
-      "max": 10,
-      "note": "bogota"
      },
      "credibilidad": {
       "points": 6,
@@ -8736,7 +8426,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-11-29T22:31:36-05:00",
+    "checked_at": "2026-12-03T02:42:51-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -8771,7 +8461,7 @@
    },
    "discovered_at": "2026-11-18T16:18:58-05:00",
    "updated_at": "2026-11-18T16:18:58-05:00",
-   "last_verified": "2026-11-29T22:31:36-05:00",
+   "last_verified": "2026-12-03T02:42:51-05:00",
    "last_seen": "2026-11-19T08:25:49-05:00",
    "history": [],
    "priority": {
@@ -8890,7 +8580,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-11-29T22:31:43-05:00",
+    "checked_at": "2026-12-03T02:42:57-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -8925,7 +8615,7 @@
    },
    "discovered_at": "2026-11-18T16:19:04-05:00",
    "updated_at": "2026-11-18T16:19:04-05:00",
-   "last_verified": "2026-11-29T22:31:43-05:00",
+   "last_verified": "2026-12-03T02:42:57-05:00",
    "last_seen": "2026-11-19T08:25:49-05:00",
    "history": [],
    "priority": {
@@ -9048,7 +8738,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-11-29T22:31:40-05:00",
+    "checked_at": "2026-12-03T02:42:54-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -9083,7 +8773,7 @@
    },
    "discovered_at": "2026-11-28T16:49:59-05:00",
    "updated_at": "2026-11-28T16:49:59-05:00",
-   "last_verified": "2026-11-29T22:31:40-05:00",
+   "last_verified": "2026-12-03T02:42:54-05:00",
    "last_seen": "2026-11-29T08:34:38-05:00",
    "history": [],
    "priority": {
@@ -9108,7 +8798,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (8 días restantes)"
+      "note": "vigente (7 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -9268,7 +8958,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (14 días restantes)"
+      "note": "vigente (13 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -9366,7 +9056,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-11-29T22:31:38-05:00",
+    "checked_at": "2026-12-03T02:42:53-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -9401,7 +9091,7 @@
    },
    "discovered_at": "2026-11-27T03:47:03-05:00",
    "updated_at": "2026-11-27T03:47:03-05:00",
-   "last_verified": "2026-11-29T22:31:38-05:00",
+   "last_verified": "2026-12-03T02:42:53-05:00",
    "last_seen": "2026-12-01T02:02:01-05:00",
    "history": [],
    "priority": {
@@ -9822,7 +9512,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-11-29T22:31:32-05:00",
+    "checked_at": "2026-12-03T02:42:47-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -9863,8 +9553,8 @@
    },
    "discovered_at": "2026-11-18T16:18:47-05:00",
    "updated_at": "2026-11-18T16:18:47-05:00",
-   "last_verified": "2026-11-29T22:31:32-05:00",
-   "last_seen": "2026-12-02T00:56:34-05:00",
+   "last_verified": "2026-12-03T02:42:47-05:00",
+   "last_seen": "2026-12-03T02:42:34-05:00",
    "history": [],
    "priority": {
     "score": 69,
@@ -10344,7 +10034,7 @@
    "discovered_at": "2026-11-26T09:00:43-05:00",
    "updated_at": "2026-11-27T14:35:39-05:00",
    "last_verified": "2026-11-30T10:43:10-05:00",
-   "last_seen": "2026-12-02T00:56:34-05:00",
+   "last_seen": "2026-12-03T02:42:34-05:00",
    "history": [
     {
      "at": "2026-11-27T14:35:39-05:00",
@@ -10390,167 +10080,12 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (13 días restantes)"
+      "note": "vigente (12 días restantes)"
      },
      "cobertura": {
       "points": 6,
       "max": 10,
       "note": "desconocida"
-     },
-     "credibilidad": {
-      "points": 6,
-      "max": 10,
-      "note": "pendiente"
-     },
-     "claridad": {
-      "points": 1,
-      "max": 5,
-      "note": "sin términos enlazados"
-     }
-    }
-   }
-  },
-  {
-   "id": "op_ad6cf02045a8",
-   "title": "Emprendedores en Santander: convocatoria para fortalecer más de 300 negocios cierra el miércoles 2 de diciembre",
-   "summary": "La Gobernación de Santander abrió inscripciones para Santander Emprende: Territorio de Paz. Hay plazo hasta el miércoles 2 de diciembre.",
-   "section": "estado",
-   "category": "emprendimiento",
-   "tags": [
-    "Convocatorias públicas",
-    "Emprendimiento"
-   ],
-   "mechanics": [],
-   "kind": "Programa público",
-   "organizer": {
-    "name": "Organizador no identificado",
-    "type": "desconocido",
-    "domain": null,
-    "known": false
-   },
-   "prize": {
-    "description": null,
-    "value_cop": null,
-    "value_text": null,
-    "value_source": null,
-    "winners": null,
-    "odds_text": null
-   },
-   "cost": {
-    "type": "gratis_registro",
-    "label": "Gratis con registro",
-    "free": true,
-    "certainty": "inferido",
-    "requires_purchase": null,
-    "requires_registration": true,
-    "requires_social": false,
-    "requires_activity": false,
-    "requires_subscription": false,
-    "requires_deposit": false,
-    "purchase_threshold_text": null,
-    "notes": [
-     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
-    ]
-   },
-   "eligibility": {
-    "who": null,
-    "min_age": null,
-    "age_text": null,
-    "coverage": "regional",
-    "cities": [
-     "Bucaramanga"
-    ]
-   },
-   "requirements": [
-    "tiene un requisito que define quién puede postularse.",
-    "La secretaria pidió a los interesados revisar los requisitos antes de postularse y hacer la inscripción dentro del plazo establecido, que vence el miércoles 2 de diciembre de 2026."
-   ],
-   "documents": [],
-   "steps": [],
-   "steps_source": null,
-   "dates": {
-    "published": "2026-11-30T15:56:06-05:00",
-    "start": null,
-    "end": "2026-12-02",
-    "draw": null
-   },
-   "status": "activa",
-   "gov": {
-    "program_status": "abierta",
-    "entity": "Organizador no identificado"
-   },
-   "offer": null,
-   "verification": {
-    "status": "pendiente",
-    "reasons": [
-     "Organizador no identificado con certeza."
-    ],
-    "checked_at": "2026-12-01T02:02:02-05:00",
-    "link_ok": null,
-    "official_domain": false,
-    "terms_found": false,
-    "link_failures": 0
-   },
-   "risk": {
-    "level": "bajo",
-    "flags": [],
-    "sensitive_data_warning": false
-   },
-   "urls": {
-    "source": "https://www.vanguardia.com/area-metropolitana/bucaramanga/2026/11/30/emprendedores-en-santander-convocatoria-para-fortalecer-mas-de-300-negocios-cierra-el-miercoles-2-de-diciembre/",
-    "participate": null,
-    "terms": null,
-    "official": null,
-    "image": "https://www.vanguardia.com/resizer/v2/OVGXR27JYBAENGX5GSY2DI5KVI.jpg?auth=f083a67112f09d23c804785e50e50f7d85c89fb2875b32c521ef60cd90ed307e&smart=true&width=1200&height=630&quality=70"
-   },
-   "sources": [
-    {
-     "url": "https://www.vanguardia.com/area-metropolitana/bucaramanga/2026/11/30/emprendedores-en-santander-convocatoria-para-fortalecer-mas-de-300-negocios-cierra-el-miercoles-2-de-diciembre/",
-     "name": "Vanguardia (feed)",
-     "type": "news",
-     "seen_at": "2026-12-01T02:02:02-05:00"
-    }
-   ],
-   "language": "es",
-   "translated": false,
-   "extraction": {
-    "method": "heuristica",
-    "relevance": 0.93,
-    "model": null
-   },
-   "discovered_at": "2026-12-01T02:02:02-05:00",
-   "updated_at": "2026-12-01T02:02:02-05:00",
-   "last_verified": "2026-12-01T02:02:02-05:00",
-   "last_seen": "2026-12-02T00:56:34-05:00",
-   "history": [],
-   "priority": {
-    "score": 69,
-    "level": "media",
-    "breakdown": {
-     "valor": {
-      "points": 14,
-      "max": 25,
-      "note": "valor no publicado (estimado por tipo de premio)"
-     },
-     "gratuidad": {
-      "points": 22,
-      "max": 25,
-      "note": "gratis_registro"
-     },
-     "facilidad": {
-      "points": 12,
-      "max": 15,
-      "note": "registro"
-     },
-     "vigencia": {
-      "points": 9,
-      "max": 10,
-      "note": "vence en 0 día(s): revisar ya"
-     },
-     "cobertura": {
-      "points": 5,
-      "max": 10,
-      "note": "regional"
      },
      "credibilidad": {
       "points": 6,
@@ -11466,7 +11001,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (51 días restantes)"
+      "note": "vigente (50 días restantes)"
      },
      "cobertura": {
       "points": 6,
@@ -11591,7 +11126,7 @@
    "discovered_at": "2026-11-18T17:21:45-05:00",
    "updated_at": "2026-11-18T17:21:45-05:00",
    "last_verified": "2026-11-30T10:44:42-05:00",
-   "last_seen": "2026-12-02T00:56:34-05:00",
+   "last_seen": "2026-12-03T02:42:34-05:00",
    "history": [],
    "priority": {
     "score": 68,
@@ -11769,7 +11304,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (17 días restantes)"
+      "note": "vigente (16 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -12017,7 +11552,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-11-29T22:31:42-05:00",
+    "checked_at": "2026-12-03T02:42:56-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -12052,7 +11587,7 @@
    },
    "discovered_at": "2026-11-18T16:19:03-05:00",
    "updated_at": "2026-11-18T16:19:03-05:00",
-   "last_verified": "2026-11-29T22:31:42-05:00",
+   "last_verified": "2026-12-03T02:42:56-05:00",
    "last_seen": "2026-11-19T08:25:49-05:00",
    "history": [],
    "priority": {
@@ -12229,7 +11764,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (16 días restantes)"
+      "note": "vigente (15 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -12243,383 +11778,6 @@
      },
      "claridad": {
       "points": 1,
-      "max": 5,
-      "note": "sin términos enlazados"
-     }
-    }
-   }
-  },
-  {
-   "id": "op_3209a45b01c8",
-   "title": "SENA abre más de 60.000 cupos gratuitos para estudiar en 2027: ¿cómo inscribirse?",
-   "summary": "El SENA abrió más de 60.000 cupos gratuitos para 2027. Conozca los programas, cómo inscribirse y el plazo del 2 de diciembre.",
-   "section": "estado",
-   "category": "formacion",
-   "tags": [
-    "Convocatorias públicas",
-    "Formación gratuita (SENA y otros)"
-   ],
-   "mechanics": [],
-   "kind": "Programa público",
-   "organizer": {
-    "name": "SENA",
-    "type": "gobierno",
-    "domain": "sena.edu.co",
-    "known": true
-   },
-   "prize": {
-    "description": null,
-    "value_cop": null,
-    "value_text": null,
-    "value_source": null,
-    "winners": null,
-    "odds_text": null
-   },
-   "cost": {
-    "type": "gratis_registro",
-    "label": "Gratis con registro",
-    "free": true,
-    "certainty": "inferido",
-    "requires_purchase": null,
-    "requires_registration": true,
-    "requires_social": true,
-    "requires_activity": true,
-    "requires_subscription": false,
-    "requires_deposit": false,
-    "purchase_threshold_text": null,
-    "notes": [
-     "Pide interactuar en redes sociales (seguir, comentar o etiquetar).",
-     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
-    ]
-   },
-   "eligibility": {
-    "who": null,
-    "min_age": null,
-    "age_text": null,
-    "coverage": "bogota",
-    "cities": [
-     "Bogotá"
-    ]
-   },
-   "requirements": [
-    "Los interesados deberán consultar las opciones disponibles en su ciudad, debido a que los programas, horarios, modalidades y cupos pueden variar según el centro de formación.",
-    "Posteriormente, podrán buscar los programas disponibles según su ubicación e intereses, revisar los requisitos de ingreso y seleccionar la opción de inscripción del programa elegido."
-   ],
-   "documents": [],
-   "steps": [
-    "Ingresar a betowa.sena.edu.co .",
-    "Explorar el catálogo de programas de formación disponibles.",
-    "Identificar las opciones que correspondan a sus intereses y revisar sus características.",
-    "Comprobar que el programa esté habilitado en la región donde desea estudiar.",
-    "Seguir las indicaciones de la plataforma para completar la postulación."
-   ],
-   "steps_source": "fuente_secundaria",
-   "dates": {
-    "published": "Sáb, 28/11/2026 - 15:20",
-    "start": "2026-11-26",
-    "end": "2026-12-02",
-    "draw": null
-   },
-   "status": "activa",
-   "gov": {
-    "program_status": "abierta",
-    "entity": "SENA"
-   },
-   "offer": null,
-   "verification": {
-    "status": "pendiente",
-    "reasons": [
-     "Falta confirmar condiciones en la página oficial."
-    ],
-    "checked_at": "2026-12-01T02:02:21-05:00",
-    "link_ok": true,
-    "official_domain": false,
-    "terms_found": false,
-    "link_failures": 0
-   },
-   "risk": {
-    "level": "bajo",
-    "flags": [],
-    "sensitive_data_warning": false
-   },
-   "urls": {
-    "source": "https://www.radionacional.co/actualidad/educacion/becas-sena-gratis",
-    "participate": null,
-    "terms": null,
-    "official": null,
-    "image": "https://radionacional-v3.s3.amazonaws.com/s3fs-public/node/article/field_image/sena-becas-2027.jpg"
-   },
-   "sources": [
-    {
-     "url": "https://www.diariodelsur.com.co/noticias/el-sena-anuncia-nuevas-inscripciones-gratuitas-para-estudiar-en-2027",
-     "name": "Noticias · convocatorias SENA",
-     "type": "news",
-     "seen_at": "2026-11-26T09:00:45-05:00"
-    },
-    {
-     "url": "https://www.lafm.com.co/sociedad/sena-cupos-programas-gratuitos-formacion-2027-418541",
-     "name": "Noticias · convocatorias SENA",
-     "type": "news",
-     "seen_at": "2026-11-27T21:48:11-05:00"
-    },
-    {
-     "url": "https://www.pulzo.com/empleo/convocatoria-sena-2027-en-colombia-cupos-carreras-tecnicas-y-como-inscribirse-online-PP5366375A",
-     "name": "Noticias · convocatorias SENA",
-     "type": "news",
-     "seen_at": "2026-11-27T21:48:14-05:00"
-    },
-    {
-     "url": "https://www.pulzo.com/empleo/convocatoria-sena-2027-en-bogota-y-colombia-60-000-cupos-y-300-programas-gratis-PP5366366A",
-     "name": "Noticias · convocatorias SENA",
-     "type": "news",
-     "seen_at": "2026-11-27T21:48:15-05:00"
-    },
-    {
-     "url": "https://www.radionacional.co/actualidad/educacion/becas-sena-gratis",
-     "name": "Noticias · convocatorias SENA",
-     "type": "news",
-     "seen_at": "2026-11-29T08:34:39-05:00"
-    }
-   ],
-   "language": "es",
-   "translated": false,
-   "extraction": {
-    "method": "heuristica",
-    "relevance": 1.0,
-    "model": null
-   },
-   "discovered_at": "2026-11-26T09:00:45-05:00",
-   "updated_at": "2026-11-29T08:34:39-05:00",
-   "last_verified": "2026-12-01T02:02:21-05:00",
-   "last_seen": "2026-12-01T02:02:01-05:00",
-   "history": [
-    {
-     "at": "2026-11-27T21:48:11-05:00",
-     "field": "status",
-     "label": "Estado",
-     "from": "proxima",
-     "to": "activa"
-    },
-    {
-     "at": "2026-11-29T08:34:39-05:00",
-     "field": "dates.start",
-     "label": "Fecha de inicio",
-     "from": "2026-11-30",
-     "to": "2026-11-26"
-    }
-   ],
-   "priority": {
-    "score": 68,
-    "level": "media",
-    "breakdown": {
-     "valor": {
-      "points": 11,
-      "max": 25,
-      "note": "valor no publicado (estimado por tipo de premio)"
-     },
-     "gratuidad": {
-      "points": 22,
-      "max": 25,
-      "note": "gratis_registro"
-     },
-     "facilidad": {
-      "points": 7,
-      "max": 15,
-      "note": "registro, actividad, redes sociales"
-     },
-     "vigencia": {
-      "points": 9,
-      "max": 10,
-      "note": "vence en 0 día(s): revisar ya"
-     },
-     "cobertura": {
-      "points": 10,
-      "max": 10,
-      "note": "bogota"
-     },
-     "credibilidad": {
-      "points": 6,
-      "max": 10,
-      "note": "pendiente"
-     },
-     "claridad": {
-      "points": 3,
-      "max": 5,
-      "note": "sin términos enlazados"
-     }
-    }
-   }
-  },
-  {
-   "id": "op_9574f5fef13c",
-   "title": "Sena abre convocatoria 2027 con más de 60.000 cupos gratuitos en programas técnicos y tecnológicos en Colombia",
-   "summary": "Estudia gratis en el Sena 2027: más de 60.000 cupos y cerca de 300 programas técnicos y tecnológicos en toda Colombia.",
-   "section": "estado",
-   "category": "formacion",
-   "tags": [
-    "Convocatorias públicas",
-    "Formación gratuita (SENA y otros)"
-   ],
-   "mechanics": [],
-   "kind": "Programa público",
-   "organizer": {
-    "name": "SENA",
-    "type": "gobierno",
-    "domain": "sena.edu.co",
-    "known": true
-   },
-   "prize": {
-    "description": null,
-    "value_cop": null,
-    "value_text": null,
-    "value_source": null,
-    "winners": 0,
-    "odds_text": null
-   },
-   "cost": {
-    "type": "gratis_registro",
-    "label": "Gratis con registro",
-    "free": true,
-    "certainty": "inferido",
-    "requires_purchase": null,
-    "requires_registration": true,
-    "requires_social": true,
-    "requires_activity": true,
-    "requires_subscription": false,
-    "requires_deposit": false,
-    "purchase_threshold_text": null,
-    "notes": [
-     "Pide interactuar en redes sociales (seguir, comentar o etiquetar).",
-     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
-    ]
-   },
-   "eligibility": {
-    "who": null,
-    "min_age": null,
-    "age_text": null,
-    "coverage": "nacional",
-    "cities": [
-     "Bogotá"
-    ]
-   },
-   "requirements": [
-    "requisitos y cómo inscribirse Detalles y cómo inscribirse en la convocatoria del SENA para 2027 En esta ocasión, el SENA abrió más de 60.000 cupos en este periodo de formación presencial y a distancia .",
-    "Para poder inscribirse, es necesario tener cuenta activa o crear un nuevo perfil para poder realizar el proceso de admisión."
-   ],
-   "documents": [
-    "Hoja de vida"
-   ],
-   "steps": [
-    "Producción y transformación.",
-    "Cliente.",
-    "Diseño.",
-    "Tecnologías de la información y las comunicaciones: gestión de la información.",
-    "Materiales y herramientas."
-   ],
-   "steps_source": "fuente_secundaria",
-   "dates": {
-    "published": "2026-11-30T10:00:00-05:00",
-    "start": null,
-    "end": "2026-12-02",
-    "draw": null
-   },
-   "status": "activa",
-   "gov": {
-    "program_status": "abierta",
-    "entity": "SENA"
-   },
-   "offer": null,
-   "verification": {
-    "status": "pendiente",
-    "reasons": [
-     "Falta confirmar condiciones en la página oficial."
-    ],
-    "checked_at": "2026-12-01T02:02:05-05:00",
-    "link_ok": null,
-    "official_domain": false,
-    "terms_found": false,
-    "link_failures": 0
-   },
-   "risk": {
-    "level": "bajo",
-    "flags": [],
-    "sensitive_data_warning": false
-   },
-   "urls": {
-    "source": "https://www.pulzo.com/empleo/convocatoria-sena-2027-inscripciones-abiertas-en-colombia-para-programas-gratuitos-en-betowa-PP5367802A",
-    "participate": null,
-    "terms": null,
-    "official": null,
-    "image": "https://d2yoo3qu6vrk5d.cloudfront.net/pulzo-lite/images-resized/PP5367802A-h-o.jpg"
-   },
-   "sources": [
-    {
-     "url": "https://caracol.com.co/2026/11/27/sena-abrio-convocatoria-para-60000-cupos-en-cerca-de-300-programas-tecnicos-y-tecnologicos-de-2027/",
-     "name": "Noticias · convocatorias SENA",
-     "type": "news",
-     "seen_at": "2026-11-27T21:48:15-05:00"
-    },
-    {
-     "url": "https://www.tropicanafm.com/2026/sena-abrio-convocatoria-para-estudiar-2027-son-60-000-cupos-en-programas-tecnicos-y-tecnologos-481981.html",
-     "name": "Tropicana (feed)",
-     "type": "news",
-     "seen_at": "2026-11-30T10:42:56-05:00"
-    },
-    {
-     "url": "https://www.pulzo.com/empleo/convocatoria-sena-2027-inscripciones-abiertas-en-colombia-para-programas-gratuitos-en-betowa-PP5367802A",
-     "name": "Noticias · convocatorias SENA",
-     "type": "news",
-     "seen_at": "2026-12-01T02:02:05-05:00"
-    }
-   ],
-   "language": "es",
-   "translated": false,
-   "extraction": {
-    "method": "heuristica",
-    "relevance": 1.0,
-    "model": null
-   },
-   "discovered_at": "2026-11-27T21:48:15-05:00",
-   "updated_at": "2026-11-27T21:48:15-05:00",
-   "last_verified": "2026-12-01T02:02:05-05:00",
-   "last_seen": "2026-12-01T02:02:05-05:00",
-   "history": [],
-   "priority": {
-    "score": 68,
-    "level": "media",
-    "breakdown": {
-     "valor": {
-      "points": 11,
-      "max": 25,
-      "note": "valor no publicado (estimado por tipo de premio)"
-     },
-     "gratuidad": {
-      "points": 22,
-      "max": 25,
-      "note": "gratis_registro"
-     },
-     "facilidad": {
-      "points": 7,
-      "max": 15,
-      "note": "registro, actividad, redes sociales"
-     },
-     "vigencia": {
-      "points": 9,
-      "max": 10,
-      "note": "vence en 0 día(s): revisar ya"
-     },
-     "cobertura": {
-      "points": 10,
-      "max": 10,
-      "note": "nacional"
-     },
-     "credibilidad": {
-      "points": 6,
-      "max": 10,
-      "note": "pendiente"
-     },
-     "claridad": {
-      "points": 3,
       "max": 5,
       "note": "sin términos enlazados"
      }
@@ -13114,162 +12272,6 @@
    }
   },
   {
-   "id": "op_6409fa2d32f3",
-   "title": "En Santander, Sena ofrece 2.850 cupos gratuitos para educación superior: así puede inscribirse",
-   "summary": "Programas técnicos, tecnológicos y de otros niveles son ofrecidos por el Sena, en Santander, disponibles en los ocho centros de formación. La etapa de inscripciones ya se abrió y cerrará la semana entrante. Estas son las carreras que se ofrecen.",
-   "section": "estado",
-   "category": "formacion",
-   "tags": [
-    "Becas y educación",
-    "Convocatorias públicas",
-    "Formación gratuita (SENA y otros)"
-   ],
-   "mechanics": [],
-   "kind": "Programa público",
-   "organizer": {
-    "name": "SENA",
-    "type": "gobierno",
-    "domain": "sena.edu.co",
-    "known": true
-   },
-   "prize": {
-    "description": null,
-    "value_cop": null,
-    "value_text": null,
-    "value_source": null,
-    "winners": 850,
-    "odds_text": null
-   },
-   "cost": {
-    "type": "gratis_registro",
-    "label": "Gratis con registro",
-    "free": true,
-    "certainty": "explicito",
-    "requires_purchase": false,
-    "requires_registration": true,
-    "requires_social": false,
-    "requires_activity": false,
-    "requires_subscription": false,
-    "requires_deposit": false,
-    "purchase_threshold_text": null,
-    "notes": [
-     "La fuente lo indica: «sin costo»."
-    ]
-   },
-   "eligibility": {
-    "who": null,
-    "min_age": null,
-    "age_text": null,
-    "coverage": "regional",
-    "cities": [
-     "Bucaramanga",
-     "Floridablanca"
-    ]
-   },
-   "requirements": [
-    "Consulte los programas disponibles según su ubicación, así como los requisitos y detalles de esta convocatoria, por medio de la plataforma oficial habilitada en Internet por el Sena ( betowa.sena.edu.co )."
-   ],
-   "documents": [],
-   "steps": [],
-   "steps_source": null,
-   "dates": {
-    "published": "2026-11-28T09:40:16-05:00",
-    "start": null,
-    "end": "2026-12-02",
-    "draw": null
-   },
-   "status": "activa",
-   "gov": {
-    "program_status": "abierta",
-    "entity": "SENA"
-   },
-   "offer": null,
-   "verification": {
-    "status": "pendiente",
-    "reasons": [
-     "Falta confirmar condiciones en la página oficial."
-    ],
-    "checked_at": "2026-11-29T22:31:41-05:00",
-    "link_ok": true,
-    "official_domain": false,
-    "terms_found": false,
-    "link_failures": 0
-   },
-   "risk": {
-    "level": "bajo",
-    "flags": [],
-    "sensitive_data_warning": false
-   },
-   "urls": {
-    "source": "https://www.vanguardia.com/area-metropolitana/bucaramanga/2026/11/28/en-santander-sena-ofrece-2850-cupos-gratuitos-para-educacion-superior-asi-puede-inscribirse/",
-    "participate": null,
-    "terms": null,
-    "official": null,
-    "image": "https://www.vanguardia.com/resizer/v2/XYTSXQPYWNE5XMH6ZTLQDS6CUA.jpg?auth=624bb60a7c7d963901bc05fc492054d732f2898660be86f3378a973ec72ed3bf&smart=true&width=1200&height=630&quality=70"
-   },
-   "sources": [
-    {
-     "url": "https://www.vanguardia.com/area-metropolitana/bucaramanga/2026/11/28/en-santander-sena-ofrece-2850-cupos-gratuitos-para-educacion-superior-asi-puede-inscribirse/",
-     "name": "Vanguardia (feed)",
-     "type": "news",
-     "seen_at": "2026-11-28T16:49:59-05:00"
-    }
-   ],
-   "language": "es",
-   "translated": false,
-   "extraction": {
-    "method": "heuristica",
-    "relevance": 1.0,
-    "model": null
-   },
-   "discovered_at": "2026-11-28T16:49:59-05:00",
-   "updated_at": "2026-11-28T16:49:59-05:00",
-   "last_verified": "2026-11-29T22:31:41-05:00",
-   "last_seen": "2026-11-29T08:34:38-05:00",
-   "history": [],
-   "priority": {
-    "score": 67,
-    "level": "media",
-    "breakdown": {
-     "valor": {
-      "points": 11,
-      "max": 25,
-      "note": "valor no publicado (estimado por tipo de premio)"
-     },
-     "gratuidad": {
-      "points": 22,
-      "max": 25,
-      "note": "gratis_registro"
-     },
-     "facilidad": {
-      "points": 13,
-      "max": 15,
-      "note": "registro"
-     },
-     "vigencia": {
-      "points": 9,
-      "max": 10,
-      "note": "vence en 0 día(s): revisar ya"
-     },
-     "cobertura": {
-      "points": 5,
-      "max": 10,
-      "note": "regional"
-     },
-     "credibilidad": {
-      "points": 6,
-      "max": 10,
-      "note": "pendiente"
-     },
-     "claridad": {
-      "points": 1,
-      "max": 5,
-      "note": "sin términos enlazados"
-     }
-    }
-   }
-  },
-  {
    "id": "op_46f07c1a4bd6",
    "title": "Ruta 90 Cine gratis en municipios apartados",
    "summary": "CineColombia: cartelera, horarios, compra de boletos y combos en línea para todos los cines Cine Colombia del país.",
@@ -13339,7 +12341,7 @@
      "El enlace respondió correctamente en la última verificación.",
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-11-29T22:31:37-05:00",
+    "checked_at": "2026-12-03T02:42:52-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -13374,8 +12376,8 @@
    },
    "discovered_at": "2026-11-18T16:18:52-05:00",
    "updated_at": "2026-11-18T16:18:52-05:00",
-   "last_verified": "2026-11-29T22:31:37-05:00",
-   "last_seen": "2026-12-02T00:56:34-05:00",
+   "last_verified": "2026-12-03T02:42:52-05:00",
+   "last_seen": "2026-12-03T02:42:34-05:00",
    "history": [],
    "priority": {
     "score": 67,
@@ -13798,7 +12800,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-11-29T22:31:41-05:00",
+    "checked_at": "2026-12-03T02:42:55-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -13833,7 +12835,7 @@
    },
    "discovered_at": "2026-11-28T16:50:00-05:00",
    "updated_at": "2026-11-28T16:50:00-05:00",
-   "last_verified": "2026-11-29T22:31:41-05:00",
+   "last_verified": "2026-12-03T02:42:55-05:00",
    "last_seen": "2026-11-29T22:31:26-05:00",
    "history": [],
    "priority": {
@@ -13858,7 +12860,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (16 días restantes)"
+      "note": "vigente (15 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -14999,7 +14001,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (44 días restantes)"
+      "note": "vigente (43 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -15156,7 +14158,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (18 días restantes)"
+      "note": "vigente (17 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -15631,7 +14633,7 @@
      "vigencia": {
       "points": 9,
       "max": 10,
-      "note": "vence en 3 día(s): revisar ya"
+      "note": "vence en 2 día(s): revisar ya"
      },
      "cobertura": {
       "points": 10,
@@ -15958,7 +14960,7 @@
      "vigencia": {
       "points": 9,
       "max": 10,
-      "note": "vence en 3 día(s): revisar ya"
+      "note": "vence en 2 día(s): revisar ya"
      },
      "cobertura": {
       "points": 10,
@@ -16891,7 +15893,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (13 días restantes)"
+      "note": "vigente (12 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -17343,7 +16345,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (8 días restantes)"
+      "note": "vigente (7 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -17435,7 +16437,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-11-29T16:51:33-05:00",
+    "checked_at": "2026-12-03T02:42:43-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -17470,7 +16472,7 @@
    },
    "discovered_at": "2026-11-25T16:50:26-05:00",
    "updated_at": "2026-11-25T16:50:26-05:00",
-   "last_verified": "2026-11-29T16:51:33-05:00",
+   "last_verified": "2026-12-03T02:42:43-05:00",
    "last_seen": "2026-11-25T16:50:26-05:00",
    "history": [
     {
@@ -17503,7 +16505,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (233 días restantes)"
+      "note": "vigente (232 días restantes)"
      },
      "cobertura": {
       "points": 6,
@@ -18049,7 +17051,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-11-29T16:51:32-05:00",
+    "checked_at": "2026-12-03T02:42:41-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -18084,7 +17086,7 @@
    },
    "discovered_at": "2026-11-25T16:50:26-05:00",
    "updated_at": "2026-11-25T16:50:26-05:00",
-   "last_verified": "2026-11-29T16:51:32-05:00",
+   "last_verified": "2026-12-03T02:42:41-05:00",
    "last_seen": "2026-11-25T16:50:26-05:00",
    "history": [],
    "priority": {
@@ -18244,7 +17246,7 @@
    "discovered_at": "2026-11-18T16:18:58-05:00",
    "updated_at": "2026-11-18T16:18:58-05:00",
    "last_verified": "2026-11-29T22:31:49-05:00",
-   "last_seen": "2026-12-02T00:56:34-05:00",
+   "last_seen": "2026-12-03T02:42:34-05:00",
    "history": [],
    "priority": {
     "score": 60,
@@ -18514,7 +17516,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-11-29T16:51:30-05:00",
+    "checked_at": "2026-12-03T02:42:40-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -18549,7 +17551,7 @@
    },
    "discovered_at": "2026-11-24T10:01:00-05:00",
    "updated_at": "2026-11-24T10:01:00-05:00",
-   "last_verified": "2026-11-29T16:51:30-05:00",
+   "last_verified": "2026-12-03T02:42:40-05:00",
    "last_seen": "2026-11-24T10:01:00-05:00",
    "history": [],
    "priority": {
@@ -18574,7 +17576,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (13 días restantes)"
+      "note": "vigente (12 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -19044,7 +18046,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (88 días restantes)"
+      "note": "vigente (87 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -19135,7 +18137,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-11-29T16:51:32-05:00",
+    "checked_at": "2026-12-03T02:42:41-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -19170,7 +18172,7 @@
    },
    "discovered_at": "2026-11-25T16:50:25-05:00",
    "updated_at": "2026-11-25T16:50:25-05:00",
-   "last_verified": "2026-11-29T16:51:32-05:00",
+   "last_verified": "2026-12-03T02:42:41-05:00",
    "last_seen": "2026-11-25T16:50:25-05:00",
    "history": [],
    "priority": {
@@ -19305,7 +18307,7 @@
      "El enlace respondió correctamente en la última verificación.",
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-11-29T16:51:28-05:00",
+    "checked_at": "2026-12-03T02:42:38-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -19340,8 +18342,8 @@
    },
    "discovered_at": "2026-11-18T16:18:40-05:00",
    "updated_at": "2026-11-18T16:18:40-05:00",
-   "last_verified": "2026-11-29T16:51:28-05:00",
-   "last_seen": "2026-12-02T00:56:34-05:00",
+   "last_verified": "2026-12-03T02:42:38-05:00",
+   "last_seen": "2026-12-03T02:42:34-05:00",
    "history": [],
    "priority": {
     "score": 57,
@@ -19365,7 +18367,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (29 días restantes)"
+      "note": "vigente (28 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -19768,7 +18770,7 @@
      "El enlace respondió correctamente en la última verificación.",
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-11-29T22:31:28-05:00",
+    "checked_at": "2026-12-03T02:42:45-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -19803,7 +18805,7 @@
    },
    "discovered_at": "2026-11-18T16:18:44-05:00",
    "updated_at": "2026-11-18T16:18:44-05:00",
-   "last_verified": "2026-11-29T22:31:28-05:00",
+   "last_verified": "2026-12-03T02:42:45-05:00",
    "last_seen": "2026-11-27T14:35:38-05:00",
    "history": [],
    "priority": {
@@ -19828,7 +18830,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (14 días restantes)"
+      "note": "vigente (13 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -19939,7 +18941,7 @@
      "El enlace respondió correctamente en la última verificación.",
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-11-29T16:51:26-05:00",
+    "checked_at": "2026-12-03T02:42:36-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -19974,8 +18976,8 @@
    },
    "discovered_at": "2026-11-18T16:18:39-05:00",
    "updated_at": "2026-11-18T16:18:39-05:00",
-   "last_verified": "2026-11-29T16:51:26-05:00",
-   "last_seen": "2026-12-02T00:56:34-05:00",
+   "last_verified": "2026-12-03T02:42:36-05:00",
+   "last_seen": "2026-12-03T02:42:34-05:00",
    "history": [],
    "priority": {
     "score": 57,
@@ -19999,7 +19001,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (29 días restantes)"
+      "note": "vigente (28 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -20468,7 +19470,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (27 días restantes)"
+      "note": "vigente (26 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -20646,6 +19648,154 @@
    }
   },
   {
+   "id": "op_a5c6056cdd0f",
+   "title": "Cuánto le pagarán a los empleados que trabajen el 8 de diciembre, Día de las Velitas: hay beneficios y deben sacar cuentas si gana un…",
+   "summary": "La Ley 2466 de 2025 o reforma laboral establece que cada hora prestada durante el festivo de 2026 se liquidará al 190% del valor ordinario, antes de extras y nocturnidad",
+   "section": "concursos",
+   "category": "viajes",
+   "tags": [
+    "Viajes"
+   ],
+   "mechanics": [
+    "sorteo"
+   ],
+   "kind": "Concurso",
+   "organizer": {
+    "name": "Organizador no identificado",
+    "type": "desconocido",
+    "domain": null,
+    "known": false
+   },
+   "prize": {
+    "description": null,
+    "value_cop": 60031,
+    "value_text": "$60.031",
+    "value_source": "noticia",
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "desconocido",
+    "label": "Costo sin confirmar",
+    "free": false,
+    "certainty": "desconocido",
+    "requires_purchase": null,
+    "requires_registration": false,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": []
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "desconocida",
+    "cities": []
+   },
+   "requirements": [
+    "Por esa razón, el lunes 7 de diciembre de 2026 será un día laboral, mientras que sectores como comercio, restaurantes, transporte, turismo y servicios deberán organizar sus operaciones para la jornada festiva del martes."
+   ],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-02T19:34:49-05:00",
+    "start": "2025-06-30",
+    "end": "2026-12-25",
+    "draw": null
+   },
+   "status": "activa",
+   "gov": null,
+   "offer": null,
+   "verification": {
+    "status": "pendiente",
+    "reasons": [
+     "Organizador no identificado con certeza."
+    ],
+    "checked_at": "2026-12-03T02:42:35-05:00",
+    "link_ok": null,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.infobae.com/colombia/2026/12/03/cuanto-le-pagaran-a-los-empleados-que-trabajen-el-8-de-diciembre-dia-de-las-velitas-hay-beneficios-y-deben-sacar-cuentas-si-gana-un-salario-minimo/",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://www.infobae.com/resizer/v2/MYXELZ5UIRBLBAHTZDKGV6KBV4.jpg?auth=b36b9532ab2f1863c4c844be8326c2b8b44f6f204bfb05b13b4bdd8df7f56b08&smart=true&width=1200&height=630&quality=85"
+   },
+   "sources": [
+    {
+     "url": "https://www.infobae.com/colombia/2026/12/03/cuanto-le-pagaran-a-los-empleados-que-trabajen-el-8-de-diciembre-dia-de-las-velitas-hay-beneficios-y-deben-sacar-cuentas-si-gana-un-salario-minimo/",
+     "name": "Infobae Colombia (feed)",
+     "type": "news",
+     "seen_at": "2026-12-03T02:42:35-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 0.58,
+    "model": null
+   },
+   "discovered_at": "2026-12-03T02:42:35-05:00",
+   "updated_at": "2026-12-03T02:42:35-05:00",
+   "last_verified": "2026-12-03T02:42:35-05:00",
+   "last_seen": "2026-12-03T02:42:35-05:00",
+   "history": [],
+   "priority": {
+    "score": 56,
+    "level": "media",
+    "breakdown": {
+     "valor": {
+      "points": 9,
+      "max": 25,
+      "note": "valor publicado 60.031 COP"
+     },
+     "gratuidad": {
+      "points": 9,
+      "max": 25,
+      "note": "desconocido"
+     },
+     "facilidad": {
+      "points": 15,
+      "max": 15,
+      "note": "pocos requisitos"
+     },
+     "vigencia": {
+      "points": 10,
+      "max": 10,
+      "note": "vigente (22 días restantes)"
+     },
+     "cobertura": {
+      "points": 6,
+      "max": 10,
+      "note": "desconocida"
+     },
+     "credibilidad": {
+      "points": 6,
+      "max": 10,
+      "note": "pendiente"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
    "id": "op_5434911c41a3",
    "title": "Escándalo por actuación de tenista colombiano: Daniel Salazar fue suspendido 18 meses por participar en “apuestas y amaño de partidos",
    "summary": "La Agencia Internacional para la Integridad en el Tenis sancionó al jugador de 25 años tras comprobar apuestas en encuentros de tenis y una pérdida deliberada de servicio durante un torneo de dobles en 2024",
@@ -20767,7 +19917,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (525 días restantes)"
+      "note": "vigente (524 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -21367,7 +20517,7 @@
      "El enlace respondió correctamente en la última verificación.",
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-11-29T22:31:41-05:00",
+    "checked_at": "2026-12-03T02:42:55-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -21408,8 +20558,8 @@
    },
    "discovered_at": "2026-11-18T16:18:36-05:00",
    "updated_at": "2026-11-28T16:49:59-05:00",
-   "last_verified": "2026-11-29T22:31:41-05:00",
-   "last_seen": "2026-12-02T00:56:34-05:00",
+   "last_verified": "2026-12-03T02:42:55-05:00",
+   "last_seen": "2026-12-03T02:42:34-05:00",
    "history": [
     {
      "at": "2026-11-28T16:49:59-05:00",
@@ -21448,7 +20598,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (29 días restantes)"
+      "note": "vigente (28 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -21576,7 +20726,7 @@
    "discovered_at": "2026-11-18T17:21:48-05:00",
    "updated_at": "2026-11-18T17:21:48-05:00",
    "last_verified": "2026-12-01T02:02:13-05:00",
-   "last_seen": "2026-12-02T00:56:34-05:00",
+   "last_seen": "2026-12-03T02:42:34-05:00",
    "history": [],
    "priority": {
     "score": 55,
@@ -21861,7 +21011,7 @@
      "El enlace respondió correctamente en la última verificación.",
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-11-29T16:51:25-05:00",
+    "checked_at": "2026-12-03T02:42:35-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -21896,8 +21046,8 @@
    },
    "discovered_at": "2026-11-18T16:18:38-05:00",
    "updated_at": "2026-11-18T16:18:38-05:00",
-   "last_verified": "2026-11-29T16:51:25-05:00",
-   "last_seen": "2026-12-02T00:56:34-05:00",
+   "last_verified": "2026-12-03T02:42:35-05:00",
+   "last_seen": "2026-12-03T02:42:34-05:00",
    "history": [],
    "priority": {
     "score": 55,
@@ -21921,7 +21071,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (29 días restantes)"
+      "note": "vigente (28 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -22023,7 +21173,7 @@
      "El enlace respondió correctamente en la última verificación.",
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-11-29T22:31:30-05:00",
+    "checked_at": "2026-12-03T02:42:45-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -22064,8 +21214,8 @@
    },
    "discovered_at": "2026-11-18T16:18:44-05:00",
    "updated_at": "2026-11-18T16:18:44-05:00",
-   "last_verified": "2026-11-29T22:31:30-05:00",
-   "last_seen": "2026-12-02T00:56:34-05:00",
+   "last_verified": "2026-12-03T02:42:45-05:00",
+   "last_seen": "2026-12-03T02:42:34-05:00",
    "history": [],
    "priority": {
     "score": 54,
@@ -22432,6 +21582,159 @@
    }
   },
   {
+   "id": "op_ce9a667581b7",
+   "title": "Concurso Navidad Sostenible Territorio CAR 2026: así es la convocatoria ambiental en Bogotá-Región para celebrar con proyectos innovadores",
+   "summary": "Convocatoria Navidad Sostenible CAR 2026: requisitos, categorías y cómo participar con proyectos innovadores que cuidan el medio ambiente.",
+   "section": "concursos",
+   "category": "otros_premios",
+   "tags": [
+    "Convocatorias públicas",
+    "Servicios públicos"
+   ],
+   "mechanics": [
+    "creativo"
+   ],
+   "kind": "Concurso",
+   "organizer": {
+    "name": "Organizador no identificado",
+    "type": "desconocido",
+    "domain": null,
+    "known": false
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "desconocido",
+    "label": "Costo sin confirmar",
+    "free": false,
+    "certainty": "desconocido",
+    "requires_purchase": null,
+    "requires_registration": true,
+    "requires_social": true,
+    "requires_activity": true,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "Pide interactuar en redes sociales (seguir, comentar o etiquetar)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "bogota",
+    "cities": [
+     "Bogotá"
+    ]
+   },
+   "requirements": [
+    "‘Empresas que celebran sosteniblemente’, dirigida a empresas y negocios;"
+   ],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-02T10:06:21-05:00",
+    "start": null,
+    "end": "2026-12-07",
+    "draw": null
+   },
+   "status": "activa",
+   "gov": null,
+   "offer": null,
+   "verification": {
+    "status": "pendiente",
+    "reasons": [
+     "Organizador no identificado con certeza."
+    ],
+    "checked_at": "2026-12-03T02:42:35-05:00",
+    "link_ok": null,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.pulzo.com/nacion/navidad-sostenible-2026-en-bogota-requisitos-categorias-y-como-participar-en-el-concurso-car-PP5370187A",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://d2yoo3qu6vrk5d.cloudfront.net/pulzo-lite/images-resized/PP5370187A-h-o.jpg"
+   },
+   "sources": [
+    {
+     "url": "https://www.pulzo.com/nacion/navidad-sostenible-2026-en-bogota-requisitos-categorias-y-como-participar-en-el-concurso-car-PP5370187A",
+     "name": "Noticias · Chevrolet concursos",
+     "type": "news",
+     "seen_at": "2026-12-03T02:42:35-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2026-12-03T02:42:35-05:00",
+   "updated_at": "2026-12-03T02:42:35-05:00",
+   "last_verified": "2026-12-03T02:42:35-05:00",
+   "last_seen": "2026-12-03T02:42:35-05:00",
+   "history": [],
+   "priority": {
+    "score": 53,
+    "level": "media",
+    "breakdown": {
+     "valor": {
+      "points": 9,
+      "max": 25,
+      "note": "valor no publicado"
+     },
+     "gratuidad": {
+      "points": 9,
+      "max": 25,
+      "note": "desconocido"
+     },
+     "facilidad": {
+      "points": 8,
+      "max": 15,
+      "note": "registro, actividad, redes sociales"
+     },
+     "vigencia": {
+      "points": 10,
+      "max": 10,
+      "note": "vigente (4 días restantes)"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "bogota"
+     },
+     "credibilidad": {
+      "points": 6,
+      "max": 10,
+      "note": "pendiente"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
    "id": "op_9bd0df8fde22",
    "title": "Concurso ‘Navidad en palabras e imágenes’ impulsa la creatividad infantil y juvenil en Santa Fe, La Candelaria y Usaquén",
    "summary": "Concurso 'Navidad en palabras e imágenes' de Bogotá premia relatos e ilustraciones navideñas de niños y adolescentes. ¡Inscríbete aquí!",
@@ -22561,7 +21864,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (12 días restantes)"
+      "note": "vigente (11 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -22702,7 +22005,7 @@
    "discovered_at": "2026-11-18T16:18:37-05:00",
    "updated_at": "2026-11-18T16:18:37-05:00",
    "last_verified": "2026-12-02T00:56:58-05:00",
-   "last_seen": "2026-12-02T00:56:34-05:00",
+   "last_seen": "2026-12-03T02:42:34-05:00",
    "history": [],
    "priority": {
     "score": 53,
@@ -22726,7 +22029,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (125 días restantes)"
+      "note": "vigente (124 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -22874,7 +22177,7 @@
    "discovered_at": "2026-11-26T18:06:31-05:00",
    "updated_at": "2026-11-26T18:06:31-05:00",
    "last_verified": "2026-12-02T00:56:49-05:00",
-   "last_seen": "2026-12-02T00:56:34-05:00",
+   "last_seen": "2026-12-03T02:42:34-05:00",
    "history": [
     {
      "at": "2026-12-02T00:56:59-05:00",
@@ -22906,7 +22209,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (90 días restantes)"
+      "note": "vigente (89 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -23216,7 +22519,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (40 días restantes)"
+      "note": "vigente (39 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -23757,7 +23060,7 @@
      "El enlace respondió correctamente en la última verificación.",
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-11-29T16:51:29-05:00",
+    "checked_at": "2026-12-03T02:42:39-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -23792,8 +23095,8 @@
    },
    "discovered_at": "2026-11-18T16:18:42-05:00",
    "updated_at": "2026-11-18T16:18:42-05:00",
-   "last_verified": "2026-11-29T16:51:29-05:00",
-   "last_seen": "2026-12-02T00:56:34-05:00",
+   "last_verified": "2026-12-03T02:42:39-05:00",
+   "last_seen": "2026-12-03T02:42:34-05:00",
    "history": [],
    "priority": {
     "score": 51,
@@ -23817,7 +23120,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (119 días restantes)"
+      "note": "vigente (118 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -23976,7 +23279,7 @@
      "vigencia": {
       "points": 9,
       "max": 10,
-      "note": "vence en 2 día(s): revisar ya"
+      "note": "vence en 1 día(s): revisar ya"
      },
      "cobertura": {
       "points": 6,
@@ -24817,162 +24120,6 @@
    }
   },
   {
-   "id": "op_133116de8922",
-   "title": "Black Friday 2026 en Colombia: ¿cuándo es y qué productos tendrán descuentos?",
-   "summary": "Antes de que se termine el año, diferentes comercios ofrecerán promociones en tecnología, electrodomésticos, moda, viajes y otros productos. Estos son los detalles.",
-   "section": "ofertas",
-   "category": "of_eventos_comerciales",
-   "tags": [
-    "Hogar",
-    "Ropa y calzado",
-    "Tecnología",
-    "Temporadas (Black Friday, Día sin IVA…)",
-    "Viajes"
-   ],
-   "mechanics": [],
-   "kind": "Oferta",
-   "organizer": {
-    "name": "Organizador no identificado",
-    "type": "desconocido",
-    "domain": null,
-    "known": false
-   },
-   "prize": {
-    "description": null,
-    "value_cop": null,
-    "value_text": null,
-    "value_source": null,
-    "winners": null,
-    "odds_text": null
-   },
-   "cost": {
-    "type": "requiere_compra",
-    "label": "Requiere compra",
-    "free": false,
-    "certainty": "inferido",
-    "requires_purchase": null,
-    "requires_registration": false,
-    "requires_social": false,
-    "requires_activity": false,
-    "requires_subscription": false,
-    "requires_deposit": false,
-    "purchase_threshold_text": null,
-    "notes": [
-     "Es una oferta comercial: el beneficio aplica sobre una compra."
-    ]
-   },
-   "eligibility": {
-    "who": null,
-    "min_age": null,
-    "age_text": null,
-    "coverage": "desconocida",
-    "cities": []
-   },
-   "requirements": [],
-   "documents": [],
-   "steps": [],
-   "steps_source": null,
-   "dates": {
-    "published": "2026-11-19T17:10:10-05:00",
-    "start": "2026-11-13",
-    "end": "2026-12-06",
-    "draw": null
-   },
-   "status": "activa",
-   "gov": null,
-   "offer": {
-    "discount_pct": null,
-    "original_price": null,
-    "promo_price": null,
-    "code": null,
-    "pct_verified": false
-   },
-   "verification": {
-    "status": "pendiente",
-    "reasons": [
-     "Organizador no identificado con certeza."
-    ],
-    "checked_at": "2026-12-01T02:02:19-05:00",
-    "link_ok": true,
-    "official_domain": false,
-    "terms_found": false,
-    "link_failures": 0
-   },
-   "risk": {
-    "level": "bajo",
-    "flags": [],
-    "sensitive_data_warning": false
-   },
-   "urls": {
-    "source": "https://www.eluniversal.com.co/colombia/2026/11/19/black-friday-2026-en-colombia-cuando-es-y-que-productos-tendran-descuentos/",
-    "participate": null,
-    "terms": null,
-    "official": null,
-    "image": "https://www.eluniversal.com.co/resizer/v2/2ZBVZZQ3AFDXNGRSOCEBGY3LBE.png?auth=d6bbbdeb5fc673173ecab749fa3f1e9a5acb58da2e2d0c738b113fc7f7447874&smart=true&width=1200&height=630&quality=70"
-   },
-   "sources": [
-    {
-     "url": "https://www.eluniversal.com.co/colombia/2026/11/19/black-friday-2026-en-colombia-cuando-es-y-que-productos-tendran-descuentos/",
-     "name": "Noticias · Black Friday Colombia",
-     "type": "news",
-     "seen_at": "2026-11-20T08:04:54-05:00"
-    }
-   ],
-   "language": "es",
-   "translated": false,
-   "extraction": {
-    "method": "heuristica",
-    "relevance": 1.0,
-    "model": null
-   },
-   "discovered_at": "2026-11-20T08:04:54-05:00",
-   "updated_at": "2026-11-20T08:04:54-05:00",
-   "last_verified": "2026-12-01T02:02:19-05:00",
-   "last_seen": "2026-11-22T21:54:42-05:00",
-   "history": [],
-   "priority": {
-    "score": 47,
-    "level": "media",
-    "breakdown": {
-     "valor": {
-      "points": 5,
-      "max": 25,
-      "note": "descuento sobre compra"
-     },
-     "gratuidad": {
-      "points": 4,
-      "max": 25,
-      "note": "requiere_compra"
-     },
-     "facilidad": {
-      "points": 15,
-      "max": 15,
-      "note": "pocos requisitos"
-     },
-     "vigencia": {
-      "points": 10,
-      "max": 10,
-      "note": "vigente (4 días restantes)"
-     },
-     "cobertura": {
-      "points": 6,
-      "max": 10,
-      "note": "desconocida"
-     },
-     "credibilidad": {
-      "points": 6,
-      "max": 10,
-      "note": "pendiente"
-     },
-     "claridad": {
-      "points": 1,
-      "max": 5,
-      "note": "sin términos enlazados"
-     }
-    }
-   }
-  },
-  {
    "id": "op_5d559b9e8d02",
    "title": "Cali participará en el Asian Bird Fair 2026 en China",
    "summary": "El aviturismo mueve más de 74 mil millones de dólares al año en todo el mundo.",
@@ -25491,7 +24638,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-11-29T22:31:39-05:00",
+    "checked_at": "2026-12-03T02:42:54-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -25526,7 +24673,7 @@
    },
    "discovered_at": "2026-11-27T03:47:03-05:00",
    "updated_at": "2026-11-27T03:47:03-05:00",
-   "last_verified": "2026-11-29T22:31:39-05:00",
+   "last_verified": "2026-12-03T02:42:54-05:00",
    "last_seen": "2026-11-27T14:35:38-05:00",
    "history": [],
    "priority": {
@@ -25562,6 +24709,162 @@
       "points": 2,
       "max": 10,
       "note": "no_verificable"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_133116de8922",
+   "title": "Black Friday 2026 en Colombia: ¿cuándo es y qué productos tendrán descuentos?",
+   "summary": "Antes de que se termine el año, diferentes comercios ofrecerán promociones en tecnología, electrodomésticos, moda, viajes y otros productos. Estos son los detalles.",
+   "section": "ofertas",
+   "category": "of_eventos_comerciales",
+   "tags": [
+    "Hogar",
+    "Ropa y calzado",
+    "Tecnología",
+    "Temporadas (Black Friday, Día sin IVA…)",
+    "Viajes"
+   ],
+   "mechanics": [],
+   "kind": "Oferta",
+   "organizer": {
+    "name": "Organizador no identificado",
+    "type": "desconocido",
+    "domain": null,
+    "known": false
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "requiere_compra",
+    "label": "Requiere compra",
+    "free": false,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": false,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "Es una oferta comercial: el beneficio aplica sobre una compra."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "desconocida",
+    "cities": []
+   },
+   "requirements": [],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-11-19T17:10:10-05:00",
+    "start": "2026-11-13",
+    "end": "2026-12-06",
+    "draw": null
+   },
+   "status": "activa",
+   "gov": null,
+   "offer": {
+    "discount_pct": null,
+    "original_price": null,
+    "promo_price": null,
+    "code": null,
+    "pct_verified": false
+   },
+   "verification": {
+    "status": "pendiente",
+    "reasons": [
+     "Organizador no identificado con certeza."
+    ],
+    "checked_at": "2026-12-01T02:02:19-05:00",
+    "link_ok": true,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.eluniversal.com.co/colombia/2026/11/19/black-friday-2026-en-colombia-cuando-es-y-que-productos-tendran-descuentos/",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://www.eluniversal.com.co/resizer/v2/2ZBVZZQ3AFDXNGRSOCEBGY3LBE.png?auth=d6bbbdeb5fc673173ecab749fa3f1e9a5acb58da2e2d0c738b113fc7f7447874&smart=true&width=1200&height=630&quality=70"
+   },
+   "sources": [
+    {
+     "url": "https://www.eluniversal.com.co/colombia/2026/11/19/black-friday-2026-en-colombia-cuando-es-y-que-productos-tendran-descuentos/",
+     "name": "Noticias · Black Friday Colombia",
+     "type": "news",
+     "seen_at": "2026-11-20T08:04:54-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2026-11-20T08:04:54-05:00",
+   "updated_at": "2026-11-20T08:04:54-05:00",
+   "last_verified": "2026-12-01T02:02:19-05:00",
+   "last_seen": "2026-11-22T21:54:42-05:00",
+   "history": [],
+   "priority": {
+    "score": 46,
+    "level": "media",
+    "breakdown": {
+     "valor": {
+      "points": 5,
+      "max": 25,
+      "note": "descuento sobre compra"
+     },
+     "gratuidad": {
+      "points": 4,
+      "max": 25,
+      "note": "requiere_compra"
+     },
+     "facilidad": {
+      "points": 15,
+      "max": 15,
+      "note": "pocos requisitos"
+     },
+     "vigencia": {
+      "points": 9,
+      "max": 10,
+      "note": "vence en 3 día(s): revisar ya"
+     },
+     "cobertura": {
+      "points": 6,
+      "max": 10,
+      "note": "desconocida"
+     },
+     "credibilidad": {
+      "points": 6,
+      "max": 10,
+      "note": "pendiente"
      },
      "claridad": {
       "points": 1,
@@ -25706,7 +25009,7 @@
      "vigencia": {
       "points": 9,
       "max": 10,
-      "note": "vence en 2 día(s): revisar ya"
+      "note": "vence en 1 día(s): revisar ya"
      },
      "cobertura": {
       "points": 6,
@@ -25860,161 +25163,6 @@
       "points": 6,
       "max": 10,
       "note": "desconocida"
-     },
-     "credibilidad": {
-      "points": 6,
-      "max": 10,
-      "note": "pendiente"
-     },
-     "claridad": {
-      "points": 1,
-      "max": 5,
-      "note": "sin términos enlazados"
-     }
-    }
-   }
-  },
-  {
-   "id": "op_cee61cc8b3d5",
-   "title": "Esta es la hora exacta en la que acaban los descuentos del Black Friday en Colombia",
-   "summary": "Conoce a qué hora termina el Black Friday 2026 en Colombia. Revisa el cierre de centros comerciales, tiendas online y fechas extendidas.",
-   "section": "ofertas",
-   "category": "of_eventos_comerciales",
-   "tags": [
-    "Tecnología",
-    "Temporadas (Black Friday, Día sin IVA…)"
-   ],
-   "mechanics": [],
-   "kind": "Oferta",
-   "organizer": {
-    "name": "Organizador no identificado",
-    "type": "desconocido",
-    "domain": null,
-    "known": false
-   },
-   "prize": {
-    "description": null,
-    "value_cop": null,
-    "value_text": null,
-    "value_source": null,
-    "winners": null,
-    "odds_text": null
-   },
-   "cost": {
-    "type": "requiere_compra",
-    "label": "Requiere compra",
-    "free": false,
-    "certainty": "inferido",
-    "requires_purchase": null,
-    "requires_registration": false,
-    "requires_social": true,
-    "requires_activity": true,
-    "requires_subscription": false,
-    "requires_deposit": false,
-    "purchase_threshold_text": "$1.500.000",
-    "notes": [
-     "Es una oferta comercial: el beneficio aplica sobre una compra."
-    ]
-   },
-   "eligibility": {
-    "who": null,
-    "min_age": null,
-    "age_text": null,
-    "coverage": "bogota",
-    "cities": [
-     "Bogotá"
-    ]
-   },
-   "requirements": [],
-   "documents": [],
-   "steps": [],
-   "steps_source": null,
-   "dates": {
-    "published": "2026-11-27T14:03:22-05:00",
-    "start": "2026-11-27",
-    "end": "2026-12-06",
-    "draw": null
-   },
-   "status": "activa",
-   "gov": null,
-   "offer": {
-    "discount_pct": null,
-    "original_price": null,
-    "promo_price": null,
-    "code": null,
-    "pct_verified": false
-   },
-   "verification": {
-    "status": "pendiente",
-    "reasons": [
-     "Organizador no identificado con certeza."
-    ],
-    "checked_at": "2026-12-01T02:02:24-05:00",
-    "link_ok": true,
-    "official_domain": false,
-    "terms_found": false,
-    "link_failures": 0
-   },
-   "risk": {
-    "level": "bajo",
-    "flags": [],
-    "sensitive_data_warning": false
-   },
-   "urls": {
-    "source": "https://lakalle.bluradio.com/noticias/economia/esta-es-la-hora-exacta-en-la-que-acaban-los-descuentos-del-black-friday-en-colombia-so35",
-    "participate": null,
-    "terms": null,
-    "official": null,
-    "image": "https://caracoltv.brightspotcdn.com/dims4/default/5342572/2147483647/strip/true/crop/1365x768+11+0/resize/1280x720!/format/webp/quality/75/?url=https%3A%2F%2Fcaracol-brightspot.s3.us-west-2.amazonaws.com%2F8a%2Fc1%2F52aaa70e4079b06b0fb136d9648f%2Fhorario-cierre-black-friday-colombia-2026.jpg"
-   },
-   "sources": [
-    {
-     "url": "https://lakalle.bluradio.com/noticias/economia/esta-es-la-hora-exacta-en-la-que-acaban-los-descuentos-del-black-friday-en-colombia-so35",
-     "name": "Noticias · Black Friday Colombia",
-     "type": "news",
-     "seen_at": "2026-11-27T21:48:11-05:00"
-    }
-   ],
-   "language": "es",
-   "translated": false,
-   "extraction": {
-    "method": "heuristica",
-    "relevance": 0.61,
-    "model": null
-   },
-   "discovered_at": "2026-11-27T21:48:11-05:00",
-   "updated_at": "2026-11-27T21:48:11-05:00",
-   "last_verified": "2026-12-01T02:02:24-05:00",
-   "last_seen": "2026-11-27T21:48:11-05:00",
-   "history": [],
-   "priority": {
-    "score": 46,
-    "level": "media",
-    "breakdown": {
-     "valor": {
-      "points": 5,
-      "max": 25,
-      "note": "descuento sobre compra"
-     },
-     "gratuidad": {
-      "points": 4,
-      "max": 25,
-      "note": "requiere_compra"
-     },
-     "facilidad": {
-      "points": 10,
-      "max": 15,
-      "note": "actividad, redes sociales"
-     },
-     "vigencia": {
-      "points": 10,
-      "max": 10,
-      "note": "vigente (4 días restantes)"
-     },
-     "cobertura": {
-      "points": 10,
-      "max": 10,
-      "note": "bogota"
      },
      "credibilidad": {
       "points": 6,
@@ -26611,17 +25759,17 @@
    }
   },
   {
-   "id": "op_34db6b50af59",
-   "title": "Video | Robo en tienda de celulares en el norte de Barranquilla quedó grabado por gafas y cámaras de seguridad: tres jóvenes armados…",
-   "summary": "Los delincuentes irrumpieron en el local y amenazaron a las personas que estaban dentro. Se llevaron los productos exhibidos.",
-   "section": "bonos",
-   "category": "otros_beneficios",
+   "id": "op_cee61cc8b3d5",
+   "title": "Esta es la hora exacta en la que acaban los descuentos del Black Friday en Colombia",
+   "summary": "Conoce a qué hora termina el Black Friday 2026 en Colombia. Revisa el cierre de centros comerciales, tiendas online y fechas extendidas.",
+   "section": "ofertas",
+   "category": "of_eventos_comerciales",
    "tags": [
-    "Celulares",
-    "Jóvenes"
+    "Tecnología",
+    "Temporadas (Black Friday, Día sin IVA…)"
    ],
    "mechanics": [],
-   "kind": "Beneficio",
+   "kind": "Oferta",
    "organizer": {
     "name": "Organizador no identificado",
     "type": "desconocido",
@@ -26630,62 +25778,63 @@
    },
    "prize": {
     "description": null,
-    "value_cop": 3000000,
-    "value_text": "$3 millones",
-    "value_source": "noticia",
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
     "winners": null,
     "odds_text": null
    },
    "cost": {
-    "type": "desconocido",
-    "label": "Costo sin confirmar",
+    "type": "requiere_compra",
+    "label": "Requiere compra",
     "free": false,
-    "certainty": "desconocido",
+    "certainty": "inferido",
     "requires_purchase": null,
-    "requires_registration": true,
+    "requires_registration": false,
     "requires_social": true,
     "requires_activity": true,
     "requires_subscription": false,
     "requires_deposit": false,
-    "purchase_threshold_text": null,
+    "purchase_threshold_text": "$1.500.000",
     "notes": [
-     "Pide interactuar en redes sociales (seguir, comentar o etiquetar)."
+     "Es una oferta comercial: el beneficio aplica sobre una compra."
     ]
    },
    "eligibility": {
     "who": null,
     "min_age": null,
     "age_text": null,
-    "coverage": "regional",
+    "coverage": "bogota",
     "cities": [
-     "Barranquilla"
+     "Bogotá"
     ]
    },
-   "requirements": [
-    "Además, los participantes deberán incorporar una clave que la organización revelará durante la maratón.",
-    "aficionado, dirigida a quienes disfrutan del cortometraje sin importar su trayectoria, y profesional, para estudiantes de programas audiovisuales y personas que trabajan en el sector.",
-    "Esta distinción está reservada para residentes en Bogotá.",
-    "Las condiciones completas, los requisitos y el procedimiento de inscripción se pueden consultar en las bases oficiales de IMAGINATÓN 2026 ."
-   ],
+   "requirements": [],
    "documents": [],
    "steps": [],
    "steps_source": null,
    "dates": {
-    "published": "2026-12-02T00:26:24-05:00",
-    "start": null,
-    "end": "2026-12-02",
+    "published": "2026-11-27T14:03:22-05:00",
+    "start": "2026-11-27",
+    "end": "2026-12-06",
     "draw": null
    },
-   "status": "sin_confirmar",
+   "status": "activa",
    "gov": null,
-   "offer": null,
+   "offer": {
+    "discount_pct": null,
+    "original_price": null,
+    "promo_price": null,
+    "code": null,
+    "pct_verified": false
+   },
    "verification": {
-    "status": "no_verificable",
+    "status": "pendiente",
     "reasons": [
-     "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
+     "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-02T00:56:35-05:00",
-    "link_ok": null,
+    "checked_at": "2026-12-01T02:02:24-05:00",
+    "link_ok": true,
     "official_domain": false,
     "terms_found": false,
     "link_failures": 0
@@ -26696,86 +25845,65 @@
     "sensitive_data_warning": false
    },
    "urls": {
-    "source": "https://www.eltiempo.com/colombia/barranquilla/video-robo-en-tienda-de-celulares-en-el-norte-de-barranquilla-quedo-grabado-por-gafas-y-camaras-de-seguridad-tres-jovenes-armados-participaron-3606157",
-    "participate": "https://www.eltiempo.com/zona-usuario/boletines",
+    "source": "https://lakalle.bluradio.com/noticias/economia/esta-es-la-hora-exacta-en-la-que-acaban-los-descuentos-del-black-friday-en-colombia-so35",
+    "participate": null,
     "terms": null,
     "official": null,
-    "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/01/6b0f9b5e6ce97.png"
+    "image": "https://caracoltv.brightspotcdn.com/dims4/default/5342572/2147483647/strip/true/crop/1365x768+11+0/resize/1280x720!/format/webp/quality/75/?url=https%3A%2F%2Fcaracol-brightspot.s3.us-west-2.amazonaws.com%2F8a%2Fc1%2F52aaa70e4079b06b0fb136d9648f%2Fhorario-cierre-black-friday-colombia-2026.jpg"
    },
    "sources": [
     {
-     "url": "https://www.eltiempo.com/cultura/cine-y-tv/imaginaton-2026-asi-puede-participar-en-la-maraton-de-cortos-de-bogoshorts-que-entrega-camara-y-premios-en-efectivo-3594899",
-     "name": "Noticias · así puede participar sorteo",
+     "url": "https://lakalle.bluradio.com/noticias/economia/esta-es-la-hora-exacta-en-la-que-acaban-los-descuentos-del-black-friday-en-colombia-so35",
+     "name": "Noticias · Black Friday Colombia",
      "type": "news",
-     "seen_at": "2026-11-29T16:51:06-05:00"
-    },
-    {
-     "url": "https://www.eltiempo.com/colombia/barranquilla/video-robo-en-tienda-de-celulares-en-el-norte-de-barranquilla-quedo-grabado-por-gafas-y-camaras-de-seguridad-tres-jovenes-armados-participaron-3606157",
-     "name": "El Tiempo (feed)",
-     "type": "news",
-     "seen_at": "2026-12-02T00:56:35-05:00"
+     "seen_at": "2026-11-27T21:48:11-05:00"
     }
    ],
    "language": "es",
    "translated": false,
    "extraction": {
     "method": "heuristica",
-    "relevance": 0.41,
+    "relevance": 0.61,
     "model": null
    },
-   "discovered_at": "2026-11-29T16:51:06-05:00",
-   "updated_at": "2026-12-02T00:56:35-05:00",
-   "last_verified": "2026-12-02T00:56:35-05:00",
-   "last_seen": "2026-12-02T00:56:35-05:00",
-   "history": [
-    {
-     "at": "2026-12-02T00:56:35-05:00",
-     "field": "status",
-     "label": "Estado",
-     "from": "activa",
-     "to": "sin_confirmar"
-    },
-    {
-     "at": "2026-12-02T00:56:35-05:00",
-     "field": "verification.status",
-     "label": "Verificación",
-     "from": "pendiente",
-     "to": "no_verificable"
-    }
-   ],
+   "discovered_at": "2026-11-27T21:48:11-05:00",
+   "updated_at": "2026-11-27T21:48:11-05:00",
+   "last_verified": "2026-12-01T02:02:24-05:00",
+   "last_seen": "2026-11-27T21:48:11-05:00",
+   "history": [],
    "priority": {
     "score": 45,
     "level": "media",
     "breakdown": {
      "valor": {
-      "points": 13,
+      "points": 5,
       "max": 25,
-      "note": "valor publicado 3.000.000 COP"
+      "note": "descuento sobre compra"
      },
      "gratuidad": {
-      "points": 9,
+      "points": 4,
       "max": 25,
-      "note": "desconocido"
+      "note": "requiere_compra"
      },
      "facilidad": {
-      "points": 6,
+      "points": 10,
       "max": 15,
-      "note": "registro, actividad, redes sociales"
+      "note": "actividad, redes sociales"
      },
      "vigencia": {
       "points": 9,
       "max": 10,
-      "note": "vence en 0 día(s): revisar ya"
+      "note": "vence en 3 día(s): revisar ya"
      },
      "cobertura": {
-      "points": 5,
+      "points": 10,
       "max": 10,
-      "note": "regional"
+      "note": "bogota"
      },
      "credibilidad": {
-      "points": 2,
+      "points": 6,
       "max": 10,
-      "note": "no_verificable"
+      "note": "pendiente"
      },
      "claridad": {
       "points": 1,
@@ -26860,7 +25988,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-11-29T16:51:33-05:00",
+    "checked_at": "2026-12-03T02:42:44-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -26895,7 +26023,7 @@
    },
    "discovered_at": "2026-11-25T16:50:26-05:00",
    "updated_at": "2026-11-25T16:50:26-05:00",
-   "last_verified": "2026-11-29T16:51:33-05:00",
+   "last_verified": "2026-12-03T02:42:44-05:00",
    "last_seen": "2026-11-25T23:15:19-05:00",
    "history": [],
    "priority": {
@@ -27012,7 +26140,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-11-29T16:51:32-05:00",
+    "checked_at": "2026-12-03T02:42:42-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -27047,7 +26175,7 @@
    },
    "discovered_at": "2026-11-25T16:50:25-05:00",
    "updated_at": "2026-11-25T16:50:25-05:00",
-   "last_verified": "2026-11-29T16:51:32-05:00",
+   "last_verified": "2026-12-03T02:42:42-05:00",
    "last_seen": "2026-11-27T03:47:03-05:00",
    "history": [],
    "priority": {
@@ -27235,7 +26363,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (98 días restantes)"
+      "note": "vigente (97 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -28271,7 +27399,7 @@
      "El enlace respondió correctamente en la última verificación.",
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-11-29T22:31:41-05:00",
+    "checked_at": "2026-12-03T02:42:56-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -28312,8 +27440,8 @@
    },
    "discovered_at": "2026-11-28T16:50:00-05:00",
    "updated_at": "2026-11-28T16:50:00-05:00",
-   "last_verified": "2026-11-29T22:31:41-05:00",
-   "last_seen": "2026-12-02T00:56:34-05:00",
+   "last_verified": "2026-12-03T02:42:56-05:00",
+   "last_seen": "2026-12-03T02:42:34-05:00",
    "history": [],
    "priority": {
     "score": 42,
@@ -28676,7 +27804,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (107 días restantes)"
+      "note": "vigente (106 días restantes)"
      },
      "cobertura": {
       "points": 6,
@@ -29320,7 +28448,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (210 días restantes)"
+      "note": "vigente (209 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -29442,7 +28570,7 @@
    "discovered_at": "2026-11-20T08:04:54-05:00",
    "updated_at": "2026-11-20T08:04:54-05:00",
    "last_verified": "2026-12-01T02:02:20-05:00",
-   "last_seen": "2026-12-02T00:56:34-05:00",
+   "last_seen": "2026-12-03T02:42:34-05:00",
    "history": [],
    "priority": {
     "score": 39,
@@ -29472,6 +28600,163 @@
       "points": 5,
       "max": 10,
       "note": "regional"
+     },
+     "credibilidad": {
+      "points": 2,
+      "max": 10,
+      "note": "no_verificable"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_fc8eb1f275df",
+   "title": "¿Qué requisitos hay para inscribirse en renta Joven? Así puede estar atento a las convocatorias",
+   "summary": "Este es uno de los programas de atención social que administra el Departamento de Prosperidad Social dirigido a la juventud.",
+   "section": "estado",
+   "category": "jovenes",
+   "tags": [
+    "Ayudas económicas",
+    "Becas y educación",
+    "Convocatorias públicas",
+    "Jóvenes"
+   ],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Organizador no identificado",
+    "type": "desconocido",
+    "domain": null,
+    "known": false
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "requiere_condiciones",
+    "label": "Condiciones económicas",
+    "free": false,
+    "certainty": "explicito",
+    "requires_purchase": null,
+    "requires_registration": true,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": true,
+    "purchase_threshold_text": null,
+    "notes": [
+     "Exige depósito, saldo mínimo o apertura de producto con dinero."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": 14,
+    "age_text": "entre 14 y 28 años",
+    "coverage": "desconocida",
+    "cities": []
+   },
+   "requirements": [
+    "Tener entre 14 y 28 años.",
+    "Contar con un registro en los sistemas oficiales de matrícula en educación media como graduado de bachiller de media vocacional (11°)."
+   ],
+   "documents": [
+    "Certificado SISBÉN"
+   ],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-02T11:34:40-05:00",
+    "start": null,
+    "end": null,
+    "draw": null
+   },
+   "status": "activa",
+   "gov": {
+    "program_status": "abierta",
+    "entity": "Organizador no identificado"
+   },
+   "offer": null,
+   "verification": {
+    "status": "no_verificable",
+    "reasons": [
+     "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
+    ],
+    "checked_at": "2026-12-03T02:42:35-05:00",
+    "link_ok": null,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.tropicanafm.com/2026/que-requisitos-hay-para-inscribirse-en-renta-joven-asi-puede-estar-atento-a-las-convocatorias-482330.html",
+    "participate": "https://www.tropicanafm.com/2026/como-saber-si-tiene-un-cobro-pendiente-de-renta-joven-comenzaron-transferencias-del-primer-ciclo-2026-462331.html",
+    "terms": null,
+    "official": null,
+    "image": "https://www.tropicanafm.com/wp-content/uploads/2026/12/02/02122026-Renta-Joven-requisitos.jpg"
+   },
+   "sources": [
+    {
+     "url": "https://www.tropicanafm.com/2026/que-requisitos-hay-para-inscribirse-en-renta-joven-asi-puede-estar-atento-a-las-convocatorias-482330.html",
+     "name": "Tropicana (feed)",
+     "type": "news",
+     "seen_at": "2026-12-03T02:42:35-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2026-12-03T02:42:35-05:00",
+   "updated_at": "2026-12-03T02:42:35-05:00",
+   "last_verified": "2026-12-03T02:42:35-05:00",
+   "last_seen": "2026-12-03T02:42:35-05:00",
+   "history": [],
+   "priority": {
+    "score": 39,
+    "level": "baja",
+    "breakdown": {
+     "valor": {
+      "points": 9,
+      "max": 25,
+      "note": "valor no publicado"
+     },
+     "gratuidad": {
+      "points": 4,
+      "max": 25,
+      "note": "requiere_condiciones"
+     },
+     "facilidad": {
+      "points": 12,
+      "max": 15,
+      "note": "registro"
+     },
+     "vigencia": {
+      "points": 5,
+      "max": 10,
+      "note": "sin fecha límite publicada"
+     },
+     "cobertura": {
+      "points": 6,
+      "max": 10,
+      "note": "desconocida"
      },
      "credibilidad": {
       "points": 2,
@@ -34659,6 +33944,333 @@
    }
   },
   {
+   "id": "op_ad6cf02045a8",
+   "title": "Emprendedores en Santander: convocatoria para fortalecer más de 300 negocios cierra el miércoles 2 de diciembre",
+   "summary": "La Gobernación de Santander abrió inscripciones para Santander Emprende: Territorio de Paz. Hay plazo hasta el miércoles 2 de diciembre.",
+   "section": "estado",
+   "category": "emprendimiento",
+   "tags": [
+    "Convocatorias públicas",
+    "Emprendimiento"
+   ],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Organizador no identificado",
+    "type": "desconocido",
+    "domain": null,
+    "known": false
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": true,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "regional",
+    "cities": [
+     "Bucaramanga"
+    ]
+   },
+   "requirements": [
+    "tiene un requisito que define quién puede postularse.",
+    "La secretaria pidió a los interesados revisar los requisitos antes de postularse y hacer la inscripción dentro del plazo establecido, que vence el miércoles 2 de diciembre de 2026."
+   ],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-11-30T15:56:06-05:00",
+    "start": null,
+    "end": "2026-12-02",
+    "draw": null
+   },
+   "status": "vencida",
+   "gov": {
+    "program_status": "cerrada",
+    "entity": "Organizador no identificado"
+   },
+   "offer": null,
+   "verification": {
+    "status": "vencida",
+    "reasons": [
+     "Organizador no identificado con certeza."
+    ],
+    "checked_at": "2026-12-01T02:02:02-05:00",
+    "link_ok": null,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.vanguardia.com/area-metropolitana/bucaramanga/2026/11/30/emprendedores-en-santander-convocatoria-para-fortalecer-mas-de-300-negocios-cierra-el-miercoles-2-de-diciembre/",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://www.vanguardia.com/resizer/v2/OVGXR27JYBAENGX5GSY2DI5KVI.jpg?auth=f083a67112f09d23c804785e50e50f7d85c89fb2875b32c521ef60cd90ed307e&smart=true&width=1200&height=630&quality=70"
+   },
+   "sources": [
+    {
+     "url": "https://www.vanguardia.com/area-metropolitana/bucaramanga/2026/11/30/emprendedores-en-santander-convocatoria-para-fortalecer-mas-de-300-negocios-cierra-el-miercoles-2-de-diciembre/",
+     "name": "Vanguardia (feed)",
+     "type": "news",
+     "seen_at": "2026-12-01T02:02:02-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 0.93,
+    "model": null
+   },
+   "discovered_at": "2026-12-01T02:02:02-05:00",
+   "updated_at": "2026-12-01T02:02:02-05:00",
+   "last_verified": "2026-12-01T02:02:02-05:00",
+   "last_seen": "2026-12-02T00:56:34-05:00",
+   "history": [
+    {
+     "at": "2026-12-03T02:42:57-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "activa",
+     "to": "vencida"
+    }
+   ],
+   "priority": {
+    "score": 10,
+    "level": "baja",
+    "breakdown": {
+     "valor": {
+      "points": 14,
+      "max": 25,
+      "note": "valor no publicado (estimado por tipo de premio)"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 12,
+      "max": 15,
+      "note": "registro"
+     },
+     "vigencia": {
+      "points": 0,
+      "max": 10,
+      "note": "terminada"
+     },
+     "cobertura": {
+      "points": 5,
+      "max": 10,
+      "note": "regional"
+     },
+     "credibilidad": {
+      "points": 0,
+      "max": 10,
+      "note": "vencida"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_6409fa2d32f3",
+   "title": "En Santander, Sena ofrece 2.850 cupos gratuitos para educación superior: así puede inscribirse",
+   "summary": "Programas técnicos, tecnológicos y de otros niveles son ofrecidos por el Sena, en Santander, disponibles en los ocho centros de formación. La etapa de inscripciones ya se abrió y cerrará la semana entrante. Estas son las carreras que se ofrecen.",
+   "section": "estado",
+   "category": "formacion",
+   "tags": [
+    "Becas y educación",
+    "Convocatorias públicas",
+    "Formación gratuita (SENA y otros)"
+   ],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "SENA",
+    "type": "gobierno",
+    "domain": "sena.edu.co",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": 850,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "explicito",
+    "requires_purchase": false,
+    "requires_registration": true,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "La fuente lo indica: «sin costo»."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "regional",
+    "cities": [
+     "Bucaramanga",
+     "Floridablanca"
+    ]
+   },
+   "requirements": [
+    "Consulte los programas disponibles según su ubicación, así como los requisitos y detalles de esta convocatoria, por medio de la plataforma oficial habilitada en Internet por el Sena ( betowa.sena.edu.co )."
+   ],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-11-28T09:40:16-05:00",
+    "start": null,
+    "end": "2026-12-02",
+    "draw": null
+   },
+   "status": "vencida",
+   "gov": {
+    "program_status": "cerrada",
+    "entity": "SENA"
+   },
+   "offer": null,
+   "verification": {
+    "status": "vencida",
+    "reasons": [
+     "Falta confirmar condiciones en la página oficial."
+    ],
+    "checked_at": "2026-12-03T02:42:55-05:00",
+    "link_ok": true,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.vanguardia.com/area-metropolitana/bucaramanga/2026/11/28/en-santander-sena-ofrece-2850-cupos-gratuitos-para-educacion-superior-asi-puede-inscribirse/",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://www.vanguardia.com/resizer/v2/XYTSXQPYWNE5XMH6ZTLQDS6CUA.jpg?auth=624bb60a7c7d963901bc05fc492054d732f2898660be86f3378a973ec72ed3bf&smart=true&width=1200&height=630&quality=70"
+   },
+   "sources": [
+    {
+     "url": "https://www.vanguardia.com/area-metropolitana/bucaramanga/2026/11/28/en-santander-sena-ofrece-2850-cupos-gratuitos-para-educacion-superior-asi-puede-inscribirse/",
+     "name": "Vanguardia (feed)",
+     "type": "news",
+     "seen_at": "2026-11-28T16:49:59-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2026-11-28T16:49:59-05:00",
+   "updated_at": "2026-11-28T16:49:59-05:00",
+   "last_verified": "2026-12-03T02:42:55-05:00",
+   "last_seen": "2026-11-29T08:34:38-05:00",
+   "history": [
+    {
+     "at": "2026-12-03T02:42:57-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "activa",
+     "to": "vencida"
+    }
+   ],
+   "priority": {
+    "score": 10,
+    "level": "baja",
+    "breakdown": {
+     "valor": {
+      "points": 11,
+      "max": 25,
+      "note": "valor no publicado (estimado por tipo de premio)"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 13,
+      "max": 15,
+      "note": "registro"
+     },
+     "vigencia": {
+      "points": 0,
+      "max": 10,
+      "note": "terminada"
+     },
+     "cobertura": {
+      "points": 5,
+      "max": 10,
+      "note": "regional"
+     },
+     "credibilidad": {
+      "points": 0,
+      "max": 10,
+      "note": "vencida"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
    "id": "op_0a7509d017d8",
    "title": "ExpoVivienda 2026: una nueva oportunidad para encontrar casa propia en Bogotá",
    "summary": "Este sábado 21 y domingo 22 de noviembre, quienes buscan vivienda en Bogotá tendrán la oportunidad de conocer cerca de 200 proyectos inmobiliarios, explorar alternativas de financiación y recibir orientación sobre los apoyos disponibles para comprar casa. ExpoVivienda Camacol…",
@@ -34946,7 +34558,7 @@
    "discovered_at": "2026-11-27T21:48:11-05:00",
    "updated_at": "2026-11-27T21:48:11-05:00",
    "last_verified": "2026-11-29T08:34:44-05:00",
-   "last_seen": "2026-12-02T00:56:34-05:00",
+   "last_seen": "2026-12-03T02:42:34-05:00",
    "history": [
     {
      "at": "2026-11-30T10:46:05-05:00",
@@ -35444,7 +35056,7 @@
    "discovered_at": "2026-11-18T16:18:43-05:00",
    "updated_at": "2026-11-18T16:18:43-05:00",
    "last_verified": "2026-11-25T06:29:41-05:00",
-   "last_seen": "2026-12-02T00:56:34-05:00",
+   "last_seen": "2026-12-03T02:42:34-05:00",
    "history": [
     {
      "at": "2026-11-26T09:01:27-05:00",
@@ -35490,6 +35102,168 @@
      },
      "claridad": {
       "points": 3,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_bceae5747d65",
+   "title": "Hasta el 2 de diciembre estarán abiertas las inscripciones del Sena Atlántico para 2027",
+   "summary": "Los interesados podrán inscribirse gratuitamente en programas técnicos, tecnológicos, operarios y auxiliares en áreas como construcción, industria, agroindustria, tecnología, gastronomía, gestión ambiental, confección y servicios.",
+   "section": "estado",
+   "category": "formacion",
+   "tags": [
+    "Convocatorias públicas",
+    "Formación gratuita (SENA y otros)"
+   ],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "SENA",
+    "type": "gobierno",
+    "domain": "sena.edu.co",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": 610,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": true,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "bogota",
+    "cities": [
+     "Bogotá"
+    ]
+   },
+   "requirements": [
+    "Allí podrán consultar los programas disponibles, revisar sus requisitos y seleccionar el de su preferencia."
+   ],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-01T12:57:42-05:00",
+    "start": null,
+    "end": "2026-12-02",
+    "draw": null
+   },
+   "status": "vencida",
+   "gov": {
+    "program_status": "cerrada",
+    "entity": "SENA"
+   },
+   "offer": null,
+   "verification": {
+    "status": "vencida",
+    "reasons": [
+     "Falta confirmar condiciones en la página oficial."
+    ],
+    "checked_at": "2026-12-02T00:56:36-05:00",
+    "link_ok": null,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.elheraldo.co/atlantico/2026/12/01/hasta-el-2-de-diciembre-estaran-abiertas-las-inscripciones-del-sena-atlantico-para-2027/",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://www.elheraldo.co/resizer/v2/FFDQHMTI5FBWBF2VDV3YJJOQ6U.jpeg?smart=true&auth=752405316c645a29126c68e6a768b954c6a3d65f620d896d3c4cb46f4ece6ee1&width=1200&height=675"
+   },
+   "sources": [
+    {
+     "url": "https://www.elheraldo.co/atlantico/2026/12/01/hasta-el-2-de-diciembre-estaran-abiertas-las-inscripciones-del-sena-atlantico-para-2027/",
+     "name": "El Heraldo (feed)",
+     "type": "news",
+     "seen_at": "2026-12-02T00:56:36-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2026-12-02T00:56:36-05:00",
+   "updated_at": "2026-12-02T00:56:36-05:00",
+   "last_verified": "2026-12-02T00:56:36-05:00",
+   "last_seen": "2026-12-02T00:56:36-05:00",
+   "history": [
+    {
+     "at": "2026-12-03T02:42:57-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "activa",
+     "to": "vencida"
+    }
+   ],
+   "priority": {
+    "score": 10,
+    "level": "baja",
+    "breakdown": {
+     "valor": {
+      "points": 11,
+      "max": 25,
+      "note": "valor no publicado (estimado por tipo de premio)"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 13,
+      "max": 15,
+      "note": "registro"
+     },
+     "vigencia": {
+      "points": 0,
+      "max": 10,
+      "note": "terminada"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "bogota"
+     },
+     "credibilidad": {
+      "points": 0,
+      "max": 10,
+      "note": "vencida"
+     },
+     "claridad": {
+      "points": 1,
       "max": 5,
       "note": "sin términos enlazados"
      }
@@ -36301,7 +36075,7 @@
    "discovered_at": "2026-11-18T16:18:55-05:00",
    "updated_at": "2026-11-18T16:18:55-05:00",
    "last_verified": "2026-11-19T17:17:31-05:00",
-   "last_seen": "2026-12-02T00:56:34-05:00",
+   "last_seen": "2026-12-03T02:42:34-05:00",
    "history": [
     {
      "at": "2026-11-20T08:04:57-05:00",
@@ -37327,6 +37101,562 @@
    }
   },
   {
+   "id": "op_3209a45b01c8",
+   "title": "SENA abre más de 60.000 cupos gratuitos para estudiar en 2027: ¿cómo inscribirse?",
+   "summary": "El SENA abrió más de 60.000 cupos gratuitos para 2027. Conozca los programas, cómo inscribirse y el plazo del 2 de diciembre.",
+   "section": "estado",
+   "category": "formacion",
+   "tags": [
+    "Convocatorias públicas",
+    "Formación gratuita (SENA y otros)"
+   ],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "SENA",
+    "type": "gobierno",
+    "domain": "sena.edu.co",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": true,
+    "requires_social": true,
+    "requires_activity": true,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "Pide interactuar en redes sociales (seguir, comentar o etiquetar).",
+     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "bogota",
+    "cities": [
+     "Bogotá"
+    ]
+   },
+   "requirements": [
+    "Los interesados deberán consultar las opciones disponibles en su ciudad, debido a que los programas, horarios, modalidades y cupos pueden variar según el centro de formación.",
+    "Posteriormente, podrán buscar los programas disponibles según su ubicación e intereses, revisar los requisitos de ingreso y seleccionar la opción de inscripción del programa elegido."
+   ],
+   "documents": [],
+   "steps": [
+    "Ingresar a betowa.sena.edu.co .",
+    "Explorar el catálogo de programas de formación disponibles.",
+    "Identificar las opciones que correspondan a sus intereses y revisar sus características.",
+    "Comprobar que el programa esté habilitado en la región donde desea estudiar.",
+    "Seguir las indicaciones de la plataforma para completar la postulación."
+   ],
+   "steps_source": "fuente_secundaria",
+   "dates": {
+    "published": "Sáb, 28/11/2026 - 15:20",
+    "start": "2026-11-26",
+    "end": "2026-12-02",
+    "draw": null
+   },
+   "status": "vencida",
+   "gov": {
+    "program_status": "cerrada",
+    "entity": "SENA"
+   },
+   "offer": null,
+   "verification": {
+    "status": "vencida",
+    "reasons": [
+     "Falta confirmar condiciones en la página oficial."
+    ],
+    "checked_at": "2026-12-01T02:02:21-05:00",
+    "link_ok": true,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.radionacional.co/actualidad/educacion/becas-sena-gratis",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://radionacional-v3.s3.amazonaws.com/s3fs-public/node/article/field_image/sena-becas-2027.jpg"
+   },
+   "sources": [
+    {
+     "url": "https://www.diariodelsur.com.co/noticias/el-sena-anuncia-nuevas-inscripciones-gratuitas-para-estudiar-en-2027",
+     "name": "Noticias · convocatorias SENA",
+     "type": "news",
+     "seen_at": "2026-11-26T09:00:45-05:00"
+    },
+    {
+     "url": "https://www.lafm.com.co/sociedad/sena-cupos-programas-gratuitos-formacion-2027-418541",
+     "name": "Noticias · convocatorias SENA",
+     "type": "news",
+     "seen_at": "2026-11-27T21:48:11-05:00"
+    },
+    {
+     "url": "https://www.pulzo.com/empleo/convocatoria-sena-2027-en-colombia-cupos-carreras-tecnicas-y-como-inscribirse-online-PP5366375A",
+     "name": "Noticias · convocatorias SENA",
+     "type": "news",
+     "seen_at": "2026-11-27T21:48:14-05:00"
+    },
+    {
+     "url": "https://www.pulzo.com/empleo/convocatoria-sena-2027-en-bogota-y-colombia-60-000-cupos-y-300-programas-gratis-PP5366366A",
+     "name": "Noticias · convocatorias SENA",
+     "type": "news",
+     "seen_at": "2026-11-27T21:48:15-05:00"
+    },
+    {
+     "url": "https://www.radionacional.co/actualidad/educacion/becas-sena-gratis",
+     "name": "Noticias · convocatorias SENA",
+     "type": "news",
+     "seen_at": "2026-11-29T08:34:39-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2026-11-26T09:00:45-05:00",
+   "updated_at": "2026-11-29T08:34:39-05:00",
+   "last_verified": "2026-12-01T02:02:21-05:00",
+   "last_seen": "2026-12-01T02:02:01-05:00",
+   "history": [
+    {
+     "at": "2026-11-27T21:48:11-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "proxima",
+     "to": "activa"
+    },
+    {
+     "at": "2026-11-29T08:34:39-05:00",
+     "field": "dates.start",
+     "label": "Fecha de inicio",
+     "from": "2026-11-30",
+     "to": "2026-11-26"
+    },
+    {
+     "at": "2026-12-03T02:42:57-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "activa",
+     "to": "vencida"
+    }
+   ],
+   "priority": {
+    "score": 10,
+    "level": "baja",
+    "breakdown": {
+     "valor": {
+      "points": 11,
+      "max": 25,
+      "note": "valor no publicado (estimado por tipo de premio)"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 7,
+      "max": 15,
+      "note": "registro, actividad, redes sociales"
+     },
+     "vigencia": {
+      "points": 0,
+      "max": 10,
+      "note": "terminada"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "bogota"
+     },
+     "credibilidad": {
+      "points": 0,
+      "max": 10,
+      "note": "vencida"
+     },
+     "claridad": {
+      "points": 3,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_9574f5fef13c",
+   "title": "Sena abre convocatoria 2027 con más de 60.000 cupos gratuitos en programas técnicos y tecnológicos en Colombia",
+   "summary": "Estudia gratis en el Sena 2027: más de 60.000 cupos y cerca de 300 programas técnicos y tecnológicos en toda Colombia.",
+   "section": "estado",
+   "category": "formacion",
+   "tags": [
+    "Convocatorias públicas",
+    "Formación gratuita (SENA y otros)"
+   ],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "SENA",
+    "type": "gobierno",
+    "domain": "sena.edu.co",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": 0,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": true,
+    "requires_social": true,
+    "requires_activity": true,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "Pide interactuar en redes sociales (seguir, comentar o etiquetar).",
+     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "nacional",
+    "cities": [
+     "Bogotá"
+    ]
+   },
+   "requirements": [
+    "requisitos y cómo inscribirse Detalles y cómo inscribirse en la convocatoria del SENA para 2027 En esta ocasión, el SENA abrió más de 60.000 cupos en este periodo de formación presencial y a distancia .",
+    "Para poder inscribirse, es necesario tener cuenta activa o crear un nuevo perfil para poder realizar el proceso de admisión."
+   ],
+   "documents": [
+    "Hoja de vida"
+   ],
+   "steps": [
+    "Producción y transformación.",
+    "Cliente.",
+    "Diseño.",
+    "Tecnologías de la información y las comunicaciones: gestión de la información.",
+    "Materiales y herramientas."
+   ],
+   "steps_source": "fuente_secundaria",
+   "dates": {
+    "published": "2026-11-30T10:00:00-05:00",
+    "start": null,
+    "end": "2026-12-02",
+    "draw": null
+   },
+   "status": "vencida",
+   "gov": {
+    "program_status": "cerrada",
+    "entity": "SENA"
+   },
+   "offer": null,
+   "verification": {
+    "status": "vencida",
+    "reasons": [
+     "Falta confirmar condiciones en la página oficial."
+    ],
+    "checked_at": "2026-12-01T02:02:05-05:00",
+    "link_ok": null,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.pulzo.com/empleo/convocatoria-sena-2027-inscripciones-abiertas-en-colombia-para-programas-gratuitos-en-betowa-PP5367802A",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://d2yoo3qu6vrk5d.cloudfront.net/pulzo-lite/images-resized/PP5367802A-h-o.jpg"
+   },
+   "sources": [
+    {
+     "url": "https://caracol.com.co/2026/11/27/sena-abrio-convocatoria-para-60000-cupos-en-cerca-de-300-programas-tecnicos-y-tecnologicos-de-2027/",
+     "name": "Noticias · convocatorias SENA",
+     "type": "news",
+     "seen_at": "2026-11-27T21:48:15-05:00"
+    },
+    {
+     "url": "https://www.tropicanafm.com/2026/sena-abrio-convocatoria-para-estudiar-2027-son-60-000-cupos-en-programas-tecnicos-y-tecnologos-481981.html",
+     "name": "Tropicana (feed)",
+     "type": "news",
+     "seen_at": "2026-11-30T10:42:56-05:00"
+    },
+    {
+     "url": "https://www.pulzo.com/empleo/convocatoria-sena-2027-inscripciones-abiertas-en-colombia-para-programas-gratuitos-en-betowa-PP5367802A",
+     "name": "Noticias · convocatorias SENA",
+     "type": "news",
+     "seen_at": "2026-12-01T02:02:05-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2026-11-27T21:48:15-05:00",
+   "updated_at": "2026-11-27T21:48:15-05:00",
+   "last_verified": "2026-12-01T02:02:05-05:00",
+   "last_seen": "2026-12-01T02:02:05-05:00",
+   "history": [
+    {
+     "at": "2026-12-03T02:42:57-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "activa",
+     "to": "vencida"
+    }
+   ],
+   "priority": {
+    "score": 10,
+    "level": "baja",
+    "breakdown": {
+     "valor": {
+      "points": 11,
+      "max": 25,
+      "note": "valor no publicado (estimado por tipo de premio)"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 7,
+      "max": 15,
+      "note": "registro, actividad, redes sociales"
+     },
+     "vigencia": {
+      "points": 0,
+      "max": 10,
+      "note": "terminada"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "nacional"
+     },
+     "credibilidad": {
+      "points": 0,
+      "max": 10,
+      "note": "vencida"
+     },
+     "claridad": {
+      "points": 3,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_8a44666cf32d",
+   "title": "Sena abrió inscripciones para 2027",
+   "summary": "El Servicio Nacional de Aprendizaje (Sena) abrió las inscripciones para su Primera Convocatoria de Formación Presencial y a Distancia de 2027, con más de 60.000 cupos disponibles en diferentes regiones del país. La oferta está dirigida a personas que buscan comenzar una…",
+   "section": "estado",
+   "category": "formacion",
+   "tags": [
+    "Convocatorias públicas",
+    "Formación gratuita (SENA y otros)"
+   ],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "SENA",
+    "type": "gobierno",
+    "domain": "sena.edu.co",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": 0,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": true,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "bogota",
+    "cities": [
+     "Bogotá"
+    ]
+   },
+   "requirements": [
+    "La oferta está dirigida a personas que buscan comenzar una formación, adquirir nuevas habilidades o prepararse para ingresar al mercado laboral.",
+    "¿Cómo hacer la inscripción en el Sena? Las personas interesadas deberán consultar la oferta académica y realizar su postulación a través de la plataforma oficial Betowa, habilitada por el Servicio Nacional de…",
+    "Allí podrán revisar los requisitos de cada programa, verificar la disponibilidad de cupos y completar el procedimiento de inscripción."
+   ],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-11-27T17:11:16-05:00",
+    "start": "2026-11-26",
+    "end": "2026-12-02",
+    "draw": null
+   },
+   "status": "vencida",
+   "gov": {
+    "program_status": "cerrada",
+    "entity": "SENA"
+   },
+   "offer": null,
+   "verification": {
+    "status": "vencida",
+    "reasons": [
+     "Falta confirmar condiciones en la página oficial."
+    ],
+    "checked_at": "2026-12-01T02:02:20-05:00",
+    "link_ok": true,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.tolimastereo.com/post/sena-abri%C3%B3-inscripciones-para-2027",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://static.wixstatic.com/media/960c72_04c1f117cd05461ca196d40db566bb4e~mv2.jpg/v1/fill/w_768,h_431,al_c,q_80/960c72_04c1f117cd05461ca196d40db566bb4e~mv2.jpg"
+   },
+   "sources": [
+    {
+     "url": "https://www.tolimastereo.com/post/sena-abrió-inscripciones-para-2027",
+     "name": "Noticias · convocatorias SENA",
+     "type": "news",
+     "seen_at": "2026-11-27T21:48:11-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2026-11-27T21:48:11-05:00",
+   "updated_at": "2026-11-27T21:48:11-05:00",
+   "last_verified": "2026-12-01T02:02:20-05:00",
+   "last_seen": "2026-11-27T21:48:11-05:00",
+   "history": [
+    {
+     "at": "2026-12-03T02:42:57-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "activa",
+     "to": "vencida"
+    }
+   ],
+   "priority": {
+    "score": 10,
+    "level": "baja",
+    "breakdown": {
+     "valor": {
+      "points": 11,
+      "max": 25,
+      "note": "valor no publicado (estimado por tipo de premio)"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 12,
+      "max": 15,
+      "note": "registro"
+     },
+     "vigencia": {
+      "points": 0,
+      "max": 10,
+      "note": "terminada"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "bogota"
+     },
+     "credibilidad": {
+      "points": 0,
+      "max": 10,
+      "note": "vencida"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
    "id": "op_4b65e0e1f9d4",
    "title": "Start-Up Chile Ignite 2026: hasta CLP 50 millones para startups de Bogotá",
    "summary": "¿Tienes una startup en Bogotá y sueñas con llevar tu emprendimiento a nuevos mercados? Chile puede ser el próximo paso para hacer crecer tu negocio, fortalecer tus capacidades y conectar tus ideas con oportunidades internacionales.",
@@ -37478,6 +37808,188 @@
       "points": 10,
       "max": 10,
       "note": "bogota"
+     },
+     "credibilidad": {
+      "points": 0,
+      "max": 10,
+      "note": "vencida"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_34db6b50af59",
+   "title": "Video | Robo en tienda de celulares en el norte de Barranquilla quedó grabado por gafas y cámaras de seguridad: tres jóvenes armados…",
+   "summary": "Los delincuentes irrumpieron en el local y amenazaron a las personas que estaban dentro. Se llevaron los productos exhibidos.",
+   "section": "bonos",
+   "category": "otros_beneficios",
+   "tags": [
+    "Celulares",
+    "Jóvenes"
+   ],
+   "mechanics": [],
+   "kind": "Beneficio",
+   "organizer": {
+    "name": "Organizador no identificado",
+    "type": "desconocido",
+    "domain": null,
+    "known": false
+   },
+   "prize": {
+    "description": null,
+    "value_cop": 3000000,
+    "value_text": "$3 millones",
+    "value_source": "noticia",
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "desconocido",
+    "label": "Costo sin confirmar",
+    "free": false,
+    "certainty": "desconocido",
+    "requires_purchase": null,
+    "requires_registration": true,
+    "requires_social": true,
+    "requires_activity": true,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "Pide interactuar en redes sociales (seguir, comentar o etiquetar)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "regional",
+    "cities": [
+     "Barranquilla"
+    ]
+   },
+   "requirements": [
+    "Además, los participantes deberán incorporar una clave que la organización revelará durante la maratón.",
+    "aficionado, dirigida a quienes disfrutan del cortometraje sin importar su trayectoria, y profesional, para estudiantes de programas audiovisuales y personas que trabajan en el sector.",
+    "Esta distinción está reservada para residentes en Bogotá.",
+    "Las condiciones completas, los requisitos y el procedimiento de inscripción se pueden consultar en las bases oficiales de IMAGINATÓN 2026 ."
+   ],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-02T00:26:24-05:00",
+    "start": null,
+    "end": "2026-12-02",
+    "draw": null
+   },
+   "status": "vencida",
+   "gov": null,
+   "offer": null,
+   "verification": {
+    "status": "vencida",
+    "reasons": [
+     "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
+    ],
+    "checked_at": "2026-12-02T00:56:35-05:00",
+    "link_ok": null,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.eltiempo.com/colombia/barranquilla/video-robo-en-tienda-de-celulares-en-el-norte-de-barranquilla-quedo-grabado-por-gafas-y-camaras-de-seguridad-tres-jovenes-armados-participaron-3606157",
+    "participate": "https://www.eltiempo.com/zona-usuario/boletines",
+    "terms": null,
+    "official": null,
+    "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/01/6b0f9b5e6ce97.png"
+   },
+   "sources": [
+    {
+     "url": "https://www.eltiempo.com/cultura/cine-y-tv/imaginaton-2026-asi-puede-participar-en-la-maraton-de-cortos-de-bogoshorts-que-entrega-camara-y-premios-en-efectivo-3594899",
+     "name": "Noticias · así puede participar sorteo",
+     "type": "news",
+     "seen_at": "2026-11-29T16:51:06-05:00"
+    },
+    {
+     "url": "https://www.eltiempo.com/colombia/barranquilla/video-robo-en-tienda-de-celulares-en-el-norte-de-barranquilla-quedo-grabado-por-gafas-y-camaras-de-seguridad-tres-jovenes-armados-participaron-3606157",
+     "name": "El Tiempo (feed)",
+     "type": "news",
+     "seen_at": "2026-12-02T00:56:35-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 0.41,
+    "model": null
+   },
+   "discovered_at": "2026-11-29T16:51:06-05:00",
+   "updated_at": "2026-12-02T00:56:35-05:00",
+   "last_verified": "2026-12-02T00:56:35-05:00",
+   "last_seen": "2026-12-02T00:56:35-05:00",
+   "history": [
+    {
+     "at": "2026-12-02T00:56:35-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "activa",
+     "to": "sin_confirmar"
+    },
+    {
+     "at": "2026-12-02T00:56:35-05:00",
+     "field": "verification.status",
+     "label": "Verificación",
+     "from": "pendiente",
+     "to": "no_verificable"
+    },
+    {
+     "at": "2026-12-03T02:42:57-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "sin_confirmar",
+     "to": "vencida"
+    }
+   ],
+   "priority": {
+    "score": 10,
+    "level": "baja",
+    "breakdown": {
+     "valor": {
+      "points": 13,
+      "max": 25,
+      "note": "valor publicado 3.000.000 COP"
+     },
+     "gratuidad": {
+      "points": 9,
+      "max": 25,
+      "note": "desconocido"
+     },
+     "facilidad": {
+      "points": 6,
+      "max": 15,
+      "note": "registro, actividad, redes sociales"
+     },
+     "vigencia": {
+      "points": 0,
+      "max": 10,
+      "note": "terminada"
+     },
+     "cobertura": {
+      "points": 5,
+      "max": 10,
+      "note": "regional"
      },
      "credibilidad": {
       "points": 0,
@@ -37776,7 +38288,7 @@
    "discovered_at": "2026-11-18T17:21:34-05:00",
    "updated_at": "2026-11-18T17:21:34-05:00",
    "last_verified": "2026-11-25T23:15:42-05:00",
-   "last_seen": "2026-12-02T00:56:34-05:00",
+   "last_seen": "2026-12-03T02:42:34-05:00",
    "history": [
     {
      "at": "2026-11-26T09:01:27-05:00",

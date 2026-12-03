@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T00:56:59-05:00",
+ "generated_at": "2026-12-03T02:42:57-05:00",
  "changes": [
   {
    "at": "2026-11-18T17:21:56-05:00",
@@ -972,6 +972,69 @@
    "to": "activa",
    "id": "op_f80214625909",
    "title": "Nequi x Cinemas Procinal y RoyalFilms"
+  },
+  {
+   "at": "2026-12-03T02:42:57-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_bceae5747d65",
+   "title": "Hasta el 2 de diciembre estarán abiertas las inscripciones del Sena Atlántico para 2027"
+  },
+  {
+   "at": "2026-12-03T02:42:57-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_8a44666cf32d",
+   "title": "Sena abrió inscripciones para 2027"
+  },
+  {
+   "at": "2026-12-03T02:42:57-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_ad6cf02045a8",
+   "title": "Emprendedores en Santander: convocatoria para fortalecer más de 300 negocios cierra el miércoles 2 de diciembre"
+  },
+  {
+   "at": "2026-12-03T02:42:57-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_3209a45b01c8",
+   "title": "SENA abre más de 60.000 cupos gratuitos para estudiar en 2027: ¿cómo inscribirse?"
+  },
+  {
+   "at": "2026-12-03T02:42:57-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_9574f5fef13c",
+   "title": "Sena abre convocatoria 2027 con más de 60.000 cupos gratuitos en programas técnicos y tecnológicos en Colombia"
+  },
+  {
+   "at": "2026-12-03T02:42:57-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_6409fa2d32f3",
+   "title": "En Santander, Sena ofrece 2.850 cupos gratuitos para educación superior: así puede inscribirse"
+  },
+  {
+   "at": "2026-12-03T02:42:57-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "sin_confirmar",
+   "to": "vencida",
+   "id": "op_34db6b50af59",
+   "title": "Video | Robo en tienda de celulares en el norte de Barranquilla quedó grabado por gafas y cámaras de seguridad: tres jóvenes armados…"
   }
  ]
 }
