@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T02:42:57-05:00",
+ "generated_at": "2026-12-04T01:55:01-05:00",
  "changes": [
   {
    "at": "2026-11-18T17:21:56-05:00",
@@ -1035,6 +1035,51 @@
    "to": "vencida",
    "id": "op_34db6b50af59",
    "title": "Video | Robo en tienda de celulares en el norte de Barranquilla quedó grabado por gafas y cámaras de seguridad: tres jóvenes armados…"
+  },
+  {
+   "at": "2026-12-04T01:54:29-05:00",
+   "field": "dates.start",
+   "label": "Fecha de inicio",
+   "from": null,
+   "to": "2027-01-04",
+   "id": "op_c158ceee5521",
+   "title": "Macquarie University 2027: becas para estudiar maestrías en Australia"
+  },
+  {
+   "at": "2026-12-04T01:54:29-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "proxima",
+   "id": "op_c158ceee5521",
+   "title": "Macquarie University 2027: becas para estudiar maestrías en Australia"
+  },
+  {
+   "at": "2026-12-04T01:54:29-05:00",
+   "field": "prize.value_cop",
+   "label": "Valor",
+   "from": null,
+   "to": 75000,
+   "id": "op_c158ceee5521",
+   "title": "Macquarie University 2027: becas para estudiar maestrías en Australia"
+  },
+  {
+   "at": "2026-12-04T01:54:29-05:00",
+   "field": "urls.participate",
+   "label": "Enlace de participación",
+   "from": "https://bogota.gov.co/boletin-oferta-internacional/hertie-school-2027-becas-de-hasta-el-100-en-alemania",
+   "to": "https://bogota.gov.co/boletin-oferta-internacional/macquarie-y-colfuturo-2027-becas-del-50-para-bogota",
+   "id": "op_c158ceee5521",
+   "title": "Macquarie University 2027: becas para estudiar maestrías en Australia"
+  },
+  {
+   "at": "2026-12-04T01:54:29-05:00",
+   "field": "cost.type",
+   "label": "Costo",
+   "from": "gratis_registro",
+   "to": "requiere_condiciones",
+   "id": "op_c158ceee5521",
+   "title": "Macquarie University 2027: becas para estudiar maestrías en Australia"
   }
  ]
 }
