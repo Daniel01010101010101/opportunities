@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-04T01:55:01-05:00",
- "count": 247,
+ "generated_at": "2026-12-04T12:09:22-05:00",
+ "count": 254,
  "items": [
   {
    "id": "op_824f3d5cb76a",
@@ -590,7 +590,7 @@
    "discovered_at": "2026-12-04T01:54:30-05:00",
    "updated_at": "2026-12-04T01:54:30-05:00",
    "last_verified": "2026-12-04T01:54:30-05:00",
-   "last_seen": "2026-12-04T01:54:30-05:00",
+   "last_seen": "2026-12-04T12:08:42-05:00",
    "history": [],
    "priority": {
     "score": 82,
@@ -792,6 +792,161 @@
    }
   },
   {
+   "id": "op_56b8647d2cf6",
+   "title": "Chrysalis Innovation Challenge 2027: premios para innovadores de Bogotá",
+   "summary": "¿Tienes una solución innovadora que puede mejorar la salud, el bienestar o el cuidado de las personas? Desde Bogotá, tu emprendimiento puede acceder a una competencia internacional que reconoce ideas convertidas en soluciones reales.",
+   "section": "estado",
+   "category": "emprendimiento",
+   "tags": [
+    "Emprendimiento"
+   ],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Alcaldía de Bogotá",
+    "type": "gobierno",
+    "domain": "bogota.gov.co",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "explicito",
+    "requires_purchase": false,
+    "requires_registration": false,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "La fuente lo indica: «postulación es gratuita»."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "bogota",
+    "cities": [
+     "Bogotá"
+    ]
+   },
+   "requirements": [
+    "Los finalistas deberán contar con al menos una persona disponible para asistir presencialmente al evento de abril de 2027 en Canadá."
+   ],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-04T11:59:13-05:00",
+    "start": null,
+    "end": "2027-01-22",
+    "draw": null
+   },
+   "status": "activa",
+   "gov": {
+    "program_status": "abierta",
+    "entity": "Alcaldía de Bogotá"
+   },
+   "offer": null,
+   "verification": {
+    "status": "verificada",
+    "reasons": [
+     "El enlace pertenece a un dominio oficial del organizador.",
+     "Proviene de una fuente oficial configurada.",
+     "El enlace respondió correctamente en la última verificación."
+    ],
+    "checked_at": "2026-12-04T12:08:42-05:00",
+    "link_ok": true,
+    "official_domain": true,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://bogota.gov.co/boletin-oferta-internacional/chrysalis-2027-hasta-cad-30000-para-innovadores-de-bogota",
+    "participate": "https://bogota.gov.co/boletin-oferta-internacional/chrysalis-2027-hasta-cad-30000-para-innovadores-de-bogota",
+    "terms": null,
+    "official": null,
+    "image": "https://bogota.gov.co/sites/default/files/2026-12/2026-02-096_home.png"
+   },
+   "sources": [
+    {
+     "url": "https://bogota.gov.co/boletin-oferta-internacional/chrysalis-2027-hasta-cad-30000-para-innovadores-de-bogota",
+     "name": "Bogotá.gov.co (oficial)",
+     "type": "official",
+     "seen_at": "2026-12-04T12:08:42-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2026-12-04T12:08:42-05:00",
+   "updated_at": "2026-12-04T12:08:42-05:00",
+   "last_verified": "2026-12-04T12:08:42-05:00",
+   "last_seen": "2026-12-04T12:08:42-05:00",
+   "history": [],
+   "priority": {
+    "score": 80,
+    "level": "alta",
+    "breakdown": {
+     "valor": {
+      "points": 14,
+      "max": 25,
+      "note": "valor no publicado (estimado por tipo de premio)"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 15,
+      "max": 15,
+      "note": "pocos requisitos"
+     },
+     "vigencia": {
+      "points": 8,
+      "max": 10,
+      "note": "vigente (49 días restantes)"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "bogota"
+     },
+     "credibilidad": {
+      "points": 10,
+      "max": 10,
+      "note": "verificada"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
    "id": "op_85cf136166ff",
    "title": "FAO: aprende sobre emisiones forestales con un curso virtual gratuito",
    "summary": "¿Te interesa el cuidado de los bosques y quieres fortalecer tus conocimientos para enfrentar el cambio climático? Desde Bogotá puedes acceder a una formación internacional gratuita que te ayudará a comprender cómo medir con mayor precisión las emisiones forestales.",
@@ -864,7 +1019,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-01T02:02:03-05:00",
+    "checked_at": "2026-12-04T12:08:59-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -899,7 +1054,7 @@
    },
    "discovered_at": "2026-12-01T02:02:03-05:00",
    "updated_at": "2026-12-01T02:02:03-05:00",
-   "last_verified": "2026-12-01T02:02:03-05:00",
+   "last_verified": "2026-12-04T12:08:59-05:00",
    "last_seen": "2026-12-03T02:42:34-05:00",
    "history": [],
    "priority": {
@@ -1739,11 +1894,11 @@
     "reasons": [
      "El enlace pertenece a un dominio oficial del organizador."
     ],
-    "checked_at": "2026-12-01T02:02:16-05:00",
+    "checked_at": "2026-12-04T12:09:18-05:00",
     "link_ok": false,
     "official_domain": true,
     "terms_found": false,
-    "link_failures": 9
+    "link_failures": 10
    },
    "risk": {
     "level": "bajo",
@@ -1780,7 +1935,7 @@
    },
    "discovered_at": "2026-11-18T17:21:54-05:00",
    "updated_at": "2026-11-18T17:21:56-05:00",
-   "last_verified": "2026-12-01T02:02:16-05:00",
+   "last_verified": "2026-12-04T12:09:18-05:00",
    "last_seen": "2026-12-02T00:56:34-05:00",
    "history": [
     {
@@ -1902,11 +2057,11 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-11-30T10:46:05-05:00",
-    "link_ok": false,
+    "checked_at": "2026-12-04T12:08:54-05:00",
+    "link_ok": true,
     "official_domain": false,
     "terms_found": false,
-    "link_failures": 1
+    "link_failures": 0
    },
    "risk": {
     "level": "bajo",
@@ -1949,8 +2104,8 @@
    },
    "discovered_at": "2026-11-18T17:21:44-05:00",
    "updated_at": "2026-11-18T17:21:44-05:00",
-   "last_verified": "2026-11-30T10:46:05-05:00",
-   "last_seen": "2026-12-04T01:54:28-05:00",
+   "last_verified": "2026-12-04T12:08:54-05:00",
+   "last_seen": "2026-12-04T12:08:42-05:00",
    "history": [],
    "priority": {
     "score": 77,
@@ -2431,7 +2586,7 @@
    "discovered_at": "2026-11-24T19:52:53-05:00",
    "updated_at": "2026-11-29T08:34:39-05:00",
    "last_verified": "2026-12-01T02:02:21-05:00",
-   "last_seen": "2026-12-01T02:02:01-05:00",
+   "last_seen": "2026-12-04T12:08:42-05:00",
    "history": [
     {
      "at": "2026-11-29T08:34:39-05:00",
@@ -2894,7 +3049,7 @@
      "El enlace pertenece a un dominio oficial del organizador.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-01T02:02:06-05:00",
+    "checked_at": "2026-12-04T12:09:02-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -2929,7 +3084,7 @@
    },
    "discovered_at": "2026-11-18T22:36:49-05:00",
    "updated_at": "2026-11-18T22:36:49-05:00",
-   "last_verified": "2026-12-01T02:02:06-05:00",
+   "last_verified": "2026-12-04T12:09:02-05:00",
    "last_seen": "2026-11-22T21:54:42-05:00",
    "history": [],
    "priority": {
@@ -3054,7 +3209,7 @@
      "El enlace pertenece a un dominio oficial del organizador.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-11-30T10:43:18-05:00",
+    "checked_at": "2026-12-04T12:08:50-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -3089,7 +3244,7 @@
    },
    "discovered_at": "2026-11-18T16:19:13-05:00",
    "updated_at": "2026-11-18T16:19:13-05:00",
-   "last_verified": "2026-11-30T10:43:18-05:00",
+   "last_verified": "2026-12-04T12:08:50-05:00",
    "last_seen": "2026-11-18T16:19:13-05:00",
    "history": [
     {
@@ -3579,7 +3734,7 @@
    "discovered_at": "2026-12-04T01:54:28-05:00",
    "updated_at": "2026-12-04T01:54:28-05:00",
    "last_verified": "2026-12-04T01:54:28-05:00",
-   "last_seen": "2026-12-04T01:54:28-05:00",
+   "last_seen": "2026-12-04T12:08:42-05:00",
    "history": [],
    "priority": {
     "score": 75,
@@ -3730,7 +3885,7 @@
    "discovered_at": "2026-12-02T00:56:35-05:00",
    "updated_at": "2026-12-02T00:56:35-05:00",
    "last_verified": "2026-12-02T00:56:35-05:00",
-   "last_seen": "2026-12-04T01:54:28-05:00",
+   "last_seen": "2026-12-04T12:08:42-05:00",
    "history": [],
    "priority": {
     "score": 75,
@@ -4058,6 +4213,161 @@
       "points": 8,
       "max": 10,
       "note": "vigente (88 días restantes)"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "bogota"
+     },
+     "credibilidad": {
+      "points": 10,
+      "max": 10,
+      "note": "verificada"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_a2434d49f759",
+   "title": "Melvin Yahr 2027: USD 50.000 para investigar el Parkinson desde Bogotá",
+   "summary": "¿Tu investigación puede contribuir a mejorar la vida de las personas con Parkinson? Desde Bogotá, los profesionales de la salud tienen una oportunidad para fortalecer sus proyectos científicos y aportar nuevos conocimientos sobre esta enfermedad.",
+   "section": "estado",
+   "category": "convocatorias",
+   "tags": [
+    "Convocatorias públicas"
+   ],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Alcaldía de Bogotá",
+    "type": "gobierno",
+    "domain": "bogota.gov.co",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": false,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "bogota",
+    "cities": [
+     "Bogotá"
+    ]
+   },
+   "requirements": [],
+   "documents": [
+    "Hoja de vida"
+   ],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-04T11:36:47-05:00",
+    "start": null,
+    "end": "2027-01-11",
+    "draw": null
+   },
+   "status": "activa",
+   "gov": {
+    "program_status": "abierta",
+    "entity": "Alcaldía de Bogotá"
+   },
+   "offer": null,
+   "verification": {
+    "status": "verificada",
+    "reasons": [
+     "El enlace pertenece a un dominio oficial del organizador.",
+     "Proviene de una fuente oficial configurada.",
+     "El enlace respondió correctamente en la última verificación."
+    ],
+    "checked_at": "2026-12-04T12:08:43-05:00",
+    "link_ok": true,
+    "official_domain": true,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://bogota.gov.co/boletin-oferta-internacional/melvin-yahr-2027-usd-50000-para-investigar-parkinson-en-bogota",
+    "participate": "https://bogota.gov.co/boletin-oferta-internacional/melvin-yahr-2027-usd-50000-para-investigar-parkinson-en-bogota",
+    "terms": null,
+    "official": null,
+    "image": "https://bogota.gov.co/sites/default/files/2026-12/2026-02-095_home.png"
+   },
+   "sources": [
+    {
+     "url": "https://bogota.gov.co/boletin-oferta-internacional/melvin-yahr-2027-usd-50000-para-investigar-parkinson-en-bogota",
+     "name": "Bogotá.gov.co (oficial)",
+     "type": "official",
+     "seen_at": "2026-12-04T12:08:43-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 0.56,
+    "model": null
+   },
+   "discovered_at": "2026-12-04T12:08:43-05:00",
+   "updated_at": "2026-12-04T12:08:43-05:00",
+   "last_verified": "2026-12-04T12:08:43-05:00",
+   "last_seen": "2026-12-04T12:08:43-05:00",
+   "history": [],
+   "priority": {
+    "score": 75,
+    "level": "alta",
+    "breakdown": {
+     "valor": {
+      "points": 9,
+      "max": 25,
+      "note": "valor no publicado"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 15,
+      "max": 15,
+      "note": "pocos requisitos"
+     },
+     "vigencia": {
+      "points": 8,
+      "max": 10,
+      "note": "vigente (38 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -4469,7 +4779,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-01T02:02:02-05:00",
+    "checked_at": "2026-12-04T12:08:56-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -4504,7 +4814,7 @@
    },
    "discovered_at": "2026-12-01T02:02:02-05:00",
    "updated_at": "2026-12-01T02:02:02-05:00",
-   "last_verified": "2026-12-01T02:02:02-05:00",
+   "last_verified": "2026-12-04T12:08:56-05:00",
    "last_seen": "2026-12-03T02:42:34-05:00",
    "history": [],
    "priority": {
@@ -4771,7 +5081,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-01T02:02:16-05:00",
+    "checked_at": "2026-12-04T12:09:18-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -4812,7 +5122,7 @@
    },
    "discovered_at": "2026-11-18T16:19:04-05:00",
    "updated_at": "2026-11-18T16:19:04-05:00",
-   "last_verified": "2026-12-01T02:02:16-05:00",
+   "last_verified": "2026-12-04T12:09:18-05:00",
    "last_seen": "2026-12-01T02:02:01-05:00",
    "history": [],
    "priority": {
@@ -4967,7 +5277,7 @@
    "discovered_at": "2026-12-04T01:54:33-05:00",
    "updated_at": "2026-12-04T01:54:33-05:00",
    "last_verified": "2026-12-04T01:54:33-05:00",
-   "last_seen": "2026-12-04T01:54:33-05:00",
+   "last_seen": "2026-12-04T12:08:42-05:00",
    "history": [],
    "priority": {
     "score": 74,
@@ -5692,7 +6002,7 @@
    "dates": {
     "published": "2026-11-30T14:51:07-05:00",
     "start": "2026-11-30",
-    "end": "2027-05-05",
+    "end": "2027-04-30",
     "draw": null
    },
    "status": "activa",
@@ -5707,7 +6017,7 @@
      "El enlace pertenece a un dominio oficial del organizador.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-01T02:02:06-05:00",
+    "checked_at": "2026-12-04T12:09:02-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -5742,9 +6052,17 @@
    },
    "discovered_at": "2026-12-01T02:02:06-05:00",
    "updated_at": "2026-12-01T02:02:06-05:00",
-   "last_verified": "2026-12-01T02:02:06-05:00",
+   "last_verified": "2026-12-04T12:09:02-05:00",
    "last_seen": "2026-12-01T02:02:06-05:00",
-   "history": [],
+   "history": [
+    {
+     "at": "2026-12-04T12:09:02-05:00",
+     "field": "dates.end",
+     "label": "Fecha de finalización",
+     "from": "2027-05-05",
+     "to": "2027-04-30"
+    }
+   ],
    "priority": {
     "score": 73,
     "level": "alta",
@@ -5767,7 +6085,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (152 días restantes)"
+      "note": "vigente (147 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -5943,6 +6261,159 @@
    }
   },
   {
+   "id": "op_486ac0426da9",
+   "title": "Congreso WCO 2027 en Viena: premios para investigadores de Bogotá",
+   "summary": "¿Sabías que una investigación desarrollada en Bogotá podría recibir reconocimiento en uno de los principales encuentros internacionales sobre salud ósea? El Congreso Mundial sobre Osteoporosis, Osteoartritis y Enfermedades Musculoesqueléticas 2027 abre oportunidades para…",
+   "section": "estado",
+   "category": "ciencia",
+   "tags": [
+    "Ciencia e innovación"
+   ],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Alcaldía de Bogotá",
+    "type": "gobierno",
+    "domain": "bogota.gov.co",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": 3,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": true,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "bogota",
+    "cities": [
+     "Bogotá"
+    ]
+   },
+   "requirements": [],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-04T09:26:55-05:00",
+    "start": null,
+    "end": "2027-01-15",
+    "draw": null
+   },
+   "status": "activa",
+   "gov": {
+    "program_status": "abierta",
+    "entity": "Alcaldía de Bogotá"
+   },
+   "offer": null,
+   "verification": {
+    "status": "verificada",
+    "reasons": [
+     "El enlace pertenece a un dominio oficial del organizador.",
+     "Proviene de una fuente oficial configurada.",
+     "El enlace respondió correctamente en la última verificación."
+    ],
+    "checked_at": "2026-12-04T12:08:44-05:00",
+    "link_ok": true,
+    "official_domain": true,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://bogota.gov.co/boletin-oferta-internacional/congreso-wco-2027-premios-cientificos-para-investigadores-de-bogota",
+    "participate": "https://bogota.gov.co/boletin-oferta-internacional/congreso-wco-2027-premios-cientificos-para-investigadores-de-bogota",
+    "terms": null,
+    "official": null,
+    "image": "https://bogota.gov.co/sites/default/files/2026-12/2026-02-094_home.png"
+   },
+   "sources": [
+    {
+     "url": "https://bogota.gov.co/boletin-oferta-internacional/congreso-wco-2027-premios-cientificos-para-investigadores-de-bogota",
+     "name": "Bogotá.gov.co (oficial)",
+     "type": "official",
+     "seen_at": "2026-12-04T12:08:44-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2026-12-04T12:08:44-05:00",
+   "updated_at": "2026-12-04T12:08:44-05:00",
+   "last_verified": "2026-12-04T12:08:44-05:00",
+   "last_seen": "2026-12-04T12:08:44-05:00",
+   "history": [],
+   "priority": {
+    "score": 73,
+    "level": "alta",
+    "breakdown": {
+     "valor": {
+      "points": 9,
+      "max": 25,
+      "note": "valor no publicado"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 13,
+      "max": 15,
+      "note": "registro"
+     },
+     "vigencia": {
+      "points": 8,
+      "max": 10,
+      "note": "vigente (42 días restantes)"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "bogota"
+     },
+     "credibilidad": {
+      "points": 10,
+      "max": 10,
+      "note": "verificada"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
    "id": "op_39231964d17e",
    "title": "Distinción OIDP 2027: lleva las buenas prácticas de Bogotá al mundo",
    "summary": "¿Y si una experiencia de participación ciudadana desarrollada en Bogotá pudiera inspirar a otras ciudades del mundo? Las iniciativas que transforman los territorios con la voz de sus comunidades tienen una oportunidad para recibir reconocimiento internacional.",
@@ -6051,7 +6522,7 @@
    "discovered_at": "2026-12-04T01:54:34-05:00",
    "updated_at": "2026-12-04T01:54:34-05:00",
    "last_verified": "2026-12-04T01:54:34-05:00",
-   "last_seen": "2026-12-04T01:54:34-05:00",
+   "last_seen": "2026-12-04T12:08:42-05:00",
    "history": [],
    "priority": {
     "score": 73,
@@ -6332,7 +6803,7 @@
      "El enlace pertenece a un dominio oficial del organizador.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-01T02:02:04-05:00",
+    "checked_at": "2026-12-04T12:09:00-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -6367,8 +6838,8 @@
    },
    "discovered_at": "2026-12-01T02:02:04-05:00",
    "updated_at": "2026-12-01T02:02:04-05:00",
-   "last_verified": "2026-12-01T02:02:04-05:00",
-   "last_seen": "2026-12-01T02:02:04-05:00",
+   "last_verified": "2026-12-04T12:09:00-05:00",
+   "last_seen": "2026-12-04T12:08:42-05:00",
    "history": [],
    "priority": {
     "score": 73,
@@ -7966,7 +8437,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-11-30T10:43:20-05:00",
+    "checked_at": "2026-12-04T12:08:51-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -8001,8 +8472,158 @@
    },
    "discovered_at": "2026-11-18T16:19:13-05:00",
    "updated_at": "2026-11-18T16:19:13-05:00",
-   "last_verified": "2026-11-30T10:43:20-05:00",
-   "last_seen": "2026-12-01T02:02:01-05:00",
+   "last_verified": "2026-12-04T12:08:51-05:00",
+   "last_seen": "2026-12-04T12:08:42-05:00",
+   "history": [],
+   "priority": {
+    "score": 71,
+    "level": "alta",
+    "breakdown": {
+     "valor": {
+      "points": 9,
+      "max": 25,
+      "note": "valor no publicado"
+     },
+     "gratuidad": {
+      "points": 25,
+      "max": 25,
+      "note": "gratis"
+     },
+     "facilidad": {
+      "points": 15,
+      "max": 15,
+      "note": "pocos requisitos"
+     },
+     "vigencia": {
+      "points": 5,
+      "max": 10,
+      "note": "sin fecha límite publicada"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "bogota"
+     },
+     "credibilidad": {
+      "points": 6,
+      "max": 10,
+      "note": "pendiente"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_bb513dd59b97",
+   "title": "El Coro Nacional llega a Ciudad Bolívar con concierto gratuito",
+   "summary": "Celebre la Navidad con el Coro Nacional de Colombia en el Teatro El Ensueño de Ciudad Bolívar. Una velada mágica llena de música y tradición.",
+   "section": "bonos",
+   "category": "eventos_gratis",
+   "tags": [
+    "Cultura y estímulos",
+    "Entradas a eventos",
+    "Entretenimiento"
+   ],
+   "mechanics": [],
+   "kind": "Beneficio",
+   "organizer": {
+    "name": "Alcaldía de Bogotá",
+    "type": "gobierno",
+    "domain": "bogota.gov.co",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis",
+    "label": "100% gratis",
+    "free": true,
+    "certainty": "explicito",
+    "requires_purchase": false,
+    "requires_registration": false,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "La fuente lo indica: «sin costo»."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "bogota",
+    "cities": [
+     "Bogotá"
+    ]
+   },
+   "requirements": [],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-04T08:04:23-05:00",
+    "start": null,
+    "end": null,
+    "draw": null
+   },
+   "status": "activa",
+   "gov": null,
+   "offer": null,
+   "verification": {
+    "status": "pendiente",
+    "reasons": [
+     "Falta confirmar condiciones en la página oficial."
+    ],
+    "checked_at": "2026-12-04T12:08:43-05:00",
+    "link_ok": null,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.kienyke.com/bogota/concierto-navideno-gratis-en-ciudad-bolivar-fecha-y-hora",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": null
+   },
+   "sources": [
+    {
+     "url": "https://www.kienyke.com/bogota/concierto-navideno-gratis-en-ciudad-bolivar-fecha-y-hora",
+     "name": "Noticias · eventos gratis Bogotá",
+     "type": "news",
+     "seen_at": "2026-12-04T12:08:43-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 0.33,
+    "model": null
+   },
+   "discovered_at": "2026-12-04T12:08:43-05:00",
+   "updated_at": "2026-12-04T12:08:43-05:00",
+   "last_verified": "2026-12-04T12:08:43-05:00",
+   "last_seen": "2026-12-04T12:08:43-05:00",
    "history": [],
    "priority": {
     "score": 71,
@@ -8314,7 +8935,7 @@
    "discovered_at": "2026-11-24T19:52:50-05:00",
    "updated_at": "2026-11-24T19:52:50-05:00",
    "last_verified": "2026-12-04T01:54:52-05:00",
-   "last_seen": "2026-12-01T02:02:01-05:00",
+   "last_seen": "2026-12-04T12:08:42-05:00",
    "history": [],
    "priority": {
     "score": 71,
@@ -9358,7 +9979,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-01T02:02:19-05:00",
+    "checked_at": "2026-12-04T12:09:21-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -9393,7 +10014,7 @@
    },
    "discovered_at": "2026-11-20T08:04:55-05:00",
    "updated_at": "2026-11-20T08:04:55-05:00",
-   "last_verified": "2026-12-01T02:02:19-05:00",
+   "last_verified": "2026-12-04T12:09:21-05:00",
    "last_seen": "2026-12-01T02:02:01-05:00",
    "history": [],
    "priority": {
@@ -9816,7 +10437,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-01T02:02:12-05:00",
+    "checked_at": "2026-12-04T12:09:09-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -9851,7 +10472,7 @@
    },
    "discovered_at": "2026-11-26T09:00:44-05:00",
    "updated_at": "2026-11-26T09:00:44-05:00",
-   "last_verified": "2026-12-01T02:02:12-05:00",
+   "last_verified": "2026-12-04T12:09:09-05:00",
    "last_seen": "2026-11-26T09:00:44-05:00",
    "history": [],
    "priority": {
@@ -10135,7 +10756,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-11-30T10:43:20-05:00",
+    "checked_at": "2026-12-04T12:08:52-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -10170,7 +10791,7 @@
    },
    "discovered_at": "2026-11-18T16:19:13-05:00",
    "updated_at": "2026-11-18T16:19:13-05:00",
-   "last_verified": "2026-11-30T10:43:20-05:00",
+   "last_verified": "2026-12-04T12:08:52-05:00",
    "last_seen": "2026-11-25T06:28:59-05:00",
    "history": [],
    "priority": {
@@ -10494,7 +11115,7 @@
    "discovered_at": "2026-11-26T09:00:43-05:00",
    "updated_at": "2026-11-27T14:35:39-05:00",
    "last_verified": "2026-12-04T01:54:58-05:00",
-   "last_seen": "2026-12-04T01:54:28-05:00",
+   "last_seen": "2026-12-04T12:08:42-05:00",
    "history": [
     {
      "at": "2026-11-27T14:35:39-05:00",
@@ -10546,6 +11167,162 @@
       "points": 6,
       "max": 10,
       "note": "desconocida"
+     },
+     "credibilidad": {
+      "points": 6,
+      "max": 10,
+      "note": "pendiente"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_1835ce40caf1",
+   "title": "Jóvenes a la E: Atenea fija el 29 de diciembre para abrir inscripciones",
+   "summary": "La ficha de Atenea fija las inscripciones de Formación para el Trabajo del 29 de diciembre al 12 de enero. Estos son los requisitos.",
+   "section": "estado",
+   "category": "convocatorias",
+   "tags": [
+    "Convocatorias públicas",
+    "Jóvenes"
+   ],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Organizador no identificado",
+    "type": "desconocido",
+    "domain": null,
+    "known": false
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": false,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": 14,
+    "age_text": "entre 14 y 28 años",
+    "coverage": "bogota",
+    "cities": [
+     "Bogotá"
+    ]
+   },
+   "requirements": [
+    "Según Atenea, pueden participar bachilleres entre 14 y 28 años que hayan egresado de un colegio de Bogotá o validado allí el bachillerato ante el Icfes."
+   ],
+   "documents": [
+    "Certificado SISBÉN"
+   ],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-02T15:47:28-05:00",
+    "start": "2026-12-29",
+    "end": "2027-01-12",
+    "draw": null
+   },
+   "status": "proxima",
+   "gov": {
+    "program_status": "proxima",
+    "entity": "Organizador no identificado"
+   },
+   "offer": null,
+   "verification": {
+    "status": "pendiente",
+    "reasons": [
+     "Organizador no identificado con certeza."
+    ],
+    "checked_at": "2026-12-04T12:08:46-05:00",
+    "link_ok": null,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.diariodelsur.com.co/noticias/jovenes-a-la-e-atenea-fija-el-29-de-diciembre-para-abrir-inscripciones",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Biblioteca_-_Virgilio_Barco.jpg"
+   },
+   "sources": [
+    {
+     "url": "https://www.diariodelsur.com.co/noticias/jovenes-a-la-e-atenea-fija-el-29-de-diciembre-para-abrir-inscripciones",
+     "name": "Noticias · becas Bogotá",
+     "type": "news",
+     "seen_at": "2026-12-04T12:08:46-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 0.69,
+    "model": null
+   },
+   "discovered_at": "2026-12-04T12:08:46-05:00",
+   "updated_at": "2026-12-04T12:08:46-05:00",
+   "last_verified": "2026-12-04T12:08:46-05:00",
+   "last_seen": "2026-12-04T12:08:46-05:00",
+   "history": [],
+   "priority": {
+    "score": 69,
+    "level": "media",
+    "breakdown": {
+     "valor": {
+      "points": 9,
+      "max": 25,
+      "note": "valor no publicado"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 15,
+      "max": 15,
+      "note": "pocos requisitos"
+     },
+     "vigencia": {
+      "points": 6,
+      "max": 10,
+      "note": "abre próximamente"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "bogota"
      },
      "credibilidad": {
       "points": 6,
@@ -10628,7 +11405,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-01T02:02:19-05:00",
+    "checked_at": "2026-12-04T12:09:21-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -10669,7 +11446,7 @@
    },
    "discovered_at": "2026-11-18T16:19:13-05:00",
    "updated_at": "2026-11-18T16:19:13-05:00",
-   "last_verified": "2026-12-01T02:02:19-05:00",
+   "last_verified": "2026-12-04T12:09:21-05:00",
    "last_seen": "2026-11-19T08:25:50-05:00",
    "history": [],
    "priority": {
@@ -11240,7 +12017,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-01T02:02:17-05:00",
+    "checked_at": "2026-12-04T12:09:19-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -11275,7 +12052,7 @@
    },
    "discovered_at": "2026-11-18T22:36:49-05:00",
    "updated_at": "2026-11-18T22:36:49-05:00",
-   "last_verified": "2026-12-01T02:02:17-05:00",
+   "last_verified": "2026-12-04T12:09:19-05:00",
    "last_seen": "2026-11-29T08:34:38-05:00",
    "history": [
     {
@@ -11550,11 +12327,11 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-11-30T10:44:42-05:00",
-    "link_ok": false,
+    "checked_at": "2026-12-04T12:08:52-05:00",
+    "link_ok": true,
     "official_domain": false,
     "terms_found": false,
-    "link_failures": 1
+    "link_failures": 0
    },
    "risk": {
     "level": "bajo",
@@ -11585,8 +12362,8 @@
    },
    "discovered_at": "2026-11-18T17:21:45-05:00",
    "updated_at": "2026-11-18T17:21:45-05:00",
-   "last_verified": "2026-11-30T10:44:42-05:00",
-   "last_seen": "2026-12-04T01:54:28-05:00",
+   "last_verified": "2026-12-04T12:08:52-05:00",
+   "last_seen": "2026-12-04T12:08:42-05:00",
    "history": [],
    "priority": {
     "score": 68,
@@ -11704,8 +12481,8 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-01T02:02:03-05:00",
-    "link_ok": null,
+    "checked_at": "2026-12-04T12:08:59-05:00",
+    "link_ok": true,
     "official_domain": false,
     "terms_found": false,
     "link_failures": 0
@@ -11739,7 +12516,7 @@
    },
    "discovered_at": "2026-12-01T02:02:03-05:00",
    "updated_at": "2026-12-01T02:02:03-05:00",
-   "last_verified": "2026-12-01T02:02:03-05:00",
+   "last_verified": "2026-12-04T12:08:59-05:00",
    "last_seen": "2026-12-01T02:02:03-05:00",
    "history": [],
    "priority": {
@@ -11890,7 +12667,7 @@
    "discovered_at": "2026-11-27T21:48:11-05:00",
    "updated_at": "2026-11-27T21:48:11-05:00",
    "last_verified": "2026-12-01T02:02:21-05:00",
-   "last_seen": "2026-12-01T02:02:01-05:00",
+   "last_seen": "2026-12-04T12:08:42-05:00",
    "history": [],
    "priority": {
     "score": 68,
@@ -12520,7 +13297,7 @@
    "discovered_at": "2026-11-18T16:19:09-05:00",
    "updated_at": "2026-11-18T16:19:09-05:00",
    "last_verified": "2026-12-04T01:54:48-05:00",
-   "last_seen": "2026-12-01T02:02:01-05:00",
+   "last_seen": "2026-12-04T12:08:42-05:00",
    "history": [],
    "priority": {
     "score": 67,
@@ -12950,8 +13727,8 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-01T02:02:03-05:00",
-    "link_ok": null,
+    "checked_at": "2026-12-04T12:08:59-05:00",
+    "link_ok": true,
     "official_domain": false,
     "terms_found": false,
     "link_failures": 0
@@ -12991,7 +13768,7 @@
    },
    "discovered_at": "2026-11-29T08:34:38-05:00",
    "updated_at": "2026-11-29T08:34:38-05:00",
-   "last_verified": "2026-12-01T02:02:03-05:00",
+   "last_verified": "2026-12-04T12:08:59-05:00",
    "last_seen": "2026-12-01T02:02:03-05:00",
    "history": [],
    "priority": {
@@ -13105,8 +13882,8 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-01T02:02:01-05:00",
-    "link_ok": null,
+    "checked_at": "2026-12-04T12:08:55-05:00",
+    "link_ok": true,
     "official_domain": false,
     "terms_found": false,
     "link_failures": 0
@@ -13140,7 +13917,7 @@
    },
    "discovered_at": "2026-12-01T02:02:01-05:00",
    "updated_at": "2026-12-01T02:02:01-05:00",
-   "last_verified": "2026-12-01T02:02:01-05:00",
+   "last_verified": "2026-12-04T12:08:55-05:00",
    "last_seen": "2026-12-01T02:02:01-05:00",
    "history": [],
    "priority": {
@@ -13419,7 +14196,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-11-30T10:44:43-05:00",
+    "checked_at": "2026-12-04T12:08:53-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -13454,7 +14231,7 @@
    },
    "discovered_at": "2026-11-18T16:19:15-05:00",
    "updated_at": "2026-11-18T16:19:15-05:00",
-   "last_verified": "2026-11-30T10:44:43-05:00",
+   "last_verified": "2026-12-04T12:08:53-05:00",
    "last_seen": "2026-11-27T21:48:10-05:00",
    "history": [],
    "priority": {
@@ -13577,8 +14354,8 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-01T02:02:03-05:00",
-    "link_ok": null,
+    "checked_at": "2026-12-04T12:08:59-05:00",
+    "link_ok": true,
     "official_domain": false,
     "terms_found": false,
     "link_failures": 0
@@ -13618,7 +14395,7 @@
    },
    "discovered_at": "2026-11-27T21:48:13-05:00",
    "updated_at": "2026-12-01T02:02:03-05:00",
-   "last_verified": "2026-12-01T02:02:03-05:00",
+   "last_verified": "2026-12-04T12:08:59-05:00",
    "last_seen": "2026-12-01T02:02:03-05:00",
    "history": [
     {
@@ -13762,8 +14539,8 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-01T02:02:02-05:00",
-    "link_ok": null,
+    "checked_at": "2026-12-04T12:08:57-05:00",
+    "link_ok": true,
     "official_domain": false,
     "terms_found": false,
     "link_failures": 0
@@ -13797,7 +14574,7 @@
    },
    "discovered_at": "2026-12-01T02:02:02-05:00",
    "updated_at": "2026-12-01T02:02:02-05:00",
-   "last_verified": "2026-12-01T02:02:02-05:00",
+   "last_verified": "2026-12-04T12:08:57-05:00",
    "last_seen": "2026-12-01T02:02:02-05:00",
    "history": [],
    "priority": {
@@ -14401,7 +15178,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-01T02:02:18-05:00",
+    "checked_at": "2026-12-04T12:09:20-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -14436,7 +15213,7 @@
    },
    "discovered_at": "2026-11-18T22:36:48-05:00",
    "updated_at": "2026-11-18T22:36:48-05:00",
-   "last_verified": "2026-12-01T02:02:18-05:00",
+   "last_verified": "2026-12-04T12:09:20-05:00",
    "last_seen": "2026-11-26T09:00:43-05:00",
    "history": [],
    "priority": {
@@ -14594,7 +15371,7 @@
    "discovered_at": "2026-11-27T21:48:12-05:00",
    "updated_at": "2026-11-27T21:48:12-05:00",
    "last_verified": "2026-12-01T02:02:25-05:00",
-   "last_seen": "2026-11-29T08:34:38-05:00",
+   "last_seen": "2026-12-04T12:08:42-05:00",
    "history": [],
    "priority": {
     "score": 64,
@@ -14881,8 +15658,8 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-01T02:02:01-05:00",
-    "link_ok": null,
+    "checked_at": "2026-12-04T12:08:56-05:00",
+    "link_ok": true,
     "official_domain": false,
     "terms_found": false,
     "link_failures": 0
@@ -14916,7 +15693,7 @@
    },
    "discovered_at": "2026-12-01T02:02:01-05:00",
    "updated_at": "2026-12-01T02:02:01-05:00",
-   "last_verified": "2026-12-01T02:02:01-05:00",
+   "last_verified": "2026-12-04T12:08:56-05:00",
    "last_seen": "2026-12-01T02:02:01-05:00",
    "history": [],
    "priority": {
@@ -15033,7 +15810,7 @@
      "El enlace respondió correctamente en la última verificación.",
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-01T02:02:12-05:00",
+    "checked_at": "2026-12-04T12:09:09-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -15068,8 +15845,8 @@
    },
    "discovered_at": "2026-11-26T09:00:44-05:00",
    "updated_at": "2026-11-26T09:00:44-05:00",
-   "last_verified": "2026-12-01T02:02:12-05:00",
-   "last_seen": "2026-11-29T08:34:38-05:00",
+   "last_verified": "2026-12-04T12:09:09-05:00",
+   "last_seen": "2026-12-04T12:08:42-05:00",
    "history": [],
    "priority": {
     "score": 63,
@@ -16442,7 +17219,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-01T02:02:07-05:00",
+    "checked_at": "2026-12-04T12:09:03-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -16477,7 +17254,7 @@
    },
    "discovered_at": "2026-11-18T17:21:34-05:00",
    "updated_at": "2026-11-18T17:21:34-05:00",
-   "last_verified": "2026-12-01T02:02:07-05:00",
+   "last_verified": "2026-12-04T12:09:03-05:00",
    "last_seen": "2026-11-19T08:25:49-05:00",
    "history": [],
    "priority": {
@@ -17706,7 +18483,7 @@
    "discovered_at": "2026-11-18T16:18:58-05:00",
    "updated_at": "2026-11-18T16:18:58-05:00",
    "last_verified": "2026-12-04T01:54:40-05:00",
-   "last_seen": "2026-12-04T01:54:28-05:00",
+   "last_seen": "2026-12-04T12:08:42-05:00",
    "history": [],
    "priority": {
     "score": 60,
@@ -17746,6 +18523,157 @@
       "points": 5,
       "max": 5,
       "note": "términos publicados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_e5de41f44253",
+   "title": "Conciertos gratuitos de Trip Trip Trip en bibliotecas de Bogotá: experiencias de música de cámara e historias del 2 al 12 de diciembre",
+   "summary": "Disfruta conciertos gratuitos de guitarras, historias y música colombiana con Trip Trip Trip en bibliotecas públicas de Bogotá, diciembre 2026.",
+   "section": "bonos",
+   "category": "eventos_gratis",
+   "tags": [
+    "Tecnología"
+   ],
+   "mechanics": [
+    "creativo"
+   ],
+   "kind": "Beneficio",
+   "organizer": {
+    "name": "Organizador no identificado",
+    "type": "desconocido",
+    "domain": null,
+    "known": false
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_actividad",
+    "label": "Gratis con actividad",
+    "free": true,
+    "certainty": "explicito",
+    "requires_purchase": false,
+    "requires_registration": false,
+    "requires_social": true,
+    "requires_activity": true,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "La fuente lo indica: «entrada libre».",
+     "Pide interactuar en redes sociales (seguir, comentar o etiquetar)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "bogota",
+    "cities": [
+     "Bogotá"
+    ]
+   },
+   "requirements": [],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-01T19:11:12-05:00",
+    "start": "2026-12-12",
+    "end": null,
+    "draw": null
+   },
+   "status": "proxima",
+   "gov": null,
+   "offer": null,
+   "verification": {
+    "status": "pendiente",
+    "reasons": [
+     "Organizador no identificado con certeza."
+    ],
+    "checked_at": "2026-12-04T12:08:45-05:00",
+    "link_ok": null,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.pulzo.com/nacion/bogota/conciertos-gratuitos-de-trip-trip-trip-en-bibliotecas-publicas-de-bogota-musica-y-relatos-2026-PP5369674A",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://d2yoo3qu6vrk5d.cloudfront.net/pulzo-lite/images-resized/PP5369674A-h-o.jpg"
+   },
+   "sources": [
+    {
+     "url": "https://www.pulzo.com/nacion/bogota/conciertos-gratuitos-de-trip-trip-trip-en-bibliotecas-publicas-de-bogota-musica-y-relatos-2026-PP5369674A",
+     "name": "Noticias · eventos gratis Bogotá",
+     "type": "news",
+     "seen_at": "2026-12-04T12:08:45-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 0.73,
+    "model": null
+   },
+   "discovered_at": "2026-12-04T12:08:45-05:00",
+   "updated_at": "2026-12-04T12:08:45-05:00",
+   "last_verified": "2026-12-04T12:08:45-05:00",
+   "last_seen": "2026-12-04T12:08:45-05:00",
+   "history": [],
+   "priority": {
+    "score": 60,
+    "level": "media",
+    "breakdown": {
+     "valor": {
+      "points": 9,
+      "max": 25,
+      "note": "valor no publicado"
+     },
+     "gratuidad": {
+      "points": 18,
+      "max": 25,
+      "note": "gratis_actividad"
+     },
+     "facilidad": {
+      "points": 10,
+      "max": 15,
+      "note": "actividad, redes sociales"
+     },
+     "vigencia": {
+      "points": 6,
+      "max": 10,
+      "note": "abre próximamente"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "bogota"
+     },
+     "credibilidad": {
+      "points": 6,
+      "max": 10,
+      "note": "pendiente"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
      }
     }
    }
@@ -18446,7 +19374,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-01T02:02:11-05:00",
+    "checked_at": "2026-12-04T12:09:07-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -18481,7 +19409,7 @@
    },
    "discovered_at": "2026-11-18T17:21:46-05:00",
    "updated_at": "2026-11-18T17:21:46-05:00",
-   "last_verified": "2026-12-01T02:02:11-05:00",
+   "last_verified": "2026-12-04T12:09:07-05:00",
    "last_seen": "2026-11-19T08:25:49-05:00",
    "history": [],
    "priority": {
@@ -18951,7 +19879,7 @@
    "discovered_at": "2026-11-18T16:18:40-05:00",
    "updated_at": "2026-11-18T16:18:40-05:00",
    "last_verified": "2026-12-03T02:42:38-05:00",
-   "last_seen": "2026-12-04T01:54:28-05:00",
+   "last_seen": "2026-12-04T12:08:42-05:00",
    "history": [],
    "priority": {
     "score": 57,
@@ -19585,7 +20513,7 @@
    "discovered_at": "2026-11-18T16:18:39-05:00",
    "updated_at": "2026-11-18T16:18:39-05:00",
    "last_verified": "2026-12-03T02:42:36-05:00",
-   "last_seen": "2026-12-04T01:54:28-05:00",
+   "last_seen": "2026-12-04T12:08:42-05:00",
    "history": [],
    "priority": {
     "score": 57,
@@ -19859,7 +20787,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-11-30T10:44:43-05:00",
+    "checked_at": "2026-12-04T12:08:53-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -19894,7 +20822,7 @@
    },
    "discovered_at": "2026-11-22T07:43:01-05:00",
    "updated_at": "2026-11-22T07:43:01-05:00",
-   "last_verified": "2026-11-30T10:44:43-05:00",
+   "last_verified": "2026-12-04T12:08:53-05:00",
    "last_seen": "2026-11-23T09:51:36-05:00",
    "history": [],
    "priority": {
@@ -20781,8 +21709,8 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-01T02:02:05-05:00",
-    "link_ok": null,
+    "checked_at": "2026-12-04T12:09:02-05:00",
+    "link_ok": true,
     "official_domain": false,
     "terms_found": false,
     "link_failures": 0
@@ -20816,7 +21744,7 @@
    },
    "discovered_at": "2026-12-01T02:02:05-05:00",
    "updated_at": "2026-12-01T02:02:05-05:00",
-   "last_verified": "2026-12-01T02:02:05-05:00",
+   "last_verified": "2026-12-04T12:09:02-05:00",
    "last_seen": "2026-12-01T02:02:05-05:00",
    "history": [],
    "priority": {
@@ -20931,7 +21859,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-01T02:02:12-05:00",
+    "checked_at": "2026-12-04T12:09:13-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -20984,7 +21912,7 @@
    },
    "discovered_at": "2026-11-24T19:52:52-05:00",
    "updated_at": "2026-11-26T09:00:44-05:00",
-   "last_verified": "2026-12-01T02:02:12-05:00",
+   "last_verified": "2026-12-04T12:09:13-05:00",
    "last_seen": "2026-11-26T09:00:46-05:00",
    "history": [
     {
@@ -21327,7 +22255,7 @@
    "discovered_at": "2026-11-18T16:18:36-05:00",
    "updated_at": "2026-11-28T16:49:59-05:00",
    "last_verified": "2026-12-03T02:42:55-05:00",
-   "last_seen": "2026-12-04T01:54:28-05:00",
+   "last_seen": "2026-12-04T12:08:42-05:00",
    "history": [
     {
      "at": "2026-11-28T16:49:59-05:00",
@@ -21458,7 +22386,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-01T02:02:13-05:00",
+    "checked_at": "2026-12-04T12:09:14-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -21493,8 +22421,8 @@
    },
    "discovered_at": "2026-11-18T17:21:48-05:00",
    "updated_at": "2026-11-18T17:21:48-05:00",
-   "last_verified": "2026-12-01T02:02:13-05:00",
-   "last_seen": "2026-12-04T01:54:28-05:00",
+   "last_verified": "2026-12-04T12:09:14-05:00",
+   "last_seen": "2026-12-04T12:08:42-05:00",
    "history": [],
    "priority": {
     "score": 55,
@@ -21815,7 +22743,7 @@
    "discovered_at": "2026-11-18T16:18:38-05:00",
    "updated_at": "2026-11-18T16:18:38-05:00",
    "last_verified": "2026-12-03T02:42:35-05:00",
-   "last_seen": "2026-12-04T01:54:28-05:00",
+   "last_seen": "2026-12-04T12:08:42-05:00",
    "history": [],
    "priority": {
     "score": 55,
@@ -21983,7 +22911,7 @@
    "discovered_at": "2026-11-18T16:18:44-05:00",
    "updated_at": "2026-11-18T16:18:44-05:00",
    "last_verified": "2026-12-03T02:42:45-05:00",
-   "last_seen": "2026-12-04T01:54:28-05:00",
+   "last_seen": "2026-12-04T12:08:42-05:00",
    "history": [],
    "priority": {
     "score": 54,
@@ -22299,7 +23227,7 @@
    "discovered_at": "2026-12-01T02:02:04-05:00",
    "updated_at": "2026-12-04T01:54:29-05:00",
    "last_verified": "2026-12-04T01:54:29-05:00",
-   "last_seen": "2026-12-04T01:54:29-05:00",
+   "last_seen": "2026-12-04T12:08:42-05:00",
    "history": [
     {
      "at": "2026-12-04T01:54:29-05:00",
@@ -22537,6 +23465,154 @@
       "points": 6,
       "max": 10,
       "note": "pendiente"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_570f2cde64dc",
+   "title": "Cartagena entra al top del turismo sostenible: gana el Premio Internacional Skål 2026 por sus coches eléctricos",
+   "summary": "La ciudad fue reconocida por transformar uno de sus servicios turísticos tradicionales.",
+   "section": "concursos",
+   "category": "viajes",
+   "tags": [
+    "Viajes"
+   ],
+   "mechanics": [],
+   "kind": "Concurso",
+   "organizer": {
+    "name": "Organizador no identificado",
+    "type": "desconocido",
+    "domain": null,
+    "known": false
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "desconocido",
+    "label": "Costo sin confirmar",
+    "free": false,
+    "certainty": "desconocido",
+    "requires_purchase": null,
+    "requires_registration": false,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": []
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "regional",
+    "cities": [
+     "Cartagena"
+    ]
+   },
+   "requirements": [
+    "el presidente De La Espriella ordenó mantener los operativos de seguridad"
+   ],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-04T10:43:20-05:00",
+    "start": null,
+    "end": null,
+    "draw": null
+   },
+   "status": "sin_confirmar",
+   "gov": null,
+   "offer": null,
+   "verification": {
+    "status": "no_verificable",
+    "reasons": [
+     "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
+    ],
+    "checked_at": "2026-12-04T12:08:42-05:00",
+    "link_ok": null,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.semana.com/nacion/cartagena/articulo/cartagena-entra-al-top-del-turismo-sostenible-gana-el-premio-internacional-skal-2026-por-sus-coches-electricos/202620/",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://www.semana.com/resizer/v2/Z37GEJXS4NC57B3FWBX2DSNZRQ.jpg?auth=c5ed03d5d9a26b6d8dafbca102b13935d242895338e819ebed37008ae4427e69&smart=true&quality=75&width=1280&height=720"
+   },
+   "sources": [
+    {
+     "url": "https://www.semana.com/nacion/cartagena/articulo/cartagena-entra-al-top-del-turismo-sostenible-gana-el-premio-internacional-skal-2026-por-sus-coches-electricos/202620/",
+     "name": "Semana (feed)",
+     "type": "news",
+     "seen_at": "2026-12-04T12:08:42-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 0.58,
+    "model": null
+   },
+   "discovered_at": "2026-12-04T12:08:42-05:00",
+   "updated_at": "2026-12-04T12:08:42-05:00",
+   "last_verified": "2026-12-04T12:08:42-05:00",
+   "last_seen": "2026-12-04T12:08:42-05:00",
+   "history": [],
+   "priority": {
+    "score": 53,
+    "level": "media",
+    "breakdown": {
+     "valor": {
+      "points": 16,
+      "max": 25,
+      "note": "valor no publicado (estimado por tipo de premio)"
+     },
+     "gratuidad": {
+      "points": 9,
+      "max": 25,
+      "note": "desconocido"
+     },
+     "facilidad": {
+      "points": 15,
+      "max": 15,
+      "note": "pocos requisitos"
+     },
+     "vigencia": {
+      "points": 5,
+      "max": 10,
+      "note": "sin fecha límite publicada"
+     },
+     "cobertura": {
+      "points": 5,
+      "max": 10,
+      "note": "regional"
+     },
+     "credibilidad": {
+      "points": 2,
+      "max": 10,
+      "note": "no_verificable"
      },
      "claridad": {
       "points": 1,
@@ -22817,7 +23893,7 @@
    "discovered_at": "2026-11-18T16:18:37-05:00",
    "updated_at": "2026-11-18T16:18:37-05:00",
    "last_verified": "2026-12-02T00:56:58-05:00",
-   "last_seen": "2026-12-04T01:54:28-05:00",
+   "last_seen": "2026-12-04T12:08:42-05:00",
    "history": [],
    "priority": {
     "score": 53,
@@ -23142,7 +24218,7 @@
    "discovered_at": "2026-11-26T18:06:31-05:00",
    "updated_at": "2026-11-26T18:06:31-05:00",
    "last_verified": "2026-12-02T00:56:49-05:00",
-   "last_seen": "2026-12-04T01:54:28-05:00",
+   "last_seen": "2026-12-04T12:08:42-05:00",
    "history": [
     {
      "at": "2026-12-02T00:56:59-05:00",
@@ -23715,7 +24791,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-11-30T10:43:17-05:00",
+    "checked_at": "2026-12-04T12:08:47-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -23750,7 +24826,7 @@
    },
    "discovered_at": "2026-11-18T16:19:12-05:00",
    "updated_at": "2026-11-18T16:19:12-05:00",
-   "last_verified": "2026-11-30T10:43:17-05:00",
+   "last_verified": "2026-12-04T12:08:47-05:00",
    "last_seen": "2026-11-18T22:36:47-05:00",
    "history": [],
    "priority": {
@@ -24061,7 +25137,7 @@
    "discovered_at": "2026-11-18T16:18:42-05:00",
    "updated_at": "2026-11-18T16:18:42-05:00",
    "last_verified": "2026-12-03T02:42:39-05:00",
-   "last_seen": "2026-12-04T01:54:28-05:00",
+   "last_seen": "2026-12-04T12:08:42-05:00",
    "history": [],
    "priority": {
     "score": 51,
@@ -24220,7 +25296,7 @@
    "discovered_at": "2026-11-27T21:48:13-05:00",
    "updated_at": "2026-11-27T21:48:13-05:00",
    "last_verified": "2026-12-01T02:02:27-05:00",
-   "last_seen": "2026-12-01T02:02:01-05:00",
+   "last_seen": "2026-12-04T12:08:42-05:00",
    "history": [],
    "priority": {
     "score": 50,
@@ -24333,8 +25409,8 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-01T02:02:02-05:00",
-    "link_ok": null,
+    "checked_at": "2026-12-04T12:08:58-05:00",
+    "link_ok": true,
     "official_domain": false,
     "terms_found": false,
     "link_failures": 0
@@ -24374,7 +25450,7 @@
    },
    "discovered_at": "2026-12-01T02:02:01-05:00",
    "updated_at": "2026-12-01T02:02:01-05:00",
-   "last_verified": "2026-12-01T02:02:02-05:00",
+   "last_verified": "2026-12-04T12:08:58-05:00",
    "last_seen": "2026-12-01T02:02:02-05:00",
    "history": [],
    "priority": {
@@ -25196,7 +26272,7 @@
    "discovered_at": "2026-12-04T01:54:34-05:00",
    "updated_at": "2026-12-04T01:54:34-05:00",
    "last_verified": "2026-12-04T01:54:34-05:00",
-   "last_seen": "2026-12-04T01:54:34-05:00",
+   "last_seen": "2026-12-04T12:08:42-05:00",
    "history": [],
    "priority": {
     "score": 49,
@@ -25646,7 +26722,7 @@
    "discovered_at": "2026-11-27T21:48:13-05:00",
    "updated_at": "2026-11-27T21:48:13-05:00",
    "last_verified": "2026-12-01T02:02:27-05:00",
-   "last_seen": "2026-12-01T02:02:01-05:00",
+   "last_seen": "2026-12-04T12:08:42-05:00",
    "history": [],
    "priority": {
     "score": 47,
@@ -25915,7 +26991,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-01T02:02:19-05:00",
+    "checked_at": "2026-12-04T12:09:22-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -25950,7 +27026,7 @@
    },
    "discovered_at": "2026-11-20T08:04:54-05:00",
    "updated_at": "2026-11-20T08:04:54-05:00",
-   "last_verified": "2026-12-01T02:02:19-05:00",
+   "last_verified": "2026-12-04T12:09:22-05:00",
    "last_seen": "2026-11-22T21:54:42-05:00",
    "history": [],
    "priority": {
@@ -27424,7 +28500,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-01T02:02:11-05:00",
+    "checked_at": "2026-12-04T12:09:08-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -27459,7 +28535,7 @@
    },
    "discovered_at": "2026-11-26T09:00:43-05:00",
    "updated_at": "2026-11-26T09:00:43-05:00",
-   "last_verified": "2026-12-01T02:02:11-05:00",
+   "last_verified": "2026-12-04T12:09:08-05:00",
    "last_seen": "2026-11-26T09:00:43-05:00",
    "history": [],
    "priority": {
@@ -27576,7 +28652,7 @@
      "Tiene términos y condiciones consultables.",
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-11-30T10:43:17-05:00",
+    "checked_at": "2026-12-04T12:08:48-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": true,
@@ -27611,8 +28687,8 @@
    },
    "discovered_at": "2026-11-18T16:19:11-05:00",
    "updated_at": "2026-11-18T16:19:11-05:00",
-   "last_verified": "2026-11-30T10:43:17-05:00",
-   "last_seen": "2026-11-26T09:00:43-05:00",
+   "last_verified": "2026-12-04T12:08:48-05:00",
+   "last_seen": "2026-12-04T12:08:42-05:00",
    "history": [],
    "priority": {
     "score": 42,
@@ -28401,7 +29477,7 @@
    "discovered_at": "2026-11-27T21:48:11-05:00",
    "updated_at": "2026-11-27T21:48:11-05:00",
    "last_verified": "2026-12-01T02:02:25-05:00",
-   "last_seen": "2026-12-01T02:02:01-05:00",
+   "last_seen": "2026-12-04T12:08:42-05:00",
    "history": [],
    "priority": {
     "score": 42,
@@ -28562,7 +29638,7 @@
    "discovered_at": "2026-11-28T16:50:00-05:00",
    "updated_at": "2026-11-28T16:50:00-05:00",
    "last_verified": "2026-12-03T02:42:56-05:00",
-   "last_seen": "2026-12-04T01:54:28-05:00",
+   "last_seen": "2026-12-04T12:08:42-05:00",
    "history": [],
    "priority": {
     "score": 42,
@@ -29023,8 +30099,8 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-01T02:02:02-05:00",
-    "link_ok": null,
+    "checked_at": "2026-12-04T12:08:59-05:00",
+    "link_ok": true,
     "official_domain": false,
     "terms_found": false,
     "link_failures": 0
@@ -29058,7 +30134,7 @@
    },
    "discovered_at": "2026-12-01T02:02:02-05:00",
    "updated_at": "2026-12-01T02:02:02-05:00",
-   "last_verified": "2026-12-01T02:02:02-05:00",
+   "last_verified": "2026-12-04T12:08:59-05:00",
    "last_seen": "2026-12-01T02:02:02-05:00",
    "history": [],
    "priority": {
@@ -29691,7 +30767,7 @@
    "discovered_at": "2026-11-20T08:04:54-05:00",
    "updated_at": "2026-11-20T08:04:54-05:00",
    "last_verified": "2026-12-01T02:02:20-05:00",
-   "last_seen": "2026-12-04T01:54:28-05:00",
+   "last_seen": "2026-12-04T12:08:42-05:00",
    "history": [],
    "priority": {
     "score": 39,
@@ -30269,7 +31345,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-01T02:02:11-05:00",
+    "checked_at": "2026-12-04T12:09:08-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -30304,7 +31380,7 @@
    },
    "discovered_at": "2026-11-26T09:00:43-05:00",
    "updated_at": "2026-11-26T09:00:43-05:00",
-   "last_verified": "2026-12-01T02:02:11-05:00",
+   "last_verified": "2026-12-04T12:09:08-05:00",
    "last_seen": "2026-11-26T09:00:43-05:00",
    "history": [],
    "priority": {
@@ -31063,7 +32139,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-11-30T10:43:19-05:00",
+    "checked_at": "2026-12-04T12:08:50-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -31098,8 +32174,8 @@
    },
    "discovered_at": "2026-11-18T16:19:12-05:00",
    "updated_at": "2026-11-18T16:19:12-05:00",
-   "last_verified": "2026-11-30T10:43:19-05:00",
-   "last_seen": "2026-12-01T02:02:01-05:00",
+   "last_verified": "2026-12-04T12:08:50-05:00",
+   "last_seen": "2026-12-04T12:08:42-05:00",
    "history": [],
    "priority": {
     "score": 33,
@@ -31228,8 +32304,8 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-01T02:02:03-05:00",
-    "link_ok": null,
+    "checked_at": "2026-12-04T12:08:59-05:00",
+    "link_ok": true,
     "official_domain": false,
     "terms_found": false,
     "link_failures": 0
@@ -31269,7 +32345,7 @@
    },
    "discovered_at": "2026-12-01T02:02:03-05:00",
    "updated_at": "2026-12-01T02:02:03-05:00",
-   "last_verified": "2026-12-01T02:02:03-05:00",
+   "last_verified": "2026-12-04T12:08:59-05:00",
    "last_seen": "2026-12-01T02:02:03-05:00",
    "history": [],
    "priority": {
@@ -32453,7 +33529,7 @@
    "discovered_at": "2026-11-22T21:54:42-05:00",
    "updated_at": "2026-11-22T21:54:42-05:00",
    "last_verified": "2026-11-24T10:01:02-05:00",
-   "last_seen": "2026-12-01T02:02:01-05:00",
+   "last_seen": "2026-12-04T12:08:42-05:00",
    "history": [
     {
      "at": "2026-11-24T10:01:32-05:00",
@@ -32993,7 +34069,7 @@
    "discovered_at": "2026-11-18T16:19:10-05:00",
    "updated_at": "2026-11-24T19:52:52-05:00",
    "last_verified": "2026-11-24T19:52:52-05:00",
-   "last_seen": "2026-12-01T02:02:01-05:00",
+   "last_seen": "2026-12-04T12:08:42-05:00",
    "history": [
     {
      "at": "2026-11-24T19:52:52-05:00",
@@ -35392,6 +36468,245 @@
    }
   },
   {
+   "id": "op_34db6b50af59",
+   "title": "Estas universidades de Bogotá ofrecen becas de hasta el 100 %: conozca los requisitos y cómo aplicar",
+   "summary": "Las ayudas incluyen inscripción gratuita y descuentos de entre el 25 % y el 60 % para facilitar el acceso a la educación superior.",
+   "section": "estado",
+   "category": "becas",
+   "tags": [
+    "Becas y educación",
+    "Jóvenes"
+   ],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Organizador no identificado",
+    "type": "desconocido",
+    "domain": null,
+    "known": false
+   },
+   "prize": {
+    "description": null,
+    "value_cop": 3000000,
+    "value_text": "$3 millones",
+    "value_source": "noticia",
+    "winners": 100,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "requiere_condiciones",
+    "label": "Condiciones económicas",
+    "free": false,
+    "certainty": "explicito",
+    "requires_purchase": true,
+    "requires_registration": true,
+    "requires_social": true,
+    "requires_activity": true,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "La inscripción tiene costo según la fuente."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": 12,
+    "age_text": "12 años o más",
+    "coverage": "bogota",
+    "cities": [
+     "Bogotá",
+     "Mosquera"
+    ]
+   },
+   "requirements": [
+    "Además, los participantes deberán incorporar una clave que la organización revelará durante la maratón.",
+    "aficionado, dirigida a quienes disfrutan del cortometraje sin importar su trayectoria, y profesional, para estudiantes de programas audiovisuales y personas que trabajan en el sector.",
+    "Esta distinción está reservada para residentes en Bogotá.",
+    "Las condiciones completas, los requisitos y el procedimiento de inscripción se pueden consultar en las bases oficiales de IMAGINATÓN 2026 ."
+   ],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-02T12:40:42-05:00",
+    "start": null,
+    "end": "2026-12-02",
+    "draw": null
+   },
+   "status": "vencida",
+   "gov": {
+    "program_status": "cerrada",
+    "entity": "Organizador no identificado"
+   },
+   "offer": null,
+   "verification": {
+    "status": "vencida",
+    "reasons": [
+     "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
+    ],
+    "checked_at": "2026-12-04T12:08:43-05:00",
+    "link_ok": null,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "medio",
+    "flags": [
+     {
+      "code": "datos_sensibles",
+      "label": "Solicita fotos de tu documento o datos biométricos. Compártelos solo en el sitio oficial.",
+      "level": "medio"
+     }
+    ],
+    "sensitive_data_warning": true
+   },
+   "urls": {
+    "source": "https://www.eltiempo.com/vida/educacion/estas-universidades-de-bogota-ofrecen-becas-de-hasta-el-100-conozca-los-requisitos-y-como-aplicar-3606323",
+    "participate": "https://www.eltiempo.com/zona-usuario/boletines",
+    "terms": null,
+    "official": null,
+    "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/02/6b105112e4707.jpeg"
+   },
+   "sources": [
+    {
+     "url": "https://www.eltiempo.com/cultura/cine-y-tv/imaginaton-2026-asi-puede-participar-en-la-maraton-de-cortos-de-bogoshorts-que-entrega-camara-y-premios-en-efectivo-3594899",
+     "name": "Noticias · así puede participar sorteo",
+     "type": "news",
+     "seen_at": "2026-11-29T16:51:06-05:00"
+    },
+    {
+     "url": "https://www.eltiempo.com/colombia/barranquilla/video-robo-en-tienda-de-celulares-en-el-norte-de-barranquilla-quedo-grabado-por-gafas-y-camaras-de-seguridad-tres-jovenes-armados-participaron-3606157",
+     "name": "El Tiempo (feed)",
+     "type": "news",
+     "seen_at": "2026-12-02T00:56:35-05:00"
+    },
+    {
+     "url": "https://www.eltiempo.com/colombia/otras-ciudades/los-coches-electricos-de-cartagena-ganan-premio-internacional-de-turismo-sostenible-entre-78-ciudades-del-mundo-postuladas-3606941",
+     "name": "El Tiempo (feed)",
+     "type": "news",
+     "seen_at": "2026-12-04T12:08:42-05:00"
+    },
+    {
+     "url": "https://www.eltiempo.com/vida/educacion/estas-universidades-de-bogota-ofrecen-becas-de-hasta-el-100-conozca-los-requisitos-y-como-aplicar-3606323",
+     "name": "Noticias · becas Bogotá",
+     "type": "news",
+     "seen_at": "2026-12-04T12:08:43-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2026-11-29T16:51:06-05:00",
+   "updated_at": "2026-12-04T12:08:43-05:00",
+   "last_verified": "2026-12-04T12:08:43-05:00",
+   "last_seen": "2026-12-04T12:08:43-05:00",
+   "history": [
+    {
+     "at": "2026-12-02T00:56:35-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "activa",
+     "to": "sin_confirmar"
+    },
+    {
+     "at": "2026-12-02T00:56:35-05:00",
+     "field": "verification.status",
+     "label": "Verificación",
+     "from": "pendiente",
+     "to": "no_verificable"
+    },
+    {
+     "at": "2026-12-03T02:42:57-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "sin_confirmar",
+     "to": "vencida"
+    },
+    {
+     "at": "2026-12-04T12:08:42-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "vencida",
+     "to": "sin_confirmar"
+    },
+    {
+     "at": "2026-12-04T12:08:42-05:00",
+     "field": "verification.status",
+     "label": "Verificación",
+     "from": "vencida",
+     "to": "no_verificable"
+    },
+    {
+     "at": "2026-12-04T12:08:43-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "sin_confirmar",
+     "to": "activa"
+    },
+    {
+     "at": "2026-12-04T12:08:43-05:00",
+     "field": "cost.type",
+     "label": "Costo",
+     "from": "desconocido",
+     "to": "requiere_condiciones"
+    },
+    {
+     "at": "2026-12-04T12:09:22-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "activa",
+     "to": "vencida"
+    }
+   ],
+   "priority": {
+    "score": 10,
+    "level": "baja",
+    "breakdown": {
+     "valor": {
+      "points": 13,
+      "max": 25,
+      "note": "valor publicado 3.000.000 COP"
+     },
+     "gratuidad": {
+      "points": 4,
+      "max": 25,
+      "note": "requiere_condiciones"
+     },
+     "facilidad": {
+      "points": 6,
+      "max": 15,
+      "note": "registro, actividad, redes sociales"
+     },
+     "vigencia": {
+      "points": 0,
+      "max": 10,
+      "note": "terminada"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "bogota"
+     },
+     "credibilidad": {
+      "points": 0,
+      "max": 10,
+      "note": "vencida"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
    "id": "op_0a7509d017d8",
    "title": "ExpoVivienda 2026: una nueva oportunidad para encontrar casa propia en Bogotá",
    "summary": "Este sábado 21 y domingo 22 de noviembre, quienes buscan vivienda en Bogotá tendrán la oportunidad de conocer cerca de 200 proyectos inmobiliarios, explorar alternativas de financiación y recibir orientación sobre los apoyos disponibles para comprar casa. ExpoVivienda Camacol…",
@@ -35679,7 +36994,7 @@
    "discovered_at": "2026-11-27T21:48:11-05:00",
    "updated_at": "2026-11-27T21:48:11-05:00",
    "last_verified": "2026-11-29T08:34:44-05:00",
-   "last_seen": "2026-12-04T01:54:28-05:00",
+   "last_seen": "2026-12-04T12:08:42-05:00",
    "history": [
     {
      "at": "2026-11-30T10:46:05-05:00",
@@ -36177,7 +37492,7 @@
    "discovered_at": "2026-11-18T16:18:43-05:00",
    "updated_at": "2026-11-18T16:18:43-05:00",
    "last_verified": "2026-11-25T06:29:41-05:00",
-   "last_seen": "2026-12-04T01:54:28-05:00",
+   "last_seen": "2026-12-04T12:08:42-05:00",
    "history": [
     {
      "at": "2026-11-26T09:01:27-05:00",
@@ -36339,7 +37654,7 @@
    "discovered_at": "2026-12-02T00:56:36-05:00",
    "updated_at": "2026-12-02T00:56:36-05:00",
    "last_verified": "2026-12-02T00:56:36-05:00",
-   "last_seen": "2026-12-02T00:56:36-05:00",
+   "last_seen": "2026-12-04T12:08:42-05:00",
    "history": [
     {
      "at": "2026-12-03T02:42:57-05:00",
@@ -37196,7 +38511,7 @@
    "discovered_at": "2026-11-18T16:18:55-05:00",
    "updated_at": "2026-11-18T16:18:55-05:00",
    "last_verified": "2026-11-19T17:17:31-05:00",
-   "last_seen": "2026-12-04T01:54:28-05:00",
+   "last_seen": "2026-12-04T12:08:42-05:00",
    "history": [
     {
      "at": "2026-11-20T08:04:57-05:00",
@@ -38162,7 +39477,7 @@
    "discovered_at": "2026-11-18T16:19:12-05:00",
    "updated_at": "2026-11-18T16:19:12-05:00",
    "last_verified": "2026-11-28T16:50:28-05:00",
-   "last_seen": "2026-12-01T02:02:01-05:00",
+   "last_seen": "2026-12-04T12:08:42-05:00",
    "history": [
     {
      "at": "2026-11-28T08:13:21-05:00",
@@ -38363,7 +39678,7 @@
    "discovered_at": "2026-11-26T09:00:45-05:00",
    "updated_at": "2026-11-29T08:34:39-05:00",
    "last_verified": "2026-12-01T02:02:21-05:00",
-   "last_seen": "2026-12-01T02:02:01-05:00",
+   "last_seen": "2026-12-04T12:08:42-05:00",
    "history": [
     {
      "at": "2026-11-27T21:48:11-05:00",
@@ -38561,7 +39876,7 @@
    "discovered_at": "2026-11-27T21:48:15-05:00",
    "updated_at": "2026-11-27T21:48:15-05:00",
    "last_verified": "2026-12-01T02:02:05-05:00",
-   "last_seen": "2026-12-01T02:02:05-05:00",
+   "last_seen": "2026-12-04T12:08:42-05:00",
    "history": [
     {
      "at": "2026-12-03T02:42:57-05:00",
@@ -38944,188 +40259,6 @@
    }
   },
   {
-   "id": "op_34db6b50af59",
-   "title": "Video | Robo en tienda de celulares en el norte de Barranquilla quedó grabado por gafas y cámaras de seguridad: tres jóvenes armados…",
-   "summary": "Los delincuentes irrumpieron en el local y amenazaron a las personas que estaban dentro. Se llevaron los productos exhibidos.",
-   "section": "bonos",
-   "category": "otros_beneficios",
-   "tags": [
-    "Celulares",
-    "Jóvenes"
-   ],
-   "mechanics": [],
-   "kind": "Beneficio",
-   "organizer": {
-    "name": "Organizador no identificado",
-    "type": "desconocido",
-    "domain": null,
-    "known": false
-   },
-   "prize": {
-    "description": null,
-    "value_cop": 3000000,
-    "value_text": "$3 millones",
-    "value_source": "noticia",
-    "winners": null,
-    "odds_text": null
-   },
-   "cost": {
-    "type": "desconocido",
-    "label": "Costo sin confirmar",
-    "free": false,
-    "certainty": "desconocido",
-    "requires_purchase": null,
-    "requires_registration": true,
-    "requires_social": true,
-    "requires_activity": true,
-    "requires_subscription": false,
-    "requires_deposit": false,
-    "purchase_threshold_text": null,
-    "notes": [
-     "Pide interactuar en redes sociales (seguir, comentar o etiquetar)."
-    ]
-   },
-   "eligibility": {
-    "who": null,
-    "min_age": null,
-    "age_text": null,
-    "coverage": "regional",
-    "cities": [
-     "Barranquilla"
-    ]
-   },
-   "requirements": [
-    "Además, los participantes deberán incorporar una clave que la organización revelará durante la maratón.",
-    "aficionado, dirigida a quienes disfrutan del cortometraje sin importar su trayectoria, y profesional, para estudiantes de programas audiovisuales y personas que trabajan en el sector.",
-    "Esta distinción está reservada para residentes en Bogotá.",
-    "Las condiciones completas, los requisitos y el procedimiento de inscripción se pueden consultar en las bases oficiales de IMAGINATÓN 2026 ."
-   ],
-   "documents": [],
-   "steps": [],
-   "steps_source": null,
-   "dates": {
-    "published": "2026-12-02T00:26:24-05:00",
-    "start": null,
-    "end": "2026-12-02",
-    "draw": null
-   },
-   "status": "vencida",
-   "gov": null,
-   "offer": null,
-   "verification": {
-    "status": "vencida",
-    "reasons": [
-     "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
-    ],
-    "checked_at": "2026-12-02T00:56:35-05:00",
-    "link_ok": null,
-    "official_domain": false,
-    "terms_found": false,
-    "link_failures": 0
-   },
-   "risk": {
-    "level": "bajo",
-    "flags": [],
-    "sensitive_data_warning": false
-   },
-   "urls": {
-    "source": "https://www.eltiempo.com/colombia/barranquilla/video-robo-en-tienda-de-celulares-en-el-norte-de-barranquilla-quedo-grabado-por-gafas-y-camaras-de-seguridad-tres-jovenes-armados-participaron-3606157",
-    "participate": "https://www.eltiempo.com/zona-usuario/boletines",
-    "terms": null,
-    "official": null,
-    "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/01/6b0f9b5e6ce97.png"
-   },
-   "sources": [
-    {
-     "url": "https://www.eltiempo.com/cultura/cine-y-tv/imaginaton-2026-asi-puede-participar-en-la-maraton-de-cortos-de-bogoshorts-que-entrega-camara-y-premios-en-efectivo-3594899",
-     "name": "Noticias · así puede participar sorteo",
-     "type": "news",
-     "seen_at": "2026-11-29T16:51:06-05:00"
-    },
-    {
-     "url": "https://www.eltiempo.com/colombia/barranquilla/video-robo-en-tienda-de-celulares-en-el-norte-de-barranquilla-quedo-grabado-por-gafas-y-camaras-de-seguridad-tres-jovenes-armados-participaron-3606157",
-     "name": "El Tiempo (feed)",
-     "type": "news",
-     "seen_at": "2026-12-02T00:56:35-05:00"
-    }
-   ],
-   "language": "es",
-   "translated": false,
-   "extraction": {
-    "method": "heuristica",
-    "relevance": 0.41,
-    "model": null
-   },
-   "discovered_at": "2026-11-29T16:51:06-05:00",
-   "updated_at": "2026-12-02T00:56:35-05:00",
-   "last_verified": "2026-12-02T00:56:35-05:00",
-   "last_seen": "2026-12-02T00:56:35-05:00",
-   "history": [
-    {
-     "at": "2026-12-02T00:56:35-05:00",
-     "field": "status",
-     "label": "Estado",
-     "from": "activa",
-     "to": "sin_confirmar"
-    },
-    {
-     "at": "2026-12-02T00:56:35-05:00",
-     "field": "verification.status",
-     "label": "Verificación",
-     "from": "pendiente",
-     "to": "no_verificable"
-    },
-    {
-     "at": "2026-12-03T02:42:57-05:00",
-     "field": "status",
-     "label": "Estado",
-     "from": "sin_confirmar",
-     "to": "vencida"
-    }
-   ],
-   "priority": {
-    "score": 10,
-    "level": "baja",
-    "breakdown": {
-     "valor": {
-      "points": 13,
-      "max": 25,
-      "note": "valor publicado 3.000.000 COP"
-     },
-     "gratuidad": {
-      "points": 9,
-      "max": 25,
-      "note": "desconocido"
-     },
-     "facilidad": {
-      "points": 6,
-      "max": 15,
-      "note": "registro, actividad, redes sociales"
-     },
-     "vigencia": {
-      "points": 0,
-      "max": 10,
-      "note": "terminada"
-     },
-     "cobertura": {
-      "points": 5,
-      "max": 10,
-      "note": "regional"
-     },
-     "credibilidad": {
-      "points": 0,
-      "max": 10,
-      "note": "vencida"
-     },
-     "claridad": {
-      "points": 1,
-      "max": 5,
-      "note": "sin términos enlazados"
-     }
-    }
-   }
-  },
-  {
    "id": "op_41cb0c2637ab",
    "title": "¿Cómo ganar dinero en redes sociales? Esto debe saber si quiere monetizar sus contenidos",
    "summary": "Las ganancias dependen de las visualizaciones, la interacción con la audiencia, las herramientas de cada plataforma y los acuerdos comerciales.",
@@ -39409,7 +40542,7 @@
    "discovered_at": "2026-11-18T17:21:34-05:00",
    "updated_at": "2026-11-18T17:21:34-05:00",
    "last_verified": "2026-11-25T23:15:42-05:00",
-   "last_seen": "2026-12-04T01:54:28-05:00",
+   "last_seen": "2026-12-04T12:08:42-05:00",
    "history": [
     {
      "at": "2026-11-26T09:01:27-05:00",

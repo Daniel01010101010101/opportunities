@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T01:55:01-05:00",
+ "generated_at": "2026-12-04T12:09:22-05:00",
  "runs": [
   {
    "id": "20261118-161736",
@@ -3480,6 +3480,98 @@
    },
    "git_sha": "48191f4",
    "run_url": "https://github.com/Daniel01010101010101/opportunities/actions/runs/47284607835"
+  },
+  {
+   "id": "20261204-120424",
+   "started_at": "2026-12-04T12:04:24-05:00",
+   "finished_at": "2026-12-04T12:09:22-05:00",
+   "duration_s": 298.1,
+   "trigger": "schedule",
+   "category": null,
+   "query": null,
+   "status": "parcial",
+   "sources_checked": 92,
+   "sources_ok": 83,
+   "sources_failed": [
+    {
+     "id": "wp-eje21",
+     "error": "HTTP 403; HTTP 403"
+    },
+    {
+     "id": "gd-gana",
+     "error": "GDELT limitó la consulta (429); se reintentará en la próxima ejecución"
+    },
+    {
+     "id": "gd-convocatorias",
+     "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+    }
+   ],
+   "sources_skipped": [
+    {
+     "id": "cse-bonos-gasolina",
+     "reason": "requiere los secretos GOOGLE_CSE_KEY y GOOGLE_CSE_CX"
+    },
+    {
+     "id": "cse-convocatorias",
+     "reason": "requiere los secretos GOOGLE_CSE_KEY y GOOGLE_CSE_CX"
+    },
+    {
+     "id": "brave-sorteos",
+     "reason": "requiere el secreto BRAVE_API_KEY"
+    },
+    {
+     "id": "cse-sorteos",
+     "reason": "requiere los secretos GOOGLE_CSE_KEY y GOOGLE_CSE_CX"
+    },
+    {
+     "id": "brave-gratis",
+     "reason": "requiere el secreto BRAVE_API_KEY"
+    },
+    {
+     "id": "wp-vivirenelpoblado",
+     "reason": "robots.txt de www.vivirenelpoblado.com no permite esta búsqueda"
+    }
+   ],
+   "new": 7,
+   "updated": 2,
+   "unchanged": 0,
+   "discarded": 47,
+   "discard_reasons": {
+    "búsqueda de concursos: el título no anuncia una convocatoria abierta": 19,
+    "noticia antigua (más de 90 días)": 6,
+    "noticia antigua (más de 30 días)": 5,
+    "título sin señales de oportunidad o con señales negativas": 5,
+    "nota sobre ganadores o resultados, no es una convocatoria abierta": 2,
+    "ya está vencida": 2,
+    "no describe una oportunidad aprovechable": 2,
+    "no describe una oportunidad aprovechable (señales negativas: capturad)": 1
+   },
+   "expired": 1,
+   "reverified": 40,
+   "archived": 0,
+   "purged": 0,
+   "http_requests": 170,
+   "robots_blocked": 1,
+   "errors": [
+    "Fuente Eje21: HTTP 403; HTTP 403",
+    "Fuente GDELT · «gana» en medios colombianos: GDELT limitó la consulta (429); se reintentará en la próxima ejecución",
+    "Fuente GDELT · convocatorias en medios colombianos: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+   ],
+   "llm": {
+    "enabled": false,
+    "model": null,
+    "calls": 0,
+    "errors": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   },
+   "alerts": {
+    "telegram": "no_configurado",
+    "email": "no_configurado",
+    "sent": 0
+   },
+   "git_sha": "48191f4",
+   "run_url": "https://github.com/Daniel01010101010101/opportunities/actions/runs/47382925501"
   }
  ]
 }

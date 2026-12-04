@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T01:55:01-05:00",
+ "generated_at": "2026-12-04T12:09:22-05:00",
  "changes": [
   {
    "at": "2026-11-18T17:21:56-05:00",
@@ -1080,6 +1080,60 @@
    "to": "requiere_condiciones",
    "id": "op_c158ceee5521",
    "title": "Macquarie University 2027: becas para estudiar maestrías en Australia"
+  },
+  {
+   "at": "2026-12-04T12:08:42-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "vencida",
+   "to": "sin_confirmar",
+   "id": "op_34db6b50af59",
+   "title": "Los coches eléctricos de Cartagena ganan premio internacional al turismo sostenible, entre 78 ciudades del mundo postuladas"
+  },
+  {
+   "at": "2026-12-04T12:08:42-05:00",
+   "field": "verification.status",
+   "label": "Verificación",
+   "from": "vencida",
+   "to": "no_verificable",
+   "id": "op_34db6b50af59",
+   "title": "Los coches eléctricos de Cartagena ganan premio internacional al turismo sostenible, entre 78 ciudades del mundo postuladas"
+  },
+  {
+   "at": "2026-12-04T12:08:43-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "sin_confirmar",
+   "to": "activa",
+   "id": "op_34db6b50af59",
+   "title": "Estas universidades de Bogotá ofrecen becas de hasta el 100 %: conozca los requisitos y cómo aplicar"
+  },
+  {
+   "at": "2026-12-04T12:08:43-05:00",
+   "field": "cost.type",
+   "label": "Costo",
+   "from": "desconocido",
+   "to": "requiere_condiciones",
+   "id": "op_34db6b50af59",
+   "title": "Estas universidades de Bogotá ofrecen becas de hasta el 100 %: conozca los requisitos y cómo aplicar"
+  },
+  {
+   "at": "2026-12-04T12:09:02-05:00",
+   "field": "dates.end",
+   "label": "Fecha de finalización",
+   "from": "2027-05-05",
+   "to": "2027-04-30",
+   "id": "op_f90840d5fe2c",
+   "title": "Becas, cursos gratis y apoyos de financiación: consulta las convocatorias del Boletín de Oferta Internacional de Bogotá"
+  },
+  {
+   "at": "2026-12-04T12:09:22-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_34db6b50af59",
+   "title": "Estas universidades de Bogotá ofrecen becas de hasta el 100 %: conozca los requisitos y cómo aplicar"
   }
  ]
 }
