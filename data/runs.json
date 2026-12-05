@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T12:09:22-05:00",
+ "generated_at": "2026-12-04T20:06:59-05:00",
  "runs": [
   {
    "id": "20261118-161736",
@@ -3572,6 +3572,88 @@
    },
    "git_sha": "48191f4",
    "run_url": "https://github.com/Daniel01010101010101/opportunities/actions/runs/47382925501"
+  },
+  {
+   "id": "20261204-200210",
+   "started_at": "2026-12-04T20:02:10-05:00",
+   "finished_at": "2026-12-04T20:06:59-05:00",
+   "duration_s": 289.0,
+   "trigger": "schedule",
+   "category": null,
+   "query": null,
+   "status": "parcial",
+   "sources_checked": 98,
+   "sources_ok": 91,
+   "sources_failed": [
+    {
+     "id": "wp-eje21",
+     "error": "HTTP 403; HTTP 403"
+    }
+   ],
+   "sources_skipped": [
+    {
+     "id": "brave-sorteos",
+     "reason": "requiere el secreto BRAVE_API_KEY"
+    },
+    {
+     "id": "cse-bonos-gasolina",
+     "reason": "requiere los secretos GOOGLE_CSE_KEY y GOOGLE_CSE_CX"
+    },
+    {
+     "id": "brave-gratis",
+     "reason": "requiere el secreto BRAVE_API_KEY"
+    },
+    {
+     "id": "cse-convocatorias",
+     "reason": "requiere los secretos GOOGLE_CSE_KEY y GOOGLE_CSE_CX"
+    },
+    {
+     "id": "cse-sorteos",
+     "reason": "requiere los secretos GOOGLE_CSE_KEY y GOOGLE_CSE_CX"
+    },
+    {
+     "id": "wp-vivirenelpoblado",
+     "reason": "robots.txt de www.vivirenelpoblado.com no permite esta búsqueda"
+    }
+   ],
+   "new": 16,
+   "updated": 1,
+   "unchanged": 0,
+   "discarded": 76,
+   "discard_reasons": {
+    "búsqueda de concursos: el título no anuncia una convocatoria abierta": 36,
+    "noticia antigua (más de 30 días)": 13,
+    "nota sobre ganadores o resultados, no es una convocatoria abierta": 12,
+    "no describe una oportunidad aprovechable": 5,
+    "noticia antigua (más de 90 días)": 4,
+    "no aplica en Colombia (no menciona Colombia)": 4,
+    "título sin señales de oportunidad o con señales negativas": 1,
+    "bloqueado por robots.txt / fuente no permitida": 1
+   },
+   "expired": 0,
+   "reverified": 40,
+   "archived": 0,
+   "purged": 0,
+   "http_requests": 184,
+   "robots_blocked": 2,
+   "errors": [
+    "Fuente Eje21: HTTP 403; HTTP 403"
+   ],
+   "llm": {
+    "enabled": false,
+    "model": null,
+    "calls": 0,
+    "errors": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   },
+   "alerts": {
+    "telegram": "no_configurado",
+    "email": "no_configurado",
+    "sent": 0
+   },
+   "git_sha": "48191f4",
+   "run_url": "https://github.com/Daniel01010101010101/opportunities/actions/runs/47458587803"
   }
  ]
 }

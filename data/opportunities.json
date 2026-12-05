@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-04T12:09:22-05:00",
- "count": 254,
+ "generated_at": "2026-12-04T20:06:59-05:00",
+ "count": 270,
  "items": [
   {
    "id": "op_824f3d5cb76a",
@@ -902,7 +902,7 @@
    "discovered_at": "2026-12-04T12:08:42-05:00",
    "updated_at": "2026-12-04T12:08:42-05:00",
    "last_verified": "2026-12-04T12:08:42-05:00",
-   "last_seen": "2026-12-04T12:08:42-05:00",
+   "last_seen": "2026-12-04T20:06:26-05:00",
    "history": [],
    "priority": {
     "score": 80,
@@ -1208,7 +1208,7 @@
    "discovered_at": "2026-11-18T16:18:44-05:00",
    "updated_at": "2026-11-18T16:18:44-05:00",
    "last_verified": "2026-12-03T02:42:38-05:00",
-   "last_seen": "2026-12-04T01:54:28-05:00",
+   "last_seen": "2026-12-04T20:06:26-05:00",
    "history": [],
    "priority": {
     "score": 79,
@@ -1337,7 +1337,7 @@
      "El enlace pertenece a un dominio oficial del organizador.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-02T00:56:37-05:00",
+    "checked_at": "2026-12-04T20:06:48-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -1384,7 +1384,7 @@
    },
    "discovered_at": "2026-11-28T22:06:21-05:00",
    "updated_at": "2026-12-02T00:56:37-05:00",
-   "last_verified": "2026-12-02T00:56:37-05:00",
+   "last_verified": "2026-12-04T20:06:48-05:00",
    "last_seen": "2026-12-02T00:56:37-05:00",
    "history": [
     {
@@ -1818,6 +1818,319 @@
    }
   },
   {
+   "id": "op_5783ed2960a7",
+   "title": "Bayer Foundation 2027: premios de €25.000 para emprendedoras de Bogotá",
+   "summary": "¿Lideras un emprendimiento que mejora la salud o la alimentación de tu comunidad? Una iniciativa nacida en Bogotá puede dar el siguiente paso hacia nuevos mercados con financiación, acompañamiento y conexiones internacionales.",
+   "section": "estado",
+   "category": "emprendimiento",
+   "tags": [],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Alcaldía de Bogotá",
+    "type": "gobierno",
+    "domain": "bogota.gov.co",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": false,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "bogota",
+    "cities": [
+     "Bogotá"
+    ]
+   },
+   "requirements": [
+    "Las organizaciones sin ánimo de lucro pueden participar si tienen un plan para crear una empresa comercial en los siguientes 12 a 24 meses."
+   ],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-04T13:25:58-05:00",
+    "start": "2027-05-31",
+    "end": "2027-06-04",
+    "draw": null
+   },
+   "status": "proxima",
+   "gov": {
+    "program_status": "proxima",
+    "entity": "Alcaldía de Bogotá"
+   },
+   "offer": null,
+   "verification": {
+    "status": "verificada",
+    "reasons": [
+     "El enlace pertenece a un dominio oficial del organizador.",
+     "Proviene de una fuente oficial configurada.",
+     "El enlace respondió correctamente en la última verificación."
+    ],
+    "checked_at": "2026-12-04T20:06:28-05:00",
+    "link_ok": true,
+    "official_domain": true,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://bogota.gov.co/boletin-oferta-internacional/bayer-foundation-2027-eu25000-para-emprendedoras-de-bogota",
+    "participate": "https://bogota.gov.co/boletin-oferta-internacional/bayer-foundation-2027-eu25000-para-emprendedoras-de-bogota",
+    "terms": null,
+    "official": null,
+    "image": "https://bogota.gov.co/sites/default/files/2026-12/2026-02-100_home.png"
+   },
+   "sources": [
+    {
+     "url": "https://bogota.gov.co/boletin-oferta-internacional/bayer-foundation-2027-eu25000-para-emprendedoras-de-bogota",
+     "name": "Bogotá.gov.co (oficial)",
+     "type": "official",
+     "seen_at": "2026-12-04T20:06:28-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 0.89,
+    "model": null
+   },
+   "discovered_at": "2026-12-04T20:06:28-05:00",
+   "updated_at": "2026-12-04T20:06:28-05:00",
+   "last_verified": "2026-12-04T20:06:28-05:00",
+   "last_seen": "2026-12-04T20:06:28-05:00",
+   "history": [],
+   "priority": {
+    "score": 78,
+    "level": "alta",
+    "breakdown": {
+     "valor": {
+      "points": 14,
+      "max": 25,
+      "note": "valor no publicado (estimado por tipo de premio)"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 15,
+      "max": 15,
+      "note": "pocos requisitos"
+     },
+     "vigencia": {
+      "points": 6,
+      "max": 10,
+      "note": "abre próximamente"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "bogota"
+     },
+     "credibilidad": {
+      "points": 10,
+      "max": 10,
+      "note": "verificada"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_61ee028418f5",
+   "title": "Erasmus Mundus imAGEin 2027: becas para estudiar en Europa desde Bogotá",
+   "summary": "¿Sueñas con estudiar en Europa y contribuir a los avances científicos sobre el envejecimiento? Desde Bogotá puedes prepararte para una oportunidad internacional que combina formación académica, investigación y experiencias en diferentes universidades europeas.",
+   "section": "estado",
+   "category": "becas",
+   "tags": [
+    "Becas y educación",
+    "Viajes"
+   ],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Alcaldía de Bogotá",
+    "type": "gobierno",
+    "domain": "bogota.gov.co",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": false,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "bogota",
+    "cities": [
+     "Bogotá"
+    ]
+   },
+   "requirements": [
+    "Contar con título universitario en áreas científicas o tecnológicas, o estar próximo a graduarse.",
+    "Quienes sean admitidos sin beca deberán asumir los costos correspondientes, que para estudiantes no europeos ascienden a €12.000 por los dos años."
+   ],
+   "documents": [
+    "Hoja de vida",
+    "Carta de motivación"
+   ],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-04T12:35:48-05:00",
+    "start": "2027-01-06",
+    "end": "2027-03-06",
+    "draw": null
+   },
+   "status": "proxima",
+   "gov": {
+    "program_status": "proxima",
+    "entity": "Alcaldía de Bogotá"
+   },
+   "offer": null,
+   "verification": {
+    "status": "verificada",
+    "reasons": [
+     "El enlace pertenece a un dominio oficial del organizador.",
+     "Proviene de una fuente oficial configurada.",
+     "El enlace respondió correctamente en la última verificación."
+    ],
+    "checked_at": "2026-12-04T20:06:31-05:00",
+    "link_ok": true,
+    "official_domain": true,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://bogota.gov.co/boletin-oferta-internacional/erasmus-mundus-imagein-2027-becas-de-eu33600-para-bogota",
+    "participate": "https://bogota.gov.co/boletin-oferta-internacional/erasmus-mundus-imagein-2027-becas-de-eu33600-para-bogota",
+    "terms": null,
+    "official": null,
+    "image": "https://bogota.gov.co/sites/default/files/2026-12/2026-02-098_home.png"
+   },
+   "sources": [
+    {
+     "url": "https://bogota.gov.co/boletin-oferta-internacional/erasmus-mundus-imagein-2027-becas-de-eu33600-para-bogota",
+     "name": "Bogotá.gov.co (oficial)",
+     "type": "official",
+     "seen_at": "2026-12-04T20:06:31-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2026-12-04T20:06:31-05:00",
+   "updated_at": "2026-12-04T20:06:31-05:00",
+   "last_verified": "2026-12-04T20:06:31-05:00",
+   "last_seen": "2026-12-04T20:06:31-05:00",
+   "history": [],
+   "priority": {
+    "score": 78,
+    "level": "alta",
+    "breakdown": {
+     "valor": {
+      "points": 16,
+      "max": 25,
+      "note": "valor no publicado (estimado por tipo de premio)"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 13,
+      "max": 15,
+      "note": "pocos requisitos"
+     },
+     "vigencia": {
+      "points": 6,
+      "max": 10,
+      "note": "abre próximamente"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "bogota"
+     },
+     "credibilidad": {
+      "points": 10,
+      "max": 10,
+      "note": "verificada"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
    "id": "op_69958052fdc3",
    "title": "Colpensiones sorteará 1.002 bonos de hasta $217 millones: así puede participar y estos son los requisitos",
    "summary": "Los ahorradores de BEPS deberán cumplir los requisitos y registrar aportes durante 2026 para participar.",
@@ -1936,7 +2249,7 @@
    "discovered_at": "2026-11-18T17:21:54-05:00",
    "updated_at": "2026-11-18T17:21:56-05:00",
    "last_verified": "2026-12-04T12:09:18-05:00",
-   "last_seen": "2026-12-02T00:56:34-05:00",
+   "last_seen": "2026-12-04T20:06:26-05:00",
    "history": [
     {
      "at": "2026-11-18T17:21:56-05:00",
@@ -2105,7 +2418,7 @@
    "discovered_at": "2026-11-18T17:21:44-05:00",
    "updated_at": "2026-11-18T17:21:44-05:00",
    "last_verified": "2026-12-04T12:08:54-05:00",
-   "last_seen": "2026-12-04T12:08:42-05:00",
+   "last_seen": "2026-12-04T20:06:26-05:00",
    "history": [],
    "priority": {
     "score": 77,
@@ -2220,7 +2533,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-02T00:56:37-05:00",
+    "checked_at": "2026-12-04T20:06:49-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -2255,7 +2568,7 @@
    },
    "discovered_at": "2026-12-02T00:56:37-05:00",
    "updated_at": "2026-12-02T00:56:37-05:00",
-   "last_verified": "2026-12-02T00:56:37-05:00",
+   "last_verified": "2026-12-04T20:06:49-05:00",
    "last_seen": "2026-12-04T01:54:28-05:00",
    "history": [],
    "priority": {
@@ -2377,7 +2690,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-02T00:56:38-05:00",
+    "checked_at": "2026-12-04T20:06:50-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -2412,7 +2725,7 @@
    },
    "discovered_at": "2026-12-02T00:56:38-05:00",
    "updated_at": "2026-12-02T00:56:38-05:00",
-   "last_verified": "2026-12-02T00:56:38-05:00",
+   "last_verified": "2026-12-04T20:06:50-05:00",
    "last_seen": "2026-12-04T01:54:28-05:00",
    "history": [],
    "priority": {
@@ -2544,7 +2857,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-01T02:02:21-05:00",
+    "checked_at": "2026-12-04T20:06:35-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -2585,7 +2898,7 @@
    },
    "discovered_at": "2026-11-24T19:52:53-05:00",
    "updated_at": "2026-11-29T08:34:39-05:00",
-   "last_verified": "2026-12-01T02:02:21-05:00",
+   "last_verified": "2026-12-04T20:06:35-05:00",
    "last_seen": "2026-12-04T12:08:42-05:00",
    "history": [
     {
@@ -3130,6 +3443,162 @@
    }
   },
   {
+   "id": "op_3c2cd662831c",
+   "title": "Giving Women 2027: apoyo gratuito para organizaciones sociales de Bogotá",
+   "summary": "¿Tu organización trabaja para mejorar la vida de mujeres y niñas en Bogotá? Esta oportunidad internacional puede ayudarte a fortalecer sus proyectos, ampliar su impacto y prepararte para nuevos retos.",
+   "section": "estado",
+   "category": "convocatorias",
+   "tags": [],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Alcaldía de Bogotá",
+    "type": "gobierno",
+    "domain": "bogota.gov.co",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": false,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "bogota",
+    "cities": [
+     "Bogotá"
+    ]
+   },
+   "requirements": [
+    "La organización debe estar legalmente constituida desde hace mínimo dos años, contar con al menos una persona empleada a tiempo completo y remunerada, y no tener carácter político ni religioso.",
+    "La persona fundadora o directora deberá participar durante el proceso de selección y el acompañamiento."
+   ],
+   "documents": [
+    "Carta de motivación"
+   ],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-04T13:39:35-05:00",
+    "start": null,
+    "end": "2026-12-22",
+    "draw": null
+   },
+   "status": "activa",
+   "gov": {
+    "program_status": "abierta",
+    "entity": "Alcaldía de Bogotá"
+   },
+   "offer": null,
+   "verification": {
+    "status": "verificada",
+    "reasons": [
+     "El enlace pertenece a un dominio oficial del organizador.",
+     "Proviene de una fuente oficial configurada.",
+     "El enlace respondió correctamente en la última verificación."
+    ],
+    "checked_at": "2026-12-04T20:06:27-05:00",
+    "link_ok": true,
+    "official_domain": true,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://bogota.gov.co/boletin-oferta-internacional/giving-women-2027-mentorias-gratuitas-para-ong-de-bogota",
+    "participate": "https://bogota.gov.co/boletin-oferta-internacional/giving-women-2027-mentorias-gratuitas-para-ong-de-bogota",
+    "terms": null,
+    "official": null,
+    "image": "https://bogota.gov.co/sites/default/files/2026-12/2026-02-101_home.png"
+   },
+   "sources": [
+    {
+     "url": "https://bogota.gov.co/boletin-oferta-internacional/giving-women-2027-mentorias-gratuitas-para-ong-de-bogota",
+     "name": "Bogotá.gov.co (oficial)",
+     "type": "official",
+     "seen_at": "2026-12-04T20:06:27-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 0.93,
+    "model": null
+   },
+   "discovered_at": "2026-12-04T20:06:27-05:00",
+   "updated_at": "2026-12-04T20:06:27-05:00",
+   "last_verified": "2026-12-04T20:06:27-05:00",
+   "last_seen": "2026-12-04T20:06:27-05:00",
+   "history": [],
+   "priority": {
+    "score": 76,
+    "level": "alta",
+    "breakdown": {
+     "valor": {
+      "points": 9,
+      "max": 25,
+      "note": "valor no publicado"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 14,
+      "max": 15,
+      "note": "pocos requisitos"
+     },
+     "vigencia": {
+      "points": 10,
+      "max": 10,
+      "note": "vigente (18 días restantes)"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "bogota"
+     },
+     "credibilidad": {
+      "points": 10,
+      "max": 10,
+      "note": "verificada"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
    "id": "op_1c2420506fa0",
    "title": "La Alcaldía de Medellín amplía su oferta de vivienda con más de 500 subsidios para familias y jóvenes",
    "summary": "La Alcaldía de Medellín y el Isvimed abren más de 500 subsidios de vivienda y mejoramientos para familias y jóvenes. ¡Aplica ya!",
@@ -3413,7 +3882,7 @@
    "discovered_at": "2026-11-25T16:50:25-05:00",
    "updated_at": "2026-11-25T16:50:25-05:00",
    "last_verified": "2026-12-03T02:42:39-05:00",
-   "last_seen": "2026-12-04T01:54:28-05:00",
+   "last_seen": "2026-12-04T20:06:26-05:00",
    "history": [
     {
      "at": "2026-11-26T09:01:27-05:00",
@@ -3545,7 +4014,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-01T02:02:26-05:00",
+    "checked_at": "2026-12-04T20:06:40-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -3580,7 +4049,7 @@
    },
    "discovered_at": "2026-11-27T21:48:13-05:00",
    "updated_at": "2026-11-27T21:48:13-05:00",
-   "last_verified": "2026-12-01T02:02:26-05:00",
+   "last_verified": "2026-12-04T20:06:40-05:00",
    "last_seen": "2026-12-01T02:02:01-05:00",
    "history": [],
    "priority": {
@@ -3734,7 +4203,7 @@
    "discovered_at": "2026-12-04T01:54:28-05:00",
    "updated_at": "2026-12-04T01:54:28-05:00",
    "last_verified": "2026-12-04T01:54:28-05:00",
-   "last_seen": "2026-12-04T12:08:42-05:00",
+   "last_seen": "2026-12-04T20:06:26-05:00",
    "history": [],
    "priority": {
     "score": 75,
@@ -3849,7 +4318,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-02T00:56:35-05:00",
+    "checked_at": "2026-12-04T20:06:47-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -3884,7 +4353,7 @@
    },
    "discovered_at": "2026-12-02T00:56:35-05:00",
    "updated_at": "2026-12-02T00:56:35-05:00",
-   "last_verified": "2026-12-02T00:56:35-05:00",
+   "last_verified": "2026-12-04T20:06:47-05:00",
    "last_seen": "2026-12-04T12:08:42-05:00",
    "history": [],
    "priority": {
@@ -4002,7 +4471,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-02T00:56:46-05:00",
+    "checked_at": "2026-12-04T20:06:59-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -4037,7 +4506,7 @@
    },
    "discovered_at": "2026-11-19T17:17:08-05:00",
    "updated_at": "2026-11-19T17:17:08-05:00",
-   "last_verified": "2026-12-02T00:56:46-05:00",
+   "last_verified": "2026-12-04T20:06:59-05:00",
    "last_seen": "2026-11-22T07:43:01-05:00",
    "history": [],
    "priority": {
@@ -4188,7 +4657,7 @@
    "discovered_at": "2026-11-18T16:18:58-05:00",
    "updated_at": "2026-11-18T16:18:58-05:00",
    "last_verified": "2026-12-03T02:42:51-05:00",
-   "last_seen": "2026-12-04T01:54:28-05:00",
+   "last_seen": "2026-12-04T20:06:26-05:00",
    "history": [],
    "priority": {
     "score": 75,
@@ -4213,6 +4682,311 @@
       "points": 8,
       "max": 10,
       "note": "vigente (88 días restantes)"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "bogota"
+     },
+     "credibilidad": {
+      "points": 10,
+      "max": 10,
+      "note": "verificada"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_79ac836eef34",
+   "title": "MaricáGSEF2027: lleva las iniciativas de economía solidaria de Bogotá al mundo",
+   "summary": "¿Tu organización desarrolla una iniciativa que transforma la vida de las comunidades? Desde Bogotá, las experiencias de economía social y solidaria pueden llegar a un escenario internacional para inspirar nuevas soluciones y fortalecer la cooperación entre territorios.",
+   "section": "estado",
+   "category": "jovenes",
+   "tags": [],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Alcaldía de Bogotá",
+    "type": "gobierno",
+    "domain": "bogota.gov.co",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": false,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "bogota",
+    "cities": [
+     "Bogotá"
+    ]
+   },
+   "requirements": [],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-04T13:11:35-05:00",
+    "start": null,
+    "end": "2027-01-29",
+    "draw": null
+   },
+   "status": "activa",
+   "gov": {
+    "program_status": "abierta",
+    "entity": "Alcaldía de Bogotá"
+   },
+   "offer": null,
+   "verification": {
+    "status": "verificada",
+    "reasons": [
+     "El enlace pertenece a un dominio oficial del organizador.",
+     "Proviene de una fuente oficial configurada.",
+     "El enlace respondió correctamente en la última verificación."
+    ],
+    "checked_at": "2026-12-04T20:06:30-05:00",
+    "link_ok": true,
+    "official_domain": true,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://bogota.gov.co/boletin-oferta-internacional/maricagsef2027-proyectos-de-economia-solidaria-desde-bogota",
+    "participate": "https://bogota.gov.co/boletin-oferta-internacional/maricagsef2027-proyectos-de-economia-solidaria-desde-bogota",
+    "terms": null,
+    "official": null,
+    "image": "https://bogota.gov.co/sites/default/files/2026-12/2026-02-099_home.png"
+   },
+   "sources": [
+    {
+     "url": "https://bogota.gov.co/boletin-oferta-internacional/maricagsef2027-proyectos-de-economia-solidaria-desde-bogota",
+     "name": "Bogotá.gov.co (oficial)",
+     "type": "official",
+     "seen_at": "2026-12-04T20:06:30-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 0.76,
+    "model": null
+   },
+   "discovered_at": "2026-12-04T20:06:30-05:00",
+   "updated_at": "2026-12-04T20:06:30-05:00",
+   "last_verified": "2026-12-04T20:06:30-05:00",
+   "last_seen": "2026-12-04T20:06:30-05:00",
+   "history": [],
+   "priority": {
+    "score": 75,
+    "level": "alta",
+    "breakdown": {
+     "valor": {
+      "points": 9,
+      "max": 25,
+      "note": "valor no publicado"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 15,
+      "max": 15,
+      "note": "pocos requisitos"
+     },
+     "vigencia": {
+      "points": 8,
+      "max": 10,
+      "note": "vigente (56 días restantes)"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "bogota"
+     },
+     "credibilidad": {
+      "points": 10,
+      "max": 10,
+      "note": "verificada"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_19817ed1ab81",
+   "title": "Mather Institute 2027: premios para investigaciones sobre envejecimiento",
+   "summary": "¿Tu investigación puede ayudar a mejorar la calidad de vida de las personas mayores? Desde Bogotá, los avances científicos pueden convertirse en soluciones que inspiren nuevas formas de acompañar el envejecimiento y recibir reconocimiento internacional.",
+   "section": "estado",
+   "category": "ciencia",
+   "tags": [
+    "Ciencia e innovación",
+    "Convocatorias públicas"
+   ],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Alcaldía de Bogotá",
+    "type": "gobierno",
+    "domain": "bogota.gov.co",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": 4,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": false,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "bogota",
+    "cities": [
+     "Bogotá"
+    ]
+   },
+   "requirements": [],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-04T12:16:19-05:00",
+    "start": null,
+    "end": "2027-01-27",
+    "draw": null
+   },
+   "status": "activa",
+   "gov": {
+    "program_status": "abierta",
+    "entity": "Alcaldía de Bogotá"
+   },
+   "offer": null,
+   "verification": {
+    "status": "verificada",
+    "reasons": [
+     "El enlace pertenece a un dominio oficial del organizador.",
+     "Proviene de una fuente oficial configurada.",
+     "El enlace respondió correctamente en la última verificación."
+    ],
+    "checked_at": "2026-12-04T20:06:32-05:00",
+    "link_ok": true,
+    "official_domain": true,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://bogota.gov.co/boletin-oferta-internacional/mather-institute-2027-hasta-usd-2000-para-investigadores-de-bogota",
+    "participate": "https://bogota.gov.co/boletin-oferta-internacional/mather-institute-2027-hasta-usd-2000-para-investigadores-de-bogota",
+    "terms": null,
+    "official": null,
+    "image": "https://bogota.gov.co/sites/default/files/2026-12/2026-02-097_home_0.png"
+   },
+   "sources": [
+    {
+     "url": "https://bogota.gov.co/boletin-oferta-internacional/mather-institute-2027-hasta-usd-2000-para-investigadores-de-bogota",
+     "name": "Bogotá.gov.co (oficial)",
+     "type": "official",
+     "seen_at": "2026-12-04T20:06:32-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2026-12-04T20:06:32-05:00",
+   "updated_at": "2026-12-04T20:06:32-05:00",
+   "last_verified": "2026-12-04T20:06:32-05:00",
+   "last_seen": "2026-12-04T20:06:32-05:00",
+   "history": [],
+   "priority": {
+    "score": 75,
+    "level": "alta",
+    "breakdown": {
+     "valor": {
+      "points": 9,
+      "max": 25,
+      "note": "valor no publicado"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 15,
+      "max": 15,
+      "note": "pocos requisitos"
+     },
+     "vigencia": {
+      "points": 8,
+      "max": 10,
+      "note": "vigente (54 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -4343,7 +5117,7 @@
    "discovered_at": "2026-12-04T12:08:43-05:00",
    "updated_at": "2026-12-04T12:08:43-05:00",
    "last_verified": "2026-12-04T12:08:43-05:00",
-   "last_seen": "2026-12-04T12:08:43-05:00",
+   "last_seen": "2026-12-04T20:06:26-05:00",
    "history": [],
    "priority": {
     "score": 75,
@@ -4510,7 +5284,7 @@
    "discovered_at": "2026-11-18T16:18:57-05:00",
    "updated_at": "2026-11-18T16:18:57-05:00",
    "last_verified": "2026-12-03T02:42:50-05:00",
-   "last_seen": "2026-12-04T01:54:28-05:00",
+   "last_seen": "2026-12-04T20:06:26-05:00",
    "history": [],
    "priority": {
     "score": 75,
@@ -5013,6 +5787,168 @@
    }
   },
   {
+   "id": "op_4d271270bbee",
+   "title": "¿Perdió su vivienda por el terremoto del 10 de agosto? Así puede solicitar subsidio de Minvivienda",
+   "summary": "Las familias que perdieron sus viviendas o cuyos inmuebles quedaron inhabitables por el terremoto del pasado 10 de agosto de 2026 podrán solicitar un subsidio para adquirir una vivienda nueva. ¿Cuáles son los requisitos? Le contamos.",
+   "section": "estado",
+   "category": "vivienda",
+   "tags": [
+    "Vivienda"
+   ],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Ministerio de Vivienda",
+    "type": "gobierno",
+    "domain": "minvivienda.gov.co",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": true,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": 18,
+    "age_text": "mayor de edad",
+    "coverage": "regional",
+    "cities": []
+   },
+   "requirements": [
+    "Tener una vivienda que haya quedado destruida o inhabitable por el sismo o sus réplicas.",
+    "Que el inmueble afectado esté ubicado en Caldas, Chocó, Quindío, Risaralda o Valle del Cauca.",
+    "Haber sido propietario de la vivienda, poseedor del inmueble durante cinco años o más o contar con un contrato de leasing habitacional sobre este.",
+    "Que los ingresos mensuales de todos los integrantes del hogar no superen los cuatro salarios mínimos.",
+    "Que el jefe del hogar sea mayor de edad."
+   ],
+   "documents": [],
+   "steps": [
+    "Ingrese a la página web de Minvivienda en www.minvivienda.gov.co y busque el banner principal de la convocatoria.",
+    "Diligencie los datos del hogar e incluya la información de todas las personas que conforman la familia y que vivirán en la nueva vivienda.",
+    "Imprima el formulario y reúna las firmas de todos los integrantes mayores de edad.",
+    "Adjunte los documentos para acreditar el cumplimiento de los requisitos.",
+    "Una vez finalizado el procedimiento, conserve el comprobante de radicación para tener soporte de la solicitud.",
+    "Revise la plataforma y el correo electrónico registrado para conocer el resultado de la postulación."
+   ],
+   "steps_source": "fuente_secundaria",
+   "dates": {
+    "published": "2026-12-04T14:10:09-05:00",
+    "start": "2026-08-10",
+    "end": "2026-12-10",
+    "draw": null
+   },
+   "status": "activa",
+   "gov": {
+    "program_status": "abierta",
+    "entity": "Ministerio de Vivienda"
+   },
+   "offer": null,
+   "verification": {
+    "status": "pendiente",
+    "reasons": [
+     "Falta confirmar condiciones en la página oficial."
+    ],
+    "checked_at": "2026-12-04T20:06:31-05:00",
+    "link_ok": null,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.noticiascaracol.com/economia/perdio-su-vivienda-por-el-terremoto-del-10-de-agosto-asi-puede-solicitar-subsidio-de-minvivienda-so35",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://caracoltv.brightspotcdn.com/dims4/default/1c62f46/2147483647/strip/true/crop/1280x720+0+0/resize/1280x720!/format/webp/quality/75/?url=https%3A%2F%2Fcaracol-brightspot.s3.us-west-2.amazonaws.com%2Ff1%2F18%2Fed141c7c4868a4c09e78c1281ca2%2Fsubsidio.jpg"
+   },
+   "sources": [
+    {
+     "url": "https://www.noticiascaracol.com/economia/perdio-su-vivienda-por-el-terremoto-del-10-de-agosto-asi-puede-solicitar-subsidio-de-minvivienda-so35",
+     "name": "Noticias · subsidios de vivienda",
+     "type": "news",
+     "seen_at": "2026-12-04T20:06:31-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2026-12-04T20:06:31-05:00",
+   "updated_at": "2026-12-04T20:06:31-05:00",
+   "last_verified": "2026-12-04T20:06:31-05:00",
+   "last_seen": "2026-12-04T20:06:31-05:00",
+   "history": [],
+   "priority": {
+    "score": 75,
+    "level": "alta",
+    "breakdown": {
+     "valor": {
+      "points": 18,
+      "max": 25,
+      "note": "valor no publicado (estimado por tipo de premio)"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 11,
+      "max": 15,
+      "note": "registro"
+     },
+     "vigencia": {
+      "points": 10,
+      "max": 10,
+      "note": "vigente (6 días restantes)"
+     },
+     "cobertura": {
+      "points": 5,
+      "max": 10,
+      "note": "regional"
+     },
+     "credibilidad": {
+      "points": 6,
+      "max": 10,
+      "note": "pendiente"
+     },
+     "claridad": {
+      "points": 3,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
    "id": "op_2b12957c81d2",
    "title": "¿Quiere estudiar una maestría o doctorado en China? El Icetex abre convocatoria de becas",
    "summary": "Las becas cubren el 100 % de la matrícula, el alojamiento y un seguro médico. Además, ofrece un estipendio mensual.",
@@ -5392,7 +6328,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-02T00:56:39-05:00",
+    "checked_at": "2026-12-04T20:06:52-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -5427,7 +6363,7 @@
    },
    "discovered_at": "2026-12-02T00:56:39-05:00",
    "updated_at": "2026-12-02T00:56:39-05:00",
-   "last_verified": "2026-12-02T00:56:39-05:00",
+   "last_verified": "2026-12-04T20:06:52-05:00",
    "last_seen": "2026-12-03T02:42:34-05:00",
    "history": [],
    "priority": {
@@ -5740,7 +6676,7 @@
    "discovered_at": "2026-11-18T16:18:54-05:00",
    "updated_at": "2026-11-18T16:18:54-05:00",
    "last_verified": "2026-12-03T02:42:47-05:00",
-   "last_seen": "2026-12-04T01:54:28-05:00",
+   "last_seen": "2026-12-04T20:06:26-05:00",
    "history": [],
    "priority": {
     "score": 74,
@@ -5890,7 +6826,7 @@
    "discovered_at": "2026-11-18T16:18:53-05:00",
    "updated_at": "2026-11-18T16:18:53-05:00",
    "last_verified": "2026-12-03T02:42:46-05:00",
-   "last_seen": "2026-12-04T01:54:28-05:00",
+   "last_seen": "2026-12-04T20:06:26-05:00",
    "history": [],
    "priority": {
     "score": 74,
@@ -5920,6 +6856,161 @@
       "points": 10,
       "max": 10,
       "note": "nacional"
+     },
+     "credibilidad": {
+      "points": 10,
+      "max": 10,
+      "note": "verificada"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_da68b94cc3a8",
+   "title": "OIT ofrece curso gratis de economía social y solidaria para Bogotá",
+   "summary": "¿Te gustaría aprender cómo las organizaciones y comunidades pueden construir una economía más justa, inclusiva y sostenible? Desde Bogotá puedes acceder gratuitamente a una formación internacional que te ayudará a comprender nuevas formas de generar bienestar y oportunidades.",
+   "section": "estado",
+   "category": "formacion",
+   "tags": [
+    "Formación gratuita (SENA y otros)"
+   ],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Alcaldía de Bogotá",
+    "type": "gobierno",
+    "domain": "bogota.gov.co",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "explicito",
+    "requires_purchase": false,
+    "requires_registration": false,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "La fuente lo indica: «sin costo»."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "bogota",
+    "cities": [
+     "Bogotá"
+    ]
+   },
+   "requirements": [
+    "Las personas participantes podrán acceder a contenidos internacionales sin costo y obtener un certificado de participación expedido mediante la plataforma educativa del CIF-OIT."
+   ],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-04T14:04:46-05:00",
+    "start": null,
+    "end": null,
+    "draw": null
+   },
+   "status": "sin_confirmar",
+   "gov": {
+    "program_status": "sin_confirmar",
+    "entity": "Alcaldía de Bogotá"
+   },
+   "offer": null,
+   "verification": {
+    "status": "verificada",
+    "reasons": [
+     "El enlace pertenece a un dominio oficial del organizador.",
+     "Proviene de una fuente oficial configurada.",
+     "El enlace respondió correctamente en la última verificación."
+    ],
+    "checked_at": "2026-12-04T20:06:26-05:00",
+    "link_ok": true,
+    "official_domain": true,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://bogota.gov.co/boletin-oferta-internacional/oit-curso-gratis-de-economia-social-y-solidaria-para-bogota",
+    "participate": "https://bogota.gov.co/boletin-oferta-internacional/oit-curso-gratis-de-economia-social-y-solidaria-para-bogota",
+    "terms": null,
+    "official": null,
+    "image": "https://bogota.gov.co/sites/default/files/2026-12/2026-02-102_home.png"
+   },
+   "sources": [
+    {
+     "url": "https://bogota.gov.co/boletin-oferta-internacional/oit-curso-gratis-de-economia-social-y-solidaria-para-bogota",
+     "name": "Bogotá.gov.co (oficial)",
+     "type": "official",
+     "seen_at": "2026-12-04T20:06:26-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2026-12-04T20:06:26-05:00",
+   "updated_at": "2026-12-04T20:06:26-05:00",
+   "last_verified": "2026-12-04T20:06:26-05:00",
+   "last_seen": "2026-12-04T20:06:26-05:00",
+   "history": [],
+   "priority": {
+    "score": 74,
+    "level": "alta",
+    "breakdown": {
+     "valor": {
+      "points": 11,
+      "max": 25,
+      "note": "valor no publicado (estimado por tipo de premio)"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 15,
+      "max": 15,
+      "note": "pocos requisitos"
+     },
+     "vigencia": {
+      "points": 5,
+      "max": 10,
+      "note": "sin fecha límite publicada"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "bogota"
      },
      "credibilidad": {
       "points": 10,
@@ -6369,7 +7460,7 @@
    "discovered_at": "2026-12-04T12:08:44-05:00",
    "updated_at": "2026-12-04T12:08:44-05:00",
    "last_verified": "2026-12-04T12:08:44-05:00",
-   "last_seen": "2026-12-04T12:08:44-05:00",
+   "last_seen": "2026-12-04T20:06:26-05:00",
    "history": [],
    "priority": {
     "score": 73,
@@ -6676,7 +7767,7 @@
    "discovered_at": "2026-11-18T16:18:46-05:00",
    "updated_at": "2026-11-18T16:18:46-05:00",
    "last_verified": "2026-12-03T02:42:45-05:00",
-   "last_seen": "2026-12-04T01:54:28-05:00",
+   "last_seen": "2026-12-04T20:06:26-05:00",
    "history": [],
    "priority": {
     "score": 73,
@@ -7498,8 +8589,8 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-02T00:56:36-05:00",
-    "link_ok": null,
+    "checked_at": "2026-12-04T20:06:48-05:00",
+    "link_ok": true,
     "official_domain": false,
     "terms_found": false,
     "link_failures": 0
@@ -7533,7 +8624,7 @@
    },
    "discovered_at": "2026-12-02T00:56:36-05:00",
    "updated_at": "2026-12-02T00:56:36-05:00",
-   "last_verified": "2026-12-02T00:56:36-05:00",
+   "last_verified": "2026-12-04T20:06:48-05:00",
    "last_seen": "2026-12-02T00:56:36-05:00",
    "history": [],
    "priority": {
@@ -7692,7 +8783,7 @@
    "discovered_at": "2026-11-18T16:18:49-05:00",
    "updated_at": "2026-11-18T16:18:49-05:00",
    "last_verified": "2026-12-03T02:42:49-05:00",
-   "last_seen": "2026-12-04T01:54:28-05:00",
+   "last_seen": "2026-12-04T20:06:26-05:00",
    "history": [],
    "priority": {
     "score": 72,
@@ -7850,7 +8941,7 @@
    "discovered_at": "2026-11-18T16:18:45-05:00",
    "updated_at": "2026-11-18T16:18:45-05:00",
    "last_verified": "2026-12-03T02:42:44-05:00",
-   "last_seen": "2026-12-04T01:54:28-05:00",
+   "last_seen": "2026-12-04T20:06:26-05:00",
    "history": [],
    "priority": {
     "score": 72,
@@ -8736,7 +9827,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-01T02:02:29-05:00",
+    "checked_at": "2026-12-04T20:06:45-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -8771,7 +9862,7 @@
    },
    "discovered_at": "2026-11-25T06:28:59-05:00",
    "updated_at": "2026-11-25T06:28:59-05:00",
-   "last_verified": "2026-12-01T02:02:29-05:00",
+   "last_verified": "2026-12-04T20:06:45-05:00",
    "last_seen": "2026-11-25T23:15:19-05:00",
    "history": [],
    "priority": {
@@ -9126,6 +10217,166 @@
       "points": 10,
       "max": 10,
       "note": "verificada"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_48ea627b99ad",
+   "title": "Ministerio de Vivienda abre convocatoria para recibir ofertas de casas nuevas para familias afectadas por sismo en cinco departamentos de…",
+   "summary": "Convocatoria para ofertar viviendas nuevas a familias damnificadas por sismo en Colombia. Requisitos, plazo y cómo postular aquí.",
+   "section": "estado",
+   "category": "vivienda",
+   "tags": [
+    "Convocatorias públicas",
+    "Vivienda"
+   ],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Ministerio de Vivienda",
+    "type": "gobierno",
+    "domain": "minvivienda.gov.co",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": false,
+    "requires_social": true,
+    "requires_activity": true,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "Pide interactuar en redes sociales (seguir, comentar o etiquetar).",
+     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": 18,
+    "age_text": "mayor de edad",
+    "coverage": "bogota",
+    "cities": [
+     "Bogotá",
+     "Cali"
+    ]
+   },
+   "requirements": [
+    "Otro requisito es que el solicitante haya sido propietario, poseedor por mínimo cinco años o haya tenido leasing habitacional sobre la vivienda dañada.",
+    "Además, el grupo familiar no puede tener ingresos superiores a cuatro salarios mínimos y el jefe del hogar debe ser mayor de edad.",
+    "¿Cuáles son los requisitos para postular viviendas en la convocatoria del Ministerio de Vivienda? Las viviendas deben ser nuevas, estar ubicadas en zonas urbanas, haber sido terminadas al 100 % y no haber sido habitadas.",
+    "Es necesario contar con licencias de construcción y presentar un certificado de habitabilidad seguro, firmado por un ingeniero civil después del sismo, tal como explicó el Ministerio de Vivienda en la convocatoria.",
+    "El jefe del hogar debe ser mayor de edad y los ingresos del grupo familiar no pueden superar los cuatro salarios mínimos."
+   ],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-02T11:41:04-05:00",
+    "start": "2026-12-18",
+    "end": "2026-12-22",
+    "draw": null
+   },
+   "status": "proxima",
+   "gov": {
+    "program_status": "proxima",
+    "entity": "Ministerio de Vivienda"
+   },
+   "offer": null,
+   "verification": {
+    "status": "pendiente",
+    "reasons": [
+     "Falta confirmar condiciones en la página oficial."
+    ],
+    "checked_at": "2026-12-04T20:06:32-05:00",
+    "link_ok": null,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.pulzo.com/economia/vivienda/convocatoria-de-viviendas-nuevas-para-damnificados-por-sismo-en-valle-del-cauca-y-colombia-PP5370313A",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://d2yoo3qu6vrk5d.cloudfront.net/pulzo-lite/images-resized/PP5370313A-h-o.jpg"
+   },
+   "sources": [
+    {
+     "url": "https://www.pulzo.com/economia/vivienda/convocatoria-de-viviendas-nuevas-para-damnificados-por-sismo-en-valle-del-cauca-y-colombia-PP5370313A",
+     "name": "Noticias · subsidios de vivienda",
+     "type": "news",
+     "seen_at": "2026-12-04T20:06:32-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2026-12-04T20:06:32-05:00",
+   "updated_at": "2026-12-04T20:06:32-05:00",
+   "last_verified": "2026-12-04T20:06:32-05:00",
+   "last_seen": "2026-12-04T20:06:32-05:00",
+   "history": [],
+   "priority": {
+    "score": 71,
+    "level": "alta",
+    "breakdown": {
+     "valor": {
+      "points": 18,
+      "max": 25,
+      "note": "valor no publicado (estimado por tipo de premio)"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 8,
+      "max": 15,
+      "note": "actividad, redes sociales"
+     },
+     "vigencia": {
+      "points": 6,
+      "max": 10,
+      "note": "abre próximamente"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "bogota"
+     },
+     "credibilidad": {
+      "points": 6,
+      "max": 10,
+      "note": "pendiente"
      },
      "claridad": {
       "points": 1,
@@ -10287,7 +11538,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-01T02:02:25-05:00",
+    "checked_at": "2026-12-04T20:06:38-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -10322,7 +11573,7 @@
    },
    "discovered_at": "2026-11-27T21:48:12-05:00",
    "updated_at": "2026-11-27T21:48:12-05:00",
-   "last_verified": "2026-12-01T02:02:25-05:00",
+   "last_verified": "2026-12-04T20:06:38-05:00",
    "last_seen": "2026-11-29T08:34:38-05:00",
    "history": [],
    "priority": {
@@ -10635,7 +11886,7 @@
    "discovered_at": "2026-11-18T16:18:47-05:00",
    "updated_at": "2026-11-18T16:18:47-05:00",
    "last_verified": "2026-12-03T02:42:47-05:00",
-   "last_seen": "2026-12-04T01:54:28-05:00",
+   "last_seen": "2026-12-04T20:06:26-05:00",
    "history": [],
    "priority": {
     "score": 69,
@@ -10921,7 +12172,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-02T00:56:40-05:00",
+    "checked_at": "2026-12-04T20:06:53-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -10956,7 +12207,7 @@
    },
    "discovered_at": "2026-11-22T15:49:46-05:00",
    "updated_at": "2026-11-22T15:49:46-05:00",
-   "last_verified": "2026-12-02T00:56:40-05:00",
+   "last_verified": "2026-12-04T20:06:53-05:00",
    "last_seen": "2026-11-25T06:28:59-05:00",
    "history": [],
    "priority": {
@@ -11115,7 +12366,7 @@
    "discovered_at": "2026-11-26T09:00:43-05:00",
    "updated_at": "2026-11-27T14:35:39-05:00",
    "last_verified": "2026-12-04T01:54:58-05:00",
-   "last_seen": "2026-12-04T12:08:42-05:00",
+   "last_seen": "2026-12-04T20:06:26-05:00",
    "history": [
     {
      "at": "2026-11-27T14:35:39-05:00",
@@ -11564,7 +12815,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-02T00:56:45-05:00",
+    "checked_at": "2026-12-04T20:06:57-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -11599,7 +12850,7 @@
    },
    "discovered_at": "2026-11-20T16:55:49-05:00",
    "updated_at": "2026-11-20T16:55:49-05:00",
-   "last_verified": "2026-12-02T00:56:45-05:00",
+   "last_verified": "2026-12-04T20:06:57-05:00",
    "last_seen": "2026-11-25T06:28:59-05:00",
    "history": [],
    "priority": {
@@ -12363,7 +13614,7 @@
    "discovered_at": "2026-11-18T17:21:45-05:00",
    "updated_at": "2026-11-18T17:21:45-05:00",
    "last_verified": "2026-12-04T12:08:52-05:00",
-   "last_seen": "2026-12-04T12:08:42-05:00",
+   "last_seen": "2026-12-04T20:06:26-05:00",
    "history": [],
    "priority": {
     "score": 68,
@@ -12631,7 +13882,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-01T02:02:21-05:00",
+    "checked_at": "2026-12-04T20:06:35-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -12666,7 +13917,7 @@
    },
    "discovered_at": "2026-11-27T21:48:11-05:00",
    "updated_at": "2026-11-27T21:48:11-05:00",
-   "last_verified": "2026-12-01T02:02:21-05:00",
+   "last_verified": "2026-12-04T20:06:35-05:00",
    "last_seen": "2026-12-04T12:08:42-05:00",
    "history": [],
    "priority": {
@@ -13095,8 +14346,8 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-02T00:56:38-05:00",
-    "link_ok": null,
+    "checked_at": "2026-12-04T20:06:51-05:00",
+    "link_ok": true,
     "official_domain": false,
     "terms_found": false,
     "link_failures": 0
@@ -13130,7 +14381,7 @@
    },
    "discovered_at": "2026-12-02T00:56:38-05:00",
    "updated_at": "2026-12-02T00:56:38-05:00",
-   "last_verified": "2026-12-02T00:56:38-05:00",
+   "last_verified": "2026-12-04T20:06:51-05:00",
    "last_seen": "2026-12-02T00:56:38-05:00",
    "history": [],
    "priority": {
@@ -13420,7 +14671,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-02T00:56:43-05:00",
+    "checked_at": "2026-12-04T20:06:55-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -13455,7 +14706,7 @@
    },
    "discovered_at": "2026-11-21T15:41:35-05:00",
    "updated_at": "2026-11-21T15:41:35-05:00",
-   "last_verified": "2026-12-02T00:56:43-05:00",
+   "last_verified": "2026-12-04T20:06:55-05:00",
    "last_seen": "2026-11-29T08:34:38-05:00",
    "history": [
     {
@@ -13614,7 +14865,7 @@
    "discovered_at": "2026-11-18T16:18:52-05:00",
    "updated_at": "2026-11-18T16:18:52-05:00",
    "last_verified": "2026-12-03T02:42:52-05:00",
-   "last_seen": "2026-12-04T01:54:28-05:00",
+   "last_seen": "2026-12-04T20:06:26-05:00",
    "history": [],
    "priority": {
     "score": 67,
@@ -14262,6 +15513,158 @@
       "points": 10,
       "max": 10,
       "note": "bogota"
+     },
+     "credibilidad": {
+      "points": 6,
+      "max": 10,
+      "note": "pendiente"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_2ccb1d950dbf",
+   "title": "Roldanillo recibe la Caravana Solidaria para la reactivación del municipio; Gobernación invita a participar",
+   "summary": "Esta jornada tendrá presentaciones culturales, oferta gastronómica, emprendimientos locales y música.",
+   "section": "estado",
+   "category": "emprendimiento",
+   "tags": [
+    "Emprendimiento"
+   ],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Organizador no identificado",
+    "type": "desconocido",
+    "domain": null,
+    "known": false
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": true,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "regional",
+    "cities": [
+     "Cali",
+     "Palmira"
+    ]
+   },
+   "requirements": [],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-04T17:52:01-05:00",
+    "start": "2026-08-10",
+    "end": null,
+    "draw": null
+   },
+   "status": "sin_confirmar",
+   "gov": {
+    "program_status": "sin_confirmar",
+    "entity": "Organizador no identificado"
+   },
+   "offer": null,
+   "verification": {
+    "status": "pendiente",
+    "reasons": [
+     "Organizador no identificado con certeza."
+    ],
+    "checked_at": "2026-12-04T20:06:28-05:00",
+    "link_ok": null,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.elpais.com.co/valle/roldanillo-recibe-la-caravana-solidaria-para-la-reactivacion-del-municipio-gobernacion-invita-a-participar-0401.html",
+    "participate": "https://www.elpais.com.co/valle/roldanillo-recibe-la-caravana-solidaria-para-la-reactivacion-del-municipio-gobernacion-invita-a-participar-0401.html",
+    "terms": null,
+    "official": null,
+    "image": "https://www.elpais.com.co/resizer/v2/PLFKCSHFRRGQJFIMCSOARTSII4.jpeg?auth=ffc1143cb70989285f96888b037fa48549a11bc8d1ef8db5fbe8b819a8910037&smart=true&quality=75&width=1280&height=720"
+   },
+   "sources": [
+    {
+     "url": "https://www.elpais.com.co/valle/roldanillo-recibe-la-caravana-solidaria-para-la-reactivacion-del-municipio-gobernacion-invita-a-participar-0401.html",
+     "name": "El País Cali (feed)",
+     "type": "news",
+     "seen_at": "2026-12-04T20:06:28-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 0.45,
+    "model": null
+   },
+   "discovered_at": "2026-12-04T20:06:28-05:00",
+   "updated_at": "2026-12-04T20:06:28-05:00",
+   "last_verified": "2026-12-04T20:06:28-05:00",
+   "last_seen": "2026-12-04T20:06:28-05:00",
+   "history": [],
+   "priority": {
+    "score": 66,
+    "level": "media",
+    "breakdown": {
+     "valor": {
+      "points": 14,
+      "max": 25,
+      "note": "valor no publicado (estimado por tipo de premio)"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 13,
+      "max": 15,
+      "note": "registro"
+     },
+     "vigencia": {
+      "points": 5,
+      "max": 10,
+      "note": "sin fecha límite publicada"
+     },
+     "cobertura": {
+      "points": 5,
+      "max": 10,
+      "note": "regional"
      },
      "credibilidad": {
       "points": 6,
@@ -15335,7 +16738,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-01T02:02:25-05:00",
+    "checked_at": "2026-12-04T20:06:39-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -15370,7 +16773,7 @@
    },
    "discovered_at": "2026-11-27T21:48:12-05:00",
    "updated_at": "2026-11-27T21:48:12-05:00",
-   "last_verified": "2026-12-01T02:02:25-05:00",
+   "last_verified": "2026-12-04T20:06:39-05:00",
    "last_seen": "2026-12-04T12:08:42-05:00",
    "history": [],
    "priority": {
@@ -16761,7 +18164,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-02T00:56:40-05:00",
+    "checked_at": "2026-12-04T20:06:53-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -16796,7 +18199,7 @@
    },
    "discovered_at": "2026-11-21T15:41:33-05:00",
    "updated_at": "2026-11-21T15:41:33-05:00",
-   "last_verified": "2026-12-02T00:56:40-05:00",
+   "last_verified": "2026-12-04T20:06:53-05:00",
    "last_seen": "2026-11-22T07:43:01-05:00",
    "history": [],
    "priority": {
@@ -17372,7 +18775,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-01T02:02:22-05:00",
+    "checked_at": "2026-12-04T20:06:37-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -17407,7 +18810,7 @@
    },
    "discovered_at": "2026-11-27T21:48:11-05:00",
    "updated_at": "2026-11-27T21:48:11-05:00",
-   "last_verified": "2026-12-01T02:02:22-05:00",
+   "last_verified": "2026-12-04T20:06:37-05:00",
    "last_seen": "2026-11-28T08:12:55-05:00",
    "history": [],
    "priority": {
@@ -17763,6 +19166,161 @@
    }
   },
   {
+   "id": "op_dd6897c13a52",
+   "title": "Subsidio familiar de las cajas de compensación: quiénes lo perderían desde 2027 con la Ley de Rescate",
+   "summary": "Trabajadores afiliados a Compensar, Cafam, Colsubsidio y más podrían dejar de recibir la cuota monetaria si se aprueba la reforma.",
+   "section": "estado",
+   "category": "cajas",
+   "tags": [
+    "Cajas de compensación"
+   ],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Organizador no identificado",
+    "type": "desconocido",
+    "domain": null,
+    "known": false
+   },
+   "prize": {
+    "description": null,
+    "value_cop": 7500,
+    "value_text": "$7.500",
+    "value_source": "noticia",
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": false,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": 60,
+    "age_text": "mayores de 60 años",
+    "coverage": "bogota",
+    "cities": [
+     "Bogotá"
+    ]
+   },
+   "requirements": [
+    "La modificación, incluida en el artículo 33 del proyecto, establece nuevos requisitos para recibir este beneficio.",
+    "Esto significa que, aunque uno de los integrantes de la pareja cumpla individualmente el requisito salarial, perdería el derecho al beneficio si los ingresos conjuntos superan el límite establecido en el proyecto.",
+    "La cuota se reconoce por las personas que cumplen los requisitos establecidos, entre ellas hijos menores de edad, hijos o hermanos en condición de discapacidad y padres mayores de 60 años que dependan económicamente…"
+   ],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-03T18:06:00-05:00",
+    "start": null,
+    "end": null,
+    "draw": null
+   },
+   "status": "activa",
+   "gov": {
+    "program_status": "abierta",
+    "entity": "Organizador no identificado"
+   },
+   "offer": null,
+   "verification": {
+    "status": "no_verificable",
+    "reasons": [
+     "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
+    ],
+    "checked_at": "2026-12-04T20:06:32-05:00",
+    "link_ok": null,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.bloomberglinea.com/latinoamerica/colombia/subsidio-familiar-de-las-cajas-de-compensacion-quienes-lo-perderian-desde-2027-con-la-ley-de-rescate/",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://www.bloomberglinea.com/resizer/v2/OLE44TX47BHTDNSILNI7T3XEXE.jpg?auth=4ee5383f8eaaf9dcbf447951359e1881f4f35423ba65834e22fe726f7946f914&width=1200&height=630&quality=80&smart=true"
+   },
+   "sources": [
+    {
+     "url": "https://www.bloomberglinea.com/latinoamerica/colombia/subsidio-familiar-de-las-cajas-de-compensacion-quienes-lo-perderian-desde-2027-con-la-ley-de-rescate/",
+     "name": "Noticias · cajas de compensación",
+     "type": "news",
+     "seen_at": "2026-12-04T20:06:32-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2026-12-04T20:06:32-05:00",
+   "updated_at": "2026-12-04T20:06:32-05:00",
+   "last_verified": "2026-12-04T20:06:32-05:00",
+   "last_seen": "2026-12-04T20:06:32-05:00",
+   "history": [],
+   "priority": {
+    "score": 61,
+    "level": "media",
+    "breakdown": {
+     "valor": {
+      "points": 7,
+      "max": 25,
+      "note": "valor publicado 7.500 COP"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 14,
+      "max": 15,
+      "note": "pocos requisitos"
+     },
+     "vigencia": {
+      "points": 5,
+      "max": 10,
+      "note": "sin fecha límite publicada"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "bogota"
+     },
+     "credibilidad": {
+      "points": 2,
+      "max": 10,
+      "note": "no_verificable"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
    "id": "op_ea6ab16c60db",
    "title": "Abelardo de la Espriella propuso “salario solidario” en el que participarían Cajas de Compensación",
    "summary": "La propuesta abre interrogantes sobre la discusión del salario mínimo.",
@@ -17829,7 +19387,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-01T02:02:23-05:00",
+    "checked_at": "2026-12-04T20:06:37-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -17864,7 +19422,7 @@
    },
    "discovered_at": "2026-11-27T21:48:11-05:00",
    "updated_at": "2026-11-27T21:48:11-05:00",
-   "last_verified": "2026-12-01T02:02:23-05:00",
+   "last_verified": "2026-12-04T20:06:37-05:00",
    "last_seen": "2026-11-28T08:12:55-05:00",
    "history": [],
    "priority": {
@@ -18125,7 +19683,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-01T02:02:28-05:00",
+    "checked_at": "2026-12-04T20:06:44-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -18160,7 +19718,7 @@
    },
    "discovered_at": "2026-11-27T21:48:14-05:00",
    "updated_at": "2026-11-27T21:48:14-05:00",
-   "last_verified": "2026-12-01T02:02:28-05:00",
+   "last_verified": "2026-12-04T20:06:44-05:00",
    "last_seen": "2026-11-27T21:48:14-05:00",
    "history": [],
    "priority": {
@@ -18364,165 +19922,6 @@
       "points": 1,
       "max": 5,
       "note": "sin términos enlazados"
-     }
-    }
-   }
-  },
-  {
-   "id": "op_ffba126da5a4",
-   "title": "Cashback Adicional Mi Bolsillo Terpel",
-   "summary": "Combustibles líquidos, aceites lubricantes, gas natural vehicular, etc. Ofrecemos variadas opciones para el consumo de combustible.",
-   "section": "bonos",
-   "category": "bono_gasolina",
-   "tags": [
-    "Bonos de gasolina",
-    "Cashback y reembolsos",
-    "Dinero en efectivo",
-    "Transporte y gasolina"
-   ],
-   "kind": "Beneficio",
-   "organizer": {
-    "name": "Terpel",
-    "type": "combustible",
-    "domain": "terpel.com",
-    "known": true
-   },
-   "prize": {
-    "description": null,
-    "value_cop": 1000000,
-    "value_text": "$1.000.000",
-    "value_source": "pagina_oficial",
-    "winners": null,
-    "odds_text": null
-   },
-   "cost": {
-    "type": "requiere_compra",
-    "label": "Requiere compra",
-    "free": false,
-    "certainty": "explicito",
-    "requires_purchase": true,
-    "requires_registration": false,
-    "requires_social": false,
-    "requires_activity": false,
-    "requires_subscription": false,
-    "requires_deposit": false,
-    "purchase_threshold_text": null,
-    "notes": [
-     "La fuente indica condición de compra: «cashback»."
-    ]
-   },
-   "eligibility": {
-    "who": null,
-    "min_age": null,
-    "age_text": null,
-    "coverage": "nacional",
-    "cities": [
-     "Bogotá"
-    ]
-   },
-   "requirements": [
-    "La actividad está dirigida a los participantes con usuario activo en la APP móvil TERPEL, que tengan habilitada la funcionalidad Mi Bolsillo Terpel.",
-    "El participante que decida participar deberá seguir el siguiente paso a paso:",
-    "El participante deberá efectuar una transacción en \"Llenar Bolsillo\" en la sección Mi Bolsillo de la APP móvil TERPEL."
-   ],
-   "documents": [],
-   "steps": [
-    "Realizar una transacción de \"Llenar Bolsillo\" : El participante deberá efectuar una transacción en \"Llenar Bolsillo\" en la sección Mi Bolsillo de la APP móvil TERPEL. Únicamente serán tenidas en cuenta las transacciones realizadas y…"
-   ],
-   "steps_source": "pagina_oficial",
-   "dates": {
-    "published": null,
-    "start": null,
-    "end": null,
-    "draw": null
-   },
-   "status": "activa",
-   "gov": null,
-   "offer": null,
-   "verification": {
-    "status": "verificada",
-    "reasons": [
-     "El enlace pertenece a un dominio oficial del organizador.",
-     "Proviene de una fuente oficial configurada.",
-     "Tiene términos y condiciones consultables.",
-     "El enlace respondió correctamente en la última verificación."
-    ],
-    "checked_at": "2026-12-04T01:54:40-05:00",
-    "link_ok": true,
-    "official_domain": true,
-    "terms_found": true,
-    "link_failures": 0
-   },
-   "risk": {
-    "level": "bajo",
-    "flags": [],
-    "sensitive_data_warning": false
-   },
-   "urls": {
-    "source": "https://www.terpel.com/terminos-legales-folder/terminos-y-condiciones-cashback-adicional-mi-bolsillo-terpel",
-    "participate": "https://www.terpel.com/terminos-legales-folder/terminos-y-condiciones-cashback-adicional-mi-bolsillo-terpel",
-    "terms": "https://www.terpel.com/terminos-legales-folder/terminos-y-condiciones-cashback-adicional-mi-bolsillo-terpel",
-    "official": null,
-    "image": "https://portalcolombia.terpel.com/static/images/terpel_logo_og.png"
-   },
-   "sources": [
-    {
-     "url": "https://www.terpel.com/terminos-legales-folder/terminos-y-condiciones-cashback-adicional-mi-bolsillo-terpel",
-     "name": "Terpel · términos de campañas (oficial)",
-     "type": "official",
-     "seen_at": "2026-11-18T16:18:58-05:00"
-    }
-   ],
-   "language": "es",
-   "translated": false,
-   "extraction": {
-    "method": "heuristica",
-    "relevance": 1.0,
-    "model": null
-   },
-   "discovered_at": "2026-11-18T16:18:58-05:00",
-   "updated_at": "2026-11-18T16:18:58-05:00",
-   "last_verified": "2026-12-04T01:54:40-05:00",
-   "last_seen": "2026-12-04T12:08:42-05:00",
-   "history": [],
-   "priority": {
-    "score": 60,
-    "level": "media",
-    "breakdown": {
-     "valor": {
-      "points": 12,
-      "max": 25,
-      "note": "valor publicado 1.000.000 COP"
-     },
-     "gratuidad": {
-      "points": 4,
-      "max": 25,
-      "note": "requiere_compra"
-     },
-     "facilidad": {
-      "points": 14,
-      "max": 15,
-      "note": "pocos requisitos"
-     },
-     "vigencia": {
-      "points": 5,
-      "max": 10,
-      "note": "sin fecha límite publicada"
-     },
-     "cobertura": {
-      "points": 10,
-      "max": 10,
-      "note": "nacional"
-     },
-     "credibilidad": {
-      "points": 10,
-      "max": 10,
-      "note": "verificada"
-     },
-     "claridad": {
-      "points": 5,
-      "max": 5,
-      "note": "términos publicados"
      }
     }
    }
@@ -18985,6 +20384,179 @@
    }
   },
   {
+   "id": "op_ffba126da5a4",
+   "title": "promocional Cashback Adicional Mi Bolsillo Terpel",
+   "summary": "Combustibles líquidos, aceites lubricantes, gas natural vehicular, etc. Ofrecemos variadas opciones para el consumo de combustible.",
+   "section": "bonos",
+   "category": "bono_gasolina",
+   "tags": [
+    "Bonos de gasolina",
+    "Cashback y reembolsos",
+    "Dinero en efectivo",
+    "Transporte y gasolina"
+   ],
+   "kind": "Beneficio",
+   "organizer": {
+    "name": "Terpel",
+    "type": "combustible",
+    "domain": "terpel.com",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": 1000000,
+    "value_text": "$1.000.000",
+    "value_source": "pagina_oficial",
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "requiere_compra",
+    "label": "Requiere compra",
+    "free": false,
+    "certainty": "explicito",
+    "requires_purchase": true,
+    "requires_registration": false,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "La fuente indica condición de compra: «cashback»."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "nacional",
+    "cities": [
+     "Bogotá"
+    ]
+   },
+   "requirements": [
+    "La actividad está dirigida a los participantes con usuario activo en la APP móvil TERPEL, que tengan habilitada la funcionalidad Mi Bolsillo Terpel.",
+    "El participante que decida participar deberá seguir el siguiente paso a paso:",
+    "El participante deberá efectuar una transacción en \"Llenar Bolsillo\" en la sección Mi Bolsillo de la APP móvil TERPEL."
+   ],
+   "documents": [],
+   "steps": [
+    "Realizar una transacción de \"Llenar Bolsillo\" : El participante deberá efectuar una transacción en \"Llenar Bolsillo\" en la sección Mi Bolsillo de la APP móvil TERPEL. Únicamente serán tenidas en cuenta las transacciones realizadas y…"
+   ],
+   "steps_source": "pagina_oficial",
+   "dates": {
+    "published": null,
+    "start": null,
+    "end": null,
+    "draw": null
+   },
+   "status": "activa",
+   "gov": null,
+   "offer": null,
+   "verification": {
+    "status": "verificada",
+    "reasons": [
+     "El enlace pertenece a un dominio oficial del organizador.",
+     "Proviene de una fuente oficial configurada.",
+     "Tiene términos y condiciones consultables.",
+     "El enlace respondió correctamente en la última verificación."
+    ],
+    "checked_at": "2026-12-04T20:06:29-05:00",
+    "link_ok": true,
+    "official_domain": true,
+    "terms_found": true,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.terpel.com/terminos-legales-folder/terminos-y-condiciones-actividad-promocional-cashback-adicional-mi-bolsillo-terpel",
+    "participate": "https://www.terpel.com/terminos-legales-folder/terminos-y-condiciones-actividad-promocional-cashback-adicional-mi-bolsillo-terpel",
+    "terms": "https://www.terpel.com/terminos-legales-folder/terminos-y-condiciones-actividad-promocional-cashback-adicional-mi-bolsillo-terpel",
+    "official": null,
+    "image": "https://portalcolombia.terpel.com/static/images/terpel_logo_og.png"
+   },
+   "sources": [
+    {
+     "url": "https://www.terpel.com/terminos-legales-folder/terminos-y-condiciones-cashback-adicional-mi-bolsillo-terpel",
+     "name": "Terpel · términos de campañas (oficial)",
+     "type": "official",
+     "seen_at": "2026-11-18T16:18:58-05:00"
+    },
+    {
+     "url": "https://www.terpel.com/terminos-legales-folder/terminos-y-condiciones-actividad-promocional-cashback-adicional-mi-bolsillo-terpel",
+     "name": "Terpel · términos de campañas (oficial)",
+     "type": "official",
+     "seen_at": "2026-12-04T20:06:29-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2026-11-18T16:18:58-05:00",
+   "updated_at": "2026-12-04T20:06:29-05:00",
+   "last_verified": "2026-12-04T20:06:29-05:00",
+   "last_seen": "2026-12-04T20:06:29-05:00",
+   "history": [
+    {
+     "at": "2026-12-04T20:06:29-05:00",
+     "field": "urls.participate",
+     "label": "Enlace de participación",
+     "from": "https://www.terpel.com/terminos-legales-folder/terminos-y-condiciones-cashback-adicional-mi-bolsillo-terpel",
+     "to": "https://www.terpel.com/terminos-legales-folder/terminos-y-condiciones-actividad-promocional-cashback-adicional-mi-bolsillo-terpel"
+    }
+   ],
+   "priority": {
+    "score": 60,
+    "level": "media",
+    "breakdown": {
+     "valor": {
+      "points": 12,
+      "max": 25,
+      "note": "valor publicado 1.000.000 COP"
+     },
+     "gratuidad": {
+      "points": 4,
+      "max": 25,
+      "note": "requiere_compra"
+     },
+     "facilidad": {
+      "points": 14,
+      "max": 15,
+      "note": "pocos requisitos"
+     },
+     "vigencia": {
+      "points": 5,
+      "max": 10,
+      "note": "sin fecha límite publicada"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "nacional"
+     },
+     "credibilidad": {
+      "points": 10,
+      "max": 10,
+      "note": "verificada"
+     },
+     "claridad": {
+      "points": 5,
+      "max": 5,
+      "note": "términos publicados"
+     }
+    }
+   }
+  },
+  {
    "id": "op_089ec7286657",
    "title": "1.024 deportistas cartageneros participarán en Liga Callejera de Golito",
    "summary": "La iniciativa del IDER llegará a 64 calles de las tres localidades del Distrito",
@@ -19053,7 +20625,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-01T02:02:31-05:00",
+    "checked_at": "2026-12-04T20:06:46-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -19088,7 +20660,7 @@
    },
    "discovered_at": "2026-11-19T08:25:50-05:00",
    "updated_at": "2026-11-19T08:25:50-05:00",
-   "last_verified": "2026-12-01T02:02:31-05:00",
+   "last_verified": "2026-12-04T20:06:46-05:00",
    "last_seen": "2026-11-19T08:25:50-05:00",
    "history": [],
    "priority": {
@@ -19305,6 +20877,458 @@
    }
   },
   {
+   "id": "op_d2a78ad24457",
+   "title": "Cardique participa en la Gran Vitrina Verde y fortalece su respaldo a los negocios sostenibles",
+   "summary": "La Corporación acompaña en Cali a seis emprendimientos de su jurisdicción, reconocidos como Negocios Verdes, que participan en este encuentro nacional.",
+   "section": "estado",
+   "category": "empleo",
+   "tags": [],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Organizador no identificado",
+    "type": "desconocido",
+    "domain": null,
+    "known": false
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": false,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "regional",
+    "cities": [
+     "Cali",
+     "Cartagena"
+    ]
+   },
+   "requirements": [],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-04T16:01:12-05:00",
+    "start": null,
+    "end": null,
+    "draw": null
+   },
+   "status": "sin_confirmar",
+   "gov": {
+    "program_status": "sin_confirmar",
+    "entity": "Organizador no identificado"
+   },
+   "offer": null,
+   "verification": {
+    "status": "no_verificable",
+    "reasons": [
+     "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
+    ],
+    "checked_at": "2026-12-04T20:06:29-05:00",
+    "link_ok": null,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.eluniversal.com.co/regional/bolivar/2026/12/04/cardique-participa-en-la-gran-vitrina-verde-y-fortalece-su-respaldo-a-los-negocios-sostenibles/",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://www.eluniversal.com.co/resizer/v2/UAR2UJF77RATVMK5PRDVVBBDOQ.jpeg?auth=e62b950e7cb41e42323b5780df06ee85fc89e7617f533fec5be022e18439a7b2&smart=true&width=1200&height=630&quality=70"
+   },
+   "sources": [
+    {
+     "url": "https://www.eluniversal.com.co/regional/bolivar/2026/12/04/cardique-participa-en-la-gran-vitrina-verde-y-fortalece-su-respaldo-a-los-negocios-sostenibles/",
+     "name": "El Universal (feed)",
+     "type": "news",
+     "seen_at": "2026-12-04T20:06:29-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 0.41,
+    "model": null
+   },
+   "discovered_at": "2026-12-04T20:06:29-05:00",
+   "updated_at": "2026-12-04T20:06:29-05:00",
+   "last_verified": "2026-12-04T20:06:29-05:00",
+   "last_seen": "2026-12-04T20:06:29-05:00",
+   "history": [],
+   "priority": {
+    "score": 59,
+    "level": "media",
+    "breakdown": {
+     "valor": {
+      "points": 9,
+      "max": 25,
+      "note": "valor no publicado"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 15,
+      "max": 15,
+      "note": "pocos requisitos"
+     },
+     "vigencia": {
+      "points": 5,
+      "max": 10,
+      "note": "sin fecha límite publicada"
+     },
+     "cobertura": {
+      "points": 5,
+      "max": 10,
+      "note": "regional"
+     },
+     "credibilidad": {
+      "points": 2,
+      "max": 10,
+      "note": "no_verificable"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_c060827d3124",
+   "title": "Noche de Orquestas 2027 en Barranquilla: categorías, premios y cómo inscribirse",
+   "summary": "La convocatoria estará abierta hasta el 23 de diciembre. Los participantes competirán en cinco categorías por premios de $5 millones y un cupo para el Festival de Orquestas 2028.",
+   "section": "concursos",
+   "category": "dinero",
+   "tags": [
+    "Convocatorias públicas"
+   ],
+   "mechanics": [],
+   "kind": "Concurso",
+   "organizer": {
+    "name": "Organizador no identificado",
+    "type": "desconocido",
+    "domain": null,
+    "known": false
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "desconocido",
+    "label": "Costo sin confirmar",
+    "free": false,
+    "certainty": "desconocido",
+    "requires_purchase": null,
+    "requires_registration": true,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": []
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "regional",
+    "cities": [
+     "Barranquilla"
+    ]
+   },
+   "requirements": [
+    "La Noche del Río 2027 prepara una edición especial para recordar a Totó la Momposina Después de diligenciarlo y reunir los documentos solicitados, deberán enviar la documentación al correo electrónico…"
+   ],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-04T15:15:40-05:00",
+    "start": null,
+    "end": "2026-12-23",
+    "draw": null
+   },
+   "status": "activa",
+   "gov": null,
+   "offer": null,
+   "verification": {
+    "status": "pendiente",
+    "reasons": [
+     "Organizador no identificado con certeza."
+    ],
+    "checked_at": "2026-12-04T20:06:29-05:00",
+    "link_ok": null,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.elheraldo.co/sociedad/2026/12/04/noche-de-orquestas-2027-en-barranquilla-categorias-premios-y-como-inscribirse/",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://www.elheraldo.co/resizer/v2/IMCW6YOKIJFGJLIP7FAMNO7JCY.jpeg?smart=true&auth=2653b7e6f64423cebe011160a280a42dcd331ec600f33754d8ebdb66c62da6e7&width=1200&height=675"
+   },
+   "sources": [
+    {
+     "url": "https://www.elheraldo.co/sociedad/2026/12/04/noche-de-orquestas-2027-en-barranquilla-categorias-premios-y-como-inscribirse/",
+     "name": "El Heraldo (feed)",
+     "type": "news",
+     "seen_at": "2026-12-04T20:06:29-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 0.53,
+    "model": null
+   },
+   "discovered_at": "2026-12-04T20:06:29-05:00",
+   "updated_at": "2026-12-04T20:06:29-05:00",
+   "last_verified": "2026-12-04T20:06:29-05:00",
+   "last_seen": "2026-12-04T20:06:29-05:00",
+   "history": [],
+   "priority": {
+    "score": 59,
+    "level": "media",
+    "breakdown": {
+     "valor": {
+      "points": 15,
+      "max": 25,
+      "note": "valor no publicado (estimado por tipo de premio)"
+     },
+     "gratuidad": {
+      "points": 9,
+      "max": 25,
+      "note": "desconocido"
+     },
+     "facilidad": {
+      "points": 13,
+      "max": 15,
+      "note": "registro"
+     },
+     "vigencia": {
+      "points": 10,
+      "max": 10,
+      "note": "vigente (19 días restantes)"
+     },
+     "cobertura": {
+      "points": 5,
+      "max": 10,
+      "note": "regional"
+     },
+     "credibilidad": {
+      "points": 6,
+      "max": 10,
+      "note": "pendiente"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_1699735b1bc7",
+   "title": "Seis negocios sostenibles de Bolívar participaron en la Gran Vitrina Verde en Cali",
+   "summary": "Los emprendimientos respaldados por CARDIQUE se sumaron a una muestra nacional que reúne a más de 400 iniciativas ambientales",
+   "section": "estado",
+   "category": "empleo",
+   "tags": [
+    "Empleo"
+   ],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Organizador no identificado",
+    "type": "desconocido",
+    "domain": null,
+    "known": false
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": false,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "regional",
+    "cities": [
+     "Cali",
+     "Cartagena"
+    ]
+   },
+   "requirements": [
+    "El empresario resaltó la importancia de contar con espacios que permitan visibilizar el trabajo de los emprendimientos y agradeció el acompañamiento de CARDIQUE para participar en esta vitrina nacional."
+   ],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-04T13:45:40-05:00",
+    "start": null,
+    "end": null,
+    "draw": null
+   },
+   "status": "sin_confirmar",
+   "gov": {
+    "program_status": "sin_confirmar",
+    "entity": "Organizador no identificado"
+   },
+   "offer": null,
+   "verification": {
+    "status": "no_verificable",
+    "reasons": [
+     "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
+    ],
+    "checked_at": "2026-12-04T20:06:29-05:00",
+    "link_ok": null,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://caracol.com.co/2026/12/04/seis-negocios-sostenibles-de-bolivar-participaron-en-la-gran-vitrina-verde-en-cali/",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://caracol.com.co/resizer/v2/PZR6QXM2I5GWZNZD623BOADOV4.jpg?auth=62c3bf25fc52515c8bafa9d16e2f876141df0a48c5e7f73df1dc79d9c59e01d7&quality=70&width=1200&height=675&smart=true"
+   },
+   "sources": [
+    {
+     "url": "https://caracol.com.co/2026/12/04/seis-negocios-sostenibles-de-bolivar-participaron-en-la-gran-vitrina-verde-en-cali/",
+     "name": "Caracol Radio (feed)",
+     "type": "news",
+     "seen_at": "2026-12-04T20:06:29-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 0.45,
+    "model": null
+   },
+   "discovered_at": "2026-12-04T20:06:29-05:00",
+   "updated_at": "2026-12-04T20:06:29-05:00",
+   "last_verified": "2026-12-04T20:06:29-05:00",
+   "last_seen": "2026-12-04T20:06:29-05:00",
+   "history": [],
+   "priority": {
+    "score": 59,
+    "level": "media",
+    "breakdown": {
+     "valor": {
+      "points": 9,
+      "max": 25,
+      "note": "valor no publicado"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 15,
+      "max": 15,
+      "note": "pocos requisitos"
+     },
+     "vigencia": {
+      "points": 5,
+      "max": 10,
+      "note": "sin fecha límite publicada"
+     },
+     "cobertura": {
+      "points": 5,
+      "max": 10,
+      "note": "regional"
+     },
+     "credibilidad": {
+      "points": 2,
+      "max": 10,
+      "note": "no_verificable"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
    "id": "op_56de05d024b2",
    "title": "Aqualia abre convocatoria de su Premio de Periodismo 2026: entregará premios de hasta $11 millones",
    "summary": "Los periodistas colombianos tendrán una nueva oportunidad de obtener reconocimiento internacional por sus trabajos sobre el medioambiente y la gestión de los",
@@ -19410,7 +21434,7 @@
    "discovered_at": "2026-11-18T17:21:46-05:00",
    "updated_at": "2026-11-18T17:21:46-05:00",
    "last_verified": "2026-12-04T12:09:07-05:00",
-   "last_seen": "2026-11-19T08:25:49-05:00",
+   "last_seen": "2026-12-04T20:06:26-05:00",
    "history": [],
    "priority": {
     "score": 58,
@@ -19568,6 +21592,152 @@
       "points": 16,
       "max": 25,
       "note": "valor publicado 90.000.000 COP"
+     },
+     "gratuidad": {
+      "points": 9,
+      "max": 25,
+      "note": "desconocido"
+     },
+     "facilidad": {
+      "points": 15,
+      "max": 15,
+      "note": "pocos requisitos"
+     },
+     "vigencia": {
+      "points": 6,
+      "max": 10,
+      "note": "abre próximamente"
+     },
+     "cobertura": {
+      "points": 5,
+      "max": 10,
+      "note": "regional"
+     },
+     "credibilidad": {
+      "points": 6,
+      "max": 10,
+      "note": "pendiente"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_1fdf4ef6d96b",
+   "title": "Ider lanza concurso Mejor Fotografía Deportiva Premio Julio Castaño",
+   "summary": "El Ider premiará la mejor fotografía deportiva en 2026. Visibilizar el deporte local es lo que busca resaltar el Ider.",
+   "section": "concursos",
+   "category": "viajes",
+   "tags": [],
+   "mechanics": [
+    "creativo"
+   ],
+   "kind": "Concurso",
+   "organizer": {
+    "name": "Ider",
+    "type": "desconocido",
+    "domain": null,
+    "known": false
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "desconocido",
+    "label": "Costo sin confirmar",
+    "free": false,
+    "certainty": "desconocido",
+    "requires_purchase": null,
+    "requires_registration": false,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": []
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "regional",
+    "cities": [
+     "Cartagena"
+    ]
+   },
+   "requirements": [],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-02T11:25:02-05:00",
+    "start": "2026-12-15",
+    "end": null,
+    "draw": null
+   },
+   "status": "proxima",
+   "gov": null,
+   "offer": null,
+   "verification": {
+    "status": "pendiente",
+    "reasons": [
+     "Organizador no identificado con certeza."
+    ],
+    "checked_at": "2026-12-04T20:06:33-05:00",
+    "link_ok": null,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.eluniversal.com.co/deportes/2026/12/02/ider-lanza-concurso-mejor-fotografia-deportiva-premio-julio-castano/",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://www.eluniversal.com.co/resizer/v2/JQJOMDAAM5EHRCGUSFI6IJKQ54.jpeg?auth=f69e1f93339d64c55afc5629fd723ff6c43f79429e94f15890a66b27a9fc1472&smart=true&width=1200&height=630&quality=70"
+   },
+   "sources": [
+    {
+     "url": "https://www.eluniversal.com.co/deportes/2026/12/02/ider-lanza-concurso-mejor-fotografia-deportiva-premio-julio-castano/",
+     "name": "Noticias · concurso de fotografía premio",
+     "type": "news",
+     "seen_at": "2026-12-04T20:06:33-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 0.94,
+    "model": null
+   },
+   "discovered_at": "2026-12-04T20:06:33-05:00",
+   "updated_at": "2026-12-04T20:06:33-05:00",
+   "last_verified": "2026-12-04T20:06:33-05:00",
+   "last_seen": "2026-12-04T20:06:33-05:00",
+   "history": [],
+   "priority": {
+    "score": 58,
+    "level": "media",
+    "breakdown": {
+     "valor": {
+      "points": 16,
+      "max": 25,
+      "note": "valor no publicado (estimado por tipo de premio)"
      },
      "gratuidad": {
       "points": 9,
@@ -19879,7 +22049,7 @@
    "discovered_at": "2026-11-18T16:18:40-05:00",
    "updated_at": "2026-11-18T16:18:40-05:00",
    "last_verified": "2026-12-03T02:42:38-05:00",
-   "last_seen": "2026-12-04T12:08:42-05:00",
+   "last_seen": "2026-12-04T20:06:26-05:00",
    "history": [],
    "priority": {
     "score": 57,
@@ -20513,7 +22683,7 @@
    "discovered_at": "2026-11-18T16:18:39-05:00",
    "updated_at": "2026-11-18T16:18:39-05:00",
    "last_verified": "2026-12-03T02:42:36-05:00",
-   "last_seen": "2026-12-04T12:08:42-05:00",
+   "last_seen": "2026-12-04T20:06:26-05:00",
    "history": [],
    "priority": {
     "score": 57,
@@ -20679,7 +22849,7 @@
    "discovered_at": "2026-11-18T16:19:08-05:00",
    "updated_at": "2026-11-18T16:19:08-05:00",
    "last_verified": "2026-12-04T01:54:44-05:00",
-   "last_seen": "2026-12-02T00:56:34-05:00",
+   "last_seen": "2026-12-04T20:06:26-05:00",
    "history": [],
    "priority": {
     "score": 57,
@@ -20946,7 +23116,7 @@
      "El enlace pertenece a un dominio oficial del organizador.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-01T02:02:21-05:00",
+    "checked_at": "2026-12-04T20:06:35-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -20981,7 +23151,7 @@
    },
    "discovered_at": "2026-11-20T08:04:55-05:00",
    "updated_at": "2026-11-20T08:04:55-05:00",
-   "last_verified": "2026-12-01T02:02:21-05:00",
+   "last_verified": "2026-12-04T20:06:35-05:00",
    "last_seen": "2026-11-21T15:41:32-05:00",
    "history": [],
    "priority": {
@@ -21393,7 +23563,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-01T02:02:31-05:00",
+    "checked_at": "2026-12-04T20:06:47-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -21428,7 +23598,7 @@
    },
    "discovered_at": "2026-11-23T22:00:24-05:00",
    "updated_at": "2026-11-23T22:00:24-05:00",
-   "last_verified": "2026-12-01T02:02:31-05:00",
+   "last_verified": "2026-12-04T20:06:47-05:00",
    "last_seen": "2026-11-23T22:00:24-05:00",
    "history": [],
    "priority": {
@@ -22255,7 +24425,7 @@
    "discovered_at": "2026-11-18T16:18:36-05:00",
    "updated_at": "2026-11-28T16:49:59-05:00",
    "last_verified": "2026-12-03T02:42:55-05:00",
-   "last_seen": "2026-12-04T12:08:42-05:00",
+   "last_seen": "2026-12-04T20:06:26-05:00",
    "history": [
     {
      "at": "2026-11-28T16:49:59-05:00",
@@ -22422,7 +24592,7 @@
    "discovered_at": "2026-11-18T17:21:48-05:00",
    "updated_at": "2026-11-18T17:21:48-05:00",
    "last_verified": "2026-12-04T12:09:14-05:00",
-   "last_seen": "2026-12-04T12:08:42-05:00",
+   "last_seen": "2026-12-04T20:06:26-05:00",
    "history": [],
    "priority": {
     "score": 55,
@@ -22569,7 +24739,7 @@
    "discovered_at": "2026-11-20T16:55:50-05:00",
    "updated_at": "2026-11-20T16:55:50-05:00",
    "last_verified": "2026-12-02T00:56:58-05:00",
-   "last_seen": "2026-12-02T00:56:34-05:00",
+   "last_seen": "2026-12-04T20:06:26-05:00",
    "history": [
     {
      "at": "2026-11-21T07:49:39-05:00",
@@ -22743,7 +24913,7 @@
    "discovered_at": "2026-11-18T16:18:38-05:00",
    "updated_at": "2026-11-18T16:18:38-05:00",
    "last_verified": "2026-12-03T02:42:35-05:00",
-   "last_seen": "2026-12-04T12:08:42-05:00",
+   "last_seen": "2026-12-04T20:06:26-05:00",
    "history": [],
    "priority": {
     "score": 55,
@@ -22911,7 +25081,7 @@
    "discovered_at": "2026-11-18T16:18:44-05:00",
    "updated_at": "2026-11-18T16:18:44-05:00",
    "last_verified": "2026-12-03T02:42:45-05:00",
-   "last_seen": "2026-12-04T12:08:42-05:00",
+   "last_seen": "2026-12-04T20:06:26-05:00",
    "history": [],
    "priority": {
     "score": 54,
@@ -23066,7 +25236,7 @@
    "discovered_at": "2026-11-26T18:06:34-05:00",
    "updated_at": "2026-11-26T18:06:34-05:00",
    "last_verified": "2026-12-02T00:56:55-05:00",
-   "last_seen": "2026-12-02T00:56:34-05:00",
+   "last_seen": "2026-12-04T20:06:26-05:00",
    "history": [],
    "priority": {
     "score": 54,
@@ -23893,7 +26063,7 @@
    "discovered_at": "2026-11-18T16:18:37-05:00",
    "updated_at": "2026-11-18T16:18:37-05:00",
    "last_verified": "2026-12-02T00:56:58-05:00",
-   "last_seen": "2026-12-04T12:08:42-05:00",
+   "last_seen": "2026-12-04T20:06:26-05:00",
    "history": [],
    "priority": {
     "score": 53,
@@ -24046,7 +26216,7 @@
    "discovered_at": "2026-12-03T02:42:35-05:00",
    "updated_at": "2026-12-03T02:42:35-05:00",
    "last_verified": "2026-12-03T02:42:35-05:00",
-   "last_seen": "2026-12-03T02:42:35-05:00",
+   "last_seen": "2026-12-04T20:06:26-05:00",
    "history": [],
    "priority": {
     "score": 52,
@@ -24218,7 +26388,7 @@
    "discovered_at": "2026-11-26T18:06:31-05:00",
    "updated_at": "2026-11-26T18:06:31-05:00",
    "last_verified": "2026-12-02T00:56:49-05:00",
-   "last_seen": "2026-12-04T12:08:42-05:00",
+   "last_seen": "2026-12-04T20:06:26-05:00",
    "history": [
     {
      "at": "2026-12-02T00:56:59-05:00",
@@ -24934,7 +27104,7 @@
      "Tiene términos y condiciones consultables.",
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-01T02:02:31-05:00",
+    "checked_at": "2026-12-04T20:06:47-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": true,
@@ -24969,8 +27139,8 @@
    },
    "discovered_at": "2026-11-25T06:29:00-05:00",
    "updated_at": "2026-11-25T06:29:00-05:00",
-   "last_verified": "2026-12-01T02:02:31-05:00",
-   "last_seen": "2026-12-02T00:56:34-05:00",
+   "last_verified": "2026-12-04T20:06:47-05:00",
+   "last_seen": "2026-12-04T20:06:26-05:00",
    "history": [],
    "priority": {
     "score": 51,
@@ -25137,7 +27307,7 @@
    "discovered_at": "2026-11-18T16:18:42-05:00",
    "updated_at": "2026-11-18T16:18:42-05:00",
    "last_verified": "2026-12-03T02:42:39-05:00",
-   "last_seen": "2026-12-04T12:08:42-05:00",
+   "last_seen": "2026-12-04T20:06:26-05:00",
    "history": [],
    "priority": {
     "score": 51,
@@ -25172,6 +27342,152 @@
       "points": 6,
       "max": 10,
       "note": "pendiente"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_8043e2d7a155",
+   "title": "Salario que gana un bombero en Bogotá 2026: tabla de escala salarial según nivel del cargo",
+   "summary": "La remuneración mensual de estos trabajadores se establece anualmente y está categorizado según cargos por nivel, grado y código.",
+   "section": "concursos",
+   "category": "otros_premios",
+   "tags": [],
+   "mechanics": [],
+   "kind": "Concurso",
+   "organizer": {
+    "name": "Organizador no identificado",
+    "type": "desconocido",
+    "domain": null,
+    "known": false
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "desconocido",
+    "label": "Costo sin confirmar",
+    "free": false,
+    "certainty": "desconocido",
+    "requires_purchase": null,
+    "requires_registration": false,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": []
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "bogota",
+    "cities": [
+     "Bogotá"
+    ]
+   },
+   "requirements": [
+    "Por su parte, los voluntarios corresponden a asociaciones sin ánimo de lucro que cumplen con los requisitos para prestar este servicio de forma intencional."
+   ],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-04T12:19:28-05:00",
+    "start": null,
+    "end": null,
+    "draw": null
+   },
+   "status": "sin_confirmar",
+   "gov": null,
+   "offer": null,
+   "verification": {
+    "status": "no_verificable",
+    "reasons": [
+     "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
+    ],
+    "checked_at": "2026-12-04T20:06:30-05:00",
+    "link_ok": null,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.tropicanafm.com/2026/salario-que-gana-un-bombero-en-bogota-2026-tabla-de-escala-salarial-segun-nivel-del-cargo-482581.html",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://www.tropicanafm.com/wp-content/uploads/2026/12/04/04122026-Salario-Bomberos-Bogota-2026.jpg"
+   },
+   "sources": [
+    {
+     "url": "https://www.tropicanafm.com/2026/salario-que-gana-un-bombero-en-bogota-2026-tabla-de-escala-salarial-segun-nivel-del-cargo-482581.html",
+     "name": "Tropicana (feed)",
+     "type": "news",
+     "seen_at": "2026-12-04T20:06:30-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 0.57,
+    "model": null
+   },
+   "discovered_at": "2026-12-04T20:06:30-05:00",
+   "updated_at": "2026-12-04T20:06:30-05:00",
+   "last_verified": "2026-12-04T20:06:30-05:00",
+   "last_seen": "2026-12-04T20:06:30-05:00",
+   "history": [],
+   "priority": {
+    "score": 51,
+    "level": "media",
+    "breakdown": {
+     "valor": {
+      "points": 9,
+      "max": 25,
+      "note": "valor no publicado"
+     },
+     "gratuidad": {
+      "points": 9,
+      "max": 25,
+      "note": "desconocido"
+     },
+     "facilidad": {
+      "points": 15,
+      "max": 15,
+      "note": "pocos requisitos"
+     },
+     "vigencia": {
+      "points": 5,
+      "max": 10,
+      "note": "sin fecha límite publicada"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "bogota"
+     },
+     "credibilidad": {
+      "points": 2,
+      "max": 10,
+      "note": "no_verificable"
      },
      "claridad": {
       "points": 1,
@@ -25260,7 +27576,7 @@
      "Tiene términos y condiciones consultables.",
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-01T02:02:27-05:00",
+    "checked_at": "2026-12-04T20:06:42-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": true,
@@ -25295,7 +27611,7 @@
    },
    "discovered_at": "2026-11-27T21:48:13-05:00",
    "updated_at": "2026-11-27T21:48:13-05:00",
-   "last_verified": "2026-12-01T02:02:27-05:00",
+   "last_verified": "2026-12-04T20:06:42-05:00",
    "last_seen": "2026-12-04T12:08:42-05:00",
    "history": [],
    "priority": {
@@ -25681,6 +27997,162 @@
    }
   },
   {
+   "id": "op_e622304a9b72",
+   "title": "La edición 43 de los Premios India Catalina abre su convocatoria con 76 categorías",
+   "summary": "Los Premios India Catalina incorporan el uso creativo de inteligencia artificial, separan las categorías reality y concurso, suman el reconocimiento al host de vodcast y maquillaje como nueva categoría. Las postulaciones estarán abiertas hasta el 5 de febrero de 2027.",
+   "section": "concursos",
+   "category": "entradas",
+   "tags": [
+    "Ciencia e innovación",
+    "Convocatorias públicas",
+    "Entradas a eventos",
+    "Entretenimiento"
+   ],
+   "mechanics": [],
+   "kind": "Concurso",
+   "organizer": {
+    "name": "Organizador no identificado",
+    "type": "desconocido",
+    "domain": null,
+    "known": false
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "desconocido",
+    "label": "Costo sin confirmar",
+    "free": false,
+    "certainty": "desconocido",
+    "requires_purchase": null,
+    "requires_registration": true,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": []
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "regional",
+    "cities": [
+     "Barranquilla",
+     "Cartagena"
+    ]
+   },
+   "requirements": [
+    "Juliana García, actriz revelación del año, destaca por su talento y un mensaje claro sobre identidad La principal novedad es Mejor Microdrama, dirigida a ficciones seriadas con episodios de uno a siete minutos y al…",
+    "Para esta nueva edición, se detallan mejor sus definiciones, requisitos y criterios de evaluación.",
+    "Sus aportes y los del Primer Consejo Audiovisual permitieron revisar categorías, requisitos y procedimientos con representantes de canales, empresas, productoras, universidades, agencias, asociaciones profesionales y…",
+    "Podrán participar canales, plataformas, productoras, universidades y creadores digitales que cumplan el Reglamento General.",
+    "El listado de categorías, requisitos y condiciones de inscripción estará disponible en la página web oficial de los premios ."
+   ],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-04T15:53:23-05:00",
+    "start": "2026-12-03",
+    "end": "2027-02-05",
+    "draw": null
+   },
+   "status": "activa",
+   "gov": null,
+   "offer": null,
+   "verification": {
+    "status": "pendiente",
+    "reasons": [
+     "Organizador no identificado con certeza."
+    ],
+    "checked_at": "2026-12-04T20:06:30-05:00",
+    "link_ok": null,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.elheraldo.co/sociedad/2026/12/04/la-edicion-43-de-los-premios-india-catalina-abre-su-convocatoria-con-76-categorias/",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://www.elheraldo.co/resizer/v2/PQZDHHZORNANNOXE52RQXJ4F4Q.jpeg?smart=true&auth=e8234b8de8d5b4dea87aff5e53e9b3238a5fcf0cd1c4edd6e9c1bb4973ed6558&width=1200&height=675"
+   },
+   "sources": [
+    {
+     "url": "https://www.elheraldo.co/sociedad/2026/12/04/la-edicion-43-de-los-premios-india-catalina-abre-su-convocatoria-con-76-categorias/",
+     "name": "Noticias · abre concurso premios",
+     "type": "news",
+     "seen_at": "2026-12-04T20:06:30-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2026-12-04T20:06:30-05:00",
+   "updated_at": "2026-12-04T20:06:30-05:00",
+   "last_verified": "2026-12-04T20:06:30-05:00",
+   "last_seen": "2026-12-04T20:06:30-05:00",
+   "history": [],
+   "priority": {
+    "score": 49,
+    "level": "media",
+    "breakdown": {
+     "valor": {
+      "points": 9,
+      "max": 25,
+      "note": "valor no publicado"
+     },
+     "gratuidad": {
+      "points": 9,
+      "max": 25,
+      "note": "desconocido"
+     },
+     "facilidad": {
+      "points": 11,
+      "max": 15,
+      "note": "registro"
+     },
+     "vigencia": {
+      "points": 8,
+      "max": 10,
+      "note": "vigente (63 días restantes)"
+     },
+     "cobertura": {
+      "points": 5,
+      "max": 10,
+      "note": "regional"
+     },
+     "credibilidad": {
+      "points": 6,
+      "max": 10,
+      "note": "pendiente"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
    "id": "op_495cb95882cc",
    "title": "The New York Times insistió en que Abelardo de La Espriella sí le dijo a Washington que no era posible que militares estadounidenses…",
    "summary": "El medio norteamericano respaldó a su periodista y corresponsal Julie Turkewitz, mientras que el secretario de Guerra de los EE. UU. Pete Hegseth se mostró del lado del jefe de Estado colombiano",
@@ -25954,7 +28426,7 @@
    "discovered_at": "2026-11-28T08:12:55-05:00",
    "updated_at": "2026-11-28T08:12:55-05:00",
    "last_verified": "2026-12-02T00:56:57-05:00",
-   "last_seen": "2026-12-02T00:56:34-05:00",
+   "last_seen": "2026-12-04T20:06:26-05:00",
    "history": [],
    "priority": {
     "score": 49,
@@ -26380,7 +28852,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-02T00:56:41-05:00",
+    "checked_at": "2026-12-04T20:06:53-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -26415,7 +28887,7 @@
    },
    "discovered_at": "2026-11-22T15:49:46-05:00",
    "updated_at": "2026-11-22T15:49:46-05:00",
-   "last_verified": "2026-12-02T00:56:41-05:00",
+   "last_verified": "2026-12-04T20:06:53-05:00",
    "last_seen": "2026-11-22T21:54:42-05:00",
    "history": [
     {
@@ -26686,7 +29158,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-01T02:02:27-05:00",
+    "checked_at": "2026-12-04T20:06:42-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -26721,7 +29193,7 @@
    },
    "discovered_at": "2026-11-27T21:48:13-05:00",
    "updated_at": "2026-11-27T21:48:13-05:00",
-   "last_verified": "2026-12-01T02:02:27-05:00",
+   "last_verified": "2026-12-04T20:06:42-05:00",
    "last_seen": "2026-12-04T12:08:42-05:00",
    "history": [],
    "priority": {
@@ -27146,11 +29618,11 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-01T02:02:26-05:00",
+    "checked_at": "2026-12-04T20:06:40-05:00",
     "link_ok": false,
     "official_domain": false,
     "terms_found": false,
-    "link_failures": 2
+    "link_failures": 3
    },
    "risk": {
     "level": "bajo",
@@ -27181,7 +29653,7 @@
    },
    "discovered_at": "2026-11-27T21:48:12-05:00",
    "updated_at": "2026-11-27T21:48:12-05:00",
-   "last_verified": "2026-12-01T02:02:26-05:00",
+   "last_verified": "2026-12-04T20:06:40-05:00",
    "last_seen": "2026-12-01T02:02:01-05:00",
    "history": [],
    "priority": {
@@ -27294,7 +29766,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-02T00:56:42-05:00",
+    "checked_at": "2026-12-04T20:06:54-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -27329,7 +29801,7 @@
    },
    "discovered_at": "2026-11-21T15:41:34-05:00",
    "updated_at": "2026-11-21T15:41:34-05:00",
-   "last_verified": "2026-12-02T00:56:42-05:00",
+   "last_verified": "2026-12-04T20:06:54-05:00",
    "last_seen": "2026-11-22T21:54:42-05:00",
    "history": [],
    "priority": {
@@ -28030,7 +30502,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-01T02:02:24-05:00",
+    "checked_at": "2026-12-04T20:06:38-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -28065,7 +30537,7 @@
    },
    "discovered_at": "2026-11-27T21:48:11-05:00",
    "updated_at": "2026-11-27T21:48:11-05:00",
-   "last_verified": "2026-12-01T02:02:24-05:00",
+   "last_verified": "2026-12-04T20:06:38-05:00",
    "last_seen": "2026-11-27T21:48:11-05:00",
    "history": [],
    "priority": {
@@ -29168,7 +31640,7 @@
    "discovered_at": "2026-11-28T08:12:55-05:00",
    "updated_at": "2026-11-28T08:12:55-05:00",
    "last_verified": "2026-12-02T00:56:57-05:00",
-   "last_seen": "2026-12-02T00:56:34-05:00",
+   "last_seen": "2026-12-04T20:06:26-05:00",
    "history": [],
    "priority": {
     "score": 42,
@@ -29441,7 +31913,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-01T02:02:25-05:00",
+    "checked_at": "2026-12-04T20:06:40-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -29476,7 +31948,7 @@
    },
    "discovered_at": "2026-11-27T21:48:11-05:00",
    "updated_at": "2026-11-27T21:48:11-05:00",
-   "last_verified": "2026-12-01T02:02:25-05:00",
+   "last_verified": "2026-12-04T20:06:40-05:00",
    "last_seen": "2026-12-04T12:08:42-05:00",
    "history": [],
    "priority": {
@@ -29638,7 +32110,7 @@
    "discovered_at": "2026-11-28T16:50:00-05:00",
    "updated_at": "2026-11-28T16:50:00-05:00",
    "last_verified": "2026-12-03T02:42:56-05:00",
-   "last_seen": "2026-12-04T12:08:42-05:00",
+   "last_seen": "2026-12-04T20:06:26-05:00",
    "history": [],
    "priority": {
     "score": 42,
@@ -29920,7 +32392,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-01T02:02:26-05:00",
+    "checked_at": "2026-12-04T20:06:41-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -29961,7 +32433,7 @@
    },
    "discovered_at": "2026-11-24T19:52:52-05:00",
    "updated_at": "2026-11-27T21:48:11-05:00",
-   "last_verified": "2026-12-01T02:02:26-05:00",
+   "last_verified": "2026-12-04T20:06:41-05:00",
    "last_seen": "2026-11-29T08:34:38-05:00",
    "history": [
     {
@@ -30253,7 +32725,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-01T02:02:21-05:00",
+    "checked_at": "2026-12-04T20:06:36-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -30288,7 +32760,7 @@
    },
    "discovered_at": "2026-11-29T08:34:38-05:00",
    "updated_at": "2026-11-29T08:34:38-05:00",
-   "last_verified": "2026-12-01T02:02:21-05:00",
+   "last_verified": "2026-12-04T20:06:36-05:00",
    "last_seen": "2026-11-29T08:34:38-05:00",
    "history": [],
    "priority": {
@@ -30407,7 +32879,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-02T00:56:45-05:00",
+    "checked_at": "2026-12-04T20:06:58-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -30442,7 +32914,7 @@
    },
    "discovered_at": "2026-11-21T15:41:34-05:00",
    "updated_at": "2026-11-21T15:41:34-05:00",
-   "last_verified": "2026-12-02T00:56:45-05:00",
+   "last_verified": "2026-12-04T20:06:58-05:00",
    "last_seen": "2026-11-23T09:51:36-05:00",
    "history": [],
    "priority": {
@@ -30613,7 +33085,7 @@
    "discovered_at": "2026-11-24T19:52:52-05:00",
    "updated_at": "2026-11-28T08:12:55-05:00",
    "last_verified": "2026-12-02T00:56:57-05:00",
-   "last_seen": "2026-12-02T00:56:34-05:00",
+   "last_seen": "2026-12-04T20:06:26-05:00",
    "history": [
     {
      "at": "2026-11-28T08:12:55-05:00",
@@ -30731,7 +33203,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-01T02:02:20-05:00",
+    "checked_at": "2026-12-04T20:06:34-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -30766,7 +33238,7 @@
    },
    "discovered_at": "2026-11-20T08:04:54-05:00",
    "updated_at": "2026-11-20T08:04:54-05:00",
-   "last_verified": "2026-12-01T02:02:20-05:00",
+   "last_verified": "2026-12-04T20:06:34-05:00",
    "last_seen": "2026-12-04T12:08:42-05:00",
    "history": [],
    "priority": {
@@ -31040,7 +33512,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-01T02:02:27-05:00",
+    "checked_at": "2026-12-04T20:06:42-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -31075,7 +33547,7 @@
    },
    "discovered_at": "2026-11-27T21:48:13-05:00",
    "updated_at": "2026-11-27T21:48:13-05:00",
-   "last_verified": "2026-12-01T02:02:27-05:00",
+   "last_verified": "2026-12-04T20:06:42-05:00",
    "last_seen": "2026-11-27T21:48:13-05:00",
    "history": [],
    "priority": {
@@ -31498,7 +33970,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-02T00:56:45-05:00",
+    "checked_at": "2026-12-04T20:06:59-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -31533,7 +34005,7 @@
    },
    "discovered_at": "2026-11-21T15:41:34-05:00",
    "updated_at": "2026-11-21T15:41:34-05:00",
-   "last_verified": "2026-12-02T00:56:45-05:00",
+   "last_verified": "2026-12-04T20:06:59-05:00",
    "last_seen": "2026-11-22T21:54:42-05:00",
    "history": [],
    "priority": {
@@ -31650,7 +34122,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-02T00:56:43-05:00",
+    "checked_at": "2026-12-04T20:06:56-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -31691,7 +34163,7 @@
    },
    "discovered_at": "2026-11-21T07:49:31-05:00",
    "updated_at": "2026-11-21T07:49:31-05:00",
-   "last_verified": "2026-12-02T00:56:43-05:00",
+   "last_verified": "2026-12-04T20:06:56-05:00",
    "last_seen": "2026-11-22T07:43:01-05:00",
    "history": [],
    "priority": {
@@ -31986,7 +34458,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-02T00:56:41-05:00",
+    "checked_at": "2026-12-04T20:06:54-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -32021,7 +34493,7 @@
    },
    "discovered_at": "2026-11-22T15:49:46-05:00",
    "updated_at": "2026-11-22T15:49:46-05:00",
-   "last_verified": "2026-12-02T00:56:41-05:00",
+   "last_verified": "2026-12-04T20:06:54-05:00",
    "last_seen": "2026-11-23T09:51:36-05:00",
    "history": [],
    "priority": {
@@ -35423,7 +37895,7 @@
    "discovered_at": "2026-11-18T16:19:10-05:00",
    "updated_at": "2026-11-18T16:19:10-05:00",
    "last_verified": "2026-11-26T09:01:15-05:00",
-   "last_seen": "2026-12-02T00:56:34-05:00",
+   "last_seen": "2026-12-04T20:06:26-05:00",
    "history": [
     {
      "at": "2026-11-26T09:01:27-05:00",
@@ -36994,7 +39466,7 @@
    "discovered_at": "2026-11-27T21:48:11-05:00",
    "updated_at": "2026-11-27T21:48:11-05:00",
    "last_verified": "2026-11-29T08:34:44-05:00",
-   "last_seen": "2026-12-04T12:08:42-05:00",
+   "last_seen": "2026-12-04T20:06:26-05:00",
    "history": [
     {
      "at": "2026-11-30T10:46:05-05:00",
@@ -37492,7 +39964,7 @@
    "discovered_at": "2026-11-18T16:18:43-05:00",
    "updated_at": "2026-11-18T16:18:43-05:00",
    "last_verified": "2026-11-25T06:29:41-05:00",
-   "last_seen": "2026-12-04T12:08:42-05:00",
+   "last_seen": "2026-12-04T20:06:26-05:00",
    "history": [
     {
      "at": "2026-11-26T09:01:27-05:00",
@@ -38342,7 +40814,7 @@
    "discovered_at": "2026-11-18T16:19:12-05:00",
    "updated_at": "2026-11-18T16:19:12-05:00",
    "last_verified": "2026-11-30T10:43:13-05:00",
-   "last_seen": "2026-12-02T00:56:34-05:00",
+   "last_seen": "2026-12-04T20:06:26-05:00",
    "history": [
     {
      "at": "2026-12-01T02:02:31-05:00",
@@ -38511,7 +40983,7 @@
    "discovered_at": "2026-11-18T16:18:55-05:00",
    "updated_at": "2026-11-18T16:18:55-05:00",
    "last_verified": "2026-11-19T17:17:31-05:00",
-   "last_seen": "2026-12-04T12:08:42-05:00",
+   "last_seen": "2026-12-04T20:06:26-05:00",
    "history": [
     {
      "at": "2026-11-20T08:04:57-05:00",
@@ -39150,7 +41622,7 @@
    "discovered_at": "2026-11-18T17:21:43-05:00",
    "updated_at": "2026-11-18T17:21:43-05:00",
    "last_verified": "2026-11-20T22:17:49-05:00",
-   "last_seen": "2026-12-02T00:56:34-05:00",
+   "last_seen": "2026-12-04T20:06:26-05:00",
    "history": [
     {
      "at": "2026-11-21T07:49:39-05:00",
@@ -40542,7 +43014,7 @@
    "discovered_at": "2026-11-18T17:21:34-05:00",
    "updated_at": "2026-11-18T17:21:34-05:00",
    "last_verified": "2026-11-25T23:15:42-05:00",
-   "last_seen": "2026-12-04T12:08:42-05:00",
+   "last_seen": "2026-12-04T20:06:26-05:00",
    "history": [
     {
      "at": "2026-11-26T09:01:27-05:00",

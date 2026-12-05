@@ -1,59 +1,59 @@
 {
  "engine_version": "1.0.0",
- "generated_at": "2026-12-04T12:09:22-05:00",
+ "generated_at": "2026-12-04T20:06:59-05:00",
  "timezone": "America/Bogota",
  "schedule": {
   "cron_utc": "17 */2 * * *",
   "description": "Cada 2 horas, minuto 17 (horas impares en Bogotá)",
-  "next_run_at": "2026-12-04T13:17:00-05:00"
+  "next_run_at": "2026-12-04T21:17:00-05:00"
  },
  "last_run": {
-  "id": "20261204-120424",
-  "started_at": "2026-12-04T12:04:24-05:00",
-  "finished_at": "2026-12-04T12:09:22-05:00",
-  "duration_s": 298.1,
+  "id": "20261204-200210",
+  "started_at": "2026-12-04T20:02:10-05:00",
+  "finished_at": "2026-12-04T20:06:59-05:00",
+  "duration_s": 289.0,
   "status": "parcial",
   "trigger": "schedule",
-  "new": 7,
-  "updated": 2,
-  "discarded": 47,
-  "sources_checked": 92,
-  "sources_ok": 83,
-  "run_url": "https://github.com/Daniel01010101010101/opportunities/actions/runs/47382925501"
+  "new": 16,
+  "updated": 1,
+  "discarded": 76,
+  "sources_checked": 98,
+  "sources_ok": 91,
+  "run_url": "https://github.com/Daniel01010101010101/opportunities/actions/runs/47458587803"
  },
- "last_success_at": "2026-12-04T12:09:22-05:00",
- "last_new_opportunity_at": "2026-12-04T12:08:46-05:00",
+ "last_success_at": "2026-12-04T20:06:59-05:00",
+ "last_new_opportunity_at": "2026-12-04T20:06:33-05:00",
  "sources": {
   "configured": 219,
-  "checked_last_run": 92,
-  "ok_last_run": 83,
-  "failed_last_run": 3,
+  "checked_last_run": 98,
+  "ok_last_run": 91,
+  "failed_last_run": 1,
   "discovered": 9,
-  "with_errors": 4
+  "with_errors": 3
  },
  "counts": {
-  "total": 254,
-  "active": 205,
-  "new_24h": 14,
-  "verified": 54,
-  "pending": 100,
-  "unverifiable": 51,
+  "total": 270,
+  "active": 221,
+  "new_24h": 30,
+  "verified": 60,
+  "pending": 106,
+  "unverifiable": 55,
   "expired": 48,
   "withdrawn": 1,
   "archived": 0,
   "by_section": {
-   "concursos": 19,
+   "concursos": 23,
    "bonos": 24,
    "ofertas": 38,
-   "estado": 124
+   "estado": 136
   },
   "by_priority": {
-   "alta": 66,
-   "media": 112,
+   "alta": 74,
+   "media": 120,
    "baja": 27
   },
-  "free": 124,
-  "expiring_7d": 18
+  "free": 136,
+  "expiring_7d": 19
  },
  "llm": {
   "enabled": false,
@@ -67,5 +67,5 @@
   "telegram": false,
   "email": false
  },
- "message": "Búsqueda completada con 3 fuente(s) con error; el resto se procesó normalmente."
+ "message": "Búsqueda completada con 1 fuente(s) con error; el resto se procesó normalmente."
 }
