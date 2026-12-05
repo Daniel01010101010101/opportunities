@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T20:06:59-05:00",
+ "generated_at": "2026-12-05T05:55:10-05:00",
  "count": 270,
  "items": [
   {
@@ -146,7 +146,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (16 días restantes)"
+      "note": "vigente (15 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -302,169 +302,12 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (14 días restantes)"
+      "note": "vigente (13 días restantes)"
      },
      "cobertura": {
       "points": 10,
       "max": 10,
       "note": "bogota"
-     },
-     "credibilidad": {
-      "points": 10,
-      "max": 10,
-      "note": "verificada"
-     },
-     "claridad": {
-      "points": 1,
-      "max": 5,
-      "note": "sin términos enlazados"
-     }
-    }
-   }
-  },
-  {
-   "id": "op_0dd55fd3bdde",
-   "title": "Becas JICA 2027: oportunidad de capacitación en Japón para Bogotá",
-   "summary": "¿Te imaginas viajar a Japón para fortalecer tus conocimientos, descubrir nuevas experiencias y compartir lo aprendido con tu comunidad? Esta oportunidad puede abrirte las puertas a una experiencia de formación internacional.",
-   "section": "estado",
-   "category": "becas",
-   "tags": [
-    "Becas y educación"
-   ],
-   "mechanics": [],
-   "kind": "Programa público",
-   "organizer": {
-    "name": "Alcaldía de Bogotá",
-    "type": "gobierno",
-    "domain": "bogota.gov.co",
-    "known": true
-   },
-   "prize": {
-    "description": null,
-    "value_cop": null,
-    "value_text": null,
-    "value_source": null,
-    "winners": null,
-    "odds_text": null
-   },
-   "cost": {
-    "type": "gratis_registro",
-    "label": "Gratis con registro",
-    "free": true,
-    "certainty": "inferido",
-    "requires_purchase": null,
-    "requires_registration": false,
-    "requires_social": false,
-    "requires_activity": false,
-    "requires_subscription": false,
-    "requires_deposit": false,
-    "purchase_threshold_text": null,
-    "notes": [
-     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
-    ]
-   },
-   "eligibility": {
-    "who": null,
-    "min_age": 21,
-    "age_text": "mayores de 21 años",
-    "coverage": "nacional",
-    "cities": [
-     "Bogotá"
-    ]
-   },
-   "requirements": [
-    "Personas mayores de 21 años, según el curso, con nacionalidad colombiana o japonesa, residentes en Colombia y vinculadas a asociaciones colombo-japonesas.",
-    "También pueden participar personas no Nikkei que desempeñen roles de liderazgo en la cooperación con Japón.",
-    "Contar con carta de recomendación de una organización Nikkei, formación académica según el curso, dominio suficiente de inglés o japonés y participación activa en asociaciones colombo-japonesas."
-   ],
-   "documents": [],
-   "steps": [],
-   "steps_source": null,
-   "dates": {
-    "published": "2026-11-19T14:54:21-05:00",
-    "start": null,
-    "end": "2026-12-04",
-    "draw": null
-   },
-   "status": "activa",
-   "gov": {
-    "program_status": "abierta",
-    "entity": "Alcaldía de Bogotá"
-   },
-   "offer": null,
-   "verification": {
-    "status": "verificada",
-    "reasons": [
-     "El enlace pertenece a un dominio oficial del organizador.",
-     "Proviene de una fuente oficial configurada.",
-     "El enlace respondió correctamente en la última verificación."
-    ],
-    "checked_at": "2026-12-02T00:56:57-05:00",
-    "link_ok": true,
-    "official_domain": true,
-    "terms_found": false,
-    "link_failures": 0
-   },
-   "risk": {
-    "level": "bajo",
-    "flags": [],
-    "sensitive_data_warning": false
-   },
-   "urls": {
-    "source": "https://bogota.gov.co/boletin-oferta-internacional/becas-jica-2027-capacitacion-en-japon-para-la-comunidad-nikkei",
-    "participate": "https://bogota.gov.co/boletin-oferta-internacional/becas-jica-2027-capacitacion-en-japon-para-la-comunidad-nikkei",
-    "terms": null,
-    "official": null,
-    "image": "https://bogota.gov.co/sites/default/files/2026-11/2026-02-075_home.png"
-   },
-   "sources": [
-    {
-     "url": "https://bogota.gov.co/boletin-oferta-internacional/becas-jica-2027-capacitacion-en-japon-para-la-comunidad-nikkei",
-     "name": "Bogotá.gov.co (oficial)",
-     "type": "official",
-     "seen_at": "2026-11-19T17:17:13-05:00"
-    }
-   ],
-   "language": "es",
-   "translated": false,
-   "extraction": {
-    "method": "heuristica",
-    "relevance": 1.0,
-    "model": null
-   },
-   "discovered_at": "2026-11-19T17:17:13-05:00",
-   "updated_at": "2026-11-19T17:17:13-05:00",
-   "last_verified": "2026-12-02T00:56:57-05:00",
-   "last_seen": "2026-11-20T08:04:54-05:00",
-   "history": [],
-   "priority": {
-    "score": 82,
-    "level": "alta",
-    "breakdown": {
-     "valor": {
-      "points": 16,
-      "max": 25,
-      "note": "valor no publicado (estimado por tipo de premio)"
-     },
-     "gratuidad": {
-      "points": 22,
-      "max": 25,
-      "note": "gratis_registro"
-     },
-     "facilidad": {
-      "points": 14,
-      "max": 15,
-      "note": "pocos requisitos"
-     },
-     "vigencia": {
-      "points": 9,
-      "max": 10,
-      "note": "vence en 0 día(s): revisar ya"
-     },
-     "cobertura": {
-      "points": 10,
-      "max": 10,
-      "note": "nacional"
      },
      "credibilidad": {
       "points": 10,
@@ -614,7 +457,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (39 días restantes)"
+      "note": "vigente (38 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -771,7 +614,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (37 días restantes)"
+      "note": "vigente (36 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -902,7 +745,7 @@
    "discovered_at": "2026-12-04T12:08:42-05:00",
    "updated_at": "2026-12-04T12:08:42-05:00",
    "last_verified": "2026-12-04T12:08:42-05:00",
-   "last_seen": "2026-12-04T20:06:26-05:00",
+   "last_seen": "2026-12-05T05:54:44-05:00",
    "history": [],
    "priority": {
     "score": 80,
@@ -926,7 +769,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (49 días restantes)"
+      "note": "vigente (48 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -1172,7 +1015,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-03T02:42:38-05:00",
+    "checked_at": "2026-12-05T05:55:06-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -1207,7 +1050,7 @@
    },
    "discovered_at": "2026-11-18T16:18:44-05:00",
    "updated_at": "2026-11-18T16:18:44-05:00",
-   "last_verified": "2026-12-03T02:42:38-05:00",
+   "last_verified": "2026-12-05T05:55:06-05:00",
    "last_seen": "2026-12-04T20:06:26-05:00",
    "history": [],
    "priority": {
@@ -1452,7 +1295,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (6 días restantes)"
+      "note": "vigente (5 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -1609,7 +1452,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (41 días restantes)"
+      "note": "vigente (40 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -1797,7 +1640,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (90 días restantes)"
+      "note": "vigente (89 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -1926,7 +1769,7 @@
    "discovered_at": "2026-12-04T20:06:28-05:00",
    "updated_at": "2026-12-04T20:06:28-05:00",
    "last_verified": "2026-12-04T20:06:28-05:00",
-   "last_seen": "2026-12-04T20:06:28-05:00",
+   "last_seen": "2026-12-05T05:54:44-05:00",
    "history": [],
    "priority": {
     "score": 78,
@@ -2086,7 +1929,7 @@
    "discovered_at": "2026-12-04T20:06:31-05:00",
    "updated_at": "2026-12-04T20:06:31-05:00",
    "last_verified": "2026-12-04T20:06:31-05:00",
-   "last_seen": "2026-12-04T20:06:31-05:00",
+   "last_seen": "2026-12-05T05:54:44-05:00",
    "history": [],
    "priority": {
     "score": 78,
@@ -2281,7 +2124,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (27 días restantes)"
+      "note": "vigente (26 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -2418,7 +2261,7 @@
    "discovered_at": "2026-11-18T17:21:44-05:00",
    "updated_at": "2026-11-18T17:21:44-05:00",
    "last_verified": "2026-12-04T12:08:54-05:00",
-   "last_seen": "2026-12-04T20:06:26-05:00",
+   "last_seen": "2026-12-05T05:54:44-05:00",
    "history": [],
    "priority": {
     "score": 77,
@@ -2750,7 +2593,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (27 días restantes)"
+      "note": "vigente (26 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -2945,7 +2788,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (16 días restantes)"
+      "note": "vigente (15 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -3100,7 +2943,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (58 días restantes)"
+      "note": "vigente (57 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -3255,7 +3098,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (5 días restantes)"
+      "note": "vigente (4 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -3422,7 +3265,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (75 días restantes)"
+      "note": "vigente (74 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -3554,7 +3397,7 @@
    "discovered_at": "2026-12-04T20:06:27-05:00",
    "updated_at": "2026-12-04T20:06:27-05:00",
    "last_verified": "2026-12-04T20:06:27-05:00",
-   "last_seen": "2026-12-04T20:06:27-05:00",
+   "last_seen": "2026-12-05T05:54:44-05:00",
    "history": [],
    "priority": {
     "score": 76,
@@ -3578,7 +3421,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (18 días restantes)"
+      "note": "vigente (17 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -3746,7 +3589,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (7 días restantes)"
+      "note": "vigente (6 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -3846,7 +3689,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-03T02:42:39-05:00",
+    "checked_at": "2026-12-05T05:55:07-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -3881,7 +3724,7 @@
    },
    "discovered_at": "2026-11-25T16:50:25-05:00",
    "updated_at": "2026-11-25T16:50:25-05:00",
-   "last_verified": "2026-12-03T02:42:39-05:00",
+   "last_verified": "2026-12-05T05:55:07-05:00",
    "last_seen": "2026-12-04T20:06:26-05:00",
    "history": [
     {
@@ -3914,7 +3757,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (5 días restantes)"
+      "note": "vigente (4 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -4074,7 +3917,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (11 días restantes)"
+      "note": "vigente (10 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -4203,7 +4046,7 @@
    "discovered_at": "2026-12-04T01:54:28-05:00",
    "updated_at": "2026-12-04T01:54:28-05:00",
    "last_verified": "2026-12-04T01:54:28-05:00",
-   "last_seen": "2026-12-04T20:06:26-05:00",
+   "last_seen": "2026-12-05T05:54:44-05:00",
    "history": [],
    "priority": {
     "score": 75,
@@ -4227,7 +4070,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (311 días restantes)"
+      "note": "vigente (310 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -4531,7 +4374,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (73 días restantes)"
+      "note": "vigente (72 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -4681,7 +4524,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (88 días restantes)"
+      "note": "vigente (87 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -4808,7 +4651,7 @@
    "discovered_at": "2026-12-04T20:06:30-05:00",
    "updated_at": "2026-12-04T20:06:30-05:00",
    "last_verified": "2026-12-04T20:06:30-05:00",
-   "last_seen": "2026-12-04T20:06:30-05:00",
+   "last_seen": "2026-12-05T05:54:44-05:00",
    "history": [],
    "priority": {
     "score": 75,
@@ -4832,7 +4675,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (56 días restantes)"
+      "note": "vigente (55 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -4962,7 +4805,7 @@
    "discovered_at": "2026-12-04T20:06:32-05:00",
    "updated_at": "2026-12-04T20:06:32-05:00",
    "last_verified": "2026-12-04T20:06:32-05:00",
-   "last_seen": "2026-12-04T20:06:32-05:00",
+   "last_seen": "2026-12-05T05:54:44-05:00",
    "history": [],
    "priority": {
     "score": 75,
@@ -4986,7 +4829,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (54 días restantes)"
+      "note": "vigente (53 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -5117,7 +4960,7 @@
    "discovered_at": "2026-12-04T12:08:43-05:00",
    "updated_at": "2026-12-04T12:08:43-05:00",
    "last_verified": "2026-12-04T12:08:43-05:00",
-   "last_seen": "2026-12-04T20:06:26-05:00",
+   "last_seen": "2026-12-05T05:54:44-05:00",
    "history": [],
    "priority": {
     "score": 75,
@@ -5141,7 +4984,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (38 días restantes)"
+      "note": "vigente (37 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -5460,7 +5303,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (45 días restantes)"
+      "note": "vigente (44 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -5706,7 +5549,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-02T00:56:55-05:00",
+    "checked_at": "2026-12-05T05:54:56-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -5741,7 +5584,7 @@
    },
    "discovered_at": "2026-11-19T17:17:10-05:00",
    "updated_at": "2026-11-19T17:17:10-05:00",
-   "last_verified": "2026-12-02T00:56:55-05:00",
+   "last_verified": "2026-12-05T05:54:56-05:00",
    "last_seen": "2026-11-20T08:04:54-05:00",
    "history": [],
    "priority": {
@@ -5928,7 +5771,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (6 días restantes)"
+      "note": "vigente (5 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -6237,7 +6080,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (69 días restantes)"
+      "note": "vigente (68 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -6550,7 +6393,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (27 días restantes)"
+      "note": "vigente (26 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -6981,7 +6824,7 @@
    "discovered_at": "2026-12-04T20:06:26-05:00",
    "updated_at": "2026-12-04T20:06:26-05:00",
    "last_verified": "2026-12-04T20:06:26-05:00",
-   "last_seen": "2026-12-04T20:06:26-05:00",
+   "last_seen": "2026-12-05T05:54:44-05:00",
    "history": [],
    "priority": {
     "score": 74,
@@ -7176,7 +7019,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (147 días restantes)"
+      "note": "vigente (146 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -7271,7 +7114,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-02T00:56:53-05:00",
+    "checked_at": "2026-12-05T05:54:54-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -7306,7 +7149,7 @@
    },
    "discovered_at": "2026-11-19T17:17:09-05:00",
    "updated_at": "2026-11-19T17:17:09-05:00",
-   "last_verified": "2026-12-02T00:56:53-05:00",
+   "last_verified": "2026-12-05T05:54:54-05:00",
    "last_seen": "2026-11-20T22:17:32-05:00",
    "history": [],
    "priority": {
@@ -7331,7 +7174,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (80 días restantes)"
+      "note": "vigente (79 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -7460,7 +7303,7 @@
    "discovered_at": "2026-12-04T12:08:44-05:00",
    "updated_at": "2026-12-04T12:08:44-05:00",
    "last_verified": "2026-12-04T12:08:44-05:00",
-   "last_seen": "2026-12-04T20:06:26-05:00",
+   "last_seen": "2026-12-05T05:54:44-05:00",
    "history": [],
    "priority": {
     "score": 73,
@@ -7484,7 +7327,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (42 días restantes)"
+      "note": "vigente (41 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -7954,7 +7797,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (67 días restantes)"
+      "note": "vigente (66 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -8211,7 +8054,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-02T00:56:56-05:00",
+    "checked_at": "2026-12-05T05:54:58-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -8258,7 +8101,7 @@
    },
    "discovered_at": "2026-11-26T18:06:33-05:00",
    "updated_at": "2026-11-28T08:12:55-05:00",
-   "last_verified": "2026-12-02T00:56:56-05:00",
+   "last_verified": "2026-12-05T05:54:58-05:00",
    "last_seen": "2026-11-29T16:51:06-05:00",
    "history": [
     {
@@ -8649,7 +8492,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (6 días restantes)"
+      "note": "vigente (5 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -9060,7 +8903,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-02T00:56:54-05:00",
+    "checked_at": "2026-12-05T05:54:55-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -9095,7 +8938,7 @@
    },
    "discovered_at": "2026-11-26T18:06:33-05:00",
    "updated_at": "2026-11-26T18:06:33-05:00",
-   "last_verified": "2026-12-02T00:56:54-05:00",
+   "last_verified": "2026-12-05T05:54:55-05:00",
    "last_seen": "2026-12-02T00:56:34-05:00",
    "history": [],
    "priority": {
@@ -10050,7 +9893,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (26 días restantes)"
+      "note": "vigente (25 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -10146,7 +9989,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-03T02:42:40-05:00",
+    "checked_at": "2026-12-05T05:55:08-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -10181,7 +10024,7 @@
    },
    "discovered_at": "2026-11-25T16:50:26-05:00",
    "updated_at": "2026-11-25T16:50:26-05:00",
-   "last_verified": "2026-12-03T02:42:40-05:00",
+   "last_verified": "2026-12-05T05:55:08-05:00",
    "last_seen": "2026-12-01T02:02:01-05:00",
    "history": [],
    "priority": {
@@ -10206,7 +10049,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (134 días restantes)"
+      "note": "vigente (133 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -11130,7 +10973,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (6 días restantes)"
+      "note": "vigente (5 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -11290,7 +11133,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (12 días restantes)"
+      "note": "vigente (11 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -12366,7 +12209,7 @@
    "discovered_at": "2026-11-26T09:00:43-05:00",
    "updated_at": "2026-11-27T14:35:39-05:00",
    "last_verified": "2026-12-04T01:54:58-05:00",
-   "last_seen": "2026-12-04T20:06:26-05:00",
+   "last_seen": "2026-12-05T05:54:44-05:00",
    "history": [
     {
      "at": "2026-11-27T14:35:39-05:00",
@@ -12412,7 +12255,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (11 días restantes)"
+      "note": "vigente (10 días restantes)"
      },
      "cobertura": {
       "points": 6,
@@ -12964,7 +12807,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-02T00:56:46-05:00",
+    "checked_at": "2026-12-05T05:54:45-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -12999,7 +12842,7 @@
    },
    "discovered_at": "2026-11-20T16:55:51-05:00",
    "updated_at": "2026-11-20T16:55:51-05:00",
-   "last_verified": "2026-12-02T00:56:46-05:00",
+   "last_verified": "2026-12-05T05:54:45-05:00",
    "last_seen": "2026-11-25T06:28:59-05:00",
    "history": [],
    "priority": {
@@ -13113,7 +12956,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-02T00:56:54-05:00",
+    "checked_at": "2026-12-05T05:54:55-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -13148,7 +12991,7 @@
    },
    "discovered_at": "2026-11-20T16:55:54-05:00",
    "updated_at": "2026-11-20T16:55:54-05:00",
-   "last_verified": "2026-12-02T00:56:54-05:00",
+   "last_verified": "2026-12-05T05:54:55-05:00",
    "last_seen": "2026-11-21T21:19:35-05:00",
    "history": [],
    "priority": {
@@ -13489,7 +13332,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (49 días restantes)"
+      "note": "vigente (48 días restantes)"
      },
      "cobertura": {
       "points": 6,
@@ -13614,7 +13457,7 @@
    "discovered_at": "2026-11-18T17:21:45-05:00",
    "updated_at": "2026-11-18T17:21:45-05:00",
    "last_verified": "2026-12-04T12:08:52-05:00",
-   "last_seen": "2026-12-04T20:06:26-05:00",
+   "last_seen": "2026-12-05T05:54:44-05:00",
    "history": [],
    "priority": {
     "score": 68,
@@ -13792,7 +13635,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (15 días restantes)"
+      "note": "vigente (14 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -14252,7 +14095,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (14 días restantes)"
+      "note": "vigente (13 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -15348,7 +15191,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (14 días restantes)"
+      "note": "vigente (13 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -15635,7 +15478,7 @@
    "discovered_at": "2026-12-04T20:06:28-05:00",
    "updated_at": "2026-12-04T20:06:28-05:00",
    "last_verified": "2026-12-04T20:06:28-05:00",
-   "last_seen": "2026-12-04T20:06:28-05:00",
+   "last_seen": "2026-12-05T05:54:44-05:00",
    "history": [],
    "priority": {
     "score": 66,
@@ -16641,7 +16484,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (42 días restantes)"
+      "note": "vigente (41 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -16798,7 +16641,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (16 días restantes)"
+      "note": "vigente (15 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -17273,7 +17116,7 @@
      "vigencia": {
       "points": 9,
       "max": 10,
-      "note": "vence en 1 día(s): revisar ya"
+      "note": "vence en 0 día(s): revisar ya"
      },
      "cobertura": {
       "points": 10,
@@ -17600,7 +17443,7 @@
      "vigencia": {
       "points": 9,
       "max": 10,
-      "note": "vence en 1 día(s): revisar ya"
+      "note": "vence en 0 día(s): revisar ya"
      },
      "cobertura": {
       "points": 10,
@@ -18533,7 +18376,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (11 días restantes)"
+      "note": "vigente (10 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -18925,7 +18768,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-02T00:56:47-05:00",
+    "checked_at": "2026-12-05T05:54:46-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -18960,7 +18803,7 @@
    },
    "discovered_at": "2026-11-20T16:55:49-05:00",
    "updated_at": "2026-11-20T16:55:49-05:00",
-   "last_verified": "2026-12-02T00:56:47-05:00",
+   "last_verified": "2026-12-05T05:54:46-05:00",
    "last_seen": "2026-11-20T22:17:32-05:00",
    "history": [],
    "priority": {
@@ -18985,7 +18828,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (6 días restantes)"
+      "note": "vigente (5 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -19145,7 +18988,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (231 días restantes)"
+      "note": "vigente (230 días restantes)"
      },
      "cobertura": {
       "points": 6,
@@ -19536,7 +19379,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-02T00:56:47-05:00",
+    "checked_at": "2026-12-05T05:54:46-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -19571,7 +19414,7 @@
    },
    "discovered_at": "2026-11-20T16:55:52-05:00",
    "updated_at": "2026-11-20T16:55:52-05:00",
-   "last_verified": "2026-12-02T00:56:47-05:00",
+   "last_verified": "2026-12-05T05:54:46-05:00",
    "last_seen": "2026-11-20T16:55:52-05:00",
    "history": [],
    "priority": {
@@ -19846,7 +19689,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-03T02:42:41-05:00",
+    "checked_at": "2026-12-05T05:55:10-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -19881,7 +19724,7 @@
    },
    "discovered_at": "2026-11-25T16:50:26-05:00",
    "updated_at": "2026-11-25T16:50:26-05:00",
-   "last_verified": "2026-12-03T02:42:41-05:00",
+   "last_verified": "2026-12-05T05:55:10-05:00",
    "last_seen": "2026-11-25T16:50:26-05:00",
    "history": [],
    "priority": {
@@ -20303,7 +20146,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-03T02:42:40-05:00",
+    "checked_at": "2026-12-05T05:55:09-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -20338,7 +20181,7 @@
    },
    "discovered_at": "2026-11-24T10:01:00-05:00",
    "updated_at": "2026-11-24T10:01:00-05:00",
-   "last_verified": "2026-12-03T02:42:40-05:00",
+   "last_verified": "2026-12-05T05:55:09-05:00",
    "last_seen": "2026-11-24T10:01:00-05:00",
    "history": [],
    "priority": {
@@ -20363,7 +20206,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (11 días restantes)"
+      "note": "vigente (10 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -20504,7 +20347,7 @@
    "discovered_at": "2026-11-18T16:18:58-05:00",
    "updated_at": "2026-12-04T20:06:29-05:00",
    "last_verified": "2026-12-04T20:06:29-05:00",
-   "last_seen": "2026-12-04T20:06:29-05:00",
+   "last_seen": "2026-12-05T05:54:44-05:00",
    "history": [
     {
      "at": "2026-12-04T20:06:29-05:00",
@@ -20796,7 +20639,7 @@
      "Tiene términos y condiciones consultables.",
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-02T00:56:50-05:00",
+    "checked_at": "2026-12-05T05:54:51-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": true,
@@ -20831,7 +20674,7 @@
    },
    "discovered_at": "2026-11-26T18:06:32-05:00",
    "updated_at": "2026-11-26T18:06:32-05:00",
-   "last_verified": "2026-12-02T00:56:50-05:00",
+   "last_verified": "2026-12-05T05:54:51-05:00",
    "last_seen": "2026-11-27T14:35:38-05:00",
    "history": [],
    "priority": {
@@ -20982,7 +20825,7 @@
    "discovered_at": "2026-12-04T20:06:29-05:00",
    "updated_at": "2026-12-04T20:06:29-05:00",
    "last_verified": "2026-12-04T20:06:29-05:00",
-   "last_seen": "2026-12-04T20:06:29-05:00",
+   "last_seen": "2026-12-05T05:54:44-05:00",
    "history": [],
    "priority": {
     "score": 59,
@@ -21130,7 +20973,7 @@
    "discovered_at": "2026-12-04T20:06:29-05:00",
    "updated_at": "2026-12-04T20:06:29-05:00",
    "last_verified": "2026-12-04T20:06:29-05:00",
-   "last_seen": "2026-12-04T20:06:29-05:00",
+   "last_seen": "2026-12-05T05:54:44-05:00",
    "history": [],
    "priority": {
     "score": 59,
@@ -21154,7 +20997,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (19 días restantes)"
+      "note": "vigente (18 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -21284,7 +21127,7 @@
    "discovered_at": "2026-12-04T20:06:29-05:00",
    "updated_at": "2026-12-04T20:06:29-05:00",
    "last_verified": "2026-12-04T20:06:29-05:00",
-   "last_seen": "2026-12-04T20:06:29-05:00",
+   "last_seen": "2026-12-05T05:54:44-05:00",
    "history": [],
    "priority": {
     "score": 59,
@@ -21434,7 +21277,7 @@
    "discovered_at": "2026-11-18T17:21:46-05:00",
    "updated_at": "2026-11-18T17:21:46-05:00",
    "last_verified": "2026-12-04T12:09:07-05:00",
-   "last_seen": "2026-12-04T20:06:26-05:00",
+   "last_seen": "2026-12-05T05:54:44-05:00",
    "history": [],
    "priority": {
     "score": 58,
@@ -21458,7 +21301,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (86 días restantes)"
+      "note": "vigente (85 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -22013,7 +21856,7 @@
      "El enlace respondió correctamente en la última verificación.",
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-03T02:42:38-05:00",
+    "checked_at": "2026-12-05T05:55:06-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -22048,8 +21891,8 @@
    },
    "discovered_at": "2026-11-18T16:18:40-05:00",
    "updated_at": "2026-11-18T16:18:40-05:00",
-   "last_verified": "2026-12-03T02:42:38-05:00",
-   "last_seen": "2026-12-04T20:06:26-05:00",
+   "last_verified": "2026-12-05T05:55:06-05:00",
+   "last_seen": "2026-12-05T05:54:44-05:00",
    "history": [],
    "priority": {
     "score": 57,
@@ -22073,7 +21916,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (27 días restantes)"
+      "note": "vigente (26 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -22162,7 +22005,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-02T00:56:57-05:00",
+    "checked_at": "2026-12-05T05:54:59-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -22197,7 +22040,7 @@
    },
    "discovered_at": "2026-11-19T17:17:10-05:00",
    "updated_at": "2026-11-19T17:17:10-05:00",
-   "last_verified": "2026-12-02T00:56:57-05:00",
+   "last_verified": "2026-12-05T05:54:59-05:00",
    "last_seen": "2026-11-19T17:17:10-05:00",
    "history": [],
    "priority": {
@@ -22536,7 +22379,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (12 días restantes)"
+      "note": "vigente (11 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -22647,7 +22490,7 @@
      "El enlace respondió correctamente en la última verificación.",
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-03T02:42:36-05:00",
+    "checked_at": "2026-12-05T05:55:05-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -22682,8 +22525,8 @@
    },
    "discovered_at": "2026-11-18T16:18:39-05:00",
    "updated_at": "2026-11-18T16:18:39-05:00",
-   "last_verified": "2026-12-03T02:42:36-05:00",
-   "last_seen": "2026-12-04T20:06:26-05:00",
+   "last_verified": "2026-12-05T05:55:05-05:00",
+   "last_seen": "2026-12-05T05:54:44-05:00",
    "history": [],
    "priority": {
     "score": 57,
@@ -22707,7 +22550,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (27 días restantes)"
+      "note": "vigente (26 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -23176,7 +23019,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (25 días restantes)"
+      "note": "vigente (24 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -23273,7 +23116,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-02T00:56:46-05:00",
+    "checked_at": "2026-12-05T05:54:45-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -23308,7 +23151,7 @@
    },
    "discovered_at": "2026-11-21T15:41:36-05:00",
    "updated_at": "2026-11-21T15:41:36-05:00",
-   "last_verified": "2026-12-02T00:56:46-05:00",
+   "last_verified": "2026-12-05T05:54:45-05:00",
    "last_seen": "2026-11-21T15:41:36-05:00",
    "history": [],
    "priority": {
@@ -23421,8 +23264,8 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-03T02:42:35-05:00",
-    "link_ok": null,
+    "checked_at": "2026-12-05T05:55:02-05:00",
+    "link_ok": true,
     "official_domain": false,
     "terms_found": false,
     "link_failures": 0
@@ -23456,7 +23299,7 @@
    },
    "discovered_at": "2026-12-03T02:42:35-05:00",
    "updated_at": "2026-12-03T02:42:35-05:00",
-   "last_verified": "2026-12-03T02:42:35-05:00",
+   "last_verified": "2026-12-05T05:55:02-05:00",
    "last_seen": "2026-12-03T02:42:35-05:00",
    "history": [],
    "priority": {
@@ -23481,7 +23324,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (21 días restantes)"
+      "note": "vigente (20 días restantes)"
      },
      "cobertura": {
       "points": 6,
@@ -23623,7 +23466,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (523 días restantes)"
+      "note": "vigente (522 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -24212,7 +24055,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-02T00:56:52-05:00",
+    "checked_at": "2026-12-05T05:54:53-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -24247,7 +24090,7 @@
    },
    "discovered_at": "2026-11-26T18:06:32-05:00",
    "updated_at": "2026-11-26T18:06:32-05:00",
-   "last_verified": "2026-12-02T00:56:52-05:00",
+   "last_verified": "2026-12-05T05:54:53-05:00",
    "last_seen": "2026-11-27T03:47:03-05:00",
    "history": [],
    "priority": {
@@ -24425,7 +24268,7 @@
    "discovered_at": "2026-11-18T16:18:36-05:00",
    "updated_at": "2026-11-28T16:49:59-05:00",
    "last_verified": "2026-12-03T02:42:55-05:00",
-   "last_seen": "2026-12-04T20:06:26-05:00",
+   "last_seen": "2026-12-05T05:54:44-05:00",
    "history": [
     {
      "at": "2026-11-28T16:49:59-05:00",
@@ -24464,7 +24307,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (27 días restantes)"
+      "note": "vigente (26 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -24592,7 +24435,7 @@
    "discovered_at": "2026-11-18T17:21:48-05:00",
    "updated_at": "2026-11-18T17:21:48-05:00",
    "last_verified": "2026-12-04T12:09:14-05:00",
-   "last_seen": "2026-12-04T20:06:26-05:00",
+   "last_seen": "2026-12-05T05:54:44-05:00",
    "history": [],
    "priority": {
     "score": 55,
@@ -24703,7 +24546,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-02T00:56:58-05:00",
+    "checked_at": "2026-12-05T05:55:02-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -24738,7 +24581,7 @@
    },
    "discovered_at": "2026-11-20T16:55:50-05:00",
    "updated_at": "2026-11-20T16:55:50-05:00",
-   "last_verified": "2026-12-02T00:56:58-05:00",
+   "last_verified": "2026-12-05T05:55:02-05:00",
    "last_seen": "2026-12-04T20:06:26-05:00",
    "history": [
     {
@@ -24877,7 +24720,7 @@
      "El enlace respondió correctamente en la última verificación.",
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-03T02:42:35-05:00",
+    "checked_at": "2026-12-05T05:55:03-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -24912,8 +24755,8 @@
    },
    "discovered_at": "2026-11-18T16:18:38-05:00",
    "updated_at": "2026-11-18T16:18:38-05:00",
-   "last_verified": "2026-12-03T02:42:35-05:00",
-   "last_seen": "2026-12-04T20:06:26-05:00",
+   "last_verified": "2026-12-05T05:55:03-05:00",
+   "last_seen": "2026-12-05T05:54:44-05:00",
    "history": [],
    "priority": {
     "score": 55,
@@ -24937,7 +24780,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (27 días restantes)"
+      "note": "vigente (26 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -25081,7 +24924,7 @@
    "discovered_at": "2026-11-18T16:18:44-05:00",
    "updated_at": "2026-11-18T16:18:44-05:00",
    "last_verified": "2026-12-03T02:42:45-05:00",
-   "last_seen": "2026-12-04T20:06:26-05:00",
+   "last_seen": "2026-12-05T05:54:44-05:00",
    "history": [],
    "priority": {
     "score": 54,
@@ -25200,7 +25043,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-02T00:56:55-05:00",
+    "checked_at": "2026-12-05T05:54:57-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -25235,7 +25078,7 @@
    },
    "discovered_at": "2026-11-26T18:06:34-05:00",
    "updated_at": "2026-11-26T18:06:34-05:00",
-   "last_verified": "2026-12-02T00:56:55-05:00",
+   "last_verified": "2026-12-05T05:54:57-05:00",
    "last_seen": "2026-12-04T20:06:26-05:00",
    "history": [],
    "priority": {
@@ -25558,7 +25401,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-02T00:56:52-05:00",
+    "checked_at": "2026-12-05T05:54:53-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -25599,7 +25442,7 @@
    },
    "discovered_at": "2026-11-26T18:06:32-05:00",
    "updated_at": "2026-11-26T18:06:32-05:00",
-   "last_verified": "2026-12-02T00:56:52-05:00",
+   "last_verified": "2026-12-05T05:54:53-05:00",
    "last_seen": "2026-11-27T03:47:03-05:00",
    "history": [],
    "priority": {
@@ -25922,7 +25765,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (10 días restantes)"
+      "note": "vigente (9 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -26027,7 +25870,7 @@
      "El enlace respondió correctamente en la última verificación.",
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-02T00:56:58-05:00",
+    "checked_at": "2026-12-05T05:55:02-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -26062,8 +25905,8 @@
    },
    "discovered_at": "2026-11-18T16:18:37-05:00",
    "updated_at": "2026-11-18T16:18:37-05:00",
-   "last_verified": "2026-12-02T00:56:58-05:00",
-   "last_seen": "2026-12-04T20:06:26-05:00",
+   "last_verified": "2026-12-05T05:55:02-05:00",
+   "last_seen": "2026-12-05T05:54:44-05:00",
    "history": [],
    "priority": {
     "score": 53,
@@ -26087,7 +25930,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (123 días restantes)"
+      "note": "vigente (122 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -26180,8 +26023,8 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-03T02:42:35-05:00",
-    "link_ok": null,
+    "checked_at": "2026-12-05T05:55:04-05:00",
+    "link_ok": true,
     "official_domain": false,
     "terms_found": false,
     "link_failures": 0
@@ -26215,7 +26058,7 @@
    },
    "discovered_at": "2026-12-03T02:42:35-05:00",
    "updated_at": "2026-12-03T02:42:35-05:00",
-   "last_verified": "2026-12-03T02:42:35-05:00",
+   "last_verified": "2026-12-05T05:55:04-05:00",
    "last_seen": "2026-12-04T20:06:26-05:00",
    "history": [],
    "priority": {
@@ -26240,7 +26083,7 @@
      "vigencia": {
       "points": 9,
       "max": 10,
-      "note": "vence en 3 día(s): revisar ya"
+      "note": "vence en 2 día(s): revisar ya"
      },
      "cobertura": {
       "points": 10,
@@ -26352,7 +26195,7 @@
      "El enlace respondió correctamente en la última verificación.",
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-02T00:56:49-05:00",
+    "checked_at": "2026-12-05T05:54:49-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -26387,8 +26230,8 @@
    },
    "discovered_at": "2026-11-26T18:06:31-05:00",
    "updated_at": "2026-11-26T18:06:31-05:00",
-   "last_verified": "2026-12-02T00:56:49-05:00",
-   "last_seen": "2026-12-04T20:06:26-05:00",
+   "last_verified": "2026-12-05T05:54:49-05:00",
+   "last_seen": "2026-12-05T05:54:44-05:00",
    "history": [
     {
      "at": "2026-12-02T00:56:59-05:00",
@@ -26420,7 +26263,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (88 días restantes)"
+      "note": "vigente (87 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -26670,7 +26513,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-02T00:56:54-05:00",
+    "checked_at": "2026-12-05T05:54:56-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -26705,7 +26548,7 @@
    },
    "discovered_at": "2026-11-26T18:06:33-05:00",
    "updated_at": "2026-11-26T18:06:33-05:00",
-   "last_verified": "2026-12-02T00:56:54-05:00",
+   "last_verified": "2026-12-05T05:54:56-05:00",
    "last_seen": "2026-11-27T03:47:03-05:00",
    "history": [],
    "priority": {
@@ -26730,7 +26573,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (38 días restantes)"
+      "note": "vigente (37 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -26814,7 +26657,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-02T00:56:48-05:00",
+    "checked_at": "2026-12-05T05:54:49-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -26849,7 +26692,7 @@
    },
    "discovered_at": "2026-11-20T16:55:49-05:00",
    "updated_at": "2026-11-20T16:55:49-05:00",
-   "last_verified": "2026-12-02T00:56:48-05:00",
+   "last_verified": "2026-12-05T05:54:49-05:00",
    "last_seen": "2026-11-20T22:17:32-05:00",
    "history": [],
    "priority": {
@@ -27271,7 +27114,7 @@
      "El enlace respondió correctamente en la última verificación.",
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-03T02:42:39-05:00",
+    "checked_at": "2026-12-05T05:55:07-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -27306,8 +27149,8 @@
    },
    "discovered_at": "2026-11-18T16:18:42-05:00",
    "updated_at": "2026-11-18T16:18:42-05:00",
-   "last_verified": "2026-12-03T02:42:39-05:00",
-   "last_seen": "2026-12-04T20:06:26-05:00",
+   "last_verified": "2026-12-05T05:55:07-05:00",
+   "last_seen": "2026-12-05T05:54:44-05:00",
    "history": [],
    "priority": {
     "score": 51,
@@ -27331,7 +27174,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (117 días restantes)"
+      "note": "vigente (116 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -27453,7 +27296,7 @@
    "discovered_at": "2026-12-04T20:06:30-05:00",
    "updated_at": "2026-12-04T20:06:30-05:00",
    "last_verified": "2026-12-04T20:06:30-05:00",
-   "last_seen": "2026-12-04T20:06:30-05:00",
+   "last_seen": "2026-12-05T05:54:44-05:00",
    "history": [],
    "priority": {
     "score": 51,
@@ -27493,165 +27336,6 @@
       "points": 1,
       "max": 5,
       "note": "sin términos enlazados"
-     }
-    }
-   }
-  },
-  {
-   "id": "op_fb7170b0805d",
-   "title": "Black Friday 2026 en Colombia: ¿qué tiendas tienen descuentos y dónde encontrar las mejores ofertas?",
-   "summary": "El Black Friday llegará a Colombia este viernes 27 de noviembre con promociones en tecnología, electrodomésticos, moda, artículos para el hogar y más.",
-   "section": "ofertas",
-   "category": "of_tecnologia",
-   "tags": [
-    "Celulares",
-    "Hogar",
-    "Ropa y calzado",
-    "Supermercados",
-    "Tecnología",
-    "Temporadas (Black Friday, Día sin IVA…)"
-   ],
-   "mechanics": [],
-   "kind": "Oferta",
-   "organizer": {
-    "name": "Organizador no identificado",
-    "type": "desconocido",
-    "domain": null,
-    "known": false
-   },
-   "prize": {
-    "description": null,
-    "value_cop": null,
-    "value_text": null,
-    "value_source": null,
-    "winners": null,
-    "odds_text": null
-   },
-   "cost": {
-    "type": "requiere_compra",
-    "label": "Requiere compra",
-    "free": false,
-    "certainty": "explicito",
-    "requires_purchase": true,
-    "requires_registration": false,
-    "requires_social": false,
-    "requires_activity": false,
-    "requires_subscription": false,
-    "requires_deposit": false,
-    "purchase_threshold_text": "$800.000",
-    "notes": [
-     "La fuente indica condición de compra: «descuentos de hasta 50 %».",
-     "Monto mínimo mencionado: $800.000."
-    ]
-   },
-   "eligibility": {
-    "who": null,
-    "min_age": null,
-    "age_text": null,
-    "coverage": "desconocida",
-    "cities": []
-   },
-   "requirements": [],
-   "documents": [],
-   "steps": [],
-   "steps_source": null,
-   "dates": {
-    "published": "2026-11-26T13:42:39-05:00",
-    "start": "2026-11-13",
-    "end": "2026-12-04",
-    "draw": null
-   },
-   "status": "activa",
-   "gov": null,
-   "offer": {
-    "discount_pct": null,
-    "original_price": null,
-    "promo_price": null,
-    "code": null,
-    "pct_verified": false
-   },
-   "verification": {
-    "status": "pendiente",
-    "reasons": [
-     "Tiene términos y condiciones consultables.",
-     "Organizador no identificado con certeza."
-    ],
-    "checked_at": "2026-12-04T20:06:42-05:00",
-    "link_ok": true,
-    "official_domain": false,
-    "terms_found": true,
-    "link_failures": 0
-   },
-   "risk": {
-    "level": "bajo",
-    "flags": [],
-    "sensitive_data_warning": false
-   },
-   "urls": {
-    "source": "https://www.minuto60.com/economia/los-mejores-descuentos-black-friday-colombia-tiendas-descuentos/19660",
-    "participate": null,
-    "terms": "https://www.minuto60.com/terminos-y-condiciones",
-    "official": null,
-    "image": "https://d33tk5b80rpokn.cloudfront.net/images/donde-comprar-en-black-friday-2026-tiendas-y-descuentos-20261126-134229_20261126_134229_twitter.jpg"
-   },
-   "sources": [
-    {
-     "url": "https://www.minuto60.com/economia/los-mejores-descuentos-black-friday-colombia-tiendas-descuentos/19660",
-     "name": "Noticias · Black Friday Colombia",
-     "type": "news",
-     "seen_at": "2026-11-27T21:48:13-05:00"
-    }
-   ],
-   "language": "es",
-   "translated": false,
-   "extraction": {
-    "method": "heuristica",
-    "relevance": 1.0,
-    "model": null
-   },
-   "discovered_at": "2026-11-27T21:48:13-05:00",
-   "updated_at": "2026-11-27T21:48:13-05:00",
-   "last_verified": "2026-12-04T20:06:42-05:00",
-   "last_seen": "2026-12-04T12:08:42-05:00",
-   "history": [],
-   "priority": {
-    "score": 50,
-    "level": "media",
-    "breakdown": {
-     "valor": {
-      "points": 5,
-      "max": 25,
-      "note": "descuento sobre compra"
-     },
-     "gratuidad": {
-      "points": 4,
-      "max": 25,
-      "note": "requiere_compra"
-     },
-     "facilidad": {
-      "points": 15,
-      "max": 15,
-      "note": "pocos requisitos"
-     },
-     "vigencia": {
-      "points": 9,
-      "max": 10,
-      "note": "vence en 0 día(s): revisar ya"
-     },
-     "cobertura": {
-      "points": 6,
-      "max": 10,
-      "note": "desconocida"
-     },
-     "credibilidad": {
-      "points": 6,
-      "max": 10,
-      "note": "pendiente"
-     },
-     "claridad": {
-      "points": 5,
-      "max": 5,
-      "note": "términos publicados"
      }
     }
    }
@@ -27888,7 +27572,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-02T00:56:57-05:00",
+    "checked_at": "2026-12-05T05:55:00-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -27929,7 +27613,7 @@
    },
    "discovered_at": "2026-11-26T18:06:33-05:00",
    "updated_at": "2026-11-28T08:12:56-05:00",
-   "last_verified": "2026-12-02T00:56:57-05:00",
+   "last_verified": "2026-12-05T05:55:00-05:00",
    "last_seen": "2026-12-02T00:56:34-05:00",
    "history": [
     {
@@ -28108,7 +27792,7 @@
    "discovered_at": "2026-12-04T20:06:30-05:00",
    "updated_at": "2026-12-04T20:06:30-05:00",
    "last_verified": "2026-12-04T20:06:30-05:00",
-   "last_seen": "2026-12-04T20:06:30-05:00",
+   "last_seen": "2026-12-05T05:54:44-05:00",
    "history": [],
    "priority": {
     "score": 49,
@@ -28132,7 +27816,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (63 días restantes)"
+      "note": "vigente (62 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -28224,7 +27908,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-02T00:56:51-05:00",
+    "checked_at": "2026-12-05T05:54:52-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -28259,7 +27943,7 @@
    },
    "discovered_at": "2026-11-20T16:55:49-05:00",
    "updated_at": "2026-11-20T16:55:49-05:00",
-   "last_verified": "2026-12-02T00:56:51-05:00",
+   "last_verified": "2026-12-05T05:54:52-05:00",
    "last_seen": "2026-11-21T07:49:31-05:00",
    "history": [],
    "priority": {
@@ -28390,7 +28074,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-02T00:56:57-05:00",
+    "checked_at": "2026-12-05T05:55:00-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -28425,7 +28109,7 @@
    },
    "discovered_at": "2026-11-28T08:12:55-05:00",
    "updated_at": "2026-11-28T08:12:55-05:00",
-   "last_verified": "2026-12-02T00:56:57-05:00",
+   "last_verified": "2026-12-05T05:55:00-05:00",
    "last_seen": "2026-12-04T20:06:26-05:00",
    "history": [],
    "priority": {
@@ -28768,7 +28452,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (6 días restantes)"
+      "note": "vigente (5 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -29523,162 +29207,7 @@
      "vigencia": {
       "points": 9,
       "max": 10,
-      "note": "vence en 2 día(s): revisar ya"
-     },
-     "cobertura": {
-      "points": 6,
-      "max": 10,
-      "note": "desconocida"
-     },
-     "credibilidad": {
-      "points": 6,
-      "max": 10,
-      "note": "pendiente"
-     },
-     "claridad": {
-      "points": 1,
-      "max": 5,
-      "note": "sin términos enlazados"
-     }
-    }
-   }
-  },
-  {
-   "id": "op_28e05b21aeaa",
-   "title": "Black Friday en Colombia: fechas clave y productos con descuentos este 2026",
-   "summary": "Las tiendas y comercios en línea alistan promociones para el fin de semana de descuentos. Los artículos con mayor demanda incluyen tecnología, electrodomésticos y moda",
-   "section": "ofertas",
-   "category": "of_eventos_comerciales",
-   "tags": [
-    "Hogar",
-    "Ropa y calzado",
-    "Tecnología",
-    "Temporadas (Black Friday, Día sin IVA…)"
-   ],
-   "mechanics": [],
-   "kind": "Oferta",
-   "organizer": {
-    "name": "Organizador no identificado",
-    "type": "desconocido",
-    "domain": null,
-    "known": false
-   },
-   "prize": {
-    "description": null,
-    "value_cop": null,
-    "value_text": null,
-    "value_source": null,
-    "winners": null,
-    "odds_text": null
-   },
-   "cost": {
-    "type": "requiere_compra",
-    "label": "Requiere compra",
-    "free": false,
-    "certainty": "explicito",
-    "requires_purchase": true,
-    "requires_registration": false,
-    "requires_social": false,
-    "requires_activity": false,
-    "requires_subscription": false,
-    "requires_deposit": false,
-    "purchase_threshold_text": null,
-    "notes": [
-     "La fuente indica condición de compra: «realizar compras»."
-    ]
-   },
-   "eligibility": {
-    "who": null,
-    "min_age": null,
-    "age_text": null,
-    "coverage": "desconocida",
-    "cities": []
-   },
-   "requirements": [],
-   "documents": [],
-   "steps": [],
-   "steps_source": null,
-   "dates": {
-    "published": "2026-11-27T12:10:58-05:00",
-    "start": "2026-11-27",
-    "end": "2026-12-04",
-    "draw": null
-   },
-   "status": "activa",
-   "gov": null,
-   "offer": {
-    "discount_pct": null,
-    "original_price": null,
-    "promo_price": null,
-    "code": null,
-    "pct_verified": false
-   },
-   "verification": {
-    "status": "pendiente",
-    "reasons": [
-     "Organizador no identificado con certeza."
-    ],
-    "checked_at": "2026-12-04T20:06:40-05:00",
-    "link_ok": false,
-    "official_domain": false,
-    "terms_found": false,
-    "link_failures": 3
-   },
-   "risk": {
-    "level": "bajo",
-    "flags": [],
-    "sensitive_data_warning": false
-   },
-   "urls": {
-    "source": "https://elpais.com/america-colombia/2026-11-27/black-friday-en-colombia-fechas-clave-y-productos-con-descuentos-este-2026.html",
-    "participate": "https://elpais.com/suscripciones/#/campaign?prod=SUSDIGCRART&o=COM&prm=suscrip_articulo_comentarios_el-pais&backURL=https%3A%2F%2Felpais.com%2Famerica-colombia%2F2026-11-27%2Fblack-friday-en-colombia-fechas-clave-y-productos-con-descuentos-este-2026.html",
-    "terms": null,
-    "official": null,
-    "image": "https://imagenes.elpais.com/resizer/v2/JWBNILOV6ZCRRD2I3PRG3CXXHM.jpg?auth=03cd0f7ab1080c63fc2833e99e80705361e0c5ad446a90e40f5d9e4e8a6239e3&width=1200"
-   },
-   "sources": [
-    {
-     "url": "https://elpais.com/america-colombia/2026-11-27/black-friday-en-colombia-fechas-clave-y-productos-con-descuentos-este-2026.html",
-     "name": "Noticias · Black Friday Colombia",
-     "type": "news",
-     "seen_at": "2026-11-27T21:48:12-05:00"
-    }
-   ],
-   "language": "es",
-   "translated": false,
-   "extraction": {
-    "method": "heuristica",
-    "relevance": 0.97,
-    "model": null
-   },
-   "discovered_at": "2026-11-27T21:48:12-05:00",
-   "updated_at": "2026-11-27T21:48:12-05:00",
-   "last_verified": "2026-12-04T20:06:40-05:00",
-   "last_seen": "2026-12-01T02:02:01-05:00",
-   "history": [],
-   "priority": {
-    "score": 46,
-    "level": "media",
-    "breakdown": {
-     "valor": {
-      "points": 5,
-      "max": 25,
-      "note": "descuento sobre compra"
-     },
-     "gratuidad": {
-      "points": 4,
-      "max": 25,
-      "note": "requiere_compra"
-     },
-     "facilidad": {
-      "points": 15,
-      "max": 15,
-      "note": "pocos requisitos"
-     },
-     "vigencia": {
-      "points": 9,
-      "max": 10,
-      "note": "vence en 0 día(s): revisar ya"
+      "note": "vence en 1 día(s): revisar ya"
      },
      "cobertura": {
       "points": 6,
@@ -29915,7 +29444,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-02T00:56:47-05:00",
+    "checked_at": "2026-12-05T05:54:48-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -29950,7 +29479,7 @@
    },
    "discovered_at": "2026-11-20T16:55:48-05:00",
    "updated_at": "2026-11-20T16:55:48-05:00",
-   "last_verified": "2026-12-02T00:56:47-05:00",
+   "last_verified": "2026-12-05T05:54:48-05:00",
    "last_seen": "2026-11-21T07:49:31-05:00",
    "history": [],
    "priority": {
@@ -30059,7 +29588,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-02T00:56:53-05:00",
+    "checked_at": "2026-12-05T05:54:55-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -30094,7 +29623,7 @@
    },
    "discovered_at": "2026-11-26T18:06:32-05:00",
    "updated_at": "2026-11-26T18:06:32-05:00",
-   "last_verified": "2026-12-02T00:56:53-05:00",
+   "last_verified": "2026-12-05T05:54:55-05:00",
    "last_seen": "2026-11-26T18:06:32-05:00",
    "history": [],
    "priority": {
@@ -30562,7 +30091,7 @@
      "vigencia": {
       "points": 9,
       "max": 10,
-      "note": "vence en 2 día(s): revisar ya"
+      "note": "vence en 1 día(s): revisar ya"
      },
      "cobertura": {
       "points": 10,
@@ -31032,7 +30561,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (96 días restantes)"
+      "note": "vigente (95 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -31604,7 +31133,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-02T00:56:57-05:00",
+    "checked_at": "2026-12-05T05:55:00-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -31639,7 +31168,7 @@
    },
    "discovered_at": "2026-11-28T08:12:55-05:00",
    "updated_at": "2026-11-28T08:12:55-05:00",
-   "last_verified": "2026-12-02T00:56:57-05:00",
+   "last_verified": "2026-12-05T05:55:00-05:00",
    "last_seen": "2026-12-04T20:06:26-05:00",
    "history": [],
    "priority": {
@@ -32110,7 +31639,7 @@
    "discovered_at": "2026-11-28T16:50:00-05:00",
    "updated_at": "2026-11-28T16:50:00-05:00",
    "last_verified": "2026-12-03T02:42:56-05:00",
-   "last_seen": "2026-12-04T20:06:26-05:00",
+   "last_seen": "2026-12-05T05:54:44-05:00",
    "history": [],
    "priority": {
     "score": 42,
@@ -32473,7 +32002,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (105 días restantes)"
+      "note": "vigente (104 días restantes)"
      },
      "cobertura": {
       "points": 6,
@@ -33043,7 +32572,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-02T00:56:57-05:00",
+    "checked_at": "2026-12-05T05:55:01-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -33084,7 +32613,7 @@
    },
    "discovered_at": "2026-11-24T19:52:52-05:00",
    "updated_at": "2026-11-28T08:12:55-05:00",
-   "last_verified": "2026-12-02T00:56:57-05:00",
+   "last_verified": "2026-12-05T05:55:01-05:00",
    "last_seen": "2026-12-04T20:06:26-05:00",
    "history": [
     {
@@ -33117,7 +32646,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (208 días restantes)"
+      "note": "vigente (207 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -33360,8 +32889,8 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-03T02:42:35-05:00",
-    "link_ok": null,
+    "checked_at": "2026-12-05T05:55:05-05:00",
+    "link_ok": true,
     "official_domain": false,
     "terms_found": false,
     "link_failures": 0
@@ -33395,7 +32924,7 @@
    },
    "discovered_at": "2026-12-03T02:42:35-05:00",
    "updated_at": "2026-12-03T02:42:35-05:00",
-   "last_verified": "2026-12-03T02:42:35-05:00",
+   "last_verified": "2026-12-05T05:55:05-05:00",
    "last_seen": "2026-12-03T02:42:35-05:00",
    "history": [],
    "priority": {
@@ -34289,7 +33818,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-02T00:56:49-05:00",
+    "checked_at": "2026-12-05T05:54:50-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -34324,7 +33853,7 @@
    },
    "discovered_at": "2026-11-29T16:51:07-05:00",
    "updated_at": "2026-11-29T16:51:07-05:00",
-   "last_verified": "2026-12-02T00:56:49-05:00",
+   "last_verified": "2026-12-05T05:54:50-05:00",
    "last_seen": "2026-11-29T16:51:07-05:00",
    "history": [
     {
@@ -35540,6 +35069,171 @@
    }
   },
   {
+   "id": "op_0dd55fd3bdde",
+   "title": "Becas JICA 2027: oportunidad de capacitación en Japón para Bogotá",
+   "summary": "¿Te imaginas viajar a Japón para fortalecer tus conocimientos, descubrir nuevas experiencias y compartir lo aprendido con tu comunidad? Esta oportunidad puede abrirte las puertas a una experiencia de formación internacional.",
+   "section": "estado",
+   "category": "becas",
+   "tags": [
+    "Becas y educación"
+   ],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Alcaldía de Bogotá",
+    "type": "gobierno",
+    "domain": "bogota.gov.co",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": false,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": 21,
+    "age_text": "mayores de 21 años",
+    "coverage": "nacional",
+    "cities": [
+     "Bogotá"
+    ]
+   },
+   "requirements": [
+    "Personas mayores de 21 años, según el curso, con nacionalidad colombiana o japonesa, residentes en Colombia y vinculadas a asociaciones colombo-japonesas.",
+    "También pueden participar personas no Nikkei que desempeñen roles de liderazgo en la cooperación con Japón.",
+    "Contar con carta de recomendación de una organización Nikkei, formación académica según el curso, dominio suficiente de inglés o japonés y participación activa en asociaciones colombo-japonesas."
+   ],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-11-19T14:54:21-05:00",
+    "start": null,
+    "end": "2026-12-04",
+    "draw": null
+   },
+   "status": "vencida",
+   "gov": {
+    "program_status": "cerrada",
+    "entity": "Alcaldía de Bogotá"
+   },
+   "offer": null,
+   "verification": {
+    "status": "vencida",
+    "reasons": [
+     "El enlace pertenece a un dominio oficial del organizador.",
+     "Proviene de una fuente oficial configurada.",
+     "El enlace respondió correctamente en la última verificación."
+    ],
+    "checked_at": "2026-12-05T05:54:58-05:00",
+    "link_ok": true,
+    "official_domain": true,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://bogota.gov.co/boletin-oferta-internacional/becas-jica-2027-capacitacion-en-japon-para-la-comunidad-nikkei",
+    "participate": "https://bogota.gov.co/boletin-oferta-internacional/becas-jica-2027-capacitacion-en-japon-para-la-comunidad-nikkei",
+    "terms": null,
+    "official": null,
+    "image": "https://bogota.gov.co/sites/default/files/2026-11/2026-02-075_home.png"
+   },
+   "sources": [
+    {
+     "url": "https://bogota.gov.co/boletin-oferta-internacional/becas-jica-2027-capacitacion-en-japon-para-la-comunidad-nikkei",
+     "name": "Bogotá.gov.co (oficial)",
+     "type": "official",
+     "seen_at": "2026-11-19T17:17:13-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2026-11-19T17:17:13-05:00",
+   "updated_at": "2026-11-19T17:17:13-05:00",
+   "last_verified": "2026-12-05T05:54:58-05:00",
+   "last_seen": "2026-11-20T08:04:54-05:00",
+   "history": [
+    {
+     "at": "2026-12-05T05:55:10-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "activa",
+     "to": "vencida"
+    }
+   ],
+   "priority": {
+    "score": 10,
+    "level": "baja",
+    "breakdown": {
+     "valor": {
+      "points": 16,
+      "max": 25,
+      "note": "valor no publicado (estimado por tipo de premio)"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 14,
+      "max": 15,
+      "note": "pocos requisitos"
+     },
+     "vigencia": {
+      "points": 0,
+      "max": 10,
+      "note": "terminada"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "nacional"
+     },
+     "credibilidad": {
+      "points": 0,
+      "max": 10,
+      "note": "vencida"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
    "id": "op_f0ac37e4c688",
    "title": "Black Friday 2026 en Colombia: moda, tecnología y viajes lideran las ofertas, pero crece el riesgo de endeudamiento",
    "summary": "Black Friday 2026 moviliza compras de moda y tecnología en Colombia con vuelos desde $50.000 y advertencias por deuda y fallas en los pagos digitales.",
@@ -35696,6 +35390,336 @@
       "points": 10,
       "max": 10,
       "note": "bogota"
+     },
+     "credibilidad": {
+      "points": 0,
+      "max": 10,
+      "note": "vencida"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_fb7170b0805d",
+   "title": "Black Friday 2026 en Colombia: ¿qué tiendas tienen descuentos y dónde encontrar las mejores ofertas?",
+   "summary": "El Black Friday llegará a Colombia este viernes 27 de noviembre con promociones en tecnología, electrodomésticos, moda, artículos para el hogar y más.",
+   "section": "ofertas",
+   "category": "of_tecnologia",
+   "tags": [
+    "Celulares",
+    "Hogar",
+    "Ropa y calzado",
+    "Supermercados",
+    "Tecnología",
+    "Temporadas (Black Friday, Día sin IVA…)"
+   ],
+   "mechanics": [],
+   "kind": "Oferta",
+   "organizer": {
+    "name": "Organizador no identificado",
+    "type": "desconocido",
+    "domain": null,
+    "known": false
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "requiere_compra",
+    "label": "Requiere compra",
+    "free": false,
+    "certainty": "explicito",
+    "requires_purchase": true,
+    "requires_registration": false,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": "$800.000",
+    "notes": [
+     "La fuente indica condición de compra: «descuentos de hasta 50 %».",
+     "Monto mínimo mencionado: $800.000."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "desconocida",
+    "cities": []
+   },
+   "requirements": [],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-11-26T13:42:39-05:00",
+    "start": "2026-11-13",
+    "end": "2026-12-04",
+    "draw": null
+   },
+   "status": "vencida",
+   "gov": null,
+   "offer": {
+    "discount_pct": null,
+    "original_price": null,
+    "promo_price": null,
+    "code": null,
+    "pct_verified": false
+   },
+   "verification": {
+    "status": "vencida",
+    "reasons": [
+     "Tiene términos y condiciones consultables.",
+     "Organizador no identificado con certeza."
+    ],
+    "checked_at": "2026-12-04T20:06:42-05:00",
+    "link_ok": true,
+    "official_domain": false,
+    "terms_found": true,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.minuto60.com/economia/los-mejores-descuentos-black-friday-colombia-tiendas-descuentos/19660",
+    "participate": null,
+    "terms": "https://www.minuto60.com/terminos-y-condiciones",
+    "official": null,
+    "image": "https://d33tk5b80rpokn.cloudfront.net/images/donde-comprar-en-black-friday-2026-tiendas-y-descuentos-20261126-134229_20261126_134229_twitter.jpg"
+   },
+   "sources": [
+    {
+     "url": "https://www.minuto60.com/economia/los-mejores-descuentos-black-friday-colombia-tiendas-descuentos/19660",
+     "name": "Noticias · Black Friday Colombia",
+     "type": "news",
+     "seen_at": "2026-11-27T21:48:13-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2026-11-27T21:48:13-05:00",
+   "updated_at": "2026-11-27T21:48:13-05:00",
+   "last_verified": "2026-12-04T20:06:42-05:00",
+   "last_seen": "2026-12-04T12:08:42-05:00",
+   "history": [
+    {
+     "at": "2026-12-05T05:55:10-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "activa",
+     "to": "vencida"
+    }
+   ],
+   "priority": {
+    "score": 10,
+    "level": "baja",
+    "breakdown": {
+     "valor": {
+      "points": 5,
+      "max": 25,
+      "note": "descuento sobre compra"
+     },
+     "gratuidad": {
+      "points": 4,
+      "max": 25,
+      "note": "requiere_compra"
+     },
+     "facilidad": {
+      "points": 15,
+      "max": 15,
+      "note": "pocos requisitos"
+     },
+     "vigencia": {
+      "points": 0,
+      "max": 10,
+      "note": "terminada"
+     },
+     "cobertura": {
+      "points": 6,
+      "max": 10,
+      "note": "desconocida"
+     },
+     "credibilidad": {
+      "points": 0,
+      "max": 10,
+      "note": "vencida"
+     },
+     "claridad": {
+      "points": 5,
+      "max": 5,
+      "note": "términos publicados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_28e05b21aeaa",
+   "title": "Black Friday en Colombia: fechas clave y productos con descuentos este 2026",
+   "summary": "Las tiendas y comercios en línea alistan promociones para el fin de semana de descuentos. Los artículos con mayor demanda incluyen tecnología, electrodomésticos y moda",
+   "section": "ofertas",
+   "category": "of_eventos_comerciales",
+   "tags": [
+    "Hogar",
+    "Ropa y calzado",
+    "Tecnología",
+    "Temporadas (Black Friday, Día sin IVA…)"
+   ],
+   "mechanics": [],
+   "kind": "Oferta",
+   "organizer": {
+    "name": "Organizador no identificado",
+    "type": "desconocido",
+    "domain": null,
+    "known": false
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "requiere_compra",
+    "label": "Requiere compra",
+    "free": false,
+    "certainty": "explicito",
+    "requires_purchase": true,
+    "requires_registration": false,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "La fuente indica condición de compra: «realizar compras»."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "desconocida",
+    "cities": []
+   },
+   "requirements": [],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-11-27T12:10:58-05:00",
+    "start": "2026-11-27",
+    "end": "2026-12-04",
+    "draw": null
+   },
+   "status": "vencida",
+   "gov": null,
+   "offer": {
+    "discount_pct": null,
+    "original_price": null,
+    "promo_price": null,
+    "code": null,
+    "pct_verified": false
+   },
+   "verification": {
+    "status": "vencida",
+    "reasons": [
+     "Organizador no identificado con certeza."
+    ],
+    "checked_at": "2026-12-04T20:06:40-05:00",
+    "link_ok": false,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 3
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://elpais.com/america-colombia/2026-11-27/black-friday-en-colombia-fechas-clave-y-productos-con-descuentos-este-2026.html",
+    "participate": "https://elpais.com/suscripciones/#/campaign?prod=SUSDIGCRART&o=COM&prm=suscrip_articulo_comentarios_el-pais&backURL=https%3A%2F%2Felpais.com%2Famerica-colombia%2F2026-11-27%2Fblack-friday-en-colombia-fechas-clave-y-productos-con-descuentos-este-2026.html",
+    "terms": null,
+    "official": null,
+    "image": "https://imagenes.elpais.com/resizer/v2/JWBNILOV6ZCRRD2I3PRG3CXXHM.jpg?auth=03cd0f7ab1080c63fc2833e99e80705361e0c5ad446a90e40f5d9e4e8a6239e3&width=1200"
+   },
+   "sources": [
+    {
+     "url": "https://elpais.com/america-colombia/2026-11-27/black-friday-en-colombia-fechas-clave-y-productos-con-descuentos-este-2026.html",
+     "name": "Noticias · Black Friday Colombia",
+     "type": "news",
+     "seen_at": "2026-11-27T21:48:12-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 0.97,
+    "model": null
+   },
+   "discovered_at": "2026-11-27T21:48:12-05:00",
+   "updated_at": "2026-11-27T21:48:12-05:00",
+   "last_verified": "2026-12-04T20:06:40-05:00",
+   "last_seen": "2026-12-01T02:02:01-05:00",
+   "history": [
+    {
+     "at": "2026-12-05T05:55:10-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "activa",
+     "to": "vencida"
+    }
+   ],
+   "priority": {
+    "score": 10,
+    "level": "baja",
+    "breakdown": {
+     "valor": {
+      "points": 5,
+      "max": 25,
+      "note": "descuento sobre compra"
+     },
+     "gratuidad": {
+      "points": 4,
+      "max": 25,
+      "note": "requiere_compra"
+     },
+     "facilidad": {
+      "points": 15,
+      "max": 15,
+      "note": "pocos requisitos"
+     },
+     "vigencia": {
+      "points": 0,
+      "max": 10,
+      "note": "terminada"
+     },
+     "cobertura": {
+      "points": 6,
+      "max": 10,
+      "note": "desconocida"
      },
      "credibilidad": {
       "points": 0,
@@ -39466,7 +39490,7 @@
    "discovered_at": "2026-11-27T21:48:11-05:00",
    "updated_at": "2026-11-27T21:48:11-05:00",
    "last_verified": "2026-11-29T08:34:44-05:00",
-   "last_seen": "2026-12-04T20:06:26-05:00",
+   "last_seen": "2026-12-05T05:54:44-05:00",
    "history": [
     {
      "at": "2026-11-30T10:46:05-05:00",
@@ -39964,7 +39988,7 @@
    "discovered_at": "2026-11-18T16:18:43-05:00",
    "updated_at": "2026-11-18T16:18:43-05:00",
    "last_verified": "2026-11-25T06:29:41-05:00",
-   "last_seen": "2026-12-04T20:06:26-05:00",
+   "last_seen": "2026-12-05T05:54:44-05:00",
    "history": [
     {
      "at": "2026-11-26T09:01:27-05:00",
@@ -40983,7 +41007,7 @@
    "discovered_at": "2026-11-18T16:18:55-05:00",
    "updated_at": "2026-11-18T16:18:55-05:00",
    "last_verified": "2026-11-19T17:17:31-05:00",
-   "last_seen": "2026-12-04T20:06:26-05:00",
+   "last_seen": "2026-12-05T05:54:44-05:00",
    "history": [
     {
      "at": "2026-11-20T08:04:57-05:00",
@@ -43014,7 +43038,7 @@
    "discovered_at": "2026-11-18T17:21:34-05:00",
    "updated_at": "2026-11-18T17:21:34-05:00",
    "last_verified": "2026-11-25T23:15:42-05:00",
-   "last_seen": "2026-12-04T20:06:26-05:00",
+   "last_seen": "2026-12-05T05:54:44-05:00",
    "history": [
     {
      "at": "2026-11-26T09:01:27-05:00",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T20:06:59-05:00",
+ "generated_at": "2026-12-05T05:55:10-05:00",
  "changes": [
   {
    "at": "2026-11-18T17:21:56-05:00",
@@ -1143,6 +1143,33 @@
    "to": "https://www.terpel.com/terminos-legales-folder/terminos-y-condiciones-actividad-promocional-cashback-adicional-mi-bolsillo-terpel",
    "id": "op_ffba126da5a4",
    "title": "promocional Cashback Adicional Mi Bolsillo Terpel"
+  },
+  {
+   "at": "2026-12-05T05:55:10-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_0dd55fd3bdde",
+   "title": "Becas JICA 2027: oportunidad de capacitación en Japón para Bogotá"
+  },
+  {
+   "at": "2026-12-05T05:55:10-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_fb7170b0805d",
+   "title": "Black Friday 2026 en Colombia: ¿qué tiendas tienen descuentos y dónde encontrar las mejores ofertas?"
+  },
+  {
+   "at": "2026-12-05T05:55:10-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_28e05b21aeaa",
+   "title": "Black Friday en Colombia: fechas clave y productos con descuentos este 2026"
   }
  ]
 }
