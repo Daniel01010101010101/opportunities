@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-05T15:42:07-05:00",
- "count": 271,
+ "generated_at": "2026-12-05T22:21:30-05:00",
+ "count": 273,
  "items": [
   {
    "id": "op_824f3d5cb76a",
@@ -242,7 +242,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-04T01:55:01-05:00",
+    "checked_at": "2026-12-05T22:21:28-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -277,7 +277,7 @@
    },
    "discovered_at": "2026-11-18T17:21:34-05:00",
    "updated_at": "2026-11-18T17:21:34-05:00",
-   "last_verified": "2026-12-04T01:55:01-05:00",
+   "last_verified": "2026-12-05T22:21:28-05:00",
    "last_seen": "2026-11-20T08:04:54-05:00",
    "history": [],
    "priority": {
@@ -554,7 +554,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-04T01:54:49-05:00",
+    "checked_at": "2026-12-05T22:21:18-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -589,7 +589,7 @@
    },
    "discovered_at": "2026-11-25T23:15:19-05:00",
    "updated_at": "2026-11-25T23:15:19-05:00",
-   "last_verified": "2026-12-04T01:54:49-05:00",
+   "last_verified": "2026-12-05T22:21:18-05:00",
    "last_seen": "2026-12-01T02:02:01-05:00",
    "history": [],
    "priority": {
@@ -709,7 +709,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-04T12:08:42-05:00",
+    "checked_at": "2026-12-05T22:21:29-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -744,8 +744,8 @@
    },
    "discovered_at": "2026-12-04T12:08:42-05:00",
    "updated_at": "2026-12-04T12:08:42-05:00",
-   "last_verified": "2026-12-04T12:08:42-05:00",
-   "last_seen": "2026-12-05T15:41:38-05:00",
+   "last_verified": "2026-12-05T22:21:29-05:00",
+   "last_seen": "2026-12-05T22:21:08-05:00",
    "history": [],
    "priority": {
     "score": 80,
@@ -1559,7 +1559,7 @@
      "El enlace pertenece a un dominio oficial del organizador.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-04T01:54:47-05:00",
+    "checked_at": "2026-12-05T22:21:15-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -1600,7 +1600,7 @@
    },
    "discovered_at": "2026-11-20T16:55:46-05:00",
    "updated_at": "2026-11-24T19:52:50-05:00",
-   "last_verified": "2026-12-04T01:54:47-05:00",
+   "last_verified": "2026-12-05T22:21:15-05:00",
    "last_seen": "2026-11-27T03:47:03-05:00",
    "history": [
     {
@@ -1769,7 +1769,7 @@
    "discovered_at": "2026-12-04T20:06:28-05:00",
    "updated_at": "2026-12-04T20:06:28-05:00",
    "last_verified": "2026-12-04T20:06:28-05:00",
-   "last_seen": "2026-12-05T15:41:38-05:00",
+   "last_seen": "2026-12-05T22:21:08-05:00",
    "history": [],
    "priority": {
     "score": 78,
@@ -1929,7 +1929,7 @@
    "discovered_at": "2026-12-04T20:06:31-05:00",
    "updated_at": "2026-12-04T20:06:31-05:00",
    "last_verified": "2026-12-04T20:06:31-05:00",
-   "last_seen": "2026-12-05T15:41:38-05:00",
+   "last_seen": "2026-12-05T22:21:08-05:00",
    "history": [],
    "priority": {
     "score": 78,
@@ -2261,7 +2261,7 @@
    "discovered_at": "2026-11-18T17:21:44-05:00",
    "updated_at": "2026-11-18T17:21:44-05:00",
    "last_verified": "2026-12-04T12:08:54-05:00",
-   "last_seen": "2026-12-05T15:41:38-05:00",
+   "last_seen": "2026-12-05T22:21:08-05:00",
    "history": [],
    "priority": {
     "score": 77,
@@ -2742,7 +2742,7 @@
    "discovered_at": "2026-11-24T19:52:53-05:00",
    "updated_at": "2026-11-29T08:34:39-05:00",
    "last_verified": "2026-12-04T20:06:35-05:00",
-   "last_seen": "2026-12-04T12:08:42-05:00",
+   "last_seen": "2026-12-05T22:21:08-05:00",
    "history": [
     {
      "at": "2026-11-29T08:34:39-05:00",
@@ -3397,7 +3397,7 @@
    "discovered_at": "2026-12-04T20:06:27-05:00",
    "updated_at": "2026-12-04T20:06:27-05:00",
    "last_verified": "2026-12-04T20:06:27-05:00",
-   "last_seen": "2026-12-05T15:41:38-05:00",
+   "last_seen": "2026-12-05T22:21:08-05:00",
    "history": [],
    "priority": {
     "score": 76,
@@ -3725,7 +3725,7 @@
    "discovered_at": "2026-11-25T16:50:25-05:00",
    "updated_at": "2026-11-25T16:50:25-05:00",
    "last_verified": "2026-12-05T05:55:07-05:00",
-   "last_seen": "2026-12-05T15:41:38-05:00",
+   "last_seen": "2026-12-05T22:21:08-05:00",
    "history": [
     {
      "at": "2026-11-26T09:01:27-05:00",
@@ -3893,7 +3893,7 @@
    "discovered_at": "2026-11-27T21:48:13-05:00",
    "updated_at": "2026-11-27T21:48:13-05:00",
    "last_verified": "2026-12-04T20:06:40-05:00",
-   "last_seen": "2026-12-01T02:02:01-05:00",
+   "last_seen": "2026-12-05T22:21:08-05:00",
    "history": [],
    "priority": {
     "score": 75,
@@ -4046,7 +4046,7 @@
    "discovered_at": "2026-12-04T01:54:28-05:00",
    "updated_at": "2026-12-04T01:54:28-05:00",
    "last_verified": "2026-12-05T15:42:01-05:00",
-   "last_seen": "2026-12-05T15:41:38-05:00",
+   "last_seen": "2026-12-05T22:21:08-05:00",
    "history": [],
    "priority": {
     "score": 75,
@@ -4651,7 +4651,7 @@
    "discovered_at": "2026-12-04T20:06:30-05:00",
    "updated_at": "2026-12-04T20:06:30-05:00",
    "last_verified": "2026-12-04T20:06:30-05:00",
-   "last_seen": "2026-12-05T15:41:38-05:00",
+   "last_seen": "2026-12-05T22:21:08-05:00",
    "history": [],
    "priority": {
     "score": 75,
@@ -4805,7 +4805,7 @@
    "discovered_at": "2026-12-04T20:06:32-05:00",
    "updated_at": "2026-12-04T20:06:32-05:00",
    "last_verified": "2026-12-04T20:06:32-05:00",
-   "last_seen": "2026-12-05T15:41:38-05:00",
+   "last_seen": "2026-12-05T22:21:08-05:00",
    "history": [],
    "priority": {
     "score": 75,
@@ -4924,7 +4924,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-04T12:08:43-05:00",
+    "checked_at": "2026-12-05T22:21:30-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -4959,8 +4959,8 @@
    },
    "discovered_at": "2026-12-04T12:08:43-05:00",
    "updated_at": "2026-12-04T12:08:43-05:00",
-   "last_verified": "2026-12-04T12:08:43-05:00",
-   "last_seen": "2026-12-05T15:41:38-05:00",
+   "last_verified": "2026-12-05T22:21:30-05:00",
+   "last_seen": "2026-12-05T22:21:08-05:00",
    "history": [],
    "priority": {
     "score": 75,
@@ -6333,7 +6333,7 @@
      "El enlace pertenece a un dominio oficial del organizador.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-04T01:54:36-05:00",
+    "checked_at": "2026-12-05T22:21:10-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -6368,7 +6368,7 @@
    },
    "discovered_at": "2026-11-18T16:19:06-05:00",
    "updated_at": "2026-11-18T16:19:06-05:00",
-   "last_verified": "2026-12-04T01:54:36-05:00",
+   "last_verified": "2026-12-05T22:21:10-05:00",
    "last_seen": "2026-11-18T16:19:06-05:00",
    "history": [],
    "priority": {
@@ -6824,7 +6824,7 @@
    "discovered_at": "2026-12-04T20:06:26-05:00",
    "updated_at": "2026-12-04T20:06:26-05:00",
    "last_verified": "2026-12-04T20:06:26-05:00",
-   "last_seen": "2026-12-05T15:41:38-05:00",
+   "last_seen": "2026-12-05T22:21:08-05:00",
    "history": [],
    "priority": {
     "score": 74,
@@ -7303,7 +7303,7 @@
    "discovered_at": "2026-12-04T12:08:44-05:00",
    "updated_at": "2026-12-04T12:08:44-05:00",
    "last_verified": "2026-12-04T12:08:44-05:00",
-   "last_seen": "2026-12-05T15:41:38-05:00",
+   "last_seen": "2026-12-05T22:21:08-05:00",
    "history": [],
    "priority": {
     "score": 73,
@@ -7897,7 +7897,7 @@
      "El enlace pertenece a un dominio oficial del organizador.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-04T01:54:47-05:00",
+    "checked_at": "2026-12-05T22:21:16-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -7932,7 +7932,7 @@
    },
    "discovered_at": "2026-11-18T16:19:09-05:00",
    "updated_at": "2026-11-18T16:19:09-05:00",
-   "last_verified": "2026-12-04T01:54:47-05:00",
+   "last_verified": "2026-12-05T22:21:16-05:00",
    "last_seen": "2026-11-25T06:28:59-05:00",
    "history": [],
    "priority": {
@@ -8274,7 +8274,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-04T01:54:52-05:00",
+    "checked_at": "2026-12-05T22:21:21-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -8309,7 +8309,7 @@
    },
    "discovered_at": "2026-11-18T16:19:10-05:00",
    "updated_at": "2026-11-18T16:19:10-05:00",
-   "last_verified": "2026-12-04T01:54:52-05:00",
+   "last_verified": "2026-12-05T22:21:21-05:00",
    "last_seen": "2026-11-21T15:41:32-05:00",
    "history": [],
    "priority": {
@@ -9833,7 +9833,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-04T01:54:52-05:00",
+    "checked_at": "2026-12-05T22:21:22-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -9868,8 +9868,8 @@
    },
    "discovered_at": "2026-11-24T19:52:50-05:00",
    "updated_at": "2026-11-24T19:52:50-05:00",
-   "last_verified": "2026-12-04T01:54:52-05:00",
-   "last_seen": "2026-12-04T12:08:42-05:00",
+   "last_verified": "2026-12-05T22:21:22-05:00",
+   "last_seen": "2026-12-05T22:21:08-05:00",
    "history": [],
    "priority": {
     "score": 71,
@@ -10298,7 +10298,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-04T01:54:52-05:00",
+    "checked_at": "2026-12-05T22:21:22-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -10333,7 +10333,7 @@
    },
    "discovered_at": "2026-11-24T19:52:49-05:00",
    "updated_at": "2026-11-24T19:52:49-05:00",
-   "last_verified": "2026-12-04T01:54:52-05:00",
+   "last_verified": "2026-12-05T22:21:22-05:00",
    "last_seen": "2026-11-25T06:28:59-05:00",
    "history": [],
    "priority": {
@@ -10449,7 +10449,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-04T01:54:52-05:00",
+    "checked_at": "2026-12-05T22:21:22-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -10484,7 +10484,7 @@
    },
    "discovered_at": "2026-11-25T23:15:21-05:00",
    "updated_at": "2026-11-25T23:15:21-05:00",
-   "last_verified": "2026-12-04T01:54:52-05:00",
+   "last_verified": "2026-12-05T22:21:22-05:00",
    "last_seen": "2026-12-01T02:02:01-05:00",
    "history": [],
    "priority": {
@@ -12167,7 +12167,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-04T01:54:58-05:00",
+    "checked_at": "2026-12-05T22:21:25-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -12208,8 +12208,8 @@
    },
    "discovered_at": "2026-11-26T09:00:43-05:00",
    "updated_at": "2026-11-27T14:35:39-05:00",
-   "last_verified": "2026-12-04T01:54:58-05:00",
-   "last_seen": "2026-12-05T15:41:38-05:00",
+   "last_verified": "2026-12-05T22:21:25-05:00",
+   "last_seen": "2026-12-05T22:21:08-05:00",
    "history": [
     {
      "at": "2026-11-27T14:35:39-05:00",
@@ -12387,7 +12387,7 @@
    "discovered_at": "2026-12-04T12:08:46-05:00",
    "updated_at": "2026-12-04T12:08:46-05:00",
    "last_verified": "2026-12-04T12:08:46-05:00",
-   "last_seen": "2026-12-04T12:08:46-05:00",
+   "last_seen": "2026-12-05T22:21:08-05:00",
    "history": [],
    "priority": {
     "score": 69,
@@ -13272,7 +13272,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-04T01:54:37-05:00",
+    "checked_at": "2026-12-05T22:21:11-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -13307,7 +13307,7 @@
    },
    "discovered_at": "2026-11-18T16:19:06-05:00",
    "updated_at": "2026-11-18T16:19:06-05:00",
-   "last_verified": "2026-12-04T01:54:37-05:00",
+   "last_verified": "2026-12-05T22:21:11-05:00",
    "last_seen": "2026-11-18T22:36:47-05:00",
    "history": [],
    "priority": {
@@ -13457,7 +13457,7 @@
    "discovered_at": "2026-11-18T17:21:45-05:00",
    "updated_at": "2026-11-18T17:21:45-05:00",
    "last_verified": "2026-12-04T12:08:52-05:00",
-   "last_seen": "2026-12-05T15:41:38-05:00",
+   "last_seen": "2026-12-05T22:21:08-05:00",
    "history": [],
    "priority": {
     "score": 68,
@@ -13761,7 +13761,7 @@
    "discovered_at": "2026-11-27T21:48:11-05:00",
    "updated_at": "2026-11-27T21:48:11-05:00",
    "last_verified": "2026-12-04T20:06:35-05:00",
-   "last_seen": "2026-12-04T12:08:42-05:00",
+   "last_seen": "2026-12-05T22:21:08-05:00",
    "history": [],
    "priority": {
     "score": 68,
@@ -14355,7 +14355,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-04T01:54:48-05:00",
+    "checked_at": "2026-12-05T22:21:18-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -14390,8 +14390,8 @@
    },
    "discovered_at": "2026-11-18T16:19:09-05:00",
    "updated_at": "2026-11-18T16:19:09-05:00",
-   "last_verified": "2026-12-04T01:54:48-05:00",
-   "last_seen": "2026-12-04T12:08:42-05:00",
+   "last_verified": "2026-12-05T22:21:18-05:00",
+   "last_seen": "2026-12-05T22:21:08-05:00",
    "history": [],
    "priority": {
     "score": 67,
@@ -14712,7 +14712,7 @@
    "discovered_at": "2026-12-05T15:41:39-05:00",
    "updated_at": "2026-12-05T15:41:39-05:00",
    "last_verified": "2026-12-05T15:41:39-05:00",
-   "last_seen": "2026-12-05T15:41:39-05:00",
+   "last_seen": "2026-12-05T22:21:08-05:00",
    "history": [],
    "priority": {
     "score": 67,
@@ -15525,6 +15525,158 @@
    }
   },
   {
+   "id": "op_5da60f3224cc",
+   "title": "Disfruta los alumbrados navideños en el Parque Nacional y parque Alcalá en Bogotá durante diciembre ¡Entrada gratis!",
+   "summary": "Además, Bogotá durante 16 días tiene de más de 800 actividades, con espectáculos de gran formato, música, danza, teatro y experiencias familiares.",
+   "section": "estado",
+   "category": "empleo",
+   "tags": [],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Alcaldía de Bogotá",
+    "type": "gobierno",
+    "domain": "bogota.gov.co",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "explicito",
+    "requires_purchase": false,
+    "requires_registration": true,
+    "requires_social": true,
+    "requires_activity": true,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "La fuente lo indica: «entrada libre».",
+     "Pide interactuar en redes sociales (seguir, comentar o etiquetar)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "nacional",
+    "cities": [
+     "Bogotá",
+     "Medellín"
+    ]
+   },
+   "requirements": [],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-05T14:27:30-05:00",
+    "start": "2026-12-07",
+    "end": "2027-01-07",
+    "draw": null
+   },
+   "status": "proxima",
+   "gov": {
+    "program_status": "proxima",
+    "entity": "Alcaldía de Bogotá"
+   },
+   "offer": null,
+   "verification": {
+    "status": "verificada",
+    "reasons": [
+     "El enlace pertenece a un dominio oficial del organizador.",
+     "El enlace respondió correctamente en la última verificación."
+    ],
+    "checked_at": "2026-12-05T22:21:09-05:00",
+    "link_ok": true,
+    "official_domain": true,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.lafm.com.co/sociedad/bogota-planes-gratis-11-al-23-de-diciembre-programa-oficial-419370",
+    "participate": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/alumbrados-navideno-en-bogota-2026-parque-nacional-y-parque-alcala",
+    "terms": null,
+    "official": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/alumbrados-navideno-en-bogota-2026-parque-nacional-y-parque-alcala",
+    "image": "https://bogota.gov.co/sites/default/files/2026-12/alumbrado-navideno-en-bogota-2025-parque-nacional-y-parque-alcala.png"
+   },
+   "sources": [
+    {
+     "url": "https://www.lafm.com.co/sociedad/bogota-planes-gratis-11-al-23-de-diciembre-programa-oficial-419370",
+     "name": "Noticias · eventos gratis Bogotá",
+     "type": "news",
+     "seen_at": "2026-12-05T22:21:09-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 0.45,
+    "model": null
+   },
+   "discovered_at": "2026-12-05T22:21:09-05:00",
+   "updated_at": "2026-12-05T22:21:09-05:00",
+   "last_verified": "2026-12-05T22:21:09-05:00",
+   "last_seen": "2026-12-05T22:21:09-05:00",
+   "history": [],
+   "priority": {
+    "score": 66,
+    "level": "media",
+    "breakdown": {
+     "valor": {
+      "points": 9,
+      "max": 25,
+      "note": "valor no publicado"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 8,
+      "max": 15,
+      "note": "registro, actividad, redes sociales"
+     },
+     "vigencia": {
+      "points": 6,
+      "max": 10,
+      "note": "abre próximamente"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "nacional"
+     },
+     "credibilidad": {
+      "points": 10,
+      "max": 10,
+      "note": "verificada"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
    "id": "op_2ccb1d950dbf",
    "title": "Roldanillo recibe la Caravana Solidaria para la reactivación del municipio; Gobernación invita a participar",
    "summary": "Esta jornada tendrá presentaciones culturales, oferta gastronómica, emprendimientos locales y música.",
@@ -15632,7 +15784,7 @@
    "discovered_at": "2026-12-04T20:06:28-05:00",
    "updated_at": "2026-12-04T20:06:28-05:00",
    "last_verified": "2026-12-04T20:06:28-05:00",
-   "last_seen": "2026-12-05T15:41:38-05:00",
+   "last_seen": "2026-12-05T22:21:08-05:00",
    "history": [],
    "priority": {
     "score": 66,
@@ -16095,7 +16247,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-04T01:54:58-05:00",
+    "checked_at": "2026-12-05T22:21:26-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -16130,7 +16282,7 @@
    },
    "discovered_at": "2026-11-27T14:35:39-05:00",
    "updated_at": "2026-11-27T14:35:39-05:00",
-   "last_verified": "2026-12-04T01:54:58-05:00",
+   "last_verified": "2026-12-05T22:21:26-05:00",
    "last_seen": "2026-11-28T22:06:20-05:00",
    "history": [],
    "priority": {
@@ -16249,7 +16401,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-04T01:54:49-05:00",
+    "checked_at": "2026-12-05T22:21:18-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -16284,7 +16436,7 @@
    },
    "discovered_at": "2026-11-18T16:19:09-05:00",
    "updated_at": "2026-11-18T16:19:09-05:00",
-   "last_verified": "2026-12-04T01:54:49-05:00",
+   "last_verified": "2026-12-05T22:21:18-05:00",
    "last_seen": "2026-11-20T08:04:54-05:00",
    "history": [
     {
@@ -16422,7 +16574,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-04T01:54:59-05:00",
+    "checked_at": "2026-12-05T22:21:27-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -16457,7 +16609,7 @@
    },
    "discovered_at": "2026-11-18T16:19:12-05:00",
    "updated_at": "2026-11-18T16:19:12-05:00",
-   "last_verified": "2026-12-04T01:54:59-05:00",
+   "last_verified": "2026-12-05T22:21:27-05:00",
    "last_seen": "2026-11-18T16:19:12-05:00",
    "history": [],
    "priority": {
@@ -16771,7 +16923,7 @@
    "discovered_at": "2026-11-27T21:48:12-05:00",
    "updated_at": "2026-11-27T21:48:12-05:00",
    "last_verified": "2026-12-04T20:06:39-05:00",
-   "last_seen": "2026-12-04T12:08:42-05:00",
+   "last_seen": "2026-12-05T22:21:08-05:00",
    "history": [],
    "priority": {
     "score": 64,
@@ -16896,7 +17048,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-04T01:54:59-05:00",
+    "checked_at": "2026-12-05T22:21:27-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -16937,7 +17089,7 @@
    },
    "discovered_at": "2026-11-18T16:19:12-05:00",
    "updated_at": "2026-11-18T16:19:12-05:00",
-   "last_verified": "2026-12-04T01:54:59-05:00",
+   "last_verified": "2026-12-05T22:21:27-05:00",
    "last_seen": "2026-11-29T16:51:06-05:00",
    "history": [],
    "priority": {
@@ -17362,7 +17514,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-04T01:54:59-05:00",
+    "checked_at": "2026-12-05T22:21:27-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -17397,7 +17549,7 @@
    },
    "discovered_at": "2026-11-18T16:19:12-05:00",
    "updated_at": "2026-11-18T16:19:12-05:00",
-   "last_verified": "2026-12-04T01:54:59-05:00",
+   "last_verified": "2026-12-05T22:21:27-05:00",
    "last_seen": "2026-11-19T08:25:49-05:00",
    "history": [],
    "priority": {
@@ -17515,7 +17667,7 @@
      "El enlace respondió correctamente en la última verificación.",
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-04T01:54:38-05:00",
+    "checked_at": "2026-12-05T22:21:12-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -17550,7 +17702,7 @@
    },
    "discovered_at": "2026-11-18T16:19:08-05:00",
    "updated_at": "2026-11-18T16:19:08-05:00",
-   "last_verified": "2026-12-04T01:54:38-05:00",
+   "last_verified": "2026-12-05T22:21:12-05:00",
    "last_seen": "2026-11-22T21:54:42-05:00",
    "history": [
     {
@@ -17685,7 +17837,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-04T01:54:38-05:00",
+    "checked_at": "2026-12-05T22:21:12-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -17720,7 +17872,7 @@
    },
    "discovered_at": "2026-11-18T16:19:08-05:00",
    "updated_at": "2026-11-18T16:19:08-05:00",
-   "last_verified": "2026-12-04T01:54:38-05:00",
+   "last_verified": "2026-12-05T22:21:12-05:00",
    "last_seen": "2026-11-28T08:12:55-05:00",
    "history": [],
    "priority": {
@@ -17845,7 +17997,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-04T01:54:49-05:00",
+    "checked_at": "2026-12-05T22:21:19-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -17880,7 +18032,7 @@
    },
    "discovered_at": "2026-11-30T10:42:56-05:00",
    "updated_at": "2026-11-30T10:42:56-05:00",
-   "last_verified": "2026-12-04T01:54:49-05:00",
+   "last_verified": "2026-12-05T22:21:19-05:00",
    "last_seen": "2026-11-30T10:42:56-05:00",
    "history": [],
    "priority": {
@@ -18003,7 +18155,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-04T01:55:00-05:00",
+    "checked_at": "2026-12-05T22:21:28-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -18038,7 +18190,7 @@
    },
    "discovered_at": "2026-11-18T16:19:10-05:00",
    "updated_at": "2026-11-18T16:19:10-05:00",
-   "last_verified": "2026-12-04T01:55:00-05:00",
+   "last_verified": "2026-12-05T22:21:28-05:00",
    "last_seen": "2026-11-27T21:48:10-05:00",
    "history": [],
    "priority": {
@@ -18317,7 +18469,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-04T01:55:01-05:00",
+    "checked_at": "2026-12-05T22:21:29-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -18352,7 +18504,7 @@
    },
    "discovered_at": "2026-11-18T16:19:11-05:00",
    "updated_at": "2026-11-18T16:19:11-05:00",
-   "last_verified": "2026-12-04T01:55:01-05:00",
+   "last_verified": "2026-12-05T22:21:29-05:00",
    "last_seen": "2026-11-28T08:12:55-05:00",
    "history": [],
    "priority": {
@@ -18470,7 +18622,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-04T01:54:55-05:00",
+    "checked_at": "2026-12-05T22:21:23-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -18505,7 +18657,7 @@
    },
    "discovered_at": "2026-11-24T19:52:51-05:00",
    "updated_at": "2026-11-24T19:52:51-05:00",
-   "last_verified": "2026-12-04T01:54:55-05:00",
+   "last_verified": "2026-12-05T22:21:23-05:00",
    "last_seen": "2026-11-24T19:52:51-05:00",
    "history": [],
    "priority": {
@@ -20030,7 +20182,7 @@
    "discovered_at": "2026-12-04T12:08:45-05:00",
    "updated_at": "2026-12-04T12:08:45-05:00",
    "last_verified": "2026-12-04T12:08:45-05:00",
-   "last_seen": "2026-12-04T12:08:45-05:00",
+   "last_seen": "2026-12-05T22:21:08-05:00",
    "history": [],
    "priority": {
     "score": 60,
@@ -20143,7 +20295,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-04T01:55:01-05:00",
+    "checked_at": "2026-12-05T22:21:29-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -20178,7 +20330,7 @@
    },
    "discovered_at": "2026-11-18T16:19:12-05:00",
    "updated_at": "2026-11-18T16:19:12-05:00",
-   "last_verified": "2026-12-04T01:55:01-05:00",
+   "last_verified": "2026-12-05T22:21:29-05:00",
    "last_seen": "2026-11-22T21:54:42-05:00",
    "history": [],
    "priority": {
@@ -20501,7 +20653,7 @@
    "discovered_at": "2026-11-18T16:18:58-05:00",
    "updated_at": "2026-12-04T20:06:29-05:00",
    "last_verified": "2026-12-04T20:06:29-05:00",
-   "last_seen": "2026-12-05T15:41:38-05:00",
+   "last_seen": "2026-12-05T22:21:08-05:00",
    "history": [
     {
      "at": "2026-12-04T20:06:29-05:00",
@@ -22046,7 +22198,7 @@
    "discovered_at": "2026-11-18T16:18:40-05:00",
    "updated_at": "2026-11-18T16:18:40-05:00",
    "last_verified": "2026-12-05T05:55:06-05:00",
-   "last_seen": "2026-12-05T15:41:38-05:00",
+   "last_seen": "2026-12-05T22:21:08-05:00",
    "history": [],
    "priority": {
     "score": 57,
@@ -22311,7 +22463,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-04T01:54:53-05:00",
+    "checked_at": "2026-12-05T22:21:22-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -22346,7 +22498,7 @@
    },
    "discovered_at": "2026-11-24T19:52:50-05:00",
    "updated_at": "2026-11-24T19:52:50-05:00",
-   "last_verified": "2026-12-04T01:54:53-05:00",
+   "last_verified": "2026-12-05T22:21:22-05:00",
    "last_seen": "2026-11-25T16:50:24-05:00",
    "history": [],
    "priority": {
@@ -22680,7 +22832,7 @@
    "discovered_at": "2026-11-18T16:18:39-05:00",
    "updated_at": "2026-11-18T16:18:39-05:00",
    "last_verified": "2026-12-05T05:55:05-05:00",
-   "last_seen": "2026-12-05T15:41:38-05:00",
+   "last_seen": "2026-12-05T22:21:08-05:00",
    "history": [],
    "priority": {
     "score": 57,
@@ -22810,7 +22962,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-04T01:54:44-05:00",
+    "checked_at": "2026-12-05T22:21:15-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -22845,7 +22997,7 @@
    },
    "discovered_at": "2026-11-18T16:19:08-05:00",
    "updated_at": "2026-11-18T16:19:08-05:00",
-   "last_verified": "2026-12-04T01:54:44-05:00",
+   "last_verified": "2026-12-05T22:21:15-05:00",
    "last_seen": "2026-12-04T20:06:26-05:00",
    "history": [],
    "priority": {
@@ -24422,7 +24574,7 @@
    "discovered_at": "2026-11-18T16:18:36-05:00",
    "updated_at": "2026-11-28T16:49:59-05:00",
    "last_verified": "2026-12-05T15:41:57-05:00",
-   "last_seen": "2026-12-05T15:41:38-05:00",
+   "last_seen": "2026-12-05T22:21:08-05:00",
    "history": [
     {
      "at": "2026-11-28T16:49:59-05:00",
@@ -24589,7 +24741,7 @@
    "discovered_at": "2026-11-18T17:21:48-05:00",
    "updated_at": "2026-11-18T17:21:48-05:00",
    "last_verified": "2026-12-04T12:09:14-05:00",
-   "last_seen": "2026-12-05T15:41:38-05:00",
+   "last_seen": "2026-12-05T22:21:08-05:00",
    "history": [],
    "priority": {
     "score": 55,
@@ -24910,7 +25062,7 @@
    "discovered_at": "2026-11-18T16:18:38-05:00",
    "updated_at": "2026-11-18T16:18:38-05:00",
    "last_verified": "2026-12-05T05:55:03-05:00",
-   "last_seen": "2026-12-05T15:41:38-05:00",
+   "last_seen": "2026-12-05T22:21:08-05:00",
    "history": [],
    "priority": {
     "score": 55,
@@ -25709,8 +25861,8 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-04T12:08:42-05:00",
-    "link_ok": null,
+    "checked_at": "2026-12-05T22:21:30-05:00",
+    "link_ok": true,
     "official_domain": false,
     "terms_found": false,
     "link_failures": 0
@@ -25744,7 +25896,7 @@
    },
    "discovered_at": "2026-12-04T12:08:42-05:00",
    "updated_at": "2026-12-04T12:08:42-05:00",
-   "last_verified": "2026-12-04T12:08:42-05:00",
+   "last_verified": "2026-12-05T22:21:30-05:00",
    "last_seen": "2026-12-04T12:08:42-05:00",
    "history": [],
    "priority": {
@@ -25859,7 +26011,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-04T01:54:55-05:00",
+    "checked_at": "2026-12-05T22:21:24-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -25894,7 +26046,7 @@
    },
    "discovered_at": "2026-11-24T19:52:51-05:00",
    "updated_at": "2026-11-24T19:52:51-05:00",
-   "last_verified": "2026-12-04T01:54:55-05:00",
+   "last_verified": "2026-12-05T22:21:24-05:00",
    "last_seen": "2026-11-29T16:51:06-05:00",
    "history": [],
    "priority": {
@@ -26060,7 +26212,7 @@
    "discovered_at": "2026-11-18T16:18:37-05:00",
    "updated_at": "2026-11-18T16:18:37-05:00",
    "last_verified": "2026-12-05T05:55:02-05:00",
-   "last_seen": "2026-12-05T15:41:38-05:00",
+   "last_seen": "2026-12-05T22:21:08-05:00",
    "history": [],
    "priority": {
     "score": 53,
@@ -26385,7 +26537,7 @@
    "discovered_at": "2026-11-26T18:06:31-05:00",
    "updated_at": "2026-11-26T18:06:31-05:00",
    "last_verified": "2026-12-05T05:54:49-05:00",
-   "last_seen": "2026-12-05T15:41:38-05:00",
+   "last_seen": "2026-12-05T22:21:08-05:00",
    "history": [
     {
      "at": "2026-12-02T00:56:59-05:00",
@@ -26501,7 +26653,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-04T01:54:54-05:00",
+    "checked_at": "2026-12-05T22:21:23-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -26536,7 +26688,7 @@
    },
    "discovered_at": "2026-11-24T19:52:50-05:00",
    "updated_at": "2026-11-24T19:52:50-05:00",
-   "last_verified": "2026-12-04T01:54:54-05:00",
+   "last_verified": "2026-12-05T22:21:23-05:00",
    "last_seen": "2026-11-25T06:28:59-05:00",
    "history": [],
    "priority": {
@@ -27304,7 +27456,7 @@
    "discovered_at": "2026-11-18T16:18:42-05:00",
    "updated_at": "2026-11-18T16:18:42-05:00",
    "last_verified": "2026-12-05T05:55:07-05:00",
-   "last_seen": "2026-12-05T15:41:38-05:00",
+   "last_seen": "2026-12-05T22:21:08-05:00",
    "history": [],
    "priority": {
     "score": 51,
@@ -28382,7 +28534,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-04T01:54:41-05:00",
+    "checked_at": "2026-12-05T22:21:13-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -28417,7 +28569,7 @@
    },
    "discovered_at": "2026-11-18T16:19:07-05:00",
    "updated_at": "2026-11-18T16:19:07-05:00",
-   "last_verified": "2026-12-04T01:54:41-05:00",
+   "last_verified": "2026-12-05T22:21:13-05:00",
    "last_seen": "2026-11-18T16:19:07-05:00",
    "history": [
     {
@@ -28852,7 +29004,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-04T01:54:49-05:00",
+    "checked_at": "2026-12-05T22:21:19-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -28887,7 +29039,7 @@
    },
    "discovered_at": "2026-11-19T22:29:20-05:00",
    "updated_at": "2026-11-19T22:29:20-05:00",
-   "last_verified": "2026-12-04T01:54:49-05:00",
+   "last_verified": "2026-12-05T22:21:19-05:00",
    "last_seen": "2026-11-21T07:49:31-05:00",
    "history": [],
    "priority": {
@@ -29032,7 +29184,7 @@
    "discovered_at": "2026-11-27T21:48:13-05:00",
    "updated_at": "2026-11-27T21:48:13-05:00",
    "last_verified": "2026-12-04T20:06:42-05:00",
-   "last_seen": "2026-12-04T12:08:42-05:00",
+   "last_seen": "2026-12-05T22:21:08-05:00",
    "history": [],
    "priority": {
     "score": 47,
@@ -29886,7 +30038,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-04T01:54:49-05:00",
+    "checked_at": "2026-12-05T22:21:21-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -29921,7 +30073,7 @@
    },
    "discovered_at": "2026-11-30T10:42:58-05:00",
    "updated_at": "2026-11-30T10:42:58-05:00",
-   "last_verified": "2026-12-04T01:54:49-05:00",
+   "last_verified": "2026-12-05T22:21:21-05:00",
    "last_seen": "2026-11-30T10:42:58-05:00",
    "history": [],
    "priority": {
@@ -30030,7 +30182,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-04T01:54:58-05:00",
+    "checked_at": "2026-12-05T22:21:27-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -30065,7 +30217,7 @@
    },
    "discovered_at": "2026-11-27T14:35:39-05:00",
    "updated_at": "2026-11-27T14:35:39-05:00",
-   "last_verified": "2026-12-04T01:54:58-05:00",
+   "last_verified": "2026-12-05T22:21:27-05:00",
    "last_seen": "2026-11-27T14:35:39-05:00",
    "history": [],
    "priority": {
@@ -30843,7 +30995,7 @@
    "discovered_at": "2026-11-18T16:19:11-05:00",
    "updated_at": "2026-11-18T16:19:11-05:00",
    "last_verified": "2026-12-04T12:08:48-05:00",
-   "last_seen": "2026-12-04T12:08:42-05:00",
+   "last_seen": "2026-12-05T22:21:08-05:00",
    "history": [],
    "priority": {
     "score": 42,
@@ -30960,7 +31112,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-04T01:54:42-05:00",
+    "checked_at": "2026-12-05T22:21:13-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -30995,7 +31147,7 @@
    },
    "discovered_at": "2026-11-18T16:19:07-05:00",
    "updated_at": "2026-11-18T16:19:07-05:00",
-   "last_verified": "2026-12-04T01:54:42-05:00",
+   "last_verified": "2026-12-05T22:21:13-05:00",
    "last_seen": "2026-11-18T21:46:59-05:00",
    "history": [
     {
@@ -31130,7 +31282,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-04T01:54:57-05:00",
+    "checked_at": "2026-12-05T22:21:25-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -31165,7 +31317,7 @@
    },
    "discovered_at": "2026-11-24T19:52:51-05:00",
    "updated_at": "2026-11-24T19:52:51-05:00",
-   "last_verified": "2026-12-04T01:54:57-05:00",
+   "last_verified": "2026-12-05T22:21:25-05:00",
    "last_seen": "2026-11-24T19:52:51-05:00",
    "history": [],
    "priority": {
@@ -31441,7 +31593,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-04T01:54:46-05:00",
+    "checked_at": "2026-12-05T22:21:15-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -31476,7 +31628,7 @@
    },
    "discovered_at": "2026-11-20T22:17:33-05:00",
    "updated_at": "2026-11-20T22:17:33-05:00",
-   "last_verified": "2026-12-04T01:54:46-05:00",
+   "last_verified": "2026-12-05T22:21:15-05:00",
    "last_seen": "2026-11-20T22:17:33-05:00",
    "history": [],
    "priority": {
@@ -31915,7 +32067,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-04T01:54:55-05:00",
+    "checked_at": "2026-12-05T22:21:24-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -31950,7 +32102,7 @@
    },
    "discovered_at": "2026-11-24T19:52:51-05:00",
    "updated_at": "2026-11-24T19:52:51-05:00",
-   "last_verified": "2026-12-04T01:54:55-05:00",
+   "last_verified": "2026-12-05T22:21:24-05:00",
    "last_seen": "2026-11-26T09:00:43-05:00",
    "history": [
     {
@@ -32633,6 +32785,161 @@
       "points": 2,
       "max": 10,
       "note": "no_verificable"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_d19c94a91a5b",
+   "title": "Black Friday en Colombia: balance comercial y resultados del fin de semana de descuentos",
+   "summary": "Black Friday 2026 en Colombia: conozca el balance comercial, las compras digitales y los productos más buscados.",
+   "section": "ofertas",
+   "category": "of_eventos_comerciales",
+   "tags": [
+    "Hogar",
+    "Ropa y calzado",
+    "Tecnología",
+    "Temporadas (Black Friday, Día sin IVA…)"
+   ],
+   "mechanics": [],
+   "kind": "Oferta",
+   "organizer": {
+    "name": "Organizador no identificado",
+    "type": "desconocido",
+    "domain": null,
+    "known": false
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "requiere_compra",
+    "label": "Requiere compra",
+    "free": false,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": false,
+    "requires_social": false,
+    "requires_activity": true,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "Es una oferta comercial: el beneficio aplica sobre una compra."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "desconocida",
+    "cities": []
+   },
+   "requirements": [],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-05T20:04:56-05:00",
+    "start": "2026-11-30",
+    "end": null,
+    "draw": null
+   },
+   "status": "sin_confirmar",
+   "gov": null,
+   "offer": {
+    "discount_pct": null,
+    "original_price": null,
+    "promo_price": null,
+    "code": null,
+    "pct_verified": false
+   },
+   "verification": {
+    "status": "pendiente",
+    "reasons": [
+     "Organizador no identificado con certeza."
+    ],
+    "checked_at": "2026-12-05T22:21:09-05:00",
+    "link_ok": null,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.diariodelsur.com.co/noticias/black-friday-en-colombia-balance-comercial-y-resultados-del-fin-de-semana-de-descuentos",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://gec.hsbnoticias.com/uploads/articles/ea064a15-e399-459b-b0f8-1497d1763607.webp"
+   },
+   "sources": [
+    {
+     "url": "https://www.diariodelsur.com.co/noticias/black-friday-en-colombia-balance-comercial-y-resultados-del-fin-de-semana-de-descuentos",
+     "name": "Noticias · Black Friday Colombia",
+     "type": "news",
+     "seen_at": "2026-12-05T22:21:09-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 0.49,
+    "model": null
+   },
+   "discovered_at": "2026-12-05T22:21:09-05:00",
+   "updated_at": "2026-12-05T22:21:09-05:00",
+   "last_verified": "2026-12-05T22:21:09-05:00",
+   "last_seen": "2026-12-05T22:21:09-05:00",
+   "history": [],
+   "priority": {
+    "score": 39,
+    "level": "baja",
+    "breakdown": {
+     "valor": {
+      "points": 5,
+      "max": 25,
+      "note": "descuento sobre compra"
+     },
+     "gratuidad": {
+      "points": 4,
+      "max": 25,
+      "note": "requiere_compra"
+     },
+     "facilidad": {
+      "points": 12,
+      "max": 15,
+      "note": "actividad"
+     },
+     "vigencia": {
+      "points": 5,
+      "max": 10,
+      "note": "sin fecha límite publicada"
+     },
+     "cobertura": {
+      "points": 6,
+      "max": 10,
+      "note": "desconocida"
+     },
+     "credibilidad": {
+      "points": 6,
+      "max": 10,
+      "note": "pendiente"
      },
      "claridad": {
       "points": 1,
@@ -33348,7 +33655,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-04T01:54:59-05:00",
+    "checked_at": "2026-12-05T22:21:27-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -33383,7 +33690,7 @@
    },
    "discovered_at": "2026-11-24T19:52:54-05:00",
    "updated_at": "2026-11-24T19:52:54-05:00",
-   "last_verified": "2026-12-04T01:54:59-05:00",
+   "last_verified": "2026-12-05T22:21:27-05:00",
    "last_seen": "2026-11-26T09:00:43-05:00",
    "history": [],
    "priority": {
@@ -34330,7 +34637,7 @@
    "discovered_at": "2026-11-18T16:19:12-05:00",
    "updated_at": "2026-11-18T16:19:12-05:00",
    "last_verified": "2026-12-04T12:08:50-05:00",
-   "last_seen": "2026-12-04T12:08:42-05:00",
+   "last_seen": "2026-12-05T22:21:08-05:00",
    "history": [],
    "priority": {
     "score": 33,
@@ -35673,7 +35980,7 @@
    "discovered_at": "2026-11-27T21:48:13-05:00",
    "updated_at": "2026-11-27T21:48:13-05:00",
    "last_verified": "2026-12-04T20:06:42-05:00",
-   "last_seen": "2026-12-04T12:08:42-05:00",
+   "last_seen": "2026-12-05T22:21:08-05:00",
    "history": [
     {
      "at": "2026-12-05T05:55:10-05:00",
@@ -36179,7 +36486,7 @@
    "discovered_at": "2026-11-22T21:54:42-05:00",
    "updated_at": "2026-11-22T21:54:42-05:00",
    "last_verified": "2026-11-24T10:01:02-05:00",
-   "last_seen": "2026-12-04T12:08:42-05:00",
+   "last_seen": "2026-12-05T22:21:08-05:00",
    "history": [
     {
      "at": "2026-11-24T10:01:32-05:00",
@@ -36719,7 +37026,7 @@
    "discovered_at": "2026-11-18T16:19:10-05:00",
    "updated_at": "2026-11-24T19:52:52-05:00",
    "last_verified": "2026-11-24T19:52:52-05:00",
-   "last_seen": "2026-12-04T12:08:42-05:00",
+   "last_seen": "2026-12-05T22:21:08-05:00",
    "history": [
     {
      "at": "2026-11-24T19:52:52-05:00",
@@ -39255,7 +39562,7 @@
    "discovered_at": "2026-11-29T16:51:06-05:00",
    "updated_at": "2026-12-04T12:08:43-05:00",
    "last_verified": "2026-12-04T12:08:43-05:00",
-   "last_seen": "2026-12-04T12:08:43-05:00",
+   "last_seen": "2026-12-05T22:21:08-05:00",
    "history": [
     {
      "at": "2026-12-02T00:56:35-05:00",
@@ -39644,7 +39951,7 @@
    "discovered_at": "2026-11-27T21:48:11-05:00",
    "updated_at": "2026-11-27T21:48:11-05:00",
    "last_verified": "2026-11-29T08:34:44-05:00",
-   "last_seen": "2026-12-05T15:41:38-05:00",
+   "last_seen": "2026-12-05T22:21:08-05:00",
    "history": [
     {
      "at": "2026-11-30T10:46:05-05:00",
@@ -40142,7 +40449,7 @@
    "discovered_at": "2026-11-18T16:18:43-05:00",
    "updated_at": "2026-11-18T16:18:43-05:00",
    "last_verified": "2026-11-25T06:29:41-05:00",
-   "last_seen": "2026-12-05T15:41:38-05:00",
+   "last_seen": "2026-12-05T22:21:08-05:00",
    "history": [
     {
      "at": "2026-11-26T09:01:27-05:00",
@@ -40304,7 +40611,7 @@
    "discovered_at": "2026-12-02T00:56:36-05:00",
    "updated_at": "2026-12-02T00:56:36-05:00",
    "last_verified": "2026-12-02T00:56:36-05:00",
-   "last_seen": "2026-12-04T12:08:42-05:00",
+   "last_seen": "2026-12-05T22:21:08-05:00",
    "history": [
     {
      "at": "2026-12-03T02:42:57-05:00",
@@ -41161,7 +41468,7 @@
    "discovered_at": "2026-11-18T16:18:55-05:00",
    "updated_at": "2026-11-18T16:18:55-05:00",
    "last_verified": "2026-11-19T17:17:31-05:00",
-   "last_seen": "2026-12-05T15:41:38-05:00",
+   "last_seen": "2026-12-05T22:21:08-05:00",
    "history": [
     {
      "at": "2026-11-20T08:04:57-05:00",
@@ -42127,7 +42434,7 @@
    "discovered_at": "2026-11-18T16:19:12-05:00",
    "updated_at": "2026-11-18T16:19:12-05:00",
    "last_verified": "2026-11-28T16:50:28-05:00",
-   "last_seen": "2026-12-04T12:08:42-05:00",
+   "last_seen": "2026-12-05T22:21:08-05:00",
    "history": [
     {
      "at": "2026-11-28T08:13:21-05:00",
@@ -42328,7 +42635,7 @@
    "discovered_at": "2026-11-26T09:00:45-05:00",
    "updated_at": "2026-11-29T08:34:39-05:00",
    "last_verified": "2026-12-01T02:02:21-05:00",
-   "last_seen": "2026-12-04T12:08:42-05:00",
+   "last_seen": "2026-12-05T22:21:08-05:00",
    "history": [
     {
      "at": "2026-11-27T21:48:11-05:00",
@@ -42526,7 +42833,7 @@
    "discovered_at": "2026-11-27T21:48:15-05:00",
    "updated_at": "2026-11-27T21:48:15-05:00",
    "last_verified": "2026-12-01T02:02:05-05:00",
-   "last_seen": "2026-12-04T12:08:42-05:00",
+   "last_seen": "2026-12-05T22:21:08-05:00",
    "history": [
     {
      "at": "2026-12-03T02:42:57-05:00",
@@ -43192,7 +43499,7 @@
    "discovered_at": "2026-11-18T17:21:34-05:00",
    "updated_at": "2026-11-18T17:21:34-05:00",
    "last_verified": "2026-11-25T23:15:42-05:00",
-   "last_seen": "2026-12-05T15:41:38-05:00",
+   "last_seen": "2026-12-05T22:21:08-05:00",
    "history": [
     {
      "at": "2026-11-26T09:01:27-05:00",
