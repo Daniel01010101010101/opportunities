@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T22:35:56-05:00",
+ "generated_at": "2026-12-07T10:39:13-05:00",
  "changes": [
   {
    "at": "2026-11-18T17:21:56-05:00",
@@ -1242,6 +1242,60 @@
    "to": "activa",
    "id": "op_517690f9c06d",
    "title": "Por quinto año consecutivo, el artista colombiano Christian Albarracin participará en el Art Context Miami 2026 con una nueva propuesta…"
+  },
+  {
+   "at": "2026-12-07T10:39:13-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "proxima",
+   "to": "activa",
+   "id": "op_5da60f3224cc",
+   "title": "Disfruta los alumbrados navideños en el Parque Nacional y parque Alcalá en Bogotá durante diciembre ¡Entrada gratis!"
+  },
+  {
+   "at": "2026-12-07T10:39:13-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_72dfaa20bd92",
+   "title": "Fiat extenderá los precios y descuentos del Salón del Automóvil hasta el 6 de diciembre"
+  },
+  {
+   "at": "2026-12-07T10:39:13-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "proxima",
+   "to": "activa",
+   "id": "op_2594529b596a",
+   "title": "Liz de Júpiter presenta su novela gráfica en Bucaramanga y participará en la FIL Guadalajara 2026"
+  },
+  {
+   "at": "2026-12-07T10:39:13-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_517690f9c06d",
+   "title": "Por quinto año consecutivo, el artista colombiano Christian Albarracin participará en el Art Context Miami 2026 con una nueva propuesta…"
+  },
+  {
+   "at": "2026-12-07T10:39:13-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_133116de8922",
+   "title": "Black Friday 2026 en Colombia: ¿cuándo es y qué productos tendrán descuentos?"
+  },
+  {
+   "at": "2026-12-07T10:39:13-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_cee61cc8b3d5",
+   "title": "Esta es la hora exacta en la que acaban los descuentos del Black Friday en Colombia"
   }
  ]
 }
