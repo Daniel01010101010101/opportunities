@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T10:39:13-05:00",
+ "generated_at": "2026-12-08T00:11:41-05:00",
  "changes": [
   {
    "at": "2026-11-18T17:21:56-05:00",
@@ -1296,6 +1296,33 @@
    "to": "vencida",
    "id": "op_cee61cc8b3d5",
    "title": "Esta es la hora exacta en la que acaban los descuentos del Black Friday en Colombia"
+  },
+  {
+   "at": "2026-12-08T00:11:41-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_4dc6e7e72b9e",
+   "title": "Cartagena abre convocatoria para organizaciones sociales con iniciativas que transformen la ciudad"
+  },
+  {
+   "at": "2026-12-08T00:11:41-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_ce9a667581b7",
+   "title": "Concurso Navidad Sostenible Territorio CAR 2026: así es la convocatoria ambiental en Bogotá-Región para celebrar con proyectos innovadores"
+  },
+  {
+   "at": "2026-12-08T00:11:41-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_bac0eb80de11",
+   "title": "|CAR| lanza concurso de |Navidad Sostenible| 2026: ¿cómo participar y cuidar el |medioambiente"
   }
  ]
 }

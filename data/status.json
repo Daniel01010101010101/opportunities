@@ -1,28 +1,28 @@
 {
  "engine_version": "1.0.0",
- "generated_at": "2026-12-07T10:39:13-05:00",
+ "generated_at": "2026-12-08T00:11:41-05:00",
  "timezone": "America/Bogota",
  "schedule": {
   "cron_utc": "17 */2 * * *",
   "description": "Cada 2 horas, minuto 17 (horas impares en Bogotá)",
-  "next_run_at": "2026-12-07T11:17:00-05:00"
+  "next_run_at": "2026-12-08T01:17:00-05:00"
  },
  "last_run": {
-  "id": "20261207-103400",
-  "started_at": "2026-12-07T10:34:00-05:00",
-  "finished_at": "2026-12-07T10:39:13-05:00",
-  "duration_s": 313.1,
+  "id": "20261208-000650",
+  "started_at": "2026-12-08T00:06:50-05:00",
+  "finished_at": "2026-12-08T00:11:41-05:00",
+  "duration_s": 291.6,
   "status": "parcial",
   "trigger": "schedule",
-  "new": 4,
+  "new": 8,
   "updated": 0,
-  "discarded": 20,
+  "discarded": 45,
   "sources_checked": 98,
   "sources_ok": 90,
-  "run_url": "https://github.com/Daniel01010101010101/opportunities/actions/runs/47855564449"
+  "run_url": "https://github.com/Daniel01010101010101/opportunities/actions/runs/47991641893"
  },
- "last_success_at": "2026-12-07T10:39:13-05:00",
- "last_new_opportunity_at": "2026-12-07T10:38:50-05:00",
+ "last_success_at": "2026-12-08T00:11:41-05:00",
+ "last_new_opportunity_at": "2026-12-08T00:11:15-05:00",
  "sources": {
   "configured": 219,
   "checked_last_run": 98,
@@ -32,28 +32,28 @@
   "with_errors": 5
  },
  "counts": {
-  "total": 280,
-  "active": 222,
-  "new_24h": 5,
-  "verified": 61,
-  "pending": 104,
-  "unverifiable": 57,
-  "expired": 57,
+  "total": 288,
+  "active": 227,
+  "new_24h": 12,
+  "verified": 64,
+  "pending": 105,
+  "unverifiable": 58,
+  "expired": 60,
   "withdrawn": 1,
   "archived": 0,
   "by_section": {
-   "concursos": 25,
+   "concursos": 26,
    "bonos": 20,
    "ofertas": 36,
-   "estado": 141
+   "estado": 145
   },
   "by_priority": {
-   "alta": 74,
-   "media": 119,
-   "baja": 29
+   "alta": 79,
+   "media": 118,
+   "baja": 30
   },
-  "free": 139,
-  "expiring_7d": 15
+  "free": 143,
+  "expiring_7d": 17
  },
  "llm": {
   "enabled": false,
