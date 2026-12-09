@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T13:45:18-05:00",
+ "generated_at": "2026-12-08T23:55:14-05:00",
  "changes": [
   {
    "at": "2026-11-18T17:21:56-05:00",
@@ -1323,6 +1323,15 @@
    "to": "vencida",
    "id": "op_bac0eb80de11",
    "title": "|CAR| lanza concurso de |Navidad Sostenible| 2026: ¿cómo participar y cuidar el |medioambiente"
+  },
+  {
+   "at": "2026-12-08T23:54:37-05:00",
+   "field": "cost.type",
+   "label": "Costo",
+   "from": "requiere_compra",
+   "to": "desconocido",
+   "id": "op_08018cf1ae1f",
+   "title": "Concurso docente 2026: CNSC cambia fechas de inscripción y pruebas"
   }
  ]
 }
