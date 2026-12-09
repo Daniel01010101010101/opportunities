@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T23:55:14-05:00",
+ "generated_at": "2026-12-09T16:24:16-05:00",
  "runs": [
   {
    "id": "20261118-161736",
@@ -4499,6 +4499,99 @@
    },
    "git_sha": "48191f4",
    "run_url": "https://github.com/Daniel01010101010101/opportunities/actions/runs/48231528806"
+  },
+  {
+   "id": "20261209-161408",
+   "started_at": "2026-12-09T16:14:08-05:00",
+   "finished_at": "2026-12-09T16:24:16-05:00",
+   "duration_s": 608.2,
+   "trigger": "schedule",
+   "category": null,
+   "query": null,
+   "status": "parcial",
+   "sources_checked": 98,
+   "sources_ok": 89,
+   "sources_failed": [
+    {
+     "id": "wp-eje21",
+     "error": "HTTP 403; HTTP 403"
+    },
+    {
+     "id": "gd-concursos",
+     "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+    },
+    {
+     "id": "nf-elnuevosiglo",
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='www.elnuevosiglo.com.co', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www"
+    },
+    {
+     "id": "wp-lanacion",
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='www.lanacion.com.co', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?search=concurso&per_page=20&orderby=date&order=de; ConnectTimeout: HTTPSConnectionPool(host='www.lanacion.com.co', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?search=sorteo&per_page=20&orderby=date&order=desc"
+    }
+   ],
+   "sources_skipped": [
+    {
+     "id": "cse-sorteos",
+     "reason": "requiere los secretos GOOGLE_CSE_KEY y GOOGLE_CSE_CX"
+    },
+    {
+     "id": "cse-convocatorias",
+     "reason": "requiere los secretos GOOGLE_CSE_KEY y GOOGLE_CSE_CX"
+    },
+    {
+     "id": "brave-sorteos",
+     "reason": "requiere el secreto BRAVE_API_KEY"
+    },
+    {
+     "id": "brave-gratis",
+     "reason": "requiere el secreto BRAVE_API_KEY"
+    },
+    {
+     "id": "cse-bonos-gasolina",
+     "reason": "requiere los secretos GOOGLE_CSE_KEY y GOOGLE_CSE_CX"
+    }
+   ],
+   "new": 11,
+   "updated": 4,
+   "unchanged": 0,
+   "discarded": 103,
+   "discard_reasons": {
+    "noticia antigua (más de 30 días)": 34,
+    "búsqueda de concursos: el título no anuncia una convocatoria abierta": 27,
+    "noticia antigua (más de 90 días)": 13,
+    "título sin señales de oportunidad o con señales negativas": 5,
+    "no describe una oportunidad aprovechable": 4,
+    "no describe una oportunidad aprovechable (el título no describe una oportunidad (posible comunicado de prensa))": 4,
+    "no aplica en Colombia (no menciona Colombia)": 4,
+    "nota sobre ganadores o resultados, no es una convocatoria abierta": 3
+   },
+   "expired": 0,
+   "reverified": 40,
+   "archived": 0,
+   "purged": 0,
+   "http_requests": 197,
+   "robots_blocked": 1,
+   "errors": [
+    "Fuente Eje21: HTTP 403; HTTP 403",
+    "Fuente GDELT · concursos en medios colombianos: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+    "Fuente El Nuevo Siglo (feed): ConnectTimeout: HTTPSConnectionPool(host='www.elnuevosiglo.com.co', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www",
+    "Fuente La Nación Huila: ConnectTimeout: HTTPSConnectionPool(host='www.lanacion.com.co', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?search=concurso&per_page=20&orderby=date&order=de; ConnectTimeout: HTTPSConnectionPool(host='www.lanacion.com.co', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?search=sorteo&per_page=20&orderby=date&order=desc"
+   ],
+   "llm": {
+    "enabled": false,
+    "model": null,
+    "calls": 0,
+    "errors": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   },
+   "alerts": {
+    "telegram": "no_configurado",
+    "email": "no_configurado",
+    "sent": 0
+   },
+   "git_sha": "48191f4",
+   "run_url": "https://github.com/Daniel01010101010101/opportunities/actions/runs/48406699457"
   }
  ]
 }

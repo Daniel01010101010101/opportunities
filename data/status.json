@@ -1,59 +1,59 @@
 {
  "engine_version": "1.0.0",
- "generated_at": "2026-12-08T23:55:14-05:00",
+ "generated_at": "2026-12-09T16:24:16-05:00",
  "timezone": "America/Bogota",
  "schedule": {
   "cron_utc": "17 */2 * * *",
   "description": "Cada 2 horas, minuto 17 (horas impares en Bogotá)",
-  "next_run_at": "2026-12-09T01:17:00-05:00"
+  "next_run_at": "2026-12-09T17:17:00-05:00"
  },
  "last_run": {
-  "id": "20261208-235120",
-  "started_at": "2026-12-08T23:51:20-05:00",
-  "finished_at": "2026-12-08T23:55:14-05:00",
-  "duration_s": 234.0,
+  "id": "20261209-161408",
+  "started_at": "2026-12-09T16:14:08-05:00",
+  "finished_at": "2026-12-09T16:24:16-05:00",
+  "duration_s": 608.2,
   "status": "parcial",
   "trigger": "schedule",
-  "new": 2,
-  "updated": 1,
-  "discarded": 83,
-  "sources_checked": 92,
-  "sources_ok": 80,
-  "run_url": "https://github.com/Daniel01010101010101/opportunities/actions/runs/48231528806"
+  "new": 11,
+  "updated": 4,
+  "discarded": 103,
+  "sources_checked": 98,
+  "sources_ok": 89,
+  "run_url": "https://github.com/Daniel01010101010101/opportunities/actions/runs/48406699457"
  },
- "last_success_at": "2026-12-08T23:55:14-05:00",
- "last_new_opportunity_at": "2026-12-08T23:54:38-05:00",
+ "last_success_at": "2026-12-09T16:24:16-05:00",
+ "last_new_opportunity_at": "2026-12-09T16:21:09-05:00",
  "sources": {
   "configured": 219,
-  "checked_last_run": 92,
-  "ok_last_run": 80,
+  "checked_last_run": 98,
+  "ok_last_run": 89,
   "failed_last_run": 4,
-  "discovered": 9,
-  "with_errors": 5
+  "discovered": 10,
+  "with_errors": 6
  },
  "counts": {
-  "total": 290,
-  "active": 229,
-  "new_24h": 10,
-  "verified": 64,
-  "pending": 107,
-  "unverifiable": 58,
+  "total": 301,
+  "active": 240,
+  "new_24h": 13,
+  "verified": 70,
+  "pending": 111,
+  "unverifiable": 59,
   "expired": 60,
   "withdrawn": 1,
   "archived": 0,
   "by_section": {
-   "concursos": 27,
-   "bonos": 20,
-   "ofertas": 36,
-   "estado": 146
+   "concursos": 29,
+   "bonos": 21,
+   "ofertas": 37,
+   "estado": 153
   },
   "by_priority": {
-   "alta": 79,
-   "media": 120,
+   "alta": 85,
+   "media": 125,
    "baja": 30
   },
-  "free": 144,
-  "expiring_7d": 17
+  "free": 152,
+  "expiring_7d": 22
  },
  "llm": {
   "enabled": false,

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T23:55:14-05:00",
+ "generated_at": "2026-12-09T16:24:16-05:00",
  "changes": [
   {
    "at": "2026-11-18T17:21:56-05:00",
@@ -1332,6 +1332,96 @@
    "to": "desconocido",
    "id": "op_08018cf1ae1f",
    "title": "Concurso docente 2026: CNSC cambia fechas de inscripción y pruebas"
+  },
+  {
+   "at": "2026-12-09T16:21:01-05:00",
+   "field": "urls.participate",
+   "label": "Enlace de participación",
+   "from": "https://bogota.gov.co/boletin-oferta-internacional/macquarie-y-colfuturo-2027-becas-del-50-para-bogota",
+   "to": "https://bogota.gov.co/boletin-oferta-internacional/mcgill-university-2027-becas-de-hasta-el-100-en-canada",
+   "id": "op_c158ceee5521",
+   "title": "Becas de hasta el 100 % para estudiar maestrías y doctorados en Canadá"
+  },
+  {
+   "at": "2026-12-09T16:21:01-05:00",
+   "field": "cost.type",
+   "label": "Costo",
+   "from": "requiere_condiciones",
+   "to": "requiere_compra",
+   "id": "op_c158ceee5521",
+   "title": "Becas de hasta el 100 % para estudiar maestrías y doctorados en Canadá"
+  },
+  {
+   "at": "2026-12-09T16:21:08-05:00",
+   "field": "dates.start",
+   "label": "Fecha de inicio",
+   "from": "2026-11-12",
+   "to": "2026-12-21",
+   "id": "op_2a09eaa2aa8f",
+   "title": "Alcaldía de Bogotá lanzó cursos cortos de IA para 2027: Fecha límite para inscribirse en diciembre"
+  },
+  {
+   "at": "2026-12-09T16:21:08-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "proxima",
+   "id": "op_2a09eaa2aa8f",
+   "title": "Alcaldía de Bogotá lanzó cursos cortos de IA para 2027: Fecha límite para inscribirse en diciembre"
+  },
+  {
+   "at": "2026-12-09T16:21:10-05:00",
+   "field": "dates.end",
+   "label": "Fecha de finalización",
+   "from": "2027-04-30",
+   "to": "2027-05-05",
+   "id": "op_f90840d5fe2c",
+   "title": "¿Busca estudiar en el exterior? UNESCO y otras organizaciones abren convocatoria para 2027"
+  },
+  {
+   "at": "2026-12-09T16:21:10-05:00",
+   "field": "dates.start",
+   "label": "Fecha de inicio",
+   "from": "2026-11-30",
+   "to": "2027-03-02",
+   "id": "op_f90840d5fe2c",
+   "title": "¿Busca estudiar en el exterior? UNESCO y otras organizaciones abren convocatoria para 2027"
+  },
+  {
+   "at": "2026-12-09T16:21:10-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "proxima",
+   "id": "op_f90840d5fe2c",
+   "title": "¿Busca estudiar en el exterior? UNESCO y otras organizaciones abren convocatoria para 2027"
+  },
+  {
+   "at": "2026-12-09T16:21:12-05:00",
+   "field": "dates.end",
+   "label": "Fecha de finalización",
+   "from": "2027-03-06",
+   "to": "2026-12-13",
+   "id": "op_61ee028418f5",
+   "title": "Consulta las becas apoyos de financiación: hay cinco convocatorias con el Boletín de Oferta Internacional de Bogotá"
+  },
+  {
+   "at": "2026-12-09T16:21:12-05:00",
+   "field": "dates.start",
+   "label": "Fecha de inicio",
+   "from": "2027-01-06",
+   "to": "2026-11-07",
+   "id": "op_61ee028418f5",
+   "title": "Consulta las becas apoyos de financiación: hay cinco convocatorias con el Boletín de Oferta Internacional de Bogotá"
+  },
+  {
+   "at": "2026-12-09T16:21:12-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "proxima",
+   "to": "activa",
+   "id": "op_61ee028418f5",
+   "title": "Consulta las becas apoyos de financiación: hay cinco convocatorias con el Boletín de Oferta Internacional de Bogotá"
   }
  ]
 }
