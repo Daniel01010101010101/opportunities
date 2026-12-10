@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-09T16:24:16-05:00",
- "count": 301,
+ "generated_at": "2026-12-10T05:33:27-05:00",
+ "count": 302,
  "items": [
   {
    "id": "op_824f3d5cb76a",
@@ -86,11 +86,11 @@
      "El enlace pertenece a un dominio oficial del organizador.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-07T10:39:03-05:00",
+    "checked_at": "2026-12-10T05:33:26-05:00",
     "link_ok": false,
     "official_domain": true,
     "terms_found": false,
-    "link_failures": 6
+    "link_failures": 7
    },
    "risk": {
     "level": "bajo",
@@ -121,7 +121,7 @@
    },
    "discovered_at": "2026-11-25T16:50:28-05:00",
    "updated_at": "2026-11-25T16:50:28-05:00",
-   "last_verified": "2026-12-07T10:39:03-05:00",
+   "last_verified": "2026-12-10T05:33:26-05:00",
    "last_seen": "2026-11-26T09:00:43-05:00",
    "history": [],
    "priority": {
@@ -146,7 +146,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (11 días restantes)"
+      "note": "vigente (10 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -302,7 +302,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (9 días restantes)"
+      "note": "vigente (8 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -457,7 +457,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (34 días restantes)"
+      "note": "vigente (33 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -614,7 +614,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (32 días restantes)"
+      "note": "vigente (31 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -746,7 +746,7 @@
    "discovered_at": "2026-12-09T16:21:08-05:00",
    "updated_at": "2026-12-09T16:21:08-05:00",
    "last_verified": "2026-12-09T16:21:08-05:00",
-   "last_seen": "2026-12-09T16:21:08-05:00",
+   "last_seen": "2026-12-10T05:32:58-05:00",
    "history": [],
    "priority": {
     "score": 81,
@@ -770,7 +770,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (68 días restantes)"
+      "note": "vigente (67 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -900,7 +900,7 @@
    "discovered_at": "2026-12-09T16:21:06-05:00",
    "updated_at": "2026-12-09T16:21:06-05:00",
    "last_verified": "2026-12-09T16:21:06-05:00",
-   "last_seen": "2026-12-09T16:21:06-05:00",
+   "last_seen": "2026-12-10T05:32:58-05:00",
    "history": [],
    "priority": {
     "score": 80,
@@ -924,7 +924,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (33 días restantes)"
+      "note": "vigente (32 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -1079,7 +1079,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (44 días restantes)"
+      "note": "vigente (43 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -1325,7 +1325,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-07T10:38:56-05:00",
+    "checked_at": "2026-12-10T05:33:22-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -1360,8 +1360,8 @@
    },
    "discovered_at": "2026-11-18T16:18:44-05:00",
    "updated_at": "2026-11-18T16:18:44-05:00",
-   "last_verified": "2026-12-07T10:38:56-05:00",
-   "last_seen": "2026-12-09T16:20:57-05:00",
+   "last_verified": "2026-12-10T05:33:22-05:00",
+   "last_seen": "2026-12-10T05:32:58-05:00",
    "history": [],
    "priority": {
     "score": 79,
@@ -1542,7 +1542,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (36 días restantes)"
+      "note": "vigente (35 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -1730,7 +1730,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (85 días restantes)"
+      "note": "vigente (84 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -1741,164 +1741,6 @@
       "points": 10,
       "max": 10,
       "note": "verificada"
-     },
-     "claridad": {
-      "points": 3,
-      "max": 5,
-      "note": "sin términos enlazados"
-     }
-    }
-   }
-  },
-  {
-   "id": "op_65a6b7bad0d3",
-   "title": "Prosperidad Social: cómo consultar si es beneficiario de un subsidio antes de finalizar 2026",
-   "summary": "Antes de finalizar el 2026, las personas podrán revisar los calendarios oficiales previstos para diciembre",
-   "section": "estado",
-   "category": "ayudas",
-   "tags": [
-    "Ayudas económicas",
-    "Dinero en efectivo",
-    "Jóvenes"
-   ],
-   "mechanics": [],
-   "kind": "Programa público",
-   "organizer": {
-    "name": "Prosperidad Social",
-    "type": "gobierno",
-    "domain": "prosperidadsocial.gov.co",
-    "known": true
-   },
-   "prize": {
-    "description": null,
-    "value_cop": null,
-    "value_text": null,
-    "value_source": null,
-    "winners": null,
-    "odds_text": null
-   },
-   "cost": {
-    "type": "gratis_registro",
-    "label": "Gratis con registro",
-    "free": true,
-    "certainty": "inferido",
-    "requires_purchase": null,
-    "requires_registration": false,
-    "requires_social": false,
-    "requires_activity": false,
-    "requires_subscription": false,
-    "requires_deposit": false,
-    "purchase_threshold_text": null,
-    "notes": [
-     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
-    ]
-   },
-   "eligibility": {
-    "who": null,
-    "min_age": null,
-    "age_text": null,
-    "coverage": "nacional",
-    "cities": []
-   },
-   "requirements": [],
-   "documents": [
-    "Documento de identidad (cédula)"
-   ],
-   "steps": [
-    "Ingresar al micrositio oficial de Colombia Mayor.",
-    "Digitar el número de cédula del adulto mayor.",
-    "Ingresar la fecha de expedición del documento.",
-    "Seleccionar la opción de consulta y revisar el resultado."
-   ],
-   "steps_source": "fuente_secundaria",
-   "dates": {
-    "published": "2026-12-06T17:46:46-05:00",
-    "start": "2026-11-26",
-    "end": "2026-12-09",
-    "draw": null
-   },
-   "status": "activa",
-   "gov": {
-    "program_status": "abierta",
-    "entity": "Prosperidad Social"
-   },
-   "offer": null,
-   "verification": {
-    "status": "pendiente",
-    "reasons": [
-     "Falta confirmar condiciones en la página oficial."
-    ],
-    "checked_at": "2026-12-07T10:38:47-05:00",
-    "link_ok": null,
-    "official_domain": false,
-    "terms_found": false,
-    "link_failures": 0
-   },
-   "risk": {
-    "level": "bajo",
-    "flags": [],
-    "sensitive_data_warning": false
-   },
-   "urls": {
-    "source": "https://caracol.com.co/2026/12/06/prosperidad-social-como-consultar-si-es-beneficiario-de-un-subsidio-antes-de-finalizar-2026/",
-    "participate": "https://caracol.com.co/2026/12/05/prosperidad-social-anuncio-ultimo-dia-para-reclamar-renta-joven-pendiente-fecha-y-donde-reclamarlo/",
-    "terms": null,
-    "official": null,
-    "image": "https://caracol.com.co/resizer/v2/5TRCCMAC75DJTBQ6WKBPW6TDAM.png?auth=443fc9b0a9490456d09555449369a41befcd5598dfec954c7894064dd76cb70f&quality=70&width=1200&height=675&smart=true"
-   },
-   "sources": [
-    {
-     "url": "https://caracol.com.co/2026/12/06/prosperidad-social-como-consultar-si-es-beneficiario-de-un-subsidio-antes-de-finalizar-2026/",
-     "name": "Noticias · Prosperidad Social pagos",
-     "type": "news",
-     "seen_at": "2026-12-07T10:38:47-05:00"
-    }
-   ],
-   "language": "es",
-   "translated": false,
-   "extraction": {
-    "method": "heuristica",
-    "relevance": 0.81,
-    "model": null
-   },
-   "discovered_at": "2026-12-07T10:38:47-05:00",
-   "updated_at": "2026-12-07T10:38:47-05:00",
-   "last_verified": "2026-12-07T10:38:47-05:00",
-   "last_seen": "2026-12-09T16:20:57-05:00",
-   "history": [],
-   "priority": {
-    "score": 79,
-    "level": "alta",
-    "breakdown": {
-     "valor": {
-      "points": 14,
-      "max": 25,
-      "note": "valor no publicado (estimado por tipo de premio)"
-     },
-     "gratuidad": {
-      "points": 22,
-      "max": 25,
-      "note": "gratis_registro"
-     },
-     "facilidad": {
-      "points": 15,
-      "max": 15,
-      "note": "pocos requisitos"
-     },
-     "vigencia": {
-      "points": 9,
-      "max": 10,
-      "note": "vence en 0 día(s): revisar ya"
-     },
-     "cobertura": {
-      "points": 10,
-      "max": 10,
-      "note": "nacional"
-     },
-     "credibilidad": {
-      "points": 6,
-      "max": 10,
-      "note": "pendiente"
      },
      "claridad": {
       "points": 3,
@@ -2261,7 +2103,7 @@
      "vigencia": {
       "points": 9,
       "max": 10,
-      "note": "vence en 1 día(s): revisar ya"
+      "note": "vence en 0 día(s): revisar ya"
      },
      "cobertura": {
       "points": 5,
@@ -2742,7 +2584,7 @@
    "discovered_at": "2026-11-18T17:21:54-05:00",
    "updated_at": "2026-11-18T17:21:56-05:00",
    "last_verified": "2026-12-08T23:54:50-05:00",
-   "last_seen": "2026-12-08T00:11:09-05:00",
+   "last_seen": "2026-12-10T05:32:58-05:00",
    "history": [
     {
      "at": "2026-11-18T17:21:56-05:00",
@@ -2774,7 +2616,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (22 días restantes)"
+      "note": "vigente (21 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -2911,7 +2753,7 @@
    "discovered_at": "2026-11-18T17:21:44-05:00",
    "updated_at": "2026-11-18T17:21:44-05:00",
    "last_verified": "2026-12-08T13:45:12-05:00",
-   "last_seen": "2026-12-09T16:20:57-05:00",
+   "last_seen": "2026-12-10T05:32:58-05:00",
    "history": [],
    "priority": {
     "score": 77,
@@ -3243,7 +3085,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (22 días restantes)"
+      "note": "vigente (21 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -3438,7 +3280,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (11 días restantes)"
+      "note": "vigente (10 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -3593,7 +3435,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (53 días restantes)"
+      "note": "vigente (52 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -3749,162 +3591,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (13 días restantes)"
-     },
-     "cobertura": {
-      "points": 10,
-      "max": 10,
-      "note": "bogota"
-     },
-     "credibilidad": {
-      "points": 10,
-      "max": 10,
-      "note": "verificada"
-     },
-     "claridad": {
-      "points": 1,
-      "max": 5,
-      "note": "sin términos enlazados"
-     }
-    }
-   }
-  },
-  {
-   "id": "op_bf93a5958092",
-   "title": "UNESCO 2027: presenta tu proyecto de inteligencia artificial y educación en París",
-   "summary": "¿Has desarrollado un proyecto que utiliza la inteligencia artificial para transformar la educación? Tu experiencia podría llegar a uno de los encuentros internacionales más importantes sobre aprendizaje digital.",
-   "section": "estado",
-   "category": "ciencia",
-   "tags": [
-    "Ciencia e innovación",
-    "Convocatorias públicas"
-   ],
-   "kind": "Programa público",
-   "organizer": {
-    "name": "Alcaldía de Bogotá",
-    "type": "gobierno",
-    "domain": "bogota.gov.co",
-    "known": true
-   },
-   "prize": {
-    "description": null,
-    "value_cop": null,
-    "value_text": null,
-    "value_source": null,
-    "winners": null,
-    "odds_text": null
-   },
-   "cost": {
-    "type": "gratis_registro",
-    "label": "Gratis con registro",
-    "free": true,
-    "certainty": "inferido",
-    "requires_purchase": null,
-    "requires_registration": false,
-    "requires_social": false,
-    "requires_activity": false,
-    "requires_subscription": false,
-    "requires_deposit": false,
-    "purchase_threshold_text": null,
-    "notes": [
-     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
-    ]
-   },
-   "eligibility": {
-    "who": null,
-    "min_age": null,
-    "age_text": null,
-    "coverage": "bogota",
-    "cities": [
-     "Bogotá"
-    ]
-   },
-   "requirements": [
-    "Las personas seleccionadas deberán asistir presencialmente a París y cubrir sus gastos de viaje y alojamiento;"
-   ],
-   "documents": [],
-   "steps": [],
-   "steps_source": null,
-   "dates": {
-    "published": "2026-11-18T15:32:28-0500",
-    "start": null,
-    "end": "2026-12-09",
-    "draw": null
-   },
-   "status": "activa",
-   "gov": {
-    "program_status": "abierta",
-    "entity": "Alcaldía de Bogotá"
-   },
-   "offer": null,
-   "verification": {
-    "status": "verificada",
-    "reasons": [
-     "El enlace pertenece a un dominio oficial del organizador.",
-     "Proviene de una fuente oficial configurada.",
-     "El enlace respondió correctamente en la última verificación."
-    ],
-    "checked_at": "2026-12-07T10:39:05-05:00",
-    "link_ok": true,
-    "official_domain": true,
-    "terms_found": false,
-    "link_failures": 0
-   },
-   "risk": {
-    "level": "bajo",
-    "flags": [],
-    "sensitive_data_warning": false
-   },
-   "urls": {
-    "source": "https://bogota.gov.co/boletin-oferta-internacional/unesco-2027-convocatoria-de-inteligencia-artificial-y-educacion",
-    "participate": "https://bogota.gov.co/boletin-oferta-internacional/unesco-2027-convocatoria-de-inteligencia-artificial-y-educacion",
-    "terms": null,
-    "official": null,
-    "image": "https://bogota.gov.co/sites/default/files/2026-11/2026-02-072_home.png"
-   },
-   "sources": [
-    {
-     "url": "https://bogota.gov.co/boletin-oferta-internacional/unesco-2027-convocatoria-de-inteligencia-artificial-y-educacion",
-     "name": "Bogotá.gov.co (oficial)",
-     "type": "official",
-     "seen_at": "2026-11-18T16:18:56-05:00"
-    }
-   ],
-   "language": "es",
-   "translated": false,
-   "extraction": {
-    "method": "heuristica",
-    "relevance": 0.72,
-    "model": null
-   },
-   "discovered_at": "2026-11-18T16:18:56-05:00",
-   "updated_at": "2026-11-18T16:18:56-05:00",
-   "last_verified": "2026-12-07T10:39:05-05:00",
-   "last_seen": "2026-11-20T08:04:54-05:00",
-   "history": [],
-   "priority": {
-    "score": 76,
-    "level": "alta",
-    "breakdown": {
-     "valor": {
-      "points": 9,
-      "max": 25,
-      "note": "valor no publicado"
-     },
-     "gratuidad": {
-      "points": 22,
-      "max": 25,
-      "note": "gratis_registro"
-     },
-     "facilidad": {
-      "points": 15,
-      "max": 15,
-      "note": "pocos requisitos"
-     },
-     "vigencia": {
-      "points": 9,
-      "max": 10,
-      "note": "vence en 0 día(s): revisar ya"
+      "note": "vigente (12 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -4064,7 +3751,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (6 días restantes)"
+      "note": "vigente (5 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -4217,7 +3904,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (306 días restantes)"
+      "note": "vigente (305 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -4521,7 +4208,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (68 días restantes)"
+      "note": "vigente (67 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -4647,7 +4334,7 @@
    "discovered_at": "2026-11-18T16:18:58-05:00",
    "updated_at": "2026-11-18T16:18:58-05:00",
    "last_verified": "2026-12-07T10:39:12-05:00",
-   "last_seen": "2026-12-09T16:20:57-05:00",
+   "last_seen": "2026-12-10T05:32:58-05:00",
    "history": [],
    "priority": {
     "score": 75,
@@ -4671,7 +4358,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (83 días restantes)"
+      "note": "vigente (82 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -4839,7 +4526,7 @@
      "vigencia": {
       "points": 9,
       "max": 10,
-      "note": "vence en 2 día(s): revisar ya"
+      "note": "vence en 1 día(s): revisar ya"
      },
      "cobertura": {
       "points": 5,
@@ -4990,7 +4677,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (51 días restantes)"
+      "note": "vigente (50 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -5144,7 +4831,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (49 días restantes)"
+      "note": "vigente (48 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -5299,7 +4986,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (33 días restantes)"
+      "note": "vigente (32 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -5442,7 +5129,7 @@
    "discovered_at": "2026-11-18T16:18:57-05:00",
    "updated_at": "2026-11-18T16:18:57-05:00",
    "last_verified": "2026-12-07T10:39:10-05:00",
-   "last_seen": "2026-12-09T16:20:57-05:00",
+   "last_seen": "2026-12-10T05:32:58-05:00",
    "history": [],
    "priority": {
     "score": 75,
@@ -5619,180 +5306,12 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (112 días restantes)"
+      "note": "vigente (111 días restantes)"
      },
      "cobertura": {
       "points": 10,
       "max": 10,
       "note": "bogota"
-     },
-     "credibilidad": {
-      "points": 10,
-      "max": 10,
-      "note": "verificada"
-     },
-     "claridad": {
-      "points": 1,
-      "max": 5,
-      "note": "sin términos enlazados"
-     }
-    }
-   }
-  },
-  {
-   "id": "op_ef1a31b1ed1d",
-   "title": "Prosperidad Social entregará la sexta transferencia de Renta Joven a 72.244 participantes del programa",
-   "summary": "Bogotá D. C., 25 de noviembre de 2026. La directora de Prosperidad Social, Sandra Suárez Pérez, anunció que del 26 de noviembre al 9 de diciembre se entregará la sexta transferencia de Renta Joven a 72.244 participantes del programa. Para este ciclo, la entidad invertirá 29.501…",
-   "section": "estado",
-   "category": "jovenes",
-   "tags": [
-    "Ayudas económicas",
-    "Dinero en efectivo",
-    "Jóvenes"
-   ],
-   "mechanics": [],
-   "kind": "Programa público",
-   "organizer": {
-    "name": "Prosperidad Social",
-    "type": "gobierno",
-    "domain": "prosperidadsocial.gov.co",
-    "known": true
-   },
-   "prize": {
-    "description": null,
-    "value_cop": null,
-    "value_text": null,
-    "value_source": null,
-    "winners": null,
-    "odds_text": null
-   },
-   "cost": {
-    "type": "gratis_registro",
-    "label": "Gratis con registro",
-    "free": true,
-    "certainty": "inferido",
-    "requires_purchase": null,
-    "requires_registration": false,
-    "requires_social": false,
-    "requires_activity": false,
-    "requires_subscription": false,
-    "requires_deposit": false,
-    "purchase_threshold_text": null,
-    "notes": [
-     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
-    ]
-   },
-   "eligibility": {
-    "who": null,
-    "min_age": null,
-    "age_text": null,
-    "coverage": "nacional",
-    "cities": [
-     "Bogotá"
-    ]
-   },
-   "requirements": [
-    "“Acompañamos a los jóvenes en condición de vulnerabilidad hasta culminar su preparación académica, porque su talento y perseverancia son el motor del milagro social del gobierno del presidente Abelardo De La Espriella.",
-    "Canales oficiales de Prosperidad Social Correo electrónico exclusivo para denuncias de posibles hechos de corrupción:"
-   ],
-   "documents": [
-    "Documento de identidad (cédula)"
-   ],
-   "steps": [],
-   "steps_source": null,
-   "dates": {
-    "published": "2026-11-25T12:00:10-05:00",
-    "start": "2026-11-26",
-    "end": "2026-12-09",
-    "draw": null
-   },
-   "status": "activa",
-   "gov": {
-    "program_status": "proxima",
-    "entity": "Prosperidad Social"
-   },
-   "offer": null,
-   "verification": {
-    "status": "verificada",
-    "reasons": [
-     "El enlace pertenece a un dominio oficial del organizador.",
-     "Proviene de una fuente oficial configurada.",
-     "El enlace respondió correctamente en la última verificación."
-    ],
-    "checked_at": "2026-12-07T10:38:56-05:00",
-    "link_ok": true,
-    "official_domain": true,
-    "terms_found": false,
-    "link_failures": 0
-   },
-   "risk": {
-    "level": "bajo",
-    "flags": [],
-    "sensitive_data_warning": false
-   },
-   "urls": {
-    "source": "https://prosperidadsocial.gov.co/Noticias/prosperidad-social-entregara-la-sexta-transferencia-de-renta-joven-a-72-244-participantes-del-programa/",
-    "participate": "https://prosperidadsocial.gov.co/Noticias/prosperidad-social-entregara-la-sexta-transferencia-de-renta-joven-a-72-244-participantes-del-programa/",
-    "terms": null,
-    "official": null,
-    "image": "https://prosperidadsocial.gov.co/wp-content/uploads/2026/11/Entrega-ciclo-6-Renta-Joven_1.jpeg"
-   },
-   "sources": [
-    {
-     "url": "https://prosperidadsocial.gov.co/Noticias/prosperidad-social-entregara-la-sexta-transferencia-de-renta-joven-a-72-244-participantes-del-programa/",
-     "name": "Prosperidad Social (oficial)",
-     "type": "official",
-     "seen_at": "2026-11-25T16:50:25-05:00"
-    }
-   ],
-   "language": "es",
-   "translated": false,
-   "extraction": {
-    "method": "heuristica",
-    "relevance": 0.89,
-    "model": null
-   },
-   "discovered_at": "2026-11-25T16:50:25-05:00",
-   "updated_at": "2026-11-25T16:50:25-05:00",
-   "last_verified": "2026-12-07T10:38:56-05:00",
-   "last_seen": "2026-12-09T16:20:57-05:00",
-   "history": [
-    {
-     "at": "2026-11-26T09:01:27-05:00",
-     "field": "status",
-     "label": "Estado",
-     "from": "proxima",
-     "to": "activa"
-    }
-   ],
-   "priority": {
-    "score": 75,
-    "level": "alta",
-    "breakdown": {
-     "valor": {
-      "points": 9,
-      "max": 25,
-      "note": "valor no publicado"
-     },
-     "gratuidad": {
-      "points": 22,
-      "max": 25,
-      "note": "gratis_registro"
-     },
-     "facilidad": {
-      "points": 14,
-      "max": 15,
-      "note": "pocos requisitos"
-     },
-     "vigencia": {
-      "points": 9,
-      "max": 10,
-      "note": "vence en 0 día(s): revisar ya"
-     },
-     "cobertura": {
-      "points": 10,
-      "max": 10,
-      "note": "nacional"
      },
      "credibilidad": {
       "points": 10,
@@ -5939,7 +5458,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (40 días restantes)"
+      "note": "vigente (39 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -6185,7 +5704,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-06T22:35:54-05:00",
+    "checked_at": "2026-12-10T05:33:11-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -6220,7 +5739,7 @@
    },
    "discovered_at": "2026-11-19T17:17:10-05:00",
    "updated_at": "2026-11-19T17:17:10-05:00",
-   "last_verified": "2026-12-06T22:35:54-05:00",
+   "last_verified": "2026-12-10T05:33:11-05:00",
    "last_seen": "2026-11-20T08:04:54-05:00",
    "history": [],
    "priority": {
@@ -6401,7 +5920,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (189 días restantes)"
+      "note": "vigente (188 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -7060,7 +6579,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (64 días restantes)"
+      "note": "vigente (63 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -7373,7 +6892,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (22 días restantes)"
+      "note": "vigente (21 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -7505,7 +7024,7 @@
    "discovered_at": "2026-12-09T16:21:03-05:00",
    "updated_at": "2026-12-09T16:21:03-05:00",
    "last_verified": "2026-12-09T16:21:03-05:00",
-   "last_seen": "2026-12-09T16:21:03-05:00",
+   "last_seen": "2026-12-10T05:32:58-05:00",
    "history": [],
    "priority": {
     "score": 74,
@@ -7529,7 +7048,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (92 días restantes)"
+      "note": "vigente (91 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -7655,7 +7174,7 @@
    "discovered_at": "2026-11-18T16:18:54-05:00",
    "updated_at": "2026-11-18T16:18:54-05:00",
    "last_verified": "2026-12-07T10:39:08-05:00",
-   "last_seen": "2026-12-09T16:20:57-05:00",
+   "last_seen": "2026-12-10T05:32:58-05:00",
    "history": [],
    "priority": {
     "score": 74,
@@ -7805,7 +7324,7 @@
    "discovered_at": "2026-11-18T16:18:53-05:00",
    "updated_at": "2026-11-18T16:18:53-05:00",
    "last_verified": "2026-12-07T10:39:07-05:00",
-   "last_seen": "2026-12-09T16:20:57-05:00",
+   "last_seen": "2026-12-10T05:32:58-05:00",
    "history": [],
    "priority": {
     "score": 74,
@@ -8117,7 +7636,7 @@
    "discovered_at": "2026-12-08T00:11:15-05:00",
    "updated_at": "2026-12-08T00:11:15-05:00",
    "last_verified": "2026-12-08T00:11:15-05:00",
-   "last_seen": "2026-12-08T00:11:15-05:00",
+   "last_seen": "2026-12-10T05:32:58-05:00",
    "history": [],
    "priority": {
     "score": 74,
@@ -8279,7 +7798,7 @@
    "discovered_at": "2026-12-04T20:06:31-05:00",
    "updated_at": "2026-12-04T20:06:31-05:00",
    "last_verified": "2026-12-08T23:55:11-05:00",
-   "last_seen": "2026-12-08T00:11:09-05:00",
+   "last_seen": "2026-12-10T05:32:58-05:00",
    "history": [],
    "priority": {
     "score": 74,
@@ -8303,7 +7822,7 @@
      "vigencia": {
       "points": 9,
       "max": 10,
-      "note": "vence en 1 día(s): revisar ya"
+      "note": "vence en 0 día(s): revisar ya"
      },
      "cobertura": {
       "points": 5,
@@ -8398,7 +7917,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-06T22:35:51-05:00",
+    "checked_at": "2026-12-10T05:33:08-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -8433,7 +7952,7 @@
    },
    "discovered_at": "2026-11-19T17:17:09-05:00",
    "updated_at": "2026-11-19T17:17:09-05:00",
-   "last_verified": "2026-12-06T22:35:51-05:00",
+   "last_verified": "2026-12-10T05:33:08-05:00",
    "last_seen": "2026-11-20T22:17:32-05:00",
    "history": [],
    "priority": {
@@ -8458,7 +7977,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (75 días restantes)"
+      "note": "vigente (74 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -8611,200 +8130,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (37 días restantes)"
-     },
-     "cobertura": {
-      "points": 10,
-      "max": 10,
-      "note": "bogota"
-     },
-     "credibilidad": {
-      "points": 10,
-      "max": 10,
-      "note": "verificada"
-     },
-     "claridad": {
-      "points": 1,
-      "max": 5,
-      "note": "sin términos enlazados"
-     }
-    }
-   }
-  },
-  {
-   "id": "op_61ee028418f5",
-   "title": "Consulta las becas apoyos de financiación: hay cinco convocatorias con el Boletín de Oferta Internacional de Bogotá",
-   "summary": "Revisa las cinco alternativas que incluyen becas de hasta el 100 % de la matrícula, financiación de hasta USD 200.000, premios económicos y acompañamiento.",
-   "section": "estado",
-   "category": "becas",
-   "tags": [
-    "Becas y educación",
-    "Convocatorias públicas",
-    "Empleo"
-   ],
-   "mechanics": [],
-   "kind": "Programa público",
-   "organizer": {
-    "name": "Alcaldía de Bogotá",
-    "type": "gobierno",
-    "domain": "bogota.gov.co",
-    "known": true
-   },
-   "prize": {
-    "description": null,
-    "value_cop": null,
-    "value_text": null,
-    "value_source": null,
-    "winners": null,
-    "odds_text": null
-   },
-   "cost": {
-    "type": "gratis_registro",
-    "label": "Gratis con registro",
-    "free": true,
-    "certainty": "inferido",
-    "requires_purchase": null,
-    "requires_registration": true,
-    "requires_social": true,
-    "requires_activity": true,
-    "requires_subscription": false,
-    "requires_deposit": false,
-    "purchase_threshold_text": null,
-    "notes": [
-     "Pide interactuar en redes sociales (seguir, comentar o etiquetar).",
-     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
-    ]
-   },
-   "eligibility": {
-    "who": null,
-    "min_age": null,
-    "age_text": null,
-    "coverage": "bogota",
-    "cities": [
-     "Bogotá"
-    ]
-   },
-   "requirements": [
-    "La convocatoria está dirigida a mujeres con negocios formalizados y en funcionamiento que generen impacto en salud o seguridad alimentaria.",
-    "Está dirigida a emprendedores, startups, investigadores y organizaciones con soluciones innovadoras en salud, bienestar, envejecimiento y cuidados, interesadas en establecer alianzas o expandirse en Canadá.",
-    "Esta oportunidad está dirigida a museos y organizaciones culturales sin ánimo de lucro interesados en fortalecer sus proyectos expositivos.",
-    "Está dirigida a profesionales que obtengan la admisión a la universidad y sean beneficiarios del Programa Crédito Beca de COLFUTURO.",
-    "Accede a la beca y sus requisitos, haciendo clic aquí.",
-    "Está dirigida a profesionales y estudiantes de último año de áreas científicas y tecnológicas con dominio del inglés."
-   ],
-   "documents": [
-    "Hoja de vida",
-    "Carta de motivación"
-   ],
-   "steps": [],
-   "steps_source": null,
-   "dates": {
-    "published": "2026-12-07T14:33:00-05:00",
-    "start": "2026-11-07",
-    "end": "2026-12-13",
-    "draw": null
-   },
-   "status": "activa",
-   "gov": {
-    "program_status": "abierta",
-    "entity": "Alcaldía de Bogotá"
-   },
-   "offer": null,
-   "verification": {
-    "status": "verificada",
-    "reasons": [
-     "El enlace pertenece a un dominio oficial del organizador.",
-     "El enlace respondió correctamente en la última verificación."
-    ],
-    "checked_at": "2026-12-09T16:21:12-05:00",
-    "link_ok": true,
-    "official_domain": true,
-    "terms_found": false,
-    "link_failures": 0
-   },
-   "risk": {
-    "level": "bajo",
-    "flags": [],
-    "sensitive_data_warning": false
-   },
-   "urls": {
-    "source": "https://bogota.gov.co/internacional/2026-12/becas-y-apoyos-boletin-oferta-internacional-de-bogota-diciembre-2026",
-    "participate": "https://bogota.gov.co/boletin-oferta-internacional/erasmus-mundus-imagein-2027-becas-de-eu33600-para-bogota",
-    "terms": null,
-    "official": null,
-    "image": "https://bogota.gov.co/sites/default/files/2026-12/Becas%20y%20apoyos%20con%20el%20Boleti%CC%81n%20Oferta%20Internacional%20de%20Bogota%CC%81%20diciembre%20de%202026.png"
-   },
-   "sources": [
-    {
-     "url": "https://bogota.gov.co/boletin-oferta-internacional/erasmus-mundus-imagein-2027-becas-de-eu33600-para-bogota",
-     "name": "Bogotá.gov.co (oficial)",
-     "type": "official",
-     "seen_at": "2026-12-04T20:06:31-05:00"
-    },
-    {
-     "url": "https://bogota.gov.co/internacional/2026-12/becas-y-apoyos-boletin-oferta-internacional-de-bogota-diciembre-2026",
-     "name": "Noticias · Alcaldía de Bogotá beneficios",
-     "type": "news",
-     "seen_at": "2026-12-09T16:21:12-05:00"
-    }
-   ],
-   "language": "es",
-   "translated": false,
-   "extraction": {
-    "method": "heuristica",
-    "relevance": 1.0,
-    "model": null
-   },
-   "discovered_at": "2026-12-04T20:06:31-05:00",
-   "updated_at": "2026-12-09T16:21:12-05:00",
-   "last_verified": "2026-12-09T16:21:12-05:00",
-   "last_seen": "2026-12-09T16:21:12-05:00",
-   "history": [
-    {
-     "at": "2026-12-09T16:21:12-05:00",
-     "field": "dates.end",
-     "label": "Fecha de finalización",
-     "from": "2027-03-06",
-     "to": "2026-12-13"
-    },
-    {
-     "at": "2026-12-09T16:21:12-05:00",
-     "field": "dates.start",
-     "label": "Fecha de inicio",
-     "from": "2027-01-06",
-     "to": "2026-11-07"
-    },
-    {
-     "at": "2026-12-09T16:21:12-05:00",
-     "field": "status",
-     "label": "Estado",
-     "from": "proxima",
-     "to": "activa"
-    }
-   ],
-   "priority": {
-    "score": 73,
-    "level": "alta",
-    "breakdown": {
-     "valor": {
-      "points": 16,
-      "max": 25,
-      "note": "valor no publicado (estimado por tipo de premio)"
-     },
-     "gratuidad": {
-      "points": 22,
-      "max": 25,
-      "note": "gratis_registro"
-     },
-     "facilidad": {
-      "points": 4,
-      "max": 15,
-      "note": "registro, actividad, redes sociales"
-     },
-     "vigencia": {
-      "points": 10,
-      "max": 10,
-      "note": "vigente (4 días restantes)"
+      "note": "vigente (36 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -9087,7 +8413,7 @@
    "discovered_at": "2026-11-18T16:18:46-05:00",
    "updated_at": "2026-11-18T16:18:46-05:00",
    "last_verified": "2026-12-07T10:39:06-05:00",
-   "last_seen": "2026-12-09T16:20:57-05:00",
+   "last_seen": "2026-12-10T05:32:58-05:00",
    "history": [],
    "priority": {
     "score": 73,
@@ -9274,7 +8600,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (62 días restantes)"
+      "note": "vigente (61 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -9563,7 +8889,7 @@
    "discovered_at": "2026-12-09T16:21:07-05:00",
    "updated_at": "2026-12-09T16:21:07-05:00",
    "last_verified": "2026-12-09T16:21:07-05:00",
-   "last_seen": "2026-12-09T16:21:07-05:00",
+   "last_seen": "2026-12-10T05:32:58-05:00",
    "history": [],
    "priority": {
     "score": 73,
@@ -9587,7 +8913,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (35 días restantes)"
+      "note": "vigente (34 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -9684,7 +9010,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-06T22:35:55-05:00",
+    "checked_at": "2026-12-10T05:33:12-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -9731,7 +9057,7 @@
    },
    "discovered_at": "2026-11-26T18:06:33-05:00",
    "updated_at": "2026-11-28T08:12:55-05:00",
-   "last_verified": "2026-12-06T22:35:55-05:00",
+   "last_verified": "2026-12-10T05:33:12-05:00",
    "last_seen": "2026-11-29T16:51:06-05:00",
    "history": [
     {
@@ -9985,6 +9311,199 @@
    }
   },
   {
+   "id": "op_61ee028418f5",
+   "title": "Consulta las becas apoyos de financiación: hay cinco convocatorias con el Boletín de Oferta Internacional de Bogotá",
+   "summary": "Revisa las cinco alternativas que incluyen becas de hasta el 100 % de la matrícula, financiación de hasta USD 200.000, premios económicos y acompañamiento.",
+   "section": "estado",
+   "category": "becas",
+   "tags": [
+    "Becas y educación",
+    "Convocatorias públicas",
+    "Empleo"
+   ],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Alcaldía de Bogotá",
+    "type": "gobierno",
+    "domain": "bogota.gov.co",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": true,
+    "requires_social": true,
+    "requires_activity": true,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "Pide interactuar en redes sociales (seguir, comentar o etiquetar).",
+     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "bogota",
+    "cities": [
+     "Bogotá"
+    ]
+   },
+   "requirements": [
+    "La convocatoria está dirigida a mujeres con negocios formalizados y en funcionamiento que generen impacto en salud o seguridad alimentaria.",
+    "Está dirigida a emprendedores, startups, investigadores y organizaciones con soluciones innovadoras en salud, bienestar, envejecimiento y cuidados, interesadas en establecer alianzas o expandirse en Canadá.",
+    "Esta oportunidad está dirigida a museos y organizaciones culturales sin ánimo de lucro interesados en fortalecer sus proyectos expositivos.",
+    "Está dirigida a profesionales que obtengan la admisión a la universidad y sean beneficiarios del Programa Crédito Beca de COLFUTURO.",
+    "Accede a la beca y sus requisitos, haciendo clic aquí.",
+    "Está dirigida a profesionales y estudiantes de último año de áreas científicas y tecnológicas con dominio del inglés."
+   ],
+   "documents": [
+    "Hoja de vida",
+    "Carta de motivación"
+   ],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-07T14:33:00-05:00",
+    "start": "2026-11-07",
+    "end": "2026-12-13",
+    "draw": null
+   },
+   "status": "activa",
+   "gov": {
+    "program_status": "abierta",
+    "entity": "Alcaldía de Bogotá"
+   },
+   "offer": null,
+   "verification": {
+    "status": "verificada",
+    "reasons": [
+     "El enlace pertenece a un dominio oficial del organizador.",
+     "El enlace respondió correctamente en la última verificación."
+    ],
+    "checked_at": "2026-12-09T16:21:12-05:00",
+    "link_ok": true,
+    "official_domain": true,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://bogota.gov.co/internacional/2026-12/becas-y-apoyos-boletin-oferta-internacional-de-bogota-diciembre-2026",
+    "participate": "https://bogota.gov.co/boletin-oferta-internacional/erasmus-mundus-imagein-2027-becas-de-eu33600-para-bogota",
+    "terms": null,
+    "official": null,
+    "image": "https://bogota.gov.co/sites/default/files/2026-12/Becas%20y%20apoyos%20con%20el%20Boleti%CC%81n%20Oferta%20Internacional%20de%20Bogota%CC%81%20diciembre%20de%202026.png"
+   },
+   "sources": [
+    {
+     "url": "https://bogota.gov.co/boletin-oferta-internacional/erasmus-mundus-imagein-2027-becas-de-eu33600-para-bogota",
+     "name": "Bogotá.gov.co (oficial)",
+     "type": "official",
+     "seen_at": "2026-12-04T20:06:31-05:00"
+    },
+    {
+     "url": "https://bogota.gov.co/internacional/2026-12/becas-y-apoyos-boletin-oferta-internacional-de-bogota-diciembre-2026",
+     "name": "Noticias · Alcaldía de Bogotá beneficios",
+     "type": "news",
+     "seen_at": "2026-12-09T16:21:12-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2026-12-04T20:06:31-05:00",
+   "updated_at": "2026-12-09T16:21:12-05:00",
+   "last_verified": "2026-12-09T16:21:12-05:00",
+   "last_seen": "2026-12-09T16:21:12-05:00",
+   "history": [
+    {
+     "at": "2026-12-09T16:21:12-05:00",
+     "field": "dates.end",
+     "label": "Fecha de finalización",
+     "from": "2027-03-06",
+     "to": "2026-12-13"
+    },
+    {
+     "at": "2026-12-09T16:21:12-05:00",
+     "field": "dates.start",
+     "label": "Fecha de inicio",
+     "from": "2027-01-06",
+     "to": "2026-11-07"
+    },
+    {
+     "at": "2026-12-09T16:21:12-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "proxima",
+     "to": "activa"
+    }
+   ],
+   "priority": {
+    "score": 72,
+    "level": "alta",
+    "breakdown": {
+     "valor": {
+      "points": 16,
+      "max": 25,
+      "note": "valor no publicado (estimado por tipo de premio)"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 4,
+      "max": 15,
+      "note": "registro, actividad, redes sociales"
+     },
+     "vigencia": {
+      "points": 9,
+      "max": 10,
+      "note": "vence en 3 día(s): revisar ya"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "bogota"
+     },
+     "credibilidad": {
+      "points": 10,
+      "max": 10,
+      "note": "verificada"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
    "id": "op_a4cc1b5464b7",
    "title": "Global AI Accelerator 2027: inteligencia artificial para medios independientes",
    "summary": "La inteligencia artificial está transformando la manera de informar y conectar con las audiencias. ¿Cómo aprovechar estas herramientas para fortalecer el periodismo independiente? Esta convocatoria internacional ofrece recursos y conocimientos para que los medios bogotanos…",
@@ -10115,7 +9634,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (32 días restantes)"
+      "note": "vigente (31 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -10249,7 +9768,7 @@
    "discovered_at": "2026-11-18T16:18:49-05:00",
    "updated_at": "2026-11-18T16:18:49-05:00",
    "last_verified": "2026-12-07T10:39:09-05:00",
-   "last_seen": "2026-12-09T16:20:57-05:00",
+   "last_seen": "2026-12-10T05:32:58-05:00",
    "history": [],
    "priority": {
     "score": 72,
@@ -10407,7 +9926,7 @@
    "discovered_at": "2026-11-18T16:18:45-05:00",
    "updated_at": "2026-11-18T16:18:45-05:00",
    "last_verified": "2026-12-07T10:39:04-05:00",
-   "last_seen": "2026-12-09T16:20:57-05:00",
+   "last_seen": "2026-12-10T05:32:58-05:00",
    "history": [],
    "priority": {
     "score": 72,
@@ -10526,7 +10045,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-06T22:35:53-05:00",
+    "checked_at": "2026-12-10T05:33:10-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -10561,7 +10080,7 @@
    },
    "discovered_at": "2026-11-26T18:06:33-05:00",
    "updated_at": "2026-11-26T18:06:33-05:00",
-   "last_verified": "2026-12-06T22:35:53-05:00",
+   "last_verified": "2026-12-10T05:33:10-05:00",
    "last_seen": "2026-12-02T00:56:34-05:00",
    "history": [],
    "priority": {
@@ -10682,7 +10201,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-07T10:39:03-05:00",
+    "checked_at": "2026-12-10T05:33:27-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -10717,7 +10236,7 @@
    },
    "discovered_at": "2026-11-25T16:50:27-05:00",
    "updated_at": "2026-11-25T16:50:27-05:00",
-   "last_verified": "2026-12-07T10:39:03-05:00",
+   "last_verified": "2026-12-10T05:33:27-05:00",
    "last_seen": "2026-11-30T10:42:56-05:00",
    "history": [],
    "priority": {
@@ -11338,7 +10857,7 @@
    "discovered_at": "2026-12-02T00:56:36-05:00",
    "updated_at": "2026-12-02T00:56:36-05:00",
    "last_verified": "2026-12-09T16:24:02-05:00",
-   "last_seen": "2026-12-08T00:11:09-05:00",
+   "last_seen": "2026-12-10T05:32:58-05:00",
    "history": [],
    "priority": {
     "score": 71,
@@ -11362,7 +10881,7 @@
      "vigencia": {
       "points": 9,
       "max": 10,
-      "note": "vence en 1 día(s): revisar ya"
+      "note": "vence en 0 día(s): revisar ya"
      },
      "cobertura": {
       "points": 5,
@@ -11674,7 +11193,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (21 días restantes)"
+      "note": "vigente (20 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -11770,7 +11289,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-07T10:38:57-05:00",
+    "checked_at": "2026-12-10T05:33:23-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -11805,7 +11324,7 @@
    },
    "discovered_at": "2026-11-25T16:50:26-05:00",
    "updated_at": "2026-11-25T16:50:26-05:00",
-   "last_verified": "2026-12-07T10:38:57-05:00",
+   "last_verified": "2026-12-10T05:33:23-05:00",
    "last_seen": "2026-12-01T02:02:01-05:00",
    "history": [],
    "priority": {
@@ -11830,7 +11349,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (129 días restantes)"
+      "note": "vigente (128 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -12756,7 +12275,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (29 días restantes)"
+      "note": "vigente (28 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -12916,7 +12435,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (7 días restantes)"
+      "note": "vigente (6 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -13680,7 +13199,7 @@
    "discovered_at": "2026-11-18T16:18:47-05:00",
    "updated_at": "2026-11-18T16:18:47-05:00",
    "last_verified": "2026-12-07T10:39:08-05:00",
-   "last_seen": "2026-12-09T16:20:57-05:00",
+   "last_seen": "2026-12-10T05:32:58-05:00",
    "history": [],
    "priority": {
     "score": 69,
@@ -14206,7 +13725,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (6 días restantes)"
+      "note": "vigente (5 días restantes)"
      },
      "cobertura": {
       "points": 6,
@@ -14364,7 +13883,7 @@
      "vigencia": {
       "points": 9,
       "max": 10,
-      "note": "vence en 1 día(s): revisar ya"
+      "note": "vence en 0 día(s): revisar ya"
      },
      "cobertura": {
       "points": 5,
@@ -15065,7 +14584,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-06T22:35:53-05:00",
+    "checked_at": "2026-12-10T05:33:10-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -15100,7 +14619,7 @@
    },
    "discovered_at": "2026-11-20T16:55:54-05:00",
    "updated_at": "2026-11-20T16:55:54-05:00",
-   "last_verified": "2026-12-06T22:35:53-05:00",
+   "last_verified": "2026-12-10T05:33:10-05:00",
    "last_seen": "2026-11-21T21:19:35-05:00",
    "history": [],
    "priority": {
@@ -15441,7 +14960,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (44 días restantes)"
+      "note": "vigente (43 días restantes)"
      },
      "cobertura": {
       "points": 6,
@@ -15566,7 +15085,7 @@
    "discovered_at": "2026-11-18T17:21:45-05:00",
    "updated_at": "2026-11-18T17:21:45-05:00",
    "last_verified": "2026-12-08T13:45:11-05:00",
-   "last_seen": "2026-12-09T16:20:57-05:00",
+   "last_seen": "2026-12-10T05:32:58-05:00",
    "history": [],
    "priority": {
     "score": 68,
@@ -15744,7 +15263,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (10 días restantes)"
+      "note": "vigente (9 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -16204,7 +15723,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (9 días restantes)"
+      "note": "vigente (8 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -16784,7 +16303,7 @@
      "El enlace pertenece a un dominio oficial del organizador.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-07T10:38:50-05:00",
+    "checked_at": "2026-12-10T05:33:17-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -16819,7 +16338,7 @@
    },
    "discovered_at": "2026-12-07T10:38:50-05:00",
    "updated_at": "2026-12-07T10:38:50-05:00",
-   "last_verified": "2026-12-07T10:38:50-05:00",
+   "last_verified": "2026-12-10T05:33:17-05:00",
    "last_seen": "2026-12-09T16:20:57-05:00",
    "history": [],
    "priority": {
@@ -17129,7 +16648,7 @@
    "discovered_at": "2026-11-18T16:18:52-05:00",
    "updated_at": "2026-11-18T16:18:52-05:00",
    "last_verified": "2026-12-07T10:39:13-05:00",
-   "last_seen": "2026-12-09T16:20:57-05:00",
+   "last_seen": "2026-12-10T05:32:58-05:00",
    "history": [],
    "priority": {
     "score": 67,
@@ -17612,7 +17131,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (9 días restantes)"
+      "note": "vigente (8 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -17867,8 +17386,8 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-07T10:38:49-05:00",
-    "link_ok": null,
+    "checked_at": "2026-12-10T05:33:16-05:00",
+    "link_ok": true,
     "official_domain": false,
     "terms_found": false,
     "link_failures": 0
@@ -17908,7 +17427,7 @@
    },
    "discovered_at": "2026-11-27T21:48:12-05:00",
    "updated_at": "2026-11-27T21:48:12-05:00",
-   "last_verified": "2026-12-07T10:38:49-05:00",
+   "last_verified": "2026-12-10T05:33:16-05:00",
    "last_seen": "2026-12-09T16:20:57-05:00",
    "history": [],
    "priority": {
@@ -17933,7 +17452,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (11 días restantes)"
+      "note": "vigente (10 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -18026,8 +17545,8 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-07T10:38:48-05:00",
-    "link_ok": null,
+    "checked_at": "2026-12-10T05:33:16-05:00",
+    "link_ok": true,
     "official_domain": false,
     "terms_found": false,
     "link_failures": 0
@@ -18061,7 +17580,7 @@
    },
    "discovered_at": "2026-12-07T10:38:48-05:00",
    "updated_at": "2026-12-07T10:38:48-05:00",
-   "last_verified": "2026-12-07T10:38:48-05:00",
+   "last_verified": "2026-12-10T05:33:16-05:00",
    "last_seen": "2026-12-07T10:38:48-05:00",
    "history": [],
    "priority": {
@@ -19220,7 +18739,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (37 días restantes)"
+      "note": "vigente (36 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -19363,7 +18882,7 @@
    "discovered_at": "2026-11-18T16:19:12-05:00",
    "updated_at": "2026-11-18T16:19:12-05:00",
    "last_verified": "2026-12-08T13:44:58-05:00",
-   "last_seen": "2026-12-08T00:11:09-05:00",
+   "last_seen": "2026-12-10T05:32:58-05:00",
    "history": [],
    "priority": {
     "score": 64,
@@ -19851,7 +19370,7 @@
      "vigencia": {
       "points": 9,
       "max": 10,
-      "note": "vence en 1 día(s): revisar ya"
+      "note": "vence en 0 día(s): revisar ya"
      },
      "cobertura": {
       "points": 10,
@@ -20936,7 +20455,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (6 días restantes)"
+      "note": "vigente (5 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -21245,7 +20764,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (226 días restantes)"
+      "note": "vigente (225 días restantes)"
      },
      "cobertura": {
       "points": 6,
@@ -21376,7 +20895,7 @@
    "discovered_at": "2026-12-04T20:06:32-05:00",
    "updated_at": "2026-12-04T20:06:32-05:00",
    "last_verified": "2026-12-08T23:55:12-05:00",
-   "last_seen": "2026-12-08T00:11:09-05:00",
+   "last_seen": "2026-12-10T05:32:58-05:00",
    "history": [],
    "priority": {
     "score": 61,
@@ -21946,7 +21465,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-07T10:39:00-05:00",
+    "checked_at": "2026-12-10T05:33:25-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -21981,7 +21500,7 @@
    },
    "discovered_at": "2026-11-25T16:50:26-05:00",
    "updated_at": "2026-11-25T16:50:26-05:00",
-   "last_verified": "2026-12-07T10:39:00-05:00",
+   "last_verified": "2026-12-10T05:33:25-05:00",
    "last_seen": "2026-11-25T16:50:26-05:00",
    "history": [],
    "priority": {
@@ -22262,7 +21781,7 @@
      "El enlace respondió correctamente en la última verificación.",
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-07T10:38:47-05:00",
+    "checked_at": "2026-12-10T05:33:15-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -22297,8 +21816,8 @@
    },
    "discovered_at": "2026-12-07T10:38:47-05:00",
    "updated_at": "2026-12-07T10:38:47-05:00",
-   "last_verified": "2026-12-07T10:38:47-05:00",
-   "last_seen": "2026-12-09T16:20:57-05:00",
+   "last_verified": "2026-12-10T05:33:15-05:00",
+   "last_seen": "2026-12-10T05:32:58-05:00",
    "history": [],
    "priority": {
     "score": 60,
@@ -22322,7 +21841,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (16 días restantes)"
+      "note": "vigente (15 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -22729,7 +22248,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-07T10:38:58-05:00",
+    "checked_at": "2026-12-10T05:33:25-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -22764,7 +22283,7 @@
    },
    "discovered_at": "2026-11-24T10:01:00-05:00",
    "updated_at": "2026-11-24T10:01:00-05:00",
-   "last_verified": "2026-12-07T10:38:58-05:00",
+   "last_verified": "2026-12-10T05:33:25-05:00",
    "last_seen": "2026-11-24T10:01:00-05:00",
    "history": [],
    "priority": {
@@ -22789,7 +22308,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (6 días restantes)"
+      "note": "vigente (5 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -22939,7 +22458,7 @@
      "vigencia": {
       "points": 9,
       "max": 10,
-      "note": "vence en 1 día(s): revisar ya"
+      "note": "vence en 0 día(s): revisar ya"
      },
      "cobertura": {
       "points": 5,
@@ -23080,7 +22599,7 @@
    "discovered_at": "2026-11-18T16:18:58-05:00",
    "updated_at": "2026-12-04T20:06:29-05:00",
    "last_verified": "2026-12-08T23:54:59-05:00",
-   "last_seen": "2026-12-09T16:20:57-05:00",
+   "last_seen": "2026-12-10T05:32:58-05:00",
    "history": [
     {
      "at": "2026-12-04T20:06:29-05:00",
@@ -23372,7 +22891,7 @@
      "Tiene términos y condiciones consultables.",
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-06T22:35:49-05:00",
+    "checked_at": "2026-12-10T05:33:06-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": true,
@@ -23407,7 +22926,7 @@
    },
    "discovered_at": "2026-11-26T18:06:32-05:00",
    "updated_at": "2026-11-26T18:06:32-05:00",
-   "last_verified": "2026-12-06T22:35:49-05:00",
+   "last_verified": "2026-12-10T05:33:06-05:00",
    "last_seen": "2026-11-27T14:35:38-05:00",
    "history": [],
    "priority": {
@@ -23730,7 +23249,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (14 días restantes)"
+      "note": "vigente (13 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -24010,7 +23529,7 @@
    "discovered_at": "2026-11-18T17:21:46-05:00",
    "updated_at": "2026-11-18T17:21:46-05:00",
    "last_verified": "2026-12-08T23:54:43-05:00",
-   "last_seen": "2026-12-08T13:44:49-05:00",
+   "last_seen": "2026-12-10T05:32:58-05:00",
    "history": [],
    "priority": {
     "score": 58,
@@ -24034,7 +23553,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (81 días restantes)"
+      "note": "vigente (80 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -24156,7 +23675,7 @@
    "discovered_at": "2026-12-04T20:06:33-05:00",
    "updated_at": "2026-12-04T20:06:33-05:00",
    "last_verified": "2026-12-08T23:55:13-05:00",
-   "last_seen": "2026-12-08T00:11:09-05:00",
+   "last_seen": "2026-12-10T05:32:58-05:00",
    "history": [],
    "priority": {
     "score": 58,
@@ -24271,7 +23790,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-07T10:39:02-05:00",
+    "checked_at": "2026-12-10T05:33:26-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -24306,7 +23825,7 @@
    },
    "discovered_at": "2026-11-25T16:50:25-05:00",
    "updated_at": "2026-11-25T16:50:25-05:00",
-   "last_verified": "2026-12-07T10:39:02-05:00",
+   "last_verified": "2026-12-10T05:33:26-05:00",
    "last_seen": "2026-11-25T16:50:25-05:00",
    "history": [],
    "priority": {
@@ -24441,7 +23960,7 @@
      "El enlace respondió correctamente en la última verificación.",
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-07T10:38:56-05:00",
+    "checked_at": "2026-12-10T05:33:22-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -24476,8 +23995,8 @@
    },
    "discovered_at": "2026-11-18T16:18:40-05:00",
    "updated_at": "2026-11-18T16:18:40-05:00",
-   "last_verified": "2026-12-07T10:38:56-05:00",
-   "last_seen": "2026-12-09T16:20:57-05:00",
+   "last_verified": "2026-12-10T05:33:22-05:00",
+   "last_seen": "2026-12-10T05:32:58-05:00",
    "history": [],
    "priority": {
     "score": 57,
@@ -24501,7 +24020,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (22 días restantes)"
+      "note": "vigente (21 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -24590,7 +24109,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-06T22:35:56-05:00",
+    "checked_at": "2026-12-10T05:33:14-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -24625,7 +24144,7 @@
    },
    "discovered_at": "2026-11-19T17:17:10-05:00",
    "updated_at": "2026-11-19T17:17:10-05:00",
-   "last_verified": "2026-12-06T22:35:56-05:00",
+   "last_verified": "2026-12-10T05:33:14-05:00",
    "last_seen": "2026-11-19T17:17:10-05:00",
    "history": [],
    "priority": {
@@ -24964,7 +24483,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (7 días restantes)"
+      "note": "vigente (6 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -25075,7 +24594,7 @@
      "El enlace respondió correctamente en la última verificación.",
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-07T10:38:55-05:00",
+    "checked_at": "2026-12-10T05:33:21-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -25110,8 +24629,8 @@
    },
    "discovered_at": "2026-11-18T16:18:39-05:00",
    "updated_at": "2026-11-18T16:18:39-05:00",
-   "last_verified": "2026-12-07T10:38:55-05:00",
-   "last_seen": "2026-12-09T16:20:57-05:00",
+   "last_verified": "2026-12-10T05:33:21-05:00",
+   "last_seen": "2026-12-10T05:32:58-05:00",
    "history": [],
    "priority": {
     "score": 57,
@@ -25135,7 +24654,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (22 días restantes)"
+      "note": "vigente (21 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -25277,7 +24796,7 @@
    "discovered_at": "2026-11-18T16:19:08-05:00",
    "updated_at": "2026-11-18T16:19:08-05:00",
    "last_verified": "2026-12-08T00:11:35-05:00",
-   "last_seen": "2026-12-08T00:11:09-05:00",
+   "last_seen": "2026-12-10T05:32:58-05:00",
    "history": [],
    "priority": {
     "score": 57,
@@ -25466,6 +24985,181 @@
    }
   },
   {
+   "id": "op_bf2b9d2be5ca",
+   "title": "¿Quiere participar en el Festival del Pastel Cartagenero 2026? Abren inscripciones",
+   "summary": "Para la nueva edición del Festival del Pastel Cartagenero, que se realizará en diciembre de 2026, serán seleccionados 50 participantes. Estos son los detalles.",
+   "section": "estado",
+   "category": "convocatorias",
+   "tags": [
+    "Convocatorias públicas",
+    "Cultura y estímulos",
+    "Entradas a eventos"
+   ],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Organizador no identificado",
+    "type": "desconocido",
+    "domain": null,
+    "known": false
+   },
+   "prize": {
+    "description": null,
+    "value_cop": 5500000,
+    "value_text": "$5.500.000",
+    "value_source": "noticia",
+    "winners": 50,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": true,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": 18,
+    "age_text": "mayores de 18 años",
+    "coverage": "regional",
+    "cities": [
+     "Cartagena"
+    ]
+   },
+   "requirements": [
+    "¿Quiénes pueden participar en el Festival del Pastel Cartagenero? La convocatoria está dirigida a personas naturales mayores de 18 años que residan en Cartagena, sus corregimientos o las islas.",
+    "¿Cómo inscribirse en el Festival del Pastel 2026? Las personas interesadas deberán realizar su inscripción exclusivamente a través de internet, diligenciando el formulario disponible en la página web del IPCC:",
+    "Para completar el registro, los aspirantes deberán adjuntar los siguientes documentos y soportes:",
+    "Los demás documentos y requisitos establecidos en las bases de la convocatoria."
+   ],
+   "documents": [
+    "Documento de identidad (cédula)",
+    "RUT"
+   ],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-11-26T14:01:30-05:00",
+    "start": "2026-12-10",
+    "end": "2026-12-13",
+    "draw": null
+   },
+   "status": "activa",
+   "gov": {
+    "program_status": "proxima",
+    "entity": "Organizador no identificado"
+   },
+   "offer": null,
+   "verification": {
+    "status": "pendiente",
+    "reasons": [
+     "Organizador no identificado con certeza."
+    ],
+    "checked_at": "2026-12-10T05:33:09-05:00",
+    "link_ok": true,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "medio",
+    "flags": [
+     {
+      "code": "datos_sensibles",
+      "label": "Solicita fotos de tu documento o datos biométricos. Compártelos solo en el sitio oficial.",
+      "level": "medio"
+     }
+    ],
+    "sensitive_data_warning": true
+   },
+   "urls": {
+    "source": "https://www.eluniversal.com.co/cartagena/2026/11/26/quiere-participar-en-el-festival-del-pastel-cartagenero-2026-abren-inscripciones/",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://www.eluniversal.com.co/resizer/v2/KUJZ4H7DOZFUHFH7QKDE2NYG24.jpeg?auth=7f5256eddae2fb03e0ec006aa90997e1c669a24444db371d571435451fb01b87&smart=true&width=1200&height=630&quality=70"
+   },
+   "sources": [
+    {
+     "url": "https://www.eluniversal.com.co/cartagena/2026/11/26/quiere-participar-en-el-festival-del-pastel-cartagenero-2026-abren-inscripciones/",
+     "name": "El Universal (feed)",
+     "type": "news",
+     "seen_at": "2026-11-26T18:06:32-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2026-11-26T18:06:32-05:00",
+   "updated_at": "2026-11-26T18:06:32-05:00",
+   "last_verified": "2026-12-10T05:33:09-05:00",
+   "last_seen": "2026-11-27T03:47:03-05:00",
+   "history": [
+    {
+     "at": "2026-12-10T05:33:27-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "proxima",
+     "to": "activa"
+    }
+   ],
+   "priority": {
+    "score": 57,
+    "level": "media",
+    "breakdown": {
+     "valor": {
+      "points": 14,
+      "max": 25,
+      "note": "valor publicado 5.500.000 COP"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 10,
+      "max": 15,
+      "note": "registro"
+     },
+     "vigencia": {
+      "points": 9,
+      "max": 10,
+      "note": "vence en 3 día(s): revisar ya"
+     },
+     "cobertura": {
+      "points": 5,
+      "max": 10,
+      "note": "regional"
+     },
+     "credibilidad": {
+      "points": 6,
+      "max": 10,
+      "note": "pendiente"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
    "id": "op_baa33e1b9fe3",
    "title": "Abren convocatoria de hasta $750 millones para campesinos de Sucre afectados por el verano",
    "summary": "Las organizaciones campesinas podrán postular iniciativas agrícolas y pecuarias hasta el próximo 30 de diciembre.",
@@ -25608,7 +25302,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (21 días restantes)"
+      "note": "vigente (20 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -25767,7 +25461,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (20 días restantes)"
+      "note": "vigente (19 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -26012,7 +25706,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-07T10:38:51-05:00",
+    "checked_at": "2026-12-10T05:33:17-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -26047,7 +25741,7 @@
    },
    "discovered_at": "2026-12-03T02:42:35-05:00",
    "updated_at": "2026-12-03T02:42:35-05:00",
-   "last_verified": "2026-12-07T10:38:51-05:00",
+   "last_verified": "2026-12-10T05:33:17-05:00",
    "last_seen": "2026-12-03T02:42:35-05:00",
    "history": [],
    "priority": {
@@ -26072,7 +25766,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (16 días restantes)"
+      "note": "vigente (15 días restantes)"
      },
      "cobertura": {
       "points": 6,
@@ -26214,7 +25908,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (518 días restantes)"
+      "note": "vigente (517 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -26857,7 +26551,7 @@
    "discovered_at": "2026-12-01T02:02:04-05:00",
    "updated_at": "2026-12-09T16:21:01-05:00",
    "last_verified": "2026-12-09T16:21:01-05:00",
-   "last_seen": "2026-12-09T16:21:01-05:00",
+   "last_seen": "2026-12-10T05:32:58-05:00",
    "history": [
     {
      "at": "2026-12-04T01:54:29-05:00",
@@ -27021,7 +26715,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-06T22:35:51-05:00",
+    "checked_at": "2026-12-10T05:33:08-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -27056,7 +26750,7 @@
    },
    "discovered_at": "2026-11-26T18:06:32-05:00",
    "updated_at": "2026-11-26T18:06:32-05:00",
-   "last_verified": "2026-12-06T22:35:51-05:00",
+   "last_verified": "2026-12-10T05:33:08-05:00",
    "last_seen": "2026-11-27T03:47:03-05:00",
    "history": [],
    "priority": {
@@ -27234,7 +26928,7 @@
    "discovered_at": "2026-11-18T16:18:36-05:00",
    "updated_at": "2026-11-28T16:49:59-05:00",
    "last_verified": "2026-12-08T00:11:19-05:00",
-   "last_seen": "2026-12-09T16:20:57-05:00",
+   "last_seen": "2026-12-10T05:32:58-05:00",
    "history": [
     {
      "at": "2026-11-28T16:49:59-05:00",
@@ -27273,7 +26967,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (22 días restantes)"
+      "note": "vigente (21 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -27401,7 +27095,7 @@
    "discovered_at": "2026-11-18T17:21:48-05:00",
    "updated_at": "2026-11-18T17:21:48-05:00",
    "last_verified": "2026-12-08T23:54:47-05:00",
-   "last_seen": "2026-12-09T16:20:57-05:00",
+   "last_seen": "2026-12-10T05:32:58-05:00",
    "history": [],
    "priority": {
     "score": 55,
@@ -27512,7 +27206,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-07T10:38:52-05:00",
+    "checked_at": "2026-12-10T05:33:18-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -27547,7 +27241,7 @@
    },
    "discovered_at": "2026-11-20T16:55:50-05:00",
    "updated_at": "2026-11-20T16:55:50-05:00",
-   "last_verified": "2026-12-07T10:38:52-05:00",
+   "last_verified": "2026-12-10T05:33:18-05:00",
    "last_seen": "2026-12-08T00:11:09-05:00",
    "history": [
     {
@@ -27686,7 +27380,7 @@
      "El enlace respondió correctamente en la última verificación.",
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-07T10:38:53-05:00",
+    "checked_at": "2026-12-10T05:33:19-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -27721,8 +27415,8 @@
    },
    "discovered_at": "2026-11-18T16:18:38-05:00",
    "updated_at": "2026-11-18T16:18:38-05:00",
-   "last_verified": "2026-12-07T10:38:53-05:00",
-   "last_seen": "2026-12-09T16:20:57-05:00",
+   "last_verified": "2026-12-10T05:33:19-05:00",
+   "last_seen": "2026-12-10T05:32:58-05:00",
    "history": [],
    "priority": {
     "score": 55,
@@ -27746,7 +27440,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (22 días restantes)"
+      "note": "vigente (21 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -27888,7 +27582,7 @@
    "discovered_at": "2026-12-09T16:20:59-05:00",
    "updated_at": "2026-12-09T16:20:59-05:00",
    "last_verified": "2026-12-09T16:20:59-05:00",
-   "last_seen": "2026-12-09T16:20:59-05:00",
+   "last_seen": "2026-12-10T05:32:58-05:00",
    "history": [],
    "priority": {
     "score": 54,
@@ -27912,7 +27606,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (6 días restantes)"
+      "note": "vigente (5 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -28050,7 +27744,7 @@
    "discovered_at": "2026-12-09T16:20:57-05:00",
    "updated_at": "2026-12-09T16:20:57-05:00",
    "last_verified": "2026-12-09T16:20:57-05:00",
-   "last_seen": "2026-12-09T16:20:57-05:00",
+   "last_seen": "2026-12-10T05:32:58-05:00",
    "history": [],
    "priority": {
     "score": 54,
@@ -28074,7 +27768,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (15 días restantes)"
+      "note": "vigente (14 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -28218,7 +27912,7 @@
    "discovered_at": "2026-11-18T16:18:44-05:00",
    "updated_at": "2026-11-18T16:18:44-05:00",
    "last_verified": "2026-12-07T10:39:06-05:00",
-   "last_seen": "2026-12-09T16:20:57-05:00",
+   "last_seen": "2026-12-10T05:32:58-05:00",
    "history": [],
    "priority": {
     "score": 54,
@@ -28337,7 +28031,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-06T22:35:55-05:00",
+    "checked_at": "2026-12-10T05:33:13-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -28372,8 +28066,8 @@
    },
    "discovered_at": "2026-11-26T18:06:34-05:00",
    "updated_at": "2026-11-26T18:06:34-05:00",
-   "last_verified": "2026-12-06T22:35:55-05:00",
-   "last_seen": "2026-12-08T00:11:09-05:00",
+   "last_verified": "2026-12-10T05:33:13-05:00",
+   "last_seen": "2026-12-10T05:32:58-05:00",
    "history": [],
    "priority": {
     "score": 54,
@@ -28403,173 +28097,6 @@
       "points": 10,
       "max": 10,
       "note": "nacional"
-     },
-     "credibilidad": {
-      "points": 6,
-      "max": 10,
-      "note": "pendiente"
-     },
-     "claridad": {
-      "points": 1,
-      "max": 5,
-      "note": "sin términos enlazados"
-     }
-    }
-   }
-  },
-  {
-   "id": "op_bf2b9d2be5ca",
-   "title": "¿Quiere participar en el Festival del Pastel Cartagenero 2026? Abren inscripciones",
-   "summary": "Para la nueva edición del Festival del Pastel Cartagenero, que se realizará en diciembre de 2026, serán seleccionados 50 participantes. Estos son los detalles.",
-   "section": "estado",
-   "category": "convocatorias",
-   "tags": [
-    "Convocatorias públicas",
-    "Cultura y estímulos",
-    "Entradas a eventos"
-   ],
-   "mechanics": [],
-   "kind": "Programa público",
-   "organizer": {
-    "name": "Organizador no identificado",
-    "type": "desconocido",
-    "domain": null,
-    "known": false
-   },
-   "prize": {
-    "description": null,
-    "value_cop": 5500000,
-    "value_text": "$5.500.000",
-    "value_source": "noticia",
-    "winners": 50,
-    "odds_text": null
-   },
-   "cost": {
-    "type": "gratis_registro",
-    "label": "Gratis con registro",
-    "free": true,
-    "certainty": "inferido",
-    "requires_purchase": null,
-    "requires_registration": true,
-    "requires_social": false,
-    "requires_activity": false,
-    "requires_subscription": false,
-    "requires_deposit": false,
-    "purchase_threshold_text": null,
-    "notes": [
-     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
-    ]
-   },
-   "eligibility": {
-    "who": null,
-    "min_age": 18,
-    "age_text": "mayores de 18 años",
-    "coverage": "regional",
-    "cities": [
-     "Cartagena"
-    ]
-   },
-   "requirements": [
-    "¿Quiénes pueden participar en el Festival del Pastel Cartagenero? La convocatoria está dirigida a personas naturales mayores de 18 años que residan en Cartagena, sus corregimientos o las islas.",
-    "¿Cómo inscribirse en el Festival del Pastel 2026? Las personas interesadas deberán realizar su inscripción exclusivamente a través de internet, diligenciando el formulario disponible en la página web del IPCC:",
-    "Para completar el registro, los aspirantes deberán adjuntar los siguientes documentos y soportes:",
-    "Los demás documentos y requisitos establecidos en las bases de la convocatoria."
-   ],
-   "documents": [
-    "Documento de identidad (cédula)",
-    "RUT"
-   ],
-   "steps": [],
-   "steps_source": null,
-   "dates": {
-    "published": "2026-11-26T14:01:30-05:00",
-    "start": "2026-12-10",
-    "end": "2026-12-13",
-    "draw": null
-   },
-   "status": "proxima",
-   "gov": {
-    "program_status": "proxima",
-    "entity": "Organizador no identificado"
-   },
-   "offer": null,
-   "verification": {
-    "status": "pendiente",
-    "reasons": [
-     "Organizador no identificado con certeza."
-    ],
-    "checked_at": "2026-12-06T22:35:51-05:00",
-    "link_ok": true,
-    "official_domain": false,
-    "terms_found": false,
-    "link_failures": 0
-   },
-   "risk": {
-    "level": "medio",
-    "flags": [
-     {
-      "code": "datos_sensibles",
-      "label": "Solicita fotos de tu documento o datos biométricos. Compártelos solo en el sitio oficial.",
-      "level": "medio"
-     }
-    ],
-    "sensitive_data_warning": true
-   },
-   "urls": {
-    "source": "https://www.eluniversal.com.co/cartagena/2026/11/26/quiere-participar-en-el-festival-del-pastel-cartagenero-2026-abren-inscripciones/",
-    "participate": null,
-    "terms": null,
-    "official": null,
-    "image": "https://www.eluniversal.com.co/resizer/v2/KUJZ4H7DOZFUHFH7QKDE2NYG24.jpeg?auth=7f5256eddae2fb03e0ec006aa90997e1c669a24444db371d571435451fb01b87&smart=true&width=1200&height=630&quality=70"
-   },
-   "sources": [
-    {
-     "url": "https://www.eluniversal.com.co/cartagena/2026/11/26/quiere-participar-en-el-festival-del-pastel-cartagenero-2026-abren-inscripciones/",
-     "name": "El Universal (feed)",
-     "type": "news",
-     "seen_at": "2026-11-26T18:06:32-05:00"
-    }
-   ],
-   "language": "es",
-   "translated": false,
-   "extraction": {
-    "method": "heuristica",
-    "relevance": 1.0,
-    "model": null
-   },
-   "discovered_at": "2026-11-26T18:06:32-05:00",
-   "updated_at": "2026-11-26T18:06:32-05:00",
-   "last_verified": "2026-12-06T22:35:51-05:00",
-   "last_seen": "2026-11-27T03:47:03-05:00",
-   "history": [],
-   "priority": {
-    "score": 54,
-    "level": "media",
-    "breakdown": {
-     "valor": {
-      "points": 14,
-      "max": 25,
-      "note": "valor publicado 5.500.000 COP"
-     },
-     "gratuidad": {
-      "points": 22,
-      "max": 25,
-      "note": "gratis_registro"
-     },
-     "facilidad": {
-      "points": 10,
-      "max": 15,
-      "note": "registro"
-     },
-     "vigencia": {
-      "points": 6,
-      "max": 10,
-      "note": "abre próximamente"
-     },
-     "cobertura": {
-      "points": 5,
-      "max": 10,
-      "note": "regional"
      },
      "credibilidad": {
       "points": 6,
@@ -28862,7 +28389,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (5 días restantes)"
+      "note": "vigente (4 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -28967,7 +28494,7 @@
      "El enlace respondió correctamente en la última verificación.",
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-07T10:38:52-05:00",
+    "checked_at": "2026-12-10T05:33:18-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -29002,8 +28529,8 @@
    },
    "discovered_at": "2026-11-18T16:18:37-05:00",
    "updated_at": "2026-11-18T16:18:37-05:00",
-   "last_verified": "2026-12-07T10:38:52-05:00",
-   "last_seen": "2026-12-09T16:20:57-05:00",
+   "last_verified": "2026-12-10T05:33:18-05:00",
+   "last_seen": "2026-12-10T05:32:58-05:00",
    "history": [],
    "priority": {
     "score": 53,
@@ -29027,7 +28554,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (118 días restantes)"
+      "note": "vigente (117 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -29185,7 +28712,7 @@
      "vigencia": {
       "points": 9,
       "max": 10,
-      "note": "vence en 2 día(s): revisar ya"
+      "note": "vence en 1 día(s): revisar ya"
      },
      "cobertura": {
       "points": 5,
@@ -29310,7 +28837,7 @@
    "discovered_at": "2026-12-09T16:21:05-05:00",
    "updated_at": "2026-12-09T16:21:05-05:00",
    "last_verified": "2026-12-09T16:21:05-05:00",
-   "last_seen": "2026-12-09T16:21:05-05:00",
+   "last_seen": "2026-12-10T05:32:58-05:00",
    "history": [],
    "priority": {
     "score": 52,
@@ -29482,7 +29009,7 @@
    "discovered_at": "2026-11-26T18:06:31-05:00",
    "updated_at": "2026-11-26T18:06:31-05:00",
    "last_verified": "2026-12-09T16:24:14-05:00",
-   "last_seen": "2026-12-09T16:20:57-05:00",
+   "last_seen": "2026-12-10T05:32:58-05:00",
    "history": [
     {
      "at": "2026-12-02T00:56:59-05:00",
@@ -29514,7 +29041,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (83 días restantes)"
+      "note": "vigente (82 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -29620,7 +29147,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-06T22:35:54-05:00",
+    "checked_at": "2026-12-10T05:33:11-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -29655,7 +29182,7 @@
    },
    "discovered_at": "2026-11-26T18:06:33-05:00",
    "updated_at": "2026-11-26T18:06:33-05:00",
-   "last_verified": "2026-12-06T22:35:54-05:00",
+   "last_verified": "2026-12-10T05:33:11-05:00",
    "last_seen": "2026-11-27T03:47:03-05:00",
    "history": [],
    "priority": {
@@ -29680,7 +29207,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (33 días restantes)"
+      "note": "vigente (32 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -29764,7 +29291,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-06T22:35:48-05:00",
+    "checked_at": "2026-12-10T05:33:06-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -29799,7 +29326,7 @@
    },
    "discovered_at": "2026-11-20T16:55:49-05:00",
    "updated_at": "2026-11-20T16:55:49-05:00",
-   "last_verified": "2026-12-06T22:35:48-05:00",
+   "last_verified": "2026-12-10T05:33:06-05:00",
    "last_seen": "2026-11-20T22:17:32-05:00",
    "history": [],
    "priority": {
@@ -30221,7 +29748,7 @@
      "El enlace respondió correctamente en la última verificación.",
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-07T10:38:57-05:00",
+    "checked_at": "2026-12-10T05:33:24-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -30256,7 +29783,7 @@
    },
    "discovered_at": "2026-11-18T16:18:42-05:00",
    "updated_at": "2026-11-18T16:18:42-05:00",
-   "last_verified": "2026-12-07T10:38:57-05:00",
+   "last_verified": "2026-12-10T05:33:24-05:00",
    "last_seen": "2026-12-07T10:38:47-05:00",
    "history": [],
    "priority": {
@@ -30281,7 +29808,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (112 días restantes)"
+      "note": "vigente (111 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -30569,7 +30096,7 @@
    "discovered_at": "2026-12-08T00:11:10-05:00",
    "updated_at": "2026-12-08T00:11:10-05:00",
    "last_verified": "2026-12-08T00:11:10-05:00",
-   "last_seen": "2026-12-09T16:20:57-05:00",
+   "last_seen": "2026-12-10T05:32:58-05:00",
    "history": [],
    "priority": {
     "score": 50,
@@ -30593,7 +30120,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (22 días restantes)"
+      "note": "vigente (21 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -30607,6 +30134,152 @@
      },
      "claridad": {
       "points": 3,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_ca75c436b4c5",
+   "title": "Cerca de 1.500 imágenes participaron en el Concurso de Fotografía Ambiental: estos son los ganadores",
+   "summary": "Con 1.540 fotografías participantes, Corpocaldas y Chec anunciaron los ganadores del XIX Concurso de Fotografía Ambiental.",
+   "section": "concursos",
+   "category": "experiencias",
+   "tags": [],
+   "mechanics": [
+    "creativo"
+   ],
+   "kind": "Concurso",
+   "organizer": {
+    "name": "Organizador no identificado",
+    "type": "desconocido",
+    "domain": null,
+    "known": false
+   },
+   "prize": {
+    "description": null,
+    "value_cop": 2000000,
+    "value_text": "$2 millones",
+    "value_source": "noticia",
+    "winners": 3,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "desconocido",
+    "label": "Costo sin confirmar",
+    "free": false,
+    "certainty": "desconocido",
+    "requires_purchase": null,
+    "requires_registration": false,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": []
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "regional",
+    "cities": [
+     "Manizales"
+    ]
+   },
+   "requirements": [],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-09T19:45:00-05:00",
+    "start": null,
+    "end": null,
+    "draw": null
+   },
+   "status": "sin_confirmar",
+   "gov": null,
+   "offer": null,
+   "verification": {
+    "status": "no_verificable",
+    "reasons": [
+     "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
+    ],
+    "checked_at": "2026-12-10T05:32:59-05:00",
+    "link_ok": null,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.lapatria.com/medioambiente/cerca-de-1500-imagenes-participaron-en-el-concurso-de-fotografia-ambiental-estos-son",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://www.lapatria.com/sites/default/files/styles/opengraph_1200x630/public/noticia/2026-12/WhatsApp%20Image%202026-12-09%20at%205.50.57%20PM.jpeg?itok=vOeC7NP-"
+   },
+   "sources": [
+    {
+     "url": "https://www.lapatria.com/medioambiente/cerca-de-1500-imagenes-participaron-en-el-concurso-de-fotografia-ambiental-estos-son",
+     "name": "Noticias · concurso de fotografía premio",
+     "type": "news",
+     "seen_at": "2026-12-10T05:32:59-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2026-12-10T05:32:59-05:00",
+   "updated_at": "2026-12-10T05:32:59-05:00",
+   "last_verified": "2026-12-10T05:32:59-05:00",
+   "last_seen": "2026-12-10T05:32:59-05:00",
+   "history": [],
+   "priority": {
+    "score": 50,
+    "level": "media",
+    "breakdown": {
+     "valor": {
+      "points": 13,
+      "max": 25,
+      "note": "valor publicado 2.000.000 COP"
+     },
+     "gratuidad": {
+      "points": 9,
+      "max": 25,
+      "note": "desconocido"
+     },
+     "facilidad": {
+      "points": 15,
+      "max": 15,
+      "note": "pocos requisitos"
+     },
+     "vigencia": {
+      "points": 5,
+      "max": 10,
+      "note": "sin fecha límite publicada"
+     },
+     "cobertura": {
+      "points": 5,
+      "max": 10,
+      "note": "regional"
+     },
+     "credibilidad": {
+      "points": 2,
+      "max": 10,
+      "note": "no_verificable"
+     },
+     "claridad": {
+      "points": 1,
       "max": 5,
       "note": "sin términos enlazados"
      }
@@ -31011,7 +30684,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-06T22:35:56-05:00",
+    "checked_at": "2026-12-10T05:33:15-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -31052,8 +30725,8 @@
    },
    "discovered_at": "2026-11-26T18:06:33-05:00",
    "updated_at": "2026-11-28T08:12:56-05:00",
-   "last_verified": "2026-12-06T22:35:56-05:00",
-   "last_seen": "2026-12-02T00:56:34-05:00",
+   "last_verified": "2026-12-10T05:33:15-05:00",
+   "last_seen": "2026-12-10T05:32:58-05:00",
    "history": [
     {
      "at": "2026-11-28T08:12:56-05:00",
@@ -31191,7 +30864,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-06T22:35:50-05:00",
+    "checked_at": "2026-12-10T05:33:08-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -31226,7 +30899,7 @@
    },
    "discovered_at": "2026-11-20T16:55:49-05:00",
    "updated_at": "2026-11-20T16:55:49-05:00",
-   "last_verified": "2026-12-06T22:35:50-05:00",
+   "last_verified": "2026-12-10T05:33:08-05:00",
    "last_seen": "2026-11-21T07:49:31-05:00",
    "history": [],
    "priority": {
@@ -31357,7 +31030,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-07T10:38:50-05:00",
+    "checked_at": "2026-12-10T05:33:17-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -31392,8 +31065,8 @@
    },
    "discovered_at": "2026-11-28T08:12:55-05:00",
    "updated_at": "2026-11-28T08:12:55-05:00",
-   "last_verified": "2026-12-07T10:38:50-05:00",
-   "last_seen": "2026-12-08T00:11:09-05:00",
+   "last_verified": "2026-12-10T05:33:17-05:00",
+   "last_seen": "2026-12-10T05:32:58-05:00",
    "history": [],
    "priority": {
     "score": 49,
@@ -31735,7 +31408,7 @@
      "vigencia": {
       "points": 9,
       "max": 10,
-      "note": "vence en 1 día(s): revisar ya"
+      "note": "vence en 0 día(s): revisar ya"
      },
      "cobertura": {
       "points": 10,
@@ -32322,7 +31995,7 @@
    "discovered_at": "2026-12-04T20:06:30-05:00",
    "updated_at": "2026-12-06T08:41:59-05:00",
    "last_verified": "2026-12-08T13:45:03-05:00",
-   "last_seen": "2026-12-08T00:11:09-05:00",
+   "last_seen": "2026-12-10T05:32:58-05:00",
    "history": [
     {
      "at": "2026-12-06T08:41:59-05:00",
@@ -32361,7 +32034,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (58 días restantes)"
+      "note": "vigente (57 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -32891,7 +32564,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-06T22:35:54-05:00",
+    "checked_at": "2026-12-10T05:33:12-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -32926,7 +32599,7 @@
    },
    "discovered_at": "2026-11-26T18:06:32-05:00",
    "updated_at": "2026-11-26T18:06:32-05:00",
-   "last_verified": "2026-12-06T22:35:54-05:00",
+   "last_verified": "2026-12-10T05:33:12-05:00",
    "last_seen": "2026-11-26T18:06:32-05:00",
    "history": [],
    "priority": {
@@ -33260,6 +32933,199 @@
    }
   },
   {
+   "id": "op_783d6fbd92f5",
+   "title": "Black Friday 2026: LATAM, JetSMART y Wingo anuncian descuentos en tiquetes para viajar en Colombia y el exterior",
+   "summary": "Las promociones representan distintas alternativas para quienes desean programar sus viajes durante los próximos meses y parte de 2027.",
+   "section": "ofertas",
+   "category": "of_viajes",
+   "tags": [
+    "Temporadas (Black Friday, Día sin IVA…)",
+    "Viajes"
+   ],
+   "mechanics": [],
+   "kind": "Oferta",
+   "organizer": {
+    "name": "LATAM",
+    "type": "transporte",
+    "domain": "latamairlines.com",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "requiere_compra",
+    "label": "Requiere compra",
+    "free": false,
+    "certainty": "explicito",
+    "requires_purchase": true,
+    "requires_registration": false,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": "$45.600",
+    "notes": [
+     "La fuente indica condición de compra: «descuentos de hasta el 63 %».",
+     "Monto mínimo mencionado: $45.600."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "regional",
+    "cities": [
+     "Bogotá",
+     "Medellín",
+     "Cali",
+     "Barranquilla",
+     "Cartagena",
+     "Bucaramanga",
+     "Santa Marta",
+     "Armenia"
+    ]
+   },
+   "requirements": [
+    "La aerolínea indicó que las tarifas, rutas, fechas y cupos dependen de las condiciones de cada oferta y de la disponibilidad, por lo que los viajeros deberán consultar las restricciones aplicables antes de adquirir los…"
+   ],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-11-25T19:35:52-05:00",
+    "start": "2026-12-10",
+    "end": "2027-06-30",
+    "draw": null
+   },
+   "status": "activa",
+   "gov": null,
+   "offer": {
+    "discount_pct": null,
+    "original_price": null,
+    "promo_price": null,
+    "code": null,
+    "pct_verified": false
+   },
+   "verification": {
+    "status": "pendiente",
+    "reasons": [
+     "Falta confirmar condiciones en la página oficial."
+    ],
+    "checked_at": "2026-12-08T13:45:04-05:00",
+    "link_ok": true,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.elheraldo.co/economia/2026/11/26/black-friday-2026-latam-jetsmart-y-wingo-anuncian-descuentos-en-tiquetes-para-viajar-en-colombia-y-el-exterior/",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://www.elheraldo.co/resizer/v2/C45VTSFKOBGDVCTZOWISOQ45CM.jpg?smart=true&auth=82d87c9db5dd021dfca693a284bcd76836d28ab1c101253f5ca95a839ad3bb67&width=1200&height=675"
+   },
+   "sources": [
+    {
+     "url": "https://www.lafm.com.co/sociedad/black-friday-latam-jetsmart-wingo-descuentos-tiquetes-aereos-418266",
+     "name": "Noticias · grandes descuentos",
+     "type": "news",
+     "seen_at": "2026-12-06T08:42:00-05:00"
+    },
+    {
+     "url": "https://www.elheraldo.co/economia/2026/11/26/black-friday-2026-latam-jetsmart-y-wingo-anuncian-descuentos-en-tiquetes-para-viajar-en-colombia-y-el-exterior/",
+     "name": "Noticias · grandes descuentos",
+     "type": "news",
+     "seen_at": "2026-12-06T08:42:00-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 0.65,
+    "model": null
+   },
+   "discovered_at": "2026-12-06T08:42:00-05:00",
+   "updated_at": "2026-12-06T08:42:00-05:00",
+   "last_verified": "2026-12-08T13:45:04-05:00",
+   "last_seen": "2026-12-10T05:32:58-05:00",
+   "history": [
+    {
+     "at": "2026-12-06T08:42:00-05:00",
+     "field": "dates.start",
+     "label": "Fecha de inicio",
+     "from": "2026-11-24",
+     "to": "2026-12-10"
+    },
+    {
+     "at": "2026-12-06T08:42:00-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "activa",
+     "to": "proxima"
+    },
+    {
+     "at": "2026-12-10T05:33:27-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "proxima",
+     "to": "activa"
+    }
+   ],
+   "priority": {
+    "score": 44,
+    "level": "baja",
+    "breakdown": {
+     "valor": {
+      "points": 5,
+      "max": 25,
+      "note": "descuento sobre compra"
+     },
+     "gratuidad": {
+      "points": 4,
+      "max": 25,
+      "note": "requiere_compra"
+     },
+     "facilidad": {
+      "points": 15,
+      "max": 15,
+      "note": "pocos requisitos"
+     },
+     "vigencia": {
+      "points": 8,
+      "max": 10,
+      "note": "vigente (202 días restantes)"
+     },
+     "cobertura": {
+      "points": 5,
+      "max": 10,
+      "note": "regional"
+     },
+     "credibilidad": {
+      "points": 6,
+      "max": 10,
+      "note": "pendiente"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
    "id": "op_d3517ca77add",
    "title": "Caimanes de Barranquilla lanza su campaña de abonos y boletería para los 16 juegos en casa",
    "summary": "La novena barranquillera habilitó en la aplicación Fanki los paquetes de temporada completa y las entradas sueltas para la fase regular, con ahorros de hasta $290.000 pesos frente a la compra individual.",
@@ -33518,7 +33384,7 @@
    "discovered_at": "2026-12-08T00:11:12-05:00",
    "updated_at": "2026-12-08T00:11:12-05:00",
    "last_verified": "2026-12-08T00:11:12-05:00",
-   "last_seen": "2026-12-08T00:11:12-05:00",
+   "last_seen": "2026-12-10T05:32:58-05:00",
    "history": [],
    "priority": {
     "score": 44,
@@ -33553,6 +33419,171 @@
       "points": 2,
       "max": 10,
       "note": "no_verificable"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_b51bfff0b3aa",
+   "title": "JetSmart anunció ofertas de hasta 70% en vuelos nacionales y tiquetes desde $45.600",
+   "summary": "Los descuentos se darán en el marco de la semana Black Smart, que irá hasta el 30 de noviembre y que incluirá ofertas internacionales",
+   "section": "ofertas",
+   "category": "of_viajes",
+   "tags": [
+    "Viajes"
+   ],
+   "mechanics": [],
+   "kind": "Oferta",
+   "organizer": {
+    "name": "Organizador no identificado",
+    "type": "desconocido",
+    "domain": null,
+    "known": false
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "requiere_compra",
+    "label": "Requiere compra",
+    "free": false,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": false,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": "$45.600",
+    "notes": [
+     "Es una oferta comercial: el beneficio aplica sobre una compra."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "regional",
+    "cities": [
+     "Medellín",
+     "Cali",
+     "Barranquilla",
+     "Cartagena"
+    ]
+   },
+   "requirements": [],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-11-25T09:03:25-05:00",
+    "start": "2026-12-10",
+    "end": "2027-06-30",
+    "draw": null
+   },
+   "status": "activa",
+   "gov": null,
+   "offer": {
+    "discount_pct": null,
+    "original_price": null,
+    "promo_price": null,
+    "code": null,
+    "pct_verified": false
+   },
+   "verification": {
+    "status": "pendiente",
+    "reasons": [
+     "Organizador no identificado con certeza."
+    ],
+    "checked_at": "2026-12-10T05:33:17-05:00",
+    "link_ok": true,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.larepublica.co/empresas/jetsmart-anuncio-ofertas-de-hasta-70-en-vuelos-nacionales-y-tiquetes-desde-45-600-4532895",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://img.lalr.co/cms/2024/09/20110208/JetSmart.jpg?size=xl&ratio=r40_21&f=jpg"
+   },
+   "sources": [
+    {
+     "url": "https://www.larepublica.co/empresas/jetsmart-anuncio-ofertas-de-hasta-70-en-vuelos-nacionales-y-tiquetes-desde-45-600-4532895",
+     "name": "Noticias · grandes descuentos",
+     "type": "news",
+     "seen_at": "2026-11-28T08:12:55-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 0.69,
+    "model": null
+   },
+   "discovered_at": "2026-11-28T08:12:55-05:00",
+   "updated_at": "2026-11-28T08:12:55-05:00",
+   "last_verified": "2026-12-10T05:33:17-05:00",
+   "last_seen": "2026-12-08T00:11:09-05:00",
+   "history": [
+    {
+     "at": "2026-12-10T05:33:27-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "proxima",
+     "to": "activa"
+    }
+   ],
+   "priority": {
+    "score": 44,
+    "level": "baja",
+    "breakdown": {
+     "valor": {
+      "points": 5,
+      "max": 25,
+      "note": "descuento sobre compra"
+     },
+     "gratuidad": {
+      "points": 4,
+      "max": 25,
+      "note": "requiere_compra"
+     },
+     "facilidad": {
+      "points": 15,
+      "max": 15,
+      "note": "pocos requisitos"
+     },
+     "vigencia": {
+      "points": 8,
+      "max": 10,
+      "note": "vigente (202 días restantes)"
+     },
+     "cobertura": {
+      "points": 5,
+      "max": 10,
+      "note": "regional"
+     },
+     "credibilidad": {
+      "points": 6,
+      "max": 10,
+      "note": "pendiente"
      },
      "claridad": {
       "points": 1,
@@ -33857,198 +33888,12 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (91 días restantes)"
+      "note": "vigente (90 días restantes)"
      },
      "cobertura": {
       "points": 10,
       "max": 10,
       "note": "bogota"
-     },
-     "credibilidad": {
-      "points": 6,
-      "max": 10,
-      "note": "pendiente"
-     },
-     "claridad": {
-      "points": 1,
-      "max": 5,
-      "note": "sin términos enlazados"
-     }
-    }
-   }
-  },
-  {
-   "id": "op_783d6fbd92f5",
-   "title": "Black Friday 2026: LATAM, JetSMART y Wingo anuncian descuentos en tiquetes para viajar en Colombia y el exterior",
-   "summary": "Las promociones representan distintas alternativas para quienes desean programar sus viajes durante los próximos meses y parte de 2027.",
-   "section": "ofertas",
-   "category": "of_viajes",
-   "tags": [
-    "Temporadas (Black Friday, Día sin IVA…)",
-    "Viajes"
-   ],
-   "mechanics": [],
-   "kind": "Oferta",
-   "organizer": {
-    "name": "LATAM",
-    "type": "transporte",
-    "domain": "latamairlines.com",
-    "known": true
-   },
-   "prize": {
-    "description": null,
-    "value_cop": null,
-    "value_text": null,
-    "value_source": null,
-    "winners": null,
-    "odds_text": null
-   },
-   "cost": {
-    "type": "requiere_compra",
-    "label": "Requiere compra",
-    "free": false,
-    "certainty": "explicito",
-    "requires_purchase": true,
-    "requires_registration": false,
-    "requires_social": false,
-    "requires_activity": false,
-    "requires_subscription": false,
-    "requires_deposit": false,
-    "purchase_threshold_text": "$45.600",
-    "notes": [
-     "La fuente indica condición de compra: «descuentos de hasta el 63 %».",
-     "Monto mínimo mencionado: $45.600."
-    ]
-   },
-   "eligibility": {
-    "who": null,
-    "min_age": null,
-    "age_text": null,
-    "coverage": "regional",
-    "cities": [
-     "Bogotá",
-     "Medellín",
-     "Cali",
-     "Barranquilla",
-     "Cartagena",
-     "Bucaramanga",
-     "Santa Marta",
-     "Armenia"
-    ]
-   },
-   "requirements": [
-    "La aerolínea indicó que las tarifas, rutas, fechas y cupos dependen de las condiciones de cada oferta y de la disponibilidad, por lo que los viajeros deberán consultar las restricciones aplicables antes de adquirir los…"
-   ],
-   "documents": [],
-   "steps": [],
-   "steps_source": null,
-   "dates": {
-    "published": "2026-11-25T19:35:52-05:00",
-    "start": "2026-12-10",
-    "end": "2027-06-30",
-    "draw": null
-   },
-   "status": "proxima",
-   "gov": null,
-   "offer": {
-    "discount_pct": null,
-    "original_price": null,
-    "promo_price": null,
-    "code": null,
-    "pct_verified": false
-   },
-   "verification": {
-    "status": "pendiente",
-    "reasons": [
-     "Falta confirmar condiciones en la página oficial."
-    ],
-    "checked_at": "2026-12-08T13:45:04-05:00",
-    "link_ok": true,
-    "official_domain": false,
-    "terms_found": false,
-    "link_failures": 0
-   },
-   "risk": {
-    "level": "bajo",
-    "flags": [],
-    "sensitive_data_warning": false
-   },
-   "urls": {
-    "source": "https://www.elheraldo.co/economia/2026/11/26/black-friday-2026-latam-jetsmart-y-wingo-anuncian-descuentos-en-tiquetes-para-viajar-en-colombia-y-el-exterior/",
-    "participate": null,
-    "terms": null,
-    "official": null,
-    "image": "https://www.elheraldo.co/resizer/v2/C45VTSFKOBGDVCTZOWISOQ45CM.jpg?smart=true&auth=82d87c9db5dd021dfca693a284bcd76836d28ab1c101253f5ca95a839ad3bb67&width=1200&height=675"
-   },
-   "sources": [
-    {
-     "url": "https://www.lafm.com.co/sociedad/black-friday-latam-jetsmart-wingo-descuentos-tiquetes-aereos-418266",
-     "name": "Noticias · grandes descuentos",
-     "type": "news",
-     "seen_at": "2026-12-06T08:42:00-05:00"
-    },
-    {
-     "url": "https://www.elheraldo.co/economia/2026/11/26/black-friday-2026-latam-jetsmart-y-wingo-anuncian-descuentos-en-tiquetes-para-viajar-en-colombia-y-el-exterior/",
-     "name": "Noticias · grandes descuentos",
-     "type": "news",
-     "seen_at": "2026-12-06T08:42:00-05:00"
-    }
-   ],
-   "language": "es",
-   "translated": false,
-   "extraction": {
-    "method": "heuristica",
-    "relevance": 0.65,
-    "model": null
-   },
-   "discovered_at": "2026-12-06T08:42:00-05:00",
-   "updated_at": "2026-12-06T08:42:00-05:00",
-   "last_verified": "2026-12-08T13:45:04-05:00",
-   "last_seen": "2026-12-09T16:20:57-05:00",
-   "history": [
-    {
-     "at": "2026-12-06T08:42:00-05:00",
-     "field": "dates.start",
-     "label": "Fecha de inicio",
-     "from": "2026-11-24",
-     "to": "2026-12-10"
-    },
-    {
-     "at": "2026-12-06T08:42:00-05:00",
-     "field": "status",
-     "label": "Estado",
-     "from": "activa",
-     "to": "proxima"
-    }
-   ],
-   "priority": {
-    "score": 42,
-    "level": "baja",
-    "breakdown": {
-     "valor": {
-      "points": 5,
-      "max": 25,
-      "note": "descuento sobre compra"
-     },
-     "gratuidad": {
-      "points": 4,
-      "max": 25,
-      "note": "requiere_compra"
-     },
-     "facilidad": {
-      "points": 15,
-      "max": 15,
-      "note": "pocos requisitos"
-     },
-     "vigencia": {
-      "points": 6,
-      "max": 10,
-      "note": "abre próximamente"
-     },
-     "cobertura": {
-      "points": 5,
-      "max": 10,
-      "note": "regional"
      },
      "credibilidad": {
       "points": 6,
@@ -34539,163 +34384,6 @@
    }
   },
   {
-   "id": "op_b51bfff0b3aa",
-   "title": "JetSmart anunció ofertas de hasta 70% en vuelos nacionales y tiquetes desde $45.600",
-   "summary": "Los descuentos se darán en el marco de la semana Black Smart, que irá hasta el 30 de noviembre y que incluirá ofertas internacionales",
-   "section": "ofertas",
-   "category": "of_viajes",
-   "tags": [
-    "Viajes"
-   ],
-   "mechanics": [],
-   "kind": "Oferta",
-   "organizer": {
-    "name": "Organizador no identificado",
-    "type": "desconocido",
-    "domain": null,
-    "known": false
-   },
-   "prize": {
-    "description": null,
-    "value_cop": null,
-    "value_text": null,
-    "value_source": null,
-    "winners": null,
-    "odds_text": null
-   },
-   "cost": {
-    "type": "requiere_compra",
-    "label": "Requiere compra",
-    "free": false,
-    "certainty": "inferido",
-    "requires_purchase": null,
-    "requires_registration": false,
-    "requires_social": false,
-    "requires_activity": false,
-    "requires_subscription": false,
-    "requires_deposit": false,
-    "purchase_threshold_text": "$45.600",
-    "notes": [
-     "Es una oferta comercial: el beneficio aplica sobre una compra."
-    ]
-   },
-   "eligibility": {
-    "who": null,
-    "min_age": null,
-    "age_text": null,
-    "coverage": "regional",
-    "cities": [
-     "Medellín",
-     "Cali",
-     "Barranquilla",
-     "Cartagena"
-    ]
-   },
-   "requirements": [],
-   "documents": [],
-   "steps": [],
-   "steps_source": null,
-   "dates": {
-    "published": "2026-11-25T09:03:25-05:00",
-    "start": "2026-12-10",
-    "end": "2027-06-30",
-    "draw": null
-   },
-   "status": "proxima",
-   "gov": null,
-   "offer": {
-    "discount_pct": null,
-    "original_price": null,
-    "promo_price": null,
-    "code": null,
-    "pct_verified": false
-   },
-   "verification": {
-    "status": "pendiente",
-    "reasons": [
-     "Organizador no identificado con certeza."
-    ],
-    "checked_at": "2026-12-07T10:38:51-05:00",
-    "link_ok": true,
-    "official_domain": false,
-    "terms_found": false,
-    "link_failures": 0
-   },
-   "risk": {
-    "level": "bajo",
-    "flags": [],
-    "sensitive_data_warning": false
-   },
-   "urls": {
-    "source": "https://www.larepublica.co/empresas/jetsmart-anuncio-ofertas-de-hasta-70-en-vuelos-nacionales-y-tiquetes-desde-45-600-4532895",
-    "participate": null,
-    "terms": null,
-    "official": null,
-    "image": "https://img.lalr.co/cms/2024/09/20110208/JetSmart.jpg?size=xl&ratio=r40_21&f=jpg"
-   },
-   "sources": [
-    {
-     "url": "https://www.larepublica.co/empresas/jetsmart-anuncio-ofertas-de-hasta-70-en-vuelos-nacionales-y-tiquetes-desde-45-600-4532895",
-     "name": "Noticias · grandes descuentos",
-     "type": "news",
-     "seen_at": "2026-11-28T08:12:55-05:00"
-    }
-   ],
-   "language": "es",
-   "translated": false,
-   "extraction": {
-    "method": "heuristica",
-    "relevance": 0.69,
-    "model": null
-   },
-   "discovered_at": "2026-11-28T08:12:55-05:00",
-   "updated_at": "2026-11-28T08:12:55-05:00",
-   "last_verified": "2026-12-07T10:38:51-05:00",
-   "last_seen": "2026-12-08T00:11:09-05:00",
-   "history": [],
-   "priority": {
-    "score": 42,
-    "level": "baja",
-    "breakdown": {
-     "valor": {
-      "points": 5,
-      "max": 25,
-      "note": "descuento sobre compra"
-     },
-     "gratuidad": {
-      "points": 4,
-      "max": 25,
-      "note": "requiere_compra"
-     },
-     "facilidad": {
-      "points": 15,
-      "max": 15,
-      "note": "pocos requisitos"
-     },
-     "vigencia": {
-      "points": 6,
-      "max": 10,
-      "note": "abre próximamente"
-     },
-     "cobertura": {
-      "points": 5,
-      "max": 10,
-      "note": "regional"
-     },
-     "credibilidad": {
-      "points": 6,
-      "max": 10,
-      "note": "pendiente"
-     },
-     "claridad": {
-      "points": 1,
-      "max": 5,
-      "note": "sin términos enlazados"
-     }
-    }
-   }
-  },
-  {
    "id": "op_1bec6de0a4d3",
    "title": "Maluma gana dos premios en LOS40 Music Awards 2026: ¿por cuáles canciones fue reconocido?",
    "summary": "El paisa fue reconocido por sus colaboraciones con Manuel Turizo y Ryan Castro.",
@@ -35121,7 +34809,7 @@
    "discovered_at": "2026-11-28T16:50:00-05:00",
    "updated_at": "2026-11-28T16:50:00-05:00",
    "last_verified": "2026-12-08T00:11:22-05:00",
-   "last_seen": "2026-12-09T16:20:57-05:00",
+   "last_seen": "2026-12-10T05:32:58-05:00",
    "history": [],
    "priority": {
     "score": 42,
@@ -35484,7 +35172,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (100 días restantes)"
+      "note": "vigente (99 días restantes)"
      },
      "cobertura": {
       "points": 6,
@@ -36209,7 +35897,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-07T10:38:51-05:00",
+    "checked_at": "2026-12-10T05:33:18-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -36250,7 +35938,7 @@
    },
    "discovered_at": "2026-11-24T19:52:52-05:00",
    "updated_at": "2026-11-28T08:12:55-05:00",
-   "last_verified": "2026-12-07T10:38:51-05:00",
+   "last_verified": "2026-12-10T05:33:18-05:00",
    "last_seen": "2026-12-08T00:11:09-05:00",
    "history": [
     {
@@ -36283,7 +35971,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (203 días restantes)"
+      "note": "vigente (202 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -36526,7 +36214,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-07T10:38:55-05:00",
+    "checked_at": "2026-12-10T05:33:21-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -36561,7 +36249,7 @@
    },
    "discovered_at": "2026-12-03T02:42:35-05:00",
    "updated_at": "2026-12-03T02:42:35-05:00",
-   "last_verified": "2026-12-07T10:38:55-05:00",
+   "last_verified": "2026-12-10T05:33:21-05:00",
    "last_seen": "2026-12-03T02:42:35-05:00",
    "history": [],
    "priority": {
@@ -37455,7 +37143,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-06T22:35:49-05:00",
+    "checked_at": "2026-12-10T05:33:07-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -37490,7 +37178,7 @@
    },
    "discovered_at": "2026-11-29T16:51:07-05:00",
    "updated_at": "2026-11-29T16:51:07-05:00",
-   "last_verified": "2026-12-06T22:35:49-05:00",
+   "last_verified": "2026-12-10T05:33:07-05:00",
    "last_seen": "2026-11-29T16:51:07-05:00",
    "history": [
     {
@@ -39201,173 +38889,6 @@
       "points": 1,
       "max": 5,
       "note": "sin términos enlazados"
-     }
-    }
-   }
-  },
-  {
-   "id": "op_fb7170b0805d",
-   "title": "Black Friday 2026 en Colombia: ¿qué tiendas tienen descuentos y dónde encontrar las mejores ofertas?",
-   "summary": "El Black Friday llegará a Colombia este viernes 27 de noviembre con promociones en tecnología, electrodomésticos, moda, artículos para el hogar y más.",
-   "section": "ofertas",
-   "category": "of_tecnologia",
-   "tags": [
-    "Celulares",
-    "Hogar",
-    "Ropa y calzado",
-    "Supermercados",
-    "Tecnología",
-    "Temporadas (Black Friday, Día sin IVA…)"
-   ],
-   "mechanics": [],
-   "kind": "Oferta",
-   "organizer": {
-    "name": "Organizador no identificado",
-    "type": "desconocido",
-    "domain": null,
-    "known": false
-   },
-   "prize": {
-    "description": null,
-    "value_cop": null,
-    "value_text": null,
-    "value_source": null,
-    "winners": null,
-    "odds_text": null
-   },
-   "cost": {
-    "type": "requiere_compra",
-    "label": "Requiere compra",
-    "free": false,
-    "certainty": "explicito",
-    "requires_purchase": true,
-    "requires_registration": false,
-    "requires_social": false,
-    "requires_activity": false,
-    "requires_subscription": false,
-    "requires_deposit": false,
-    "purchase_threshold_text": "$800.000",
-    "notes": [
-     "La fuente indica condición de compra: «descuentos de hasta 50 %».",
-     "Monto mínimo mencionado: $800.000."
-    ]
-   },
-   "eligibility": {
-    "who": null,
-    "min_age": null,
-    "age_text": null,
-    "coverage": "desconocida",
-    "cities": []
-   },
-   "requirements": [],
-   "documents": [],
-   "steps": [],
-   "steps_source": null,
-   "dates": {
-    "published": "2026-11-26T13:42:39-05:00",
-    "start": "2026-11-13",
-    "end": "2026-12-04",
-    "draw": null
-   },
-   "status": "vencida",
-   "gov": null,
-   "offer": {
-    "discount_pct": null,
-    "original_price": null,
-    "promo_price": null,
-    "code": null,
-    "pct_verified": false
-   },
-   "verification": {
-    "status": "vencida",
-    "reasons": [
-     "Tiene términos y condiciones consultables.",
-     "Organizador no identificado con certeza."
-    ],
-    "checked_at": "2026-12-04T20:06:42-05:00",
-    "link_ok": true,
-    "official_domain": false,
-    "terms_found": true,
-    "link_failures": 0
-   },
-   "risk": {
-    "level": "bajo",
-    "flags": [],
-    "sensitive_data_warning": false
-   },
-   "urls": {
-    "source": "https://www.minuto60.com/economia/los-mejores-descuentos-black-friday-colombia-tiendas-descuentos/19660",
-    "participate": null,
-    "terms": "https://www.minuto60.com/terminos-y-condiciones",
-    "official": null,
-    "image": "https://d33tk5b80rpokn.cloudfront.net/images/donde-comprar-en-black-friday-2026-tiendas-y-descuentos-20261126-134229_20261126_134229_twitter.jpg"
-   },
-   "sources": [
-    {
-     "url": "https://www.minuto60.com/economia/los-mejores-descuentos-black-friday-colombia-tiendas-descuentos/19660",
-     "name": "Noticias · Black Friday Colombia",
-     "type": "news",
-     "seen_at": "2026-11-27T21:48:13-05:00"
-    }
-   ],
-   "language": "es",
-   "translated": false,
-   "extraction": {
-    "method": "heuristica",
-    "relevance": 1.0,
-    "model": null
-   },
-   "discovered_at": "2026-11-27T21:48:13-05:00",
-   "updated_at": "2026-11-27T21:48:13-05:00",
-   "last_verified": "2026-12-04T20:06:42-05:00",
-   "last_seen": "2026-12-09T16:20:57-05:00",
-   "history": [
-    {
-     "at": "2026-12-05T05:55:10-05:00",
-     "field": "status",
-     "label": "Estado",
-     "from": "activa",
-     "to": "vencida"
-    }
-   ],
-   "priority": {
-    "score": 10,
-    "level": "baja",
-    "breakdown": {
-     "valor": {
-      "points": 5,
-      "max": 25,
-      "note": "descuento sobre compra"
-     },
-     "gratuidad": {
-      "points": 4,
-      "max": 25,
-      "note": "requiere_compra"
-     },
-     "facilidad": {
-      "points": 15,
-      "max": 15,
-      "note": "pocos requisitos"
-     },
-     "vigencia": {
-      "points": 0,
-      "max": 10,
-      "note": "terminada"
-     },
-     "cobertura": {
-      "points": 6,
-      "max": 10,
-      "note": "desconocida"
-     },
-     "credibilidad": {
-      "points": 0,
-      "max": 10,
-      "note": "vencida"
-     },
-     "claridad": {
-      "points": 5,
-      "max": 5,
-      "note": "términos publicados"
      }
     }
    }
@@ -41715,7 +41236,7 @@
    "discovered_at": "2026-12-03T02:42:35-05:00",
    "updated_at": "2026-12-03T02:42:35-05:00",
    "last_verified": "2026-12-07T10:38:54-05:00",
-   "last_seen": "2026-12-08T00:11:09-05:00",
+   "last_seen": "2026-12-10T05:32:58-05:00",
    "history": [
     {
      "at": "2026-12-08T00:11:41-05:00",
@@ -42043,7 +41564,7 @@
    "discovered_at": "2026-11-18T16:19:10-05:00",
    "updated_at": "2026-11-18T16:19:10-05:00",
    "last_verified": "2026-11-26T09:01:15-05:00",
-   "last_seen": "2026-12-08T00:11:09-05:00",
+   "last_seen": "2026-12-10T05:32:58-05:00",
    "history": [
     {
      "at": "2026-11-26T09:01:27-05:00",
@@ -43388,7 +42909,7 @@
    "discovered_at": "2026-11-29T16:51:06-05:00",
    "updated_at": "2026-12-04T12:08:43-05:00",
    "last_verified": "2026-12-04T12:08:43-05:00",
-   "last_seen": "2026-12-08T00:11:09-05:00",
+   "last_seen": "2026-12-10T05:32:58-05:00",
    "history": [
     {
      "at": "2026-12-02T00:56:35-05:00",
@@ -43777,7 +43298,7 @@
    "discovered_at": "2026-11-27T21:48:11-05:00",
    "updated_at": "2026-11-27T21:48:11-05:00",
    "last_verified": "2026-11-29T08:34:44-05:00",
-   "last_seen": "2026-12-09T16:20:57-05:00",
+   "last_seen": "2026-12-10T05:32:58-05:00",
    "history": [
     {
      "at": "2026-11-30T10:46:05-05:00",
@@ -45288,7 +44809,7 @@
    "discovered_at": "2026-11-18T16:19:12-05:00",
    "updated_at": "2026-11-18T16:19:12-05:00",
    "last_verified": "2026-11-30T10:43:13-05:00",
-   "last_seen": "2026-12-08T00:11:09-05:00",
+   "last_seen": "2026-12-10T05:32:58-05:00",
    "history": [
     {
      "at": "2026-12-01T02:02:31-05:00",
@@ -45457,7 +44978,7 @@
    "discovered_at": "2026-11-18T16:18:55-05:00",
    "updated_at": "2026-11-18T16:18:55-05:00",
    "last_verified": "2026-11-19T17:17:31-05:00",
-   "last_seen": "2026-12-09T16:20:57-05:00",
+   "last_seen": "2026-12-10T05:32:58-05:00",
    "history": [
     {
      "at": "2026-11-20T08:04:57-05:00",
@@ -46415,7 +45936,7 @@
    "discovered_at": "2026-11-18T17:21:43-05:00",
    "updated_at": "2026-11-18T17:21:43-05:00",
    "last_verified": "2026-11-20T22:17:49-05:00",
-   "last_seen": "2026-12-08T13:44:49-05:00",
+   "last_seen": "2026-12-10T05:32:58-05:00",
    "history": [
     {
      "at": "2026-11-21T07:49:39-05:00",
@@ -46461,6 +45982,347 @@
      },
      "claridad": {
       "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_ef1a31b1ed1d",
+   "title": "Prosperidad Social entregará la sexta transferencia de Renta Joven a 72.244 participantes del programa",
+   "summary": "Bogotá D. C., 25 de noviembre de 2026. La directora de Prosperidad Social, Sandra Suárez Pérez, anunció que del 26 de noviembre al 9 de diciembre se entregará la sexta transferencia de Renta Joven a 72.244 participantes del programa. Para este ciclo, la entidad invertirá 29.501…",
+   "section": "estado",
+   "category": "jovenes",
+   "tags": [
+    "Ayudas económicas",
+    "Dinero en efectivo",
+    "Jóvenes"
+   ],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Prosperidad Social",
+    "type": "gobierno",
+    "domain": "prosperidadsocial.gov.co",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": false,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "nacional",
+    "cities": [
+     "Bogotá"
+    ]
+   },
+   "requirements": [
+    "“Acompañamos a los jóvenes en condición de vulnerabilidad hasta culminar su preparación académica, porque su talento y perseverancia son el motor del milagro social del gobierno del presidente Abelardo De La Espriella.",
+    "Canales oficiales de Prosperidad Social Correo electrónico exclusivo para denuncias de posibles hechos de corrupción:"
+   ],
+   "documents": [
+    "Documento de identidad (cédula)"
+   ],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-11-25T12:00:10-05:00",
+    "start": "2026-11-26",
+    "end": "2026-12-09",
+    "draw": null
+   },
+   "status": "vencida",
+   "gov": {
+    "program_status": "cerrada",
+    "entity": "Prosperidad Social"
+   },
+   "offer": null,
+   "verification": {
+    "status": "vencida",
+    "reasons": [
+     "El enlace pertenece a un dominio oficial del organizador.",
+     "Proviene de una fuente oficial configurada.",
+     "El enlace respondió correctamente en la última verificación."
+    ],
+    "checked_at": "2026-12-10T05:33:22-05:00",
+    "link_ok": true,
+    "official_domain": true,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://prosperidadsocial.gov.co/Noticias/prosperidad-social-entregara-la-sexta-transferencia-de-renta-joven-a-72-244-participantes-del-programa/",
+    "participate": "https://prosperidadsocial.gov.co/Noticias/prosperidad-social-entregara-la-sexta-transferencia-de-renta-joven-a-72-244-participantes-del-programa/",
+    "terms": null,
+    "official": null,
+    "image": "https://prosperidadsocial.gov.co/wp-content/uploads/2026/11/Entrega-ciclo-6-Renta-Joven_1.jpeg"
+   },
+   "sources": [
+    {
+     "url": "https://prosperidadsocial.gov.co/Noticias/prosperidad-social-entregara-la-sexta-transferencia-de-renta-joven-a-72-244-participantes-del-programa/",
+     "name": "Prosperidad Social (oficial)",
+     "type": "official",
+     "seen_at": "2026-11-25T16:50:25-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 0.89,
+    "model": null
+   },
+   "discovered_at": "2026-11-25T16:50:25-05:00",
+   "updated_at": "2026-11-25T16:50:25-05:00",
+   "last_verified": "2026-12-10T05:33:22-05:00",
+   "last_seen": "2026-12-10T05:32:58-05:00",
+   "history": [
+    {
+     "at": "2026-11-26T09:01:27-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "proxima",
+     "to": "activa"
+    },
+    {
+     "at": "2026-12-10T05:33:27-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "activa",
+     "to": "vencida"
+    }
+   ],
+   "priority": {
+    "score": 10,
+    "level": "baja",
+    "breakdown": {
+     "valor": {
+      "points": 9,
+      "max": 25,
+      "note": "valor no publicado"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 14,
+      "max": 15,
+      "note": "pocos requisitos"
+     },
+     "vigencia": {
+      "points": 0,
+      "max": 10,
+      "note": "terminada"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "nacional"
+     },
+     "credibilidad": {
+      "points": 0,
+      "max": 10,
+      "note": "vencida"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_65a6b7bad0d3",
+   "title": "Prosperidad Social: cómo consultar si es beneficiario de un subsidio antes de finalizar 2026",
+   "summary": "Antes de finalizar el 2026, las personas podrán revisar los calendarios oficiales previstos para diciembre",
+   "section": "estado",
+   "category": "ayudas",
+   "tags": [
+    "Ayudas económicas",
+    "Dinero en efectivo",
+    "Jóvenes"
+   ],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Prosperidad Social",
+    "type": "gobierno",
+    "domain": "prosperidadsocial.gov.co",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": false,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "nacional",
+    "cities": []
+   },
+   "requirements": [],
+   "documents": [
+    "Documento de identidad (cédula)"
+   ],
+   "steps": [
+    "Ingresar al micrositio oficial de Colombia Mayor.",
+    "Digitar el número de cédula del adulto mayor.",
+    "Ingresar la fecha de expedición del documento.",
+    "Seleccionar la opción de consulta y revisar el resultado."
+   ],
+   "steps_source": "fuente_secundaria",
+   "dates": {
+    "published": "2026-12-06T17:46:46-05:00",
+    "start": "2026-11-26",
+    "end": "2026-12-09",
+    "draw": null
+   },
+   "status": "vencida",
+   "gov": {
+    "program_status": "cerrada",
+    "entity": "Prosperidad Social"
+   },
+   "offer": null,
+   "verification": {
+    "status": "vencida",
+    "reasons": [
+     "Falta confirmar condiciones en la página oficial."
+    ],
+    "checked_at": "2026-12-10T05:33:15-05:00",
+    "link_ok": true,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://caracol.com.co/2026/12/06/prosperidad-social-como-consultar-si-es-beneficiario-de-un-subsidio-antes-de-finalizar-2026/",
+    "participate": "https://caracol.com.co/2026/12/05/prosperidad-social-anuncio-ultimo-dia-para-reclamar-renta-joven-pendiente-fecha-y-donde-reclamarlo/",
+    "terms": null,
+    "official": null,
+    "image": "https://caracol.com.co/resizer/v2/5TRCCMAC75DJTBQ6WKBPW6TDAM.png?auth=443fc9b0a9490456d09555449369a41befcd5598dfec954c7894064dd76cb70f&quality=70&width=1200&height=675&smart=true"
+   },
+   "sources": [
+    {
+     "url": "https://caracol.com.co/2026/12/06/prosperidad-social-como-consultar-si-es-beneficiario-de-un-subsidio-antes-de-finalizar-2026/",
+     "name": "Noticias · Prosperidad Social pagos",
+     "type": "news",
+     "seen_at": "2026-12-07T10:38:47-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 0.81,
+    "model": null
+   },
+   "discovered_at": "2026-12-07T10:38:47-05:00",
+   "updated_at": "2026-12-07T10:38:47-05:00",
+   "last_verified": "2026-12-10T05:33:15-05:00",
+   "last_seen": "2026-12-09T16:20:57-05:00",
+   "history": [
+    {
+     "at": "2026-12-10T05:33:27-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "activa",
+     "to": "vencida"
+    }
+   ],
+   "priority": {
+    "score": 10,
+    "level": "baja",
+    "breakdown": {
+     "valor": {
+      "points": 14,
+      "max": 25,
+      "note": "valor no publicado (estimado por tipo de premio)"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 15,
+      "max": 15,
+      "note": "pocos requisitos"
+     },
+     "vigencia": {
+      "points": 0,
+      "max": 10,
+      "note": "terminada"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "nacional"
+     },
+     "credibilidad": {
+      "points": 0,
+      "max": 10,
+      "note": "vencida"
+     },
+     "claridad": {
+      "points": 3,
       "max": 5,
       "note": "sin términos enlazados"
      }
@@ -47524,6 +47386,393 @@
    }
   },
   {
+   "id": "op_fb7170b0805d",
+   "title": "Subsidio familiar de cajas de compensación cambiaría en 2027 con nuevo límite salarial",
+   "summary": "La Ley de Rescate Económico propone nuevos requisitos para recibir la cuota monetaria que entregan cajas de compensación.",
+   "section": "estado",
+   "category": "cajas",
+   "tags": [
+    "Cajas de compensación"
+   ],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Organizador no identificado",
+    "type": "desconocido",
+    "domain": null,
+    "known": false
+   },
+   "prize": {
+    "description": null,
+    "value_cop": 73100,
+    "value_text": "$ 73.100",
+    "value_source": "noticia",
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": false,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": 60,
+    "age_text": "mayores de 60 años",
+    "coverage": "nacional",
+    "cities": []
+   },
+   "requirements": [
+    "Inicio / Economía Subsidio familiar de cajas de compensación cambiaría en 2027 con nuevo límite salarial La Ley de Rescate Económico propone nuevos requisitos para recibir la cuota monetaria que entregan cajas de…",
+    "La iniciativa plantea modificar el artículo 3 de la Ley 789 de 2002, que actualmente establece los requisitos para acceder a este beneficio.",
+    "Actualmente, los trabajadores pueden recibir la cuota monetaria cuando su remuneración mensual no supera cuatro salarios mínimos legales vigentes, siempre que cumplan los demás requisitos establecidos en la legislación.",
+    "Por ejemplo, una persona que gane 1,8 salarios mínimos cumpliría el requisito individual.",
+    "no cumpliría el nuevo requisito individual, aunque su pareja no tenga ingresos.",
+    "¿Cuántas horas deben trabajar para recibir el subsidio familiar? El artículo 33 de la ponencia establece que los trabajadores deberán laborar al menos 96 horas al mes para tener derecho al subsidio familiar en dinero."
+   ],
+   "documents": [],
+   "steps": [
+    "Trabajador que gana 2,5 salarios mínimos: no cumpliría el nuevo requisito individual, aunque su pareja no tenga ingresos.",
+    "Trabajador que gana 1,8 salarios mínimos y su pareja 1,5: superaría el límite conjunto de tres salarios mínimos.",
+    "Trabajador que gana 1,8 salarios mínimos y su pareja no recibe ingresos: cumpliría los dos límites salariales.",
+    "Trabajador que gana dos salarios mínimos y su pareja gana uno: cumpliría exactamente el límite conjunto establecido en la propuesta."
+   ],
+   "steps_source": "fuente_secundaria",
+   "dates": {
+    "published": "2026-12-09T13:18:49-05:00",
+    "start": "2027-01-01",
+    "end": "2026-12-04",
+    "draw": null
+   },
+   "status": "vencida",
+   "gov": {
+    "program_status": "cerrada",
+    "entity": "Organizador no identificado"
+   },
+   "offer": {
+    "discount_pct": null,
+    "original_price": null,
+    "promo_price": null,
+    "code": null,
+    "pct_verified": false
+   },
+   "verification": {
+    "status": "vencida",
+    "reasons": [
+     "Tiene términos y condiciones consultables.",
+     "Organizador no identificado con certeza."
+    ],
+    "checked_at": "2026-12-10T05:32:59-05:00",
+    "link_ok": null,
+    "official_domain": false,
+    "terms_found": true,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.minuto60.com/economia/nuevo-limite-salarial-para-recibir-subsidio-familiar-2027-cajas-compensacion/20545",
+    "participate": null,
+    "terms": "https://www.minuto60.com/terminos-y-condiciones",
+    "official": null,
+    "image": "https://d33tk5b80rpokn.cloudfront.net/images/subsidio-familiar-cajas-de-compensacion-2027-20261209-131814_20261209_131814_twitter.jpg"
+   },
+   "sources": [
+    {
+     "url": "https://www.minuto60.com/economia/los-mejores-descuentos-black-friday-colombia-tiendas-descuentos/19660",
+     "name": "Noticias · Black Friday Colombia",
+     "type": "news",
+     "seen_at": "2026-11-27T21:48:13-05:00"
+    },
+    {
+     "url": "https://www.minuto60.com/economia/nuevo-limite-salarial-para-recibir-subsidio-familiar-2027-cajas-compensacion/20545",
+     "name": "Noticias · cajas de compensación",
+     "type": "news",
+     "seen_at": "2026-12-10T05:32:59-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2026-11-27T21:48:13-05:00",
+   "updated_at": "2026-12-10T05:32:59-05:00",
+   "last_verified": "2026-12-10T05:32:59-05:00",
+   "last_seen": "2026-12-10T05:32:59-05:00",
+   "history": [
+    {
+     "at": "2026-12-05T05:55:10-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "activa",
+     "to": "vencida"
+    },
+    {
+     "at": "2026-12-10T05:32:59-05:00",
+     "field": "dates.start",
+     "label": "Fecha de inicio",
+     "from": "2026-11-13",
+     "to": "2027-01-01"
+    },
+    {
+     "at": "2026-12-10T05:32:59-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "vencida",
+     "to": "proxima"
+    },
+    {
+     "at": "2026-12-10T05:32:59-05:00",
+     "field": "verification.status",
+     "label": "Verificación",
+     "from": "vencida",
+     "to": "pendiente"
+    },
+    {
+     "at": "2026-12-10T05:32:59-05:00",
+     "field": "prize.value_cop",
+     "label": "Valor",
+     "from": null,
+     "to": 73100
+    },
+    {
+     "at": "2026-12-10T05:32:59-05:00",
+     "field": "cost.type",
+     "label": "Costo",
+     "from": "requiere_compra",
+     "to": "gratis_registro"
+    },
+    {
+     "at": "2026-12-10T05:33:27-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "proxima",
+     "to": "vencida"
+    }
+   ],
+   "priority": {
+    "score": 10,
+    "level": "baja",
+    "breakdown": {
+     "valor": {
+      "points": 10,
+      "max": 25,
+      "note": "valor publicado 73.100 COP"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 12,
+      "max": 15,
+      "note": "pocos requisitos"
+     },
+     "vigencia": {
+      "points": 0,
+      "max": 10,
+      "note": "terminada"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "nacional"
+     },
+     "credibilidad": {
+      "points": 0,
+      "max": 10,
+      "note": "vencida"
+     },
+     "claridad": {
+      "points": 5,
+      "max": 5,
+      "note": "términos publicados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_bf93a5958092",
+   "title": "UNESCO 2027: presenta tu proyecto de inteligencia artificial y educación en París",
+   "summary": "¿Has desarrollado un proyecto que utiliza la inteligencia artificial para transformar la educación? Tu experiencia podría llegar a uno de los encuentros internacionales más importantes sobre aprendizaje digital.",
+   "section": "estado",
+   "category": "ciencia",
+   "tags": [
+    "Ciencia e innovación",
+    "Convocatorias públicas"
+   ],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Alcaldía de Bogotá",
+    "type": "gobierno",
+    "domain": "bogota.gov.co",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": false,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "bogota",
+    "cities": [
+     "Bogotá"
+    ]
+   },
+   "requirements": [
+    "Las personas seleccionadas deberán asistir presencialmente a París y cubrir sus gastos de viaje y alojamiento;"
+   ],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-11-18T15:32:28-0500",
+    "start": null,
+    "end": "2026-12-09",
+    "draw": null
+   },
+   "status": "vencida",
+   "gov": {
+    "program_status": "cerrada",
+    "entity": "Alcaldía de Bogotá"
+   },
+   "offer": null,
+   "verification": {
+    "status": "vencida",
+    "reasons": [
+     "El enlace pertenece a un dominio oficial del organizador.",
+     "Proviene de una fuente oficial configurada.",
+     "El enlace respondió correctamente en la última verificación."
+    ],
+    "checked_at": "2026-12-07T10:39:05-05:00",
+    "link_ok": true,
+    "official_domain": true,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://bogota.gov.co/boletin-oferta-internacional/unesco-2027-convocatoria-de-inteligencia-artificial-y-educacion",
+    "participate": "https://bogota.gov.co/boletin-oferta-internacional/unesco-2027-convocatoria-de-inteligencia-artificial-y-educacion",
+    "terms": null,
+    "official": null,
+    "image": "https://bogota.gov.co/sites/default/files/2026-11/2026-02-072_home.png"
+   },
+   "sources": [
+    {
+     "url": "https://bogota.gov.co/boletin-oferta-internacional/unesco-2027-convocatoria-de-inteligencia-artificial-y-educacion",
+     "name": "Bogotá.gov.co (oficial)",
+     "type": "official",
+     "seen_at": "2026-11-18T16:18:56-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 0.72,
+    "model": null
+   },
+   "discovered_at": "2026-11-18T16:18:56-05:00",
+   "updated_at": "2026-11-18T16:18:56-05:00",
+   "last_verified": "2026-12-07T10:39:05-05:00",
+   "last_seen": "2026-11-20T08:04:54-05:00",
+   "history": [
+    {
+     "at": "2026-12-10T05:33:27-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "activa",
+     "to": "vencida"
+    }
+   ],
+   "priority": {
+    "score": 10,
+    "level": "baja",
+    "breakdown": {
+     "valor": {
+      "points": 9,
+      "max": 25,
+      "note": "valor no publicado"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 15,
+      "max": 15,
+      "note": "pocos requisitos"
+     },
+     "vigencia": {
+      "points": 0,
+      "max": 10,
+      "note": "terminada"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "bogota"
+     },
+     "credibilidad": {
+      "points": 0,
+      "max": 10,
+      "note": "vencida"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
    "id": "op_bac0eb80de11",
    "title": "|CAR| lanza concurso de |Navidad Sostenible| 2026: ¿cómo participar y cuidar el |medioambiente",
    "summary": "CAR - 🎄🌿 |CAR| lanza concurso de |Navidad Sostenible| 2026: ¿cómo participar y cuidar el |medioambiente|? + Video %",
@@ -47621,7 +47870,7 @@
    "discovered_at": "2026-12-06T08:42:00-05:00",
    "updated_at": "2026-12-06T08:42:00-05:00",
    "last_verified": "2026-12-06T08:42:00-05:00",
-   "last_seen": "2026-12-08T00:11:09-05:00",
+   "last_seen": "2026-12-10T05:32:58-05:00",
    "history": [
     {
      "at": "2026-12-08T00:11:41-05:00",
@@ -48139,7 +48388,7 @@
    "discovered_at": "2026-11-18T17:21:34-05:00",
    "updated_at": "2026-11-18T17:21:34-05:00",
    "last_verified": "2026-11-25T23:15:42-05:00",
-   "last_seen": "2026-12-09T16:20:57-05:00",
+   "last_seen": "2026-12-10T05:32:58-05:00",
    "history": [
     {
      "at": "2026-11-26T09:01:27-05:00",

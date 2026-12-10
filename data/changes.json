@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T16:24:16-05:00",
+ "generated_at": "2026-12-10T05:33:27-05:00",
  "changes": [
   {
    "at": "2026-11-18T17:21:56-05:00",
@@ -1422,6 +1422,114 @@
    "to": "activa",
    "id": "op_61ee028418f5",
    "title": "Consulta las becas apoyos de financiación: hay cinco convocatorias con el Boletín de Oferta Internacional de Bogotá"
+  },
+  {
+   "at": "2026-12-10T05:32:59-05:00",
+   "field": "dates.start",
+   "label": "Fecha de inicio",
+   "from": "2026-11-13",
+   "to": "2027-01-01",
+   "id": "op_fb7170b0805d",
+   "title": "Subsidio familiar de cajas de compensación cambiaría en 2027 con nuevo límite salarial"
+  },
+  {
+   "at": "2026-12-10T05:32:59-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "vencida",
+   "to": "proxima",
+   "id": "op_fb7170b0805d",
+   "title": "Subsidio familiar de cajas de compensación cambiaría en 2027 con nuevo límite salarial"
+  },
+  {
+   "at": "2026-12-10T05:32:59-05:00",
+   "field": "verification.status",
+   "label": "Verificación",
+   "from": "vencida",
+   "to": "pendiente",
+   "id": "op_fb7170b0805d",
+   "title": "Subsidio familiar de cajas de compensación cambiaría en 2027 con nuevo límite salarial"
+  },
+  {
+   "at": "2026-12-10T05:32:59-05:00",
+   "field": "prize.value_cop",
+   "label": "Valor",
+   "from": null,
+   "to": 73100,
+   "id": "op_fb7170b0805d",
+   "title": "Subsidio familiar de cajas de compensación cambiaría en 2027 con nuevo límite salarial"
+  },
+  {
+   "at": "2026-12-10T05:32:59-05:00",
+   "field": "cost.type",
+   "label": "Costo",
+   "from": "requiere_compra",
+   "to": "gratis_registro",
+   "id": "op_fb7170b0805d",
+   "title": "Subsidio familiar de cajas de compensación cambiaría en 2027 con nuevo límite salarial"
+  },
+  {
+   "at": "2026-12-10T05:33:27-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_65a6b7bad0d3",
+   "title": "Prosperidad Social: cómo consultar si es beneficiario de un subsidio antes de finalizar 2026"
+  },
+  {
+   "at": "2026-12-10T05:33:27-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_bf93a5958092",
+   "title": "UNESCO 2027: presenta tu proyecto de inteligencia artificial y educación en París"
+  },
+  {
+   "at": "2026-12-10T05:33:27-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_ef1a31b1ed1d",
+   "title": "Prosperidad Social entregará la sexta transferencia de Renta Joven a 72.244 participantes del programa"
+  },
+  {
+   "at": "2026-12-10T05:33:27-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "proxima",
+   "to": "activa",
+   "id": "op_bf2b9d2be5ca",
+   "title": "¿Quiere participar en el Festival del Pastel Cartagenero 2026? Abren inscripciones"
+  },
+  {
+   "at": "2026-12-10T05:33:27-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "proxima",
+   "to": "activa",
+   "id": "op_783d6fbd92f5",
+   "title": "Black Friday 2026: LATAM, JetSMART y Wingo anuncian descuentos en tiquetes para viajar en Colombia y el exterior"
+  },
+  {
+   "at": "2026-12-10T05:33:27-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "proxima",
+   "to": "activa",
+   "id": "op_b51bfff0b3aa",
+   "title": "JetSmart anunció ofertas de hasta 70% en vuelos nacionales y tiquetes desde $45.600"
+  },
+  {
+   "at": "2026-12-10T05:33:27-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "proxima",
+   "to": "vencida",
+   "id": "op_fb7170b0805d",
+   "title": "Subsidio familiar de cajas de compensación cambiaría en 2027 con nuevo límite salarial"
   }
  ]
 }
