@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T05:33:27-05:00",
+ "generated_at": "2026-12-11T01:01:44-05:00",
  "changes": [
   {
    "at": "2026-11-18T17:21:56-05:00",
@@ -1530,6 +1530,78 @@
    "to": "vencida",
    "id": "op_fb7170b0805d",
    "title": "Subsidio familiar de cajas de compensación cambiaría en 2027 con nuevo límite salarial"
+  },
+  {
+   "at": "2026-12-11T01:01:44-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_f54bd67955d6",
+   "title": "Convocatoria Damnificados Vivienda Nueva Sismo"
+  },
+  {
+   "at": "2026-12-11T01:01:44-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_4d271270bbee",
+   "title": "¿Perdió su vivienda por el terremoto del 10 de agosto? Así puede solicitar subsidio de Minvivienda"
+  },
+  {
+   "at": "2026-12-11T01:01:44-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_3e131e203cbe",
+   "title": "Familias que perdieron sus viviendas por el terremoto del 10 de agosto podrán solicitar un subsidio del Gobierno para comprar casa nueva."
+  },
+  {
+   "at": "2026-12-11T01:01:44-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "proxima",
+   "to": "activa",
+   "id": "op_0d97395dbabd",
+   "title": "UIT 2026: participa desde Bogotá en el Seminario Mundial de Radiocomunicaciones"
+  },
+  {
+   "at": "2026-12-11T01:01:44-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_3bbb32c2d2ea",
+   "title": "El Ministerio de Vivienda abrió la convocatoria para ofrecer inmuebles nuevos a hogares afectados por el terremoto"
+  },
+  {
+   "at": "2026-12-11T01:01:44-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_f25000f29378",
+   "title": "Idartes presenta experiencia musical y artística gratuita con DJ XVI_Project en el teatro Jorge Eliécer Gaitán de Bogotá"
+  },
+  {
+   "at": "2026-12-11T01:01:44-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_721268491b17",
+   "title": "Premio Ambiental ‘DiQueSí’ abre convocatoria para reconocer iniciativas que transforman el territorio"
+  },
+  {
+   "at": "2026-12-11T01:01:44-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_f8156ab9c852",
+   "title": "¿Quiere estudiar sin pagar matrícula? Cundinamarca abre convocatoria, cierra el 10 de diciembre"
   }
  ]
 }

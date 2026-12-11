@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-10T05:33:27-05:00",
- "count": 302,
+ "generated_at": "2026-12-11T01:01:44-05:00",
+ "count": 306,
  "items": [
   {
    "id": "op_824f3d5cb76a",
@@ -146,7 +146,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (10 días restantes)"
+      "note": "vigente (9 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -302,162 +302,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (8 días restantes)"
-     },
-     "cobertura": {
-      "points": 10,
-      "max": 10,
-      "note": "bogota"
-     },
-     "credibilidad": {
-      "points": 10,
-      "max": 10,
-      "note": "verificada"
-     },
-     "claridad": {
-      "points": 1,
-      "max": 5,
-      "note": "sin términos enlazados"
-     }
-    }
-   }
-  },
-  {
-   "id": "op_128b71fff282",
-   "title": "Reagan-Fascell 2027: becas de cinco meses para líderes de Bogotá",
-   "summary": "¿Tu experiencia en participación ciudadana, derechos humanos o investigación puede aportar nuevas ideas al mundo? Desde Bogotá, tienes la oportunidad de fortalecer tus conocimientos y conectar con especialistas internacionales.",
-   "section": "estado",
-   "category": "becas",
-   "tags": [
-    "Becas y educación"
-   ],
-   "mechanics": [],
-   "kind": "Programa público",
-   "organizer": {
-    "name": "Alcaldía de Bogotá",
-    "type": "gobierno",
-    "domain": "bogota.gov.co",
-    "known": true
-   },
-   "prize": {
-    "description": null,
-    "value_cop": null,
-    "value_text": null,
-    "value_source": null,
-    "winners": null,
-    "odds_text": null
-   },
-   "cost": {
-    "type": "gratis_registro",
-    "label": "Gratis con registro",
-    "free": true,
-    "certainty": "inferido",
-    "requires_purchase": null,
-    "requires_registration": false,
-    "requires_social": false,
-    "requires_activity": false,
-    "requires_subscription": false,
-    "requires_deposit": false,
-    "purchase_threshold_text": null,
-    "notes": [
-     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
-    ]
-   },
-   "eligibility": {
-    "who": null,
-    "min_age": null,
-    "age_text": null,
-    "coverage": "bogota",
-    "cities": [
-     "Bogotá"
-    ]
-   },
-   "requirements": [
-    "Tener dominio del inglés, presentar un proyecto relacionado con el desarrollo democrático y contar con disponibilidad para permanecer cinco meses en Estados Unidos."
-   ],
-   "documents": [],
-   "steps": [],
-   "steps_source": null,
-   "dates": {
-    "published": "2026-12-03T15:49:58-05:00",
-    "start": null,
-    "end": "2027-01-12",
-    "draw": null
-   },
-   "status": "activa",
-   "gov": {
-    "program_status": "abierta",
-    "entity": "Alcaldía de Bogotá"
-   },
-   "offer": null,
-   "verification": {
-    "status": "verificada",
-    "reasons": [
-     "El enlace pertenece a un dominio oficial del organizador.",
-     "Proviene de una fuente oficial configurada.",
-     "El enlace respondió correctamente en la última verificación."
-    ],
-    "checked_at": "2026-12-08T00:11:25-05:00",
-    "link_ok": true,
-    "official_domain": true,
-    "terms_found": false,
-    "link_failures": 0
-   },
-   "risk": {
-    "level": "bajo",
-    "flags": [],
-    "sensitive_data_warning": false
-   },
-   "urls": {
-    "source": "https://bogota.gov.co/boletin-oferta-internacional/becas-reagan-fascell-2027-investiga-democracia-desde-bogota",
-    "participate": "https://bogota.gov.co/boletin-oferta-internacional/becas-reagan-fascell-2027-investiga-democracia-desde-bogota",
-    "terms": null,
-    "official": null,
-    "image": "https://bogota.gov.co/sites/default/files/2026-12/BOI_2026_170_0.png"
-   },
-   "sources": [
-    {
-     "url": "https://bogota.gov.co/boletin-oferta-internacional/becas-reagan-fascell-2027-investiga-democracia-desde-bogota",
-     "name": "Bogotá.gov.co (oficial)",
-     "type": "official",
-     "seen_at": "2026-12-04T01:54:30-05:00"
-    }
-   ],
-   "language": "es",
-   "translated": false,
-   "extraction": {
-    "method": "heuristica",
-    "relevance": 0.97,
-    "model": null
-   },
-   "discovered_at": "2026-12-04T01:54:30-05:00",
-   "updated_at": "2026-12-04T01:54:30-05:00",
-   "last_verified": "2026-12-08T00:11:25-05:00",
-   "last_seen": "2026-12-04T12:08:42-05:00",
-   "history": [],
-   "priority": {
-    "score": 82,
-    "level": "alta",
-    "breakdown": {
-     "valor": {
-      "points": 16,
-      "max": 25,
-      "note": "valor no publicado (estimado por tipo de premio)"
-     },
-     "gratuidad": {
-      "points": 22,
-      "max": 25,
-      "note": "gratis_registro"
-     },
-     "facilidad": {
-      "points": 15,
-      "max": 15,
-      "note": "pocos requisitos"
-     },
-     "vigencia": {
-      "points": 8,
-      "max": 10,
-      "note": "vigente (33 días restantes)"
+      "note": "vigente (7 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -593,6 +438,161 @@
    "last_seen": "2026-12-01T02:02:01-05:00",
    "history": [],
    "priority": {
+    "score": 84,
+    "level": "alta",
+    "breakdown": {
+     "valor": {
+      "points": 16,
+      "max": 25,
+      "note": "valor no publicado (estimado por tipo de premio)"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 15,
+      "max": 15,
+      "note": "pocos requisitos"
+     },
+     "vigencia": {
+      "points": 10,
+      "max": 10,
+      "note": "vigente (30 días restantes)"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "bogota"
+     },
+     "credibilidad": {
+      "points": 10,
+      "max": 10,
+      "note": "verificada"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_128b71fff282",
+   "title": "Reagan-Fascell 2027: becas de cinco meses para líderes de Bogotá",
+   "summary": "¿Tu experiencia en participación ciudadana, derechos humanos o investigación puede aportar nuevas ideas al mundo? Desde Bogotá, tienes la oportunidad de fortalecer tus conocimientos y conectar con especialistas internacionales.",
+   "section": "estado",
+   "category": "becas",
+   "tags": [
+    "Becas y educación"
+   ],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Alcaldía de Bogotá",
+    "type": "gobierno",
+    "domain": "bogota.gov.co",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": false,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "bogota",
+    "cities": [
+     "Bogotá"
+    ]
+   },
+   "requirements": [
+    "Tener dominio del inglés, presentar un proyecto relacionado con el desarrollo democrático y contar con disponibilidad para permanecer cinco meses en Estados Unidos."
+   ],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-03T15:49:58-05:00",
+    "start": null,
+    "end": "2027-01-12",
+    "draw": null
+   },
+   "status": "activa",
+   "gov": {
+    "program_status": "abierta",
+    "entity": "Alcaldía de Bogotá"
+   },
+   "offer": null,
+   "verification": {
+    "status": "verificada",
+    "reasons": [
+     "El enlace pertenece a un dominio oficial del organizador.",
+     "Proviene de una fuente oficial configurada.",
+     "El enlace respondió correctamente en la última verificación."
+    ],
+    "checked_at": "2026-12-11T01:01:40-05:00",
+    "link_ok": true,
+    "official_domain": true,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://bogota.gov.co/boletin-oferta-internacional/becas-reagan-fascell-2027-investiga-democracia-desde-bogota",
+    "participate": "https://bogota.gov.co/boletin-oferta-internacional/becas-reagan-fascell-2027-investiga-democracia-desde-bogota",
+    "terms": null,
+    "official": null,
+    "image": "https://bogota.gov.co/sites/default/files/2026-12/BOI_2026_170_0.png"
+   },
+   "sources": [
+    {
+     "url": "https://bogota.gov.co/boletin-oferta-internacional/becas-reagan-fascell-2027-investiga-democracia-desde-bogota",
+     "name": "Bogotá.gov.co (oficial)",
+     "type": "official",
+     "seen_at": "2026-12-04T01:54:30-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 0.97,
+    "model": null
+   },
+   "discovered_at": "2026-12-04T01:54:30-05:00",
+   "updated_at": "2026-12-04T01:54:30-05:00",
+   "last_verified": "2026-12-11T01:01:40-05:00",
+   "last_seen": "2026-12-04T12:08:42-05:00",
+   "history": [],
+   "priority": {
     "score": 82,
     "level": "alta",
     "breakdown": {
@@ -614,7 +614,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (31 días restantes)"
+      "note": "vigente (32 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -770,7 +770,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (67 días restantes)"
+      "note": "vigente (66 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -900,7 +900,7 @@
    "discovered_at": "2026-12-09T16:21:06-05:00",
    "updated_at": "2026-12-09T16:21:06-05:00",
    "last_verified": "2026-12-09T16:21:06-05:00",
-   "last_seen": "2026-12-10T05:32:58-05:00",
+   "last_seen": "2026-12-11T01:01:13-05:00",
    "history": [],
    "priority": {
     "score": 80,
@@ -924,7 +924,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (32 días restantes)"
+      "note": "vigente (31 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -1079,7 +1079,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (43 días restantes)"
+      "note": "vigente (42 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -1361,7 +1361,7 @@
    "discovered_at": "2026-11-18T16:18:44-05:00",
    "updated_at": "2026-11-18T16:18:44-05:00",
    "last_verified": "2026-12-10T05:33:22-05:00",
-   "last_seen": "2026-12-10T05:32:58-05:00",
+   "last_seen": "2026-12-11T01:01:13-05:00",
    "history": [],
    "priority": {
     "score": 79,
@@ -1482,7 +1482,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-07T10:39:13-05:00",
+    "checked_at": "2026-12-11T01:01:28-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -1517,7 +1517,7 @@
    },
    "discovered_at": "2026-11-18T16:19:00-05:00",
    "updated_at": "2026-11-18T16:19:00-05:00",
-   "last_verified": "2026-12-07T10:39:13-05:00",
+   "last_verified": "2026-12-11T01:01:28-05:00",
    "last_seen": "2026-11-19T08:25:49-05:00",
    "history": [],
    "priority": {
@@ -1542,7 +1542,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (35 días restantes)"
+      "note": "vigente (34 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -1730,7 +1730,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (84 días restantes)"
+      "note": "vigente (83 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -1904,226 +1904,6 @@
    }
   },
   {
-   "id": "op_f54bd67955d6",
-   "title": "Convocatoria Damnificados Vivienda Nueva Sismo",
-   "summary": "Antes de iniciar su postulación, consulte los requisitos para participar en esta convocatoria en la siguiente circular:",
-   "section": "estado",
-   "category": "vivienda",
-   "tags": [
-    "Convocatorias públicas",
-    "Vivienda"
-   ],
-   "mechanics": [],
-   "kind": "Programa público",
-   "organizer": {
-    "name": "Ministerio de Vivienda",
-    "type": "gobierno",
-    "domain": "minvivienda.gov.co",
-    "known": true
-   },
-   "prize": {
-    "description": null,
-    "value_cop": null,
-    "value_text": null,
-    "value_source": null,
-    "winners": null,
-    "odds_text": null
-   },
-   "cost": {
-    "type": "gratis_registro",
-    "label": "Gratis con registro",
-    "free": true,
-    "certainty": "inferido",
-    "requires_purchase": null,
-    "requires_registration": true,
-    "requires_social": false,
-    "requires_activity": false,
-    "requires_subscription": false,
-    "requires_deposit": false,
-    "purchase_threshold_text": "$5.000 millones",
-    "notes": [
-     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
-    ]
-   },
-   "eligibility": {
-    "who": null,
-    "min_age": 18,
-    "age_text": "mayor de edad",
-    "coverage": "regional",
-    "cities": []
-   },
-   "requirements": [
-    "Tener una vivienda que haya quedado destruida o inhabitable por el sismo o sus réplicas.",
-    "Que el inmueble esté ubicado en Caldas, Chocó, Quindío, Risaralda o Valle del Cauca.",
-    "Que el solicitante fuera propietario, poseedor durante cinco años o más, o tuviera leasing habitacional sobre la vivienda afectada.",
-    "Que los ingresos mensuales de todo el hogar no superen los cuatro salarios mínimos.",
-    "Que el jefe del hogar sea mayor de edad."
-   ],
-   "documents": [
-    "Documento de identidad (cédula)"
-   ],
-   "steps": [
-    "Ingresar a la página web del Ministerio de Vivienda www.minvivienda.gov.co , y acceder al enlace habilitado para la convocatoria.",
-    "Diligenciar el formulario con la información de todas las personas que conforman el hogar y vivirán en la nueva vivienda.",
-    "Imprimir el formulario, obtener la firma de todos los integrantes mayores de edad y cargarlo junto con los documentos requeridos.",
-    "Guardar la constancia de radicación, que servirá como comprobante de la postulación.",
-    "Consultar el resultado en la plataforma y en el correo electrónico registrado."
-   ],
-   "steps_source": "fuente_secundaria",
-   "dates": {
-    "published": "2026-12-01T20:36:36-05:00",
-    "start": "2026-08-10",
-    "end": "2026-12-10",
-    "draw": null
-   },
-   "status": "activa",
-   "gov": {
-    "program_status": "abierta",
-    "entity": "Ministerio de Vivienda"
-   },
-   "offer": null,
-   "verification": {
-    "status": "verificada",
-    "reasons": [
-     "El enlace pertenece a un dominio oficial del organizador.",
-     "El enlace respondió correctamente en la última verificación."
-    ],
-    "checked_at": "2026-12-09T16:24:02-05:00",
-    "link_ok": true,
-    "official_domain": true,
-    "terms_found": false,
-    "link_failures": 0
-   },
-   "risk": {
-    "level": "bajo",
-    "flags": [],
-    "sensitive_data_warning": false
-   },
-   "urls": {
-    "source": "https://www.elheraldo.co/colombia/2026/12/02/minvivienda-abre-convocatoria-para-familias-damnificadas-por-el-terremoto-podran-acceder-a-subsidios-para-vivienda-nueva/",
-    "participate": "https://subsidiosfonvivienda.minvivienda.gov.co/mvct/postulacion/formulario?convocatoria=convocatoria_damnificados_vivienda_nueva_sismo&83452940cbc30803f65a39766afc5c5c=19e06b41143bc0e0a7b65be39427a734",
-    "terms": null,
-    "official": "https://subsidiosfonvivienda.minvivienda.gov.co/mvct/postulacion/formulario?convocatoria=convocatoria_damnificados_vivienda_nueva_sismo&83452940cbc30803f65a39766afc5c5c=19e06b41143bc0e0a7b65be39427a734",
-    "image": "https://www.elheraldo.co/resizer/v2/5RGAZCBXCJFEPMHZ77YFZ4URU4.jpg?smart=true&auth=3f3f067c4fdba8f18ed9e8a21a5011304fe36862026124883d97e476205cff72&width=1200&height=675"
-   },
-   "sources": [
-    {
-     "url": "https://www.eluniversal.com.co/colombia/2026/11/27/abren-convocatoria-de-vivienda-para-damnificados-por-el-terremoto/",
-     "name": "El Universal (feed)",
-     "type": "news",
-     "seen_at": "2026-11-28T22:06:21-05:00"
-    },
-    {
-     "url": "https://caracol.com.co/2026/12/02/terremoto-minvivienda-abre-convocatoria-a-damnificados-para-que-accedan-a-vivienda-nueva/",
-     "name": "Noticias · subsidios de vivienda",
-     "type": "news",
-     "seen_at": "2026-12-02T00:56:36-05:00"
-    },
-    {
-     "url": "https://www.elheraldo.co/colombia/2026/12/02/minvivienda-abre-convocatoria-para-familias-damnificadas-por-el-terremoto-podran-acceder-a-subsidios-para-vivienda-nueva/",
-     "name": "Noticias · subsidios de vivienda",
-     "type": "news",
-     "seen_at": "2026-12-02T00:56:37-05:00"
-    }
-   ],
-   "language": "es",
-   "translated": false,
-   "extraction": {
-    "method": "heuristica",
-    "relevance": 1.0,
-    "model": null
-   },
-   "discovered_at": "2026-11-28T22:06:21-05:00",
-   "updated_at": "2026-12-02T00:56:37-05:00",
-   "last_verified": "2026-12-09T16:24:02-05:00",
-   "last_seen": "2026-12-02T00:56:37-05:00",
-   "history": [
-    {
-     "at": "2026-12-02T00:56:36-05:00",
-     "field": "dates.end",
-     "label": "Fecha de finalización",
-     "from": null,
-     "to": "2026-12-10"
-    },
-    {
-     "at": "2026-12-02T00:56:36-05:00",
-     "field": "dates.start",
-     "label": "Fecha de inicio",
-     "from": null,
-     "to": "2026-08-10"
-    },
-    {
-     "at": "2026-12-02T00:56:36-05:00",
-     "field": "status",
-     "label": "Estado",
-     "from": "sin_confirmar",
-     "to": "activa"
-    },
-    {
-     "at": "2026-12-02T00:56:36-05:00",
-     "field": "urls.participate",
-     "label": "Enlace de participación",
-     "from": null,
-     "to": "https://caracol.com.co/2026/11/29/fundacion-pequeno-corazon-y-manizales-comparte-restauran-vivienda-a-familia-afectada-por-terremoto/"
-    },
-    {
-     "at": "2026-12-02T00:56:37-05:00",
-     "field": "verification.status",
-     "label": "Verificación",
-     "from": "pendiente",
-     "to": "verificada"
-    },
-    {
-     "at": "2026-12-02T00:56:37-05:00",
-     "field": "urls.participate",
-     "label": "Enlace de participación",
-     "from": "https://caracol.com.co/2026/11/29/fundacion-pequeno-corazon-y-manizales-comparte-restauran-vivienda-a-familia-afectada-por-terremoto/",
-     "to": "https://subsidiosfonvivienda.minvivienda.gov.co/mvct/postulacion/formulario?convocatoria=convocatoria_damnificados_vivienda_nueva_sismo&83452940cbc30803f65a39766afc5c5c=19e06b41143bc0e0a7b65be39427a734"
-    }
-   ],
-   "priority": {
-    "score": 78,
-    "level": "alta",
-    "breakdown": {
-     "valor": {
-      "points": 18,
-      "max": 25,
-      "note": "valor no publicado (estimado por tipo de premio)"
-     },
-     "gratuidad": {
-      "points": 22,
-      "max": 25,
-      "note": "gratis_registro"
-     },
-     "facilidad": {
-      "points": 11,
-      "max": 15,
-      "note": "registro"
-     },
-     "vigencia": {
-      "points": 9,
-      "max": 10,
-      "note": "vence en 0 día(s): revisar ya"
-     },
-     "cobertura": {
-      "points": 5,
-      "max": 10,
-      "note": "regional"
-     },
-     "credibilidad": {
-      "points": 10,
-      "max": 10,
-      "note": "verificada"
-     },
-     "claridad": {
-      "points": 3,
-      "max": 5,
-      "note": "sin términos enlazados"
-     }
-    }
-   }
-  },
-  {
    "id": "op_86c37931c867",
    "title": "Metropolis: asistencia técnica para construir ciudades más sostenibles",
    "summary": "Transformar las ciudades requiere conocimiento, cooperación y soluciones que respondan a las necesidades de quienes las habitan. Esta oportunidad internacional invita a fortalecer las capacidades institucionales para afrontar los desafíos urbanos y mejorar la calidad de vida de…",
@@ -2196,7 +1976,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-08T00:11:13-05:00",
+    "checked_at": "2026-12-11T01:01:32-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -2231,7 +2011,7 @@
    },
    "discovered_at": "2026-12-08T00:11:13-05:00",
    "updated_at": "2026-12-08T00:11:13-05:00",
-   "last_verified": "2026-12-08T00:11:13-05:00",
+   "last_verified": "2026-12-11T01:01:32-05:00",
    "last_seen": "2026-12-08T23:54:35-05:00",
    "history": [],
    "priority": {
@@ -2616,7 +2396,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (21 días restantes)"
+      "note": "vigente (20 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -2753,7 +2533,7 @@
    "discovered_at": "2026-11-18T17:21:44-05:00",
    "updated_at": "2026-11-18T17:21:44-05:00",
    "last_verified": "2026-12-08T13:45:12-05:00",
-   "last_seen": "2026-12-10T05:32:58-05:00",
+   "last_seen": "2026-12-11T01:01:13-05:00",
    "history": [],
    "priority": {
     "score": 77,
@@ -3085,7 +2865,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (21 días restantes)"
+      "note": "vigente (20 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -3280,7 +3060,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (10 días restantes)"
+      "note": "vigente (9 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -3375,7 +3155,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-08T00:11:19-05:00",
+    "checked_at": "2026-12-11T01:01:35-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -3410,7 +3190,7 @@
    },
    "discovered_at": "2026-11-18T16:19:02-05:00",
    "updated_at": "2026-11-18T16:19:02-05:00",
-   "last_verified": "2026-12-08T00:11:19-05:00",
+   "last_verified": "2026-12-11T01:01:35-05:00",
    "last_seen": "2026-11-19T08:25:49-05:00",
    "history": [],
    "priority": {
@@ -3435,7 +3215,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (52 días restantes)"
+      "note": "vigente (51 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -3591,7 +3371,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (12 días restantes)"
+      "note": "vigente (11 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -3751,7 +3531,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (5 días restantes)"
+      "note": "vigente (4 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -3844,7 +3624,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-08T00:11:23-05:00",
+    "checked_at": "2026-12-11T01:01:39-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -3879,7 +3659,7 @@
    },
    "discovered_at": "2026-12-04T01:54:28-05:00",
    "updated_at": "2026-12-04T01:54:28-05:00",
-   "last_verified": "2026-12-08T00:11:23-05:00",
+   "last_verified": "2026-12-11T01:01:39-05:00",
    "last_seen": "2026-12-07T10:38:47-05:00",
    "history": [],
    "priority": {
@@ -3904,7 +3684,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (305 días restantes)"
+      "note": "vigente (304 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -4208,7 +3988,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (67 días restantes)"
+      "note": "vigente (66 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -4298,7 +4078,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-07T10:39:12-05:00",
+    "checked_at": "2026-12-11T01:01:26-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -4333,8 +4113,8 @@
    },
    "discovered_at": "2026-11-18T16:18:58-05:00",
    "updated_at": "2026-11-18T16:18:58-05:00",
-   "last_verified": "2026-12-07T10:39:12-05:00",
-   "last_seen": "2026-12-10T05:32:58-05:00",
+   "last_verified": "2026-12-11T01:01:26-05:00",
+   "last_seen": "2026-12-11T01:01:13-05:00",
    "history": [],
    "priority": {
     "score": 75,
@@ -4358,7 +4138,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (82 días restantes)"
+      "note": "vigente (81 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -4526,7 +4306,7 @@
      "vigencia": {
       "points": 9,
       "max": 10,
-      "note": "vence en 1 día(s): revisar ya"
+      "note": "vence en 0 día(s): revisar ya"
      },
      "cobertura": {
       "points": 5,
@@ -4677,7 +4457,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (50 días restantes)"
+      "note": "vigente (49 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -4831,7 +4611,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (48 días restantes)"
+      "note": "vigente (47 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -4986,7 +4766,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (32 días restantes)"
+      "note": "vigente (31 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -5093,7 +4873,7 @@
      "Tiene términos y condiciones consultables.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-07T10:39:10-05:00",
+    "checked_at": "2026-12-11T01:01:25-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": true,
@@ -5128,8 +4908,8 @@
    },
    "discovered_at": "2026-11-18T16:18:57-05:00",
    "updated_at": "2026-11-18T16:18:57-05:00",
-   "last_verified": "2026-12-07T10:39:10-05:00",
-   "last_seen": "2026-12-10T05:32:58-05:00",
+   "last_verified": "2026-12-11T01:01:25-05:00",
+   "last_seen": "2026-12-11T01:01:13-05:00",
    "history": [],
    "priority": {
     "score": 75,
@@ -5306,7 +5086,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (111 días restantes)"
+      "note": "vigente (110 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -5398,7 +5178,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-08T00:11:27-05:00",
+    "checked_at": "2026-12-11T01:01:42-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -5433,7 +5213,7 @@
    },
    "discovered_at": "2026-11-18T16:19:05-05:00",
    "updated_at": "2026-11-18T16:19:05-05:00",
-   "last_verified": "2026-12-08T00:11:27-05:00",
+   "last_verified": "2026-12-11T01:01:42-05:00",
    "last_seen": "2026-11-18T16:19:05-05:00",
    "history": [],
    "priority": {
@@ -5458,7 +5238,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (39 días restantes)"
+      "note": "vigente (38 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -5860,7 +5640,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-08T00:11:14-05:00",
+    "checked_at": "2026-12-11T01:01:33-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -5895,7 +5675,7 @@
    },
    "discovered_at": "2026-12-08T00:11:14-05:00",
    "updated_at": "2026-12-08T00:11:14-05:00",
-   "last_verified": "2026-12-08T00:11:14-05:00",
+   "last_verified": "2026-12-11T01:01:33-05:00",
    "last_seen": "2026-12-08T23:54:35-05:00",
    "history": [],
    "priority": {
@@ -5920,7 +5700,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (188 días restantes)"
+      "note": "vigente (187 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -6519,7 +6299,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-08T00:11:26-05:00",
+    "checked_at": "2026-12-11T01:01:41-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -6554,7 +6334,7 @@
    },
    "discovered_at": "2026-12-04T01:54:33-05:00",
    "updated_at": "2026-12-04T01:54:33-05:00",
-   "last_verified": "2026-12-08T00:11:26-05:00",
+   "last_verified": "2026-12-11T01:01:41-05:00",
    "last_seen": "2026-12-04T12:08:42-05:00",
    "history": [],
    "priority": {
@@ -6579,7 +6359,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (63 días restantes)"
+      "note": "vigente (62 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -6892,7 +6672,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (21 días restantes)"
+      "note": "vigente (20 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -7024,7 +6804,7 @@
    "discovered_at": "2026-12-09T16:21:03-05:00",
    "updated_at": "2026-12-09T16:21:03-05:00",
    "last_verified": "2026-12-09T16:21:03-05:00",
-   "last_seen": "2026-12-10T05:32:58-05:00",
+   "last_seen": "2026-12-11T01:01:13-05:00",
    "history": [],
    "priority": {
     "score": 74,
@@ -7048,7 +6828,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (91 días restantes)"
+      "note": "vigente (90 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -7138,7 +6918,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-07T10:39:08-05:00",
+    "checked_at": "2026-12-11T01:01:22-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -7173,8 +6953,8 @@
    },
    "discovered_at": "2026-11-18T16:18:54-05:00",
    "updated_at": "2026-11-18T16:18:54-05:00",
-   "last_verified": "2026-12-07T10:39:08-05:00",
-   "last_seen": "2026-12-10T05:32:58-05:00",
+   "last_verified": "2026-12-11T01:01:22-05:00",
+   "last_seen": "2026-12-11T01:01:13-05:00",
    "history": [],
    "priority": {
     "score": 74,
@@ -7288,7 +7068,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-07T10:39:07-05:00",
+    "checked_at": "2026-12-11T01:01:21-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -7323,8 +7103,8 @@
    },
    "discovered_at": "2026-11-18T16:18:53-05:00",
    "updated_at": "2026-11-18T16:18:53-05:00",
-   "last_verified": "2026-12-07T10:39:07-05:00",
-   "last_seen": "2026-12-10T05:32:58-05:00",
+   "last_verified": "2026-12-11T01:01:21-05:00",
+   "last_seen": "2026-12-11T01:01:13-05:00",
    "history": [],
    "priority": {
     "score": 74,
@@ -7354,6 +7134,157 @@
       "points": 10,
       "max": 10,
       "note": "nacional"
+     },
+     "credibilidad": {
+      "points": 10,
+      "max": 10,
+      "note": "verificada"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_a4cc1b5464b7",
+   "title": "Global AI Accelerator 2027: inteligencia artificial para medios independientes",
+   "summary": "La inteligencia artificial está transformando la manera de informar y conectar con las audiencias. ¿Cómo aprovechar estas herramientas para fortalecer el periodismo independiente? Esta convocatoria internacional ofrece recursos y conocimientos para que los medios bogotanos…",
+   "section": "estado",
+   "category": "ciencia",
+   "tags": [],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Alcaldía de Bogotá",
+    "type": "gobierno",
+    "domain": "bogota.gov.co",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": false,
+    "requires_social": false,
+    "requires_activity": true,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "bogota",
+    "cities": [
+     "Bogotá"
+    ]
+   },
+   "requirements": [],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-07T15:06:02-05:00",
+    "start": null,
+    "end": "2027-01-10",
+    "draw": null
+   },
+   "status": "activa",
+   "gov": {
+    "program_status": "abierta",
+    "entity": "Alcaldía de Bogotá"
+   },
+   "offer": null,
+   "verification": {
+    "status": "verificada",
+    "reasons": [
+     "El enlace pertenece a un dominio oficial del organizador.",
+     "Proviene de una fuente oficial configurada.",
+     "El enlace respondió correctamente en la última verificación."
+    ],
+    "checked_at": "2026-12-11T01:01:29-05:00",
+    "link_ok": true,
+    "official_domain": true,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://bogota.gov.co/boletin-oferta-internacional/financiacion-e-ia-para-medios-independientes-de-bogota",
+    "participate": "https://bogota.gov.co/boletin-oferta-internacional/financiacion-e-ia-para-medios-independientes-de-bogota",
+    "terms": null,
+    "official": null,
+    "image": "https://bogota.gov.co/sites/default/files/2026-12/BOI_2026_178_0.png"
+   },
+   "sources": [
+    {
+     "url": "https://bogota.gov.co/boletin-oferta-internacional/financiacion-e-ia-para-medios-independientes-de-bogota",
+     "name": "Bogotá.gov.co (oficial)",
+     "type": "official",
+     "seen_at": "2026-12-08T00:11:10-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 0.76,
+    "model": null
+   },
+   "discovered_at": "2026-12-08T00:11:10-05:00",
+   "updated_at": "2026-12-08T00:11:10-05:00",
+   "last_verified": "2026-12-11T01:01:29-05:00",
+   "last_seen": "2026-12-08T23:54:35-05:00",
+   "history": [],
+   "priority": {
+    "score": 74,
+    "level": "alta",
+    "breakdown": {
+     "valor": {
+      "points": 9,
+      "max": 25,
+      "note": "valor no publicado"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 12,
+      "max": 15,
+      "note": "actividad"
+     },
+     "vigencia": {
+      "points": 10,
+      "max": 10,
+      "note": "vigente (30 días restantes)"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "bogota"
      },
      "credibilidad": {
       "points": 10,
@@ -7600,8 +7531,8 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-08T00:11:15-05:00",
-    "link_ok": null,
+    "checked_at": "2026-12-11T01:01:34-05:00",
+    "link_ok": true,
     "official_domain": false,
     "terms_found": false,
     "link_failures": 0
@@ -7635,7 +7566,7 @@
    },
    "discovered_at": "2026-12-08T00:11:15-05:00",
    "updated_at": "2026-12-08T00:11:15-05:00",
-   "last_verified": "2026-12-08T00:11:15-05:00",
+   "last_verified": "2026-12-11T01:01:34-05:00",
    "last_seen": "2026-12-10T05:32:58-05:00",
    "history": [],
    "priority": {
@@ -7674,168 +7605,6 @@
      },
      "claridad": {
       "points": 1,
-      "max": 5,
-      "note": "sin términos enlazados"
-     }
-    }
-   }
-  },
-  {
-   "id": "op_4d271270bbee",
-   "title": "¿Perdió su vivienda por el terremoto del 10 de agosto? Así puede solicitar subsidio de Minvivienda",
-   "summary": "Las familias que perdieron sus viviendas o cuyos inmuebles quedaron inhabitables por el terremoto del pasado 10 de agosto de 2026 podrán solicitar un subsidio para adquirir una vivienda nueva. ¿Cuáles son los requisitos? Le contamos.",
-   "section": "estado",
-   "category": "vivienda",
-   "tags": [
-    "Vivienda"
-   ],
-   "mechanics": [],
-   "kind": "Programa público",
-   "organizer": {
-    "name": "Ministerio de Vivienda",
-    "type": "gobierno",
-    "domain": "minvivienda.gov.co",
-    "known": true
-   },
-   "prize": {
-    "description": null,
-    "value_cop": null,
-    "value_text": null,
-    "value_source": null,
-    "winners": null,
-    "odds_text": null
-   },
-   "cost": {
-    "type": "gratis_registro",
-    "label": "Gratis con registro",
-    "free": true,
-    "certainty": "inferido",
-    "requires_purchase": null,
-    "requires_registration": true,
-    "requires_social": false,
-    "requires_activity": false,
-    "requires_subscription": false,
-    "requires_deposit": false,
-    "purchase_threshold_text": null,
-    "notes": [
-     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
-    ]
-   },
-   "eligibility": {
-    "who": null,
-    "min_age": 18,
-    "age_text": "mayor de edad",
-    "coverage": "regional",
-    "cities": []
-   },
-   "requirements": [
-    "Tener una vivienda que haya quedado destruida o inhabitable por el sismo o sus réplicas.",
-    "Que el inmueble afectado esté ubicado en Caldas, Chocó, Quindío, Risaralda o Valle del Cauca.",
-    "Haber sido propietario de la vivienda, poseedor del inmueble durante cinco años o más o contar con un contrato de leasing habitacional sobre este.",
-    "Que los ingresos mensuales de todos los integrantes del hogar no superen los cuatro salarios mínimos.",
-    "Que el jefe del hogar sea mayor de edad."
-   ],
-   "documents": [],
-   "steps": [
-    "Ingrese a la página web de Minvivienda en www.minvivienda.gov.co y busque el banner principal de la convocatoria.",
-    "Diligencie los datos del hogar e incluya la información de todas las personas que conforman la familia y que vivirán en la nueva vivienda.",
-    "Imprima el formulario y reúna las firmas de todos los integrantes mayores de edad.",
-    "Adjunte los documentos para acreditar el cumplimiento de los requisitos.",
-    "Una vez finalizado el procedimiento, conserve el comprobante de radicación para tener soporte de la solicitud.",
-    "Revise la plataforma y el correo electrónico registrado para conocer el resultado de la postulación."
-   ],
-   "steps_source": "fuente_secundaria",
-   "dates": {
-    "published": "2026-12-04T14:10:09-05:00",
-    "start": "2026-08-10",
-    "end": "2026-12-10",
-    "draw": null
-   },
-   "status": "activa",
-   "gov": {
-    "program_status": "abierta",
-    "entity": "Ministerio de Vivienda"
-   },
-   "offer": null,
-   "verification": {
-    "status": "pendiente",
-    "reasons": [
-     "Falta confirmar condiciones en la página oficial."
-    ],
-    "checked_at": "2026-12-08T23:55:11-05:00",
-    "link_ok": true,
-    "official_domain": false,
-    "terms_found": false,
-    "link_failures": 0
-   },
-   "risk": {
-    "level": "bajo",
-    "flags": [],
-    "sensitive_data_warning": false
-   },
-   "urls": {
-    "source": "https://www.noticiascaracol.com/economia/perdio-su-vivienda-por-el-terremoto-del-10-de-agosto-asi-puede-solicitar-subsidio-de-minvivienda-so35",
-    "participate": null,
-    "terms": null,
-    "official": null,
-    "image": "https://caracoltv.brightspotcdn.com/dims4/default/1c62f46/2147483647/strip/true/crop/1280x720+0+0/resize/1280x720!/format/webp/quality/75/?url=https%3A%2F%2Fcaracol-brightspot.s3.us-west-2.amazonaws.com%2Ff1%2F18%2Fed141c7c4868a4c09e78c1281ca2%2Fsubsidio.jpg"
-   },
-   "sources": [
-    {
-     "url": "https://www.noticiascaracol.com/economia/perdio-su-vivienda-por-el-terremoto-del-10-de-agosto-asi-puede-solicitar-subsidio-de-minvivienda-so35",
-     "name": "Noticias · subsidios de vivienda",
-     "type": "news",
-     "seen_at": "2026-12-04T20:06:31-05:00"
-    }
-   ],
-   "language": "es",
-   "translated": false,
-   "extraction": {
-    "method": "heuristica",
-    "relevance": 1.0,
-    "model": null
-   },
-   "discovered_at": "2026-12-04T20:06:31-05:00",
-   "updated_at": "2026-12-04T20:06:31-05:00",
-   "last_verified": "2026-12-08T23:55:11-05:00",
-   "last_seen": "2026-12-10T05:32:58-05:00",
-   "history": [],
-   "priority": {
-    "score": 74,
-    "level": "alta",
-    "breakdown": {
-     "valor": {
-      "points": 18,
-      "max": 25,
-      "note": "valor no publicado (estimado por tipo de premio)"
-     },
-     "gratuidad": {
-      "points": 22,
-      "max": 25,
-      "note": "gratis_registro"
-     },
-     "facilidad": {
-      "points": 11,
-      "max": 15,
-      "note": "registro"
-     },
-     "vigencia": {
-      "points": 9,
-      "max": 10,
-      "note": "vence en 0 día(s): revisar ya"
-     },
-     "cobertura": {
-      "points": 5,
-      "max": 10,
-      "note": "regional"
-     },
-     "credibilidad": {
-      "points": 6,
-      "max": 10,
-      "note": "pendiente"
-     },
-     "claridad": {
-      "points": 3,
       "max": 5,
       "note": "sin términos enlazados"
      }
@@ -7977,7 +7746,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (74 días restantes)"
+      "note": "vigente (73 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -8130,7 +7899,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (36 días restantes)"
+      "note": "vigente (35 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -8223,7 +7992,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-08T00:11:28-05:00",
+    "checked_at": "2026-12-11T01:01:44-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -8258,7 +8027,7 @@
    },
    "discovered_at": "2026-12-04T01:54:34-05:00",
    "updated_at": "2026-12-04T01:54:34-05:00",
-   "last_verified": "2026-12-08T00:11:28-05:00",
+   "last_verified": "2026-12-11T01:01:44-05:00",
    "last_seen": "2026-12-04T12:08:42-05:00",
    "history": [],
    "priority": {
@@ -8371,7 +8140,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-07T10:39:06-05:00",
+    "checked_at": "2026-12-11T01:01:20-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -8412,8 +8181,8 @@
    },
    "discovered_at": "2026-11-18T16:18:46-05:00",
    "updated_at": "2026-11-18T16:18:46-05:00",
-   "last_verified": "2026-12-07T10:39:06-05:00",
-   "last_seen": "2026-12-10T05:32:58-05:00",
+   "last_verified": "2026-12-11T01:01:20-05:00",
+   "last_seen": "2026-12-11T01:01:13-05:00",
    "history": [],
    "priority": {
     "score": 73,
@@ -8600,7 +8369,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (61 días restantes)"
+      "note": "vigente (60 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -8889,7 +8658,7 @@
    "discovered_at": "2026-12-09T16:21:07-05:00",
    "updated_at": "2026-12-09T16:21:07-05:00",
    "last_verified": "2026-12-09T16:21:07-05:00",
-   "last_seen": "2026-12-10T05:32:58-05:00",
+   "last_seen": "2026-12-11T01:01:13-05:00",
    "history": [],
    "priority": {
     "score": 73,
@@ -8913,7 +8682,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (34 días restantes)"
+      "note": "vigente (33 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -9483,158 +9252,7 @@
      "vigencia": {
       "points": 9,
       "max": 10,
-      "note": "vence en 3 día(s): revisar ya"
-     },
-     "cobertura": {
-      "points": 10,
-      "max": 10,
-      "note": "bogota"
-     },
-     "credibilidad": {
-      "points": 10,
-      "max": 10,
-      "note": "verificada"
-     },
-     "claridad": {
-      "points": 1,
-      "max": 5,
-      "note": "sin términos enlazados"
-     }
-    }
-   }
-  },
-  {
-   "id": "op_a4cc1b5464b7",
-   "title": "Global AI Accelerator 2027: inteligencia artificial para medios independientes",
-   "summary": "La inteligencia artificial está transformando la manera de informar y conectar con las audiencias. ¿Cómo aprovechar estas herramientas para fortalecer el periodismo independiente? Esta convocatoria internacional ofrece recursos y conocimientos para que los medios bogotanos…",
-   "section": "estado",
-   "category": "ciencia",
-   "tags": [],
-   "mechanics": [],
-   "kind": "Programa público",
-   "organizer": {
-    "name": "Alcaldía de Bogotá",
-    "type": "gobierno",
-    "domain": "bogota.gov.co",
-    "known": true
-   },
-   "prize": {
-    "description": null,
-    "value_cop": null,
-    "value_text": null,
-    "value_source": null,
-    "winners": null,
-    "odds_text": null
-   },
-   "cost": {
-    "type": "gratis_registro",
-    "label": "Gratis con registro",
-    "free": true,
-    "certainty": "inferido",
-    "requires_purchase": null,
-    "requires_registration": false,
-    "requires_social": false,
-    "requires_activity": true,
-    "requires_subscription": false,
-    "requires_deposit": false,
-    "purchase_threshold_text": null,
-    "notes": [
-     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
-    ]
-   },
-   "eligibility": {
-    "who": null,
-    "min_age": null,
-    "age_text": null,
-    "coverage": "bogota",
-    "cities": [
-     "Bogotá"
-    ]
-   },
-   "requirements": [],
-   "documents": [],
-   "steps": [],
-   "steps_source": null,
-   "dates": {
-    "published": "2026-12-07T15:06:02-05:00",
-    "start": null,
-    "end": "2027-01-10",
-    "draw": null
-   },
-   "status": "activa",
-   "gov": {
-    "program_status": "abierta",
-    "entity": "Alcaldía de Bogotá"
-   },
-   "offer": null,
-   "verification": {
-    "status": "verificada",
-    "reasons": [
-     "El enlace pertenece a un dominio oficial del organizador.",
-     "Proviene de una fuente oficial configurada.",
-     "El enlace respondió correctamente en la última verificación."
-    ],
-    "checked_at": "2026-12-08T00:11:10-05:00",
-    "link_ok": true,
-    "official_domain": true,
-    "terms_found": false,
-    "link_failures": 0
-   },
-   "risk": {
-    "level": "bajo",
-    "flags": [],
-    "sensitive_data_warning": false
-   },
-   "urls": {
-    "source": "https://bogota.gov.co/boletin-oferta-internacional/financiacion-e-ia-para-medios-independientes-de-bogota",
-    "participate": "https://bogota.gov.co/boletin-oferta-internacional/financiacion-e-ia-para-medios-independientes-de-bogota",
-    "terms": null,
-    "official": null,
-    "image": "https://bogota.gov.co/sites/default/files/2026-12/BOI_2026_178_0.png"
-   },
-   "sources": [
-    {
-     "url": "https://bogota.gov.co/boletin-oferta-internacional/financiacion-e-ia-para-medios-independientes-de-bogota",
-     "name": "Bogotá.gov.co (oficial)",
-     "type": "official",
-     "seen_at": "2026-12-08T00:11:10-05:00"
-    }
-   ],
-   "language": "es",
-   "translated": false,
-   "extraction": {
-    "method": "heuristica",
-    "relevance": 0.76,
-    "model": null
-   },
-   "discovered_at": "2026-12-08T00:11:10-05:00",
-   "updated_at": "2026-12-08T00:11:10-05:00",
-   "last_verified": "2026-12-08T00:11:10-05:00",
-   "last_seen": "2026-12-08T23:54:35-05:00",
-   "history": [],
-   "priority": {
-    "score": 72,
-    "level": "alta",
-    "breakdown": {
-     "valor": {
-      "points": 9,
-      "max": 25,
-      "note": "valor no publicado"
-     },
-     "gratuidad": {
-      "points": 22,
-      "max": 25,
-      "note": "gratis_registro"
-     },
-     "facilidad": {
-      "points": 12,
-      "max": 15,
-      "note": "actividad"
-     },
-     "vigencia": {
-      "points": 8,
-      "max": 10,
-      "note": "vigente (31 días restantes)"
+      "note": "vence en 2 día(s): revisar ya"
      },
      "cobertura": {
       "points": 10,
@@ -9726,7 +9344,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-07T10:39:09-05:00",
+    "checked_at": "2026-12-11T01:01:24-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -9767,8 +9385,8 @@
    },
    "discovered_at": "2026-11-18T16:18:49-05:00",
    "updated_at": "2026-11-18T16:18:49-05:00",
-   "last_verified": "2026-12-07T10:39:09-05:00",
-   "last_seen": "2026-12-10T05:32:58-05:00",
+   "last_verified": "2026-12-11T01:01:24-05:00",
+   "last_seen": "2026-12-11T01:01:13-05:00",
    "history": [],
    "priority": {
     "score": 72,
@@ -9884,7 +9502,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-07T10:39:04-05:00",
+    "checked_at": "2026-12-11T01:01:17-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -9925,8 +9543,8 @@
    },
    "discovered_at": "2026-11-18T16:18:45-05:00",
    "updated_at": "2026-11-18T16:18:45-05:00",
-   "last_verified": "2026-12-07T10:39:04-05:00",
-   "last_seen": "2026-12-10T05:32:58-05:00",
+   "last_verified": "2026-12-11T01:01:17-05:00",
+   "last_seen": "2026-12-11T01:01:13-05:00",
    "history": [],
    "priority": {
     "score": 72,
@@ -10357,7 +9975,7 @@
     "reasons": [
      "El enlace pertenece a un dominio oficial del organizador."
     ],
-    "checked_at": "2026-12-07T10:39:04-05:00",
+    "checked_at": "2026-12-11T01:01:17-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -10398,7 +10016,7 @@
    },
    "discovered_at": "2026-11-18T16:19:08-05:00",
    "updated_at": "2026-11-18T16:19:08-05:00",
-   "last_verified": "2026-12-07T10:39:04-05:00",
+   "last_verified": "2026-12-11T01:01:17-05:00",
    "last_seen": "2026-11-22T21:54:42-05:00",
    "history": [],
    "priority": {
@@ -10744,164 +10362,6 @@
    }
   },
   {
-   "id": "op_3e131e203cbe",
-   "title": "Familias que perdieron sus viviendas por el terremoto del 10 de agosto podrán solicitar un subsidio del Gobierno para comprar casa nueva.",
-   "summary": "Familias que perdieron sus viviendas por el terremoto del 10 de agosto podrán solicitar un subsidio del Gobierno para comprar casa nueva.",
-   "section": "estado",
-   "category": "vivienda",
-   "tags": [
-    "Vivienda"
-   ],
-   "mechanics": [],
-   "kind": "Programa público",
-   "organizer": {
-    "name": "Organizador no identificado",
-    "type": "desconocido",
-    "domain": null,
-    "known": false
-   },
-   "prize": {
-    "description": null,
-    "value_cop": null,
-    "value_text": null,
-    "value_source": null,
-    "winners": null,
-    "odds_text": null
-   },
-   "cost": {
-    "type": "gratis_registro",
-    "label": "Gratis con registro",
-    "free": true,
-    "certainty": "inferido",
-    "requires_purchase": null,
-    "requires_registration": true,
-    "requires_social": false,
-    "requires_activity": false,
-    "requires_subscription": false,
-    "requires_deposit": false,
-    "purchase_threshold_text": null,
-    "notes": [
-     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
-    ]
-   },
-   "eligibility": {
-    "who": null,
-    "min_age": 18,
-    "age_text": "mayor de edad",
-    "coverage": "regional",
-    "cities": [
-     "Santa Marta"
-    ]
-   },
-   "requirements": [
-    "Se trata de un subsidio para comprar una vivienda nueva, dirigido a familias de Caldas, Chocó, Quindío, Risaralda y Valle del Cauca cuyas casas quedaron destruidas o inhabitables por la emergencia.",
-    "Los hogares deben cumplir una serie de requisitos para poder participar.",
-    "¿Qué familias pueden solicitar el subsidio? La convocatoria está dirigida a hogares que perdieron su vivienda o ya no pueden vivir en ella por los daños que dejó el terremoto del 10 de agosto o alguna de sus réplicas.",
-    "Quien solicita la ayuda debe ser propietario, poseedor del inmueble durante al menos cinco años o tener un contrato de leasing habitacional.",
-    "El jefe del hogar debe ser mayor de edad.",
-    "En caso de tener leasing habitacional, deberá adjuntar el contrato."
-   ],
-   "documents": [],
-   "steps": [],
-   "steps_source": null,
-   "dates": {
-    "published": "2026-12-02T00:13:04-05:00",
-    "start": "2026-08-10",
-    "end": "2026-12-10",
-    "draw": null
-   },
-   "status": "activa",
-   "gov": {
-    "program_status": "abierta",
-    "entity": "Organizador no identificado"
-   },
-   "offer": null,
-   "verification": {
-    "status": "pendiente",
-    "reasons": [
-     "Organizador no identificado con certeza."
-    ],
-    "checked_at": "2026-12-09T16:24:02-05:00",
-    "link_ok": true,
-    "official_domain": false,
-    "terms_found": false,
-    "link_failures": 0
-   },
-   "risk": {
-    "level": "bajo",
-    "flags": [],
-    "sensitive_data_warning": false
-   },
-   "urls": {
-    "source": "https://www.colombia.com/actualidad/nacionales/perdio-su-casa-por-el-terremoto-asi-puede-solicitar-el-subsidio-del-gobierno-615077",
-    "participate": "https://www.colombia.com/actualidad/nacionales/perdio-su-casa-por-el-terremoto-asi-puede-solicitar-el-subsidio-del-gobierno-615077",
-    "terms": null,
-    "official": null,
-    "image": "https://cdn.colombia.com/sdi/2026/12/02/perdio-su-casa-por-el-terremoto-asi-puede-solicitar-el-subsidio-del-gobierno-1368555.jpg"
-   },
-   "sources": [
-    {
-     "url": "https://www.colombia.com/actualidad/nacionales/perdio-su-casa-por-el-terremoto-asi-puede-solicitar-el-subsidio-del-gobierno-615077",
-     "name": "Noticias · subsidios de vivienda",
-     "type": "news",
-     "seen_at": "2026-12-02T00:56:36-05:00"
-    }
-   ],
-   "language": "es",
-   "translated": false,
-   "extraction": {
-    "method": "heuristica",
-    "relevance": 1.0,
-    "model": null
-   },
-   "discovered_at": "2026-12-02T00:56:36-05:00",
-   "updated_at": "2026-12-02T00:56:36-05:00",
-   "last_verified": "2026-12-09T16:24:02-05:00",
-   "last_seen": "2026-12-10T05:32:58-05:00",
-   "history": [],
-   "priority": {
-    "score": 71,
-    "level": "alta",
-    "breakdown": {
-     "valor": {
-      "points": 18,
-      "max": 25,
-      "note": "valor no publicado (estimado por tipo de premio)"
-     },
-     "gratuidad": {
-      "points": 22,
-      "max": 25,
-      "note": "gratis_registro"
-     },
-     "facilidad": {
-      "points": 10,
-      "max": 15,
-      "note": "registro"
-     },
-     "vigencia": {
-      "points": 9,
-      "max": 10,
-      "note": "vence en 0 día(s): revisar ya"
-     },
-     "cobertura": {
-      "points": 5,
-      "max": 10,
-      "note": "regional"
-     },
-     "credibilidad": {
-      "points": 6,
-      "max": 10,
-      "note": "pendiente"
-     },
-     "claridad": {
-      "points": 1,
-      "max": 5,
-      "note": "sin términos enlazados"
-     }
-    }
-   }
-  },
-  {
    "id": "op_bc015e9c47c4",
    "title": "Gremio de recicladores participarán en discusión del salario mínimo 2027",
    "summary": "Durante la jornada de trabajo con las autoridades laborales, las delegaciones expusieron sus planteamientos en tres áreas principales: la generación de ingresos, la comercialización de materiales aprovechables y el acceso al sistema de seguridad social.",
@@ -11193,7 +10653,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (20 días restantes)"
+      "note": "vigente (19 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -11349,7 +10809,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (128 días restantes)"
+      "note": "vigente (127 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -11679,157 +11139,6 @@
    }
   },
   {
-   "id": "op_0d97395dbabd",
-   "title": "UIT 2026: participa desde Bogotá en el Seminario Mundial de Radiocomunicaciones",
-   "summary": "¿Te gustaría conocer cómo se toman las decisiones que permiten conectar al mundo? Desde Bogotá puedes participar en un encuentro internacional sobre las tecnologías que hacen posibles las comunicaciones.",
-   "section": "estado",
-   "category": "jovenes",
-   "tags": [],
-   "mechanics": [],
-   "kind": "Programa público",
-   "organizer": {
-    "name": "Alcaldía de Bogotá",
-    "type": "gobierno",
-    "domain": "bogota.gov.co",
-    "known": true
-   },
-   "prize": {
-    "description": null,
-    "value_cop": null,
-    "value_text": null,
-    "value_source": null,
-    "winners": null,
-    "odds_text": null
-   },
-   "cost": {
-    "type": "gratis_registro",
-    "label": "Gratis con registro",
-    "free": true,
-    "certainty": "inferido",
-    "requires_purchase": null,
-    "requires_registration": true,
-    "requires_social": false,
-    "requires_activity": false,
-    "requires_subscription": false,
-    "requires_deposit": false,
-    "purchase_threshold_text": null,
-    "notes": [
-     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
-    ]
-   },
-   "eligibility": {
-    "who": null,
-    "min_age": null,
-    "age_text": null,
-    "coverage": "bogota",
-    "cities": [
-     "Bogotá"
-    ]
-   },
-   "requirements": [],
-   "documents": [],
-   "steps": [],
-   "steps_source": null,
-   "dates": {
-    "published": "2026-11-25T17:03:05-05:00",
-    "start": "2026-12-11",
-    "end": null,
-    "draw": null
-   },
-   "status": "proxima",
-   "gov": {
-    "program_status": "proxima",
-    "entity": "Alcaldía de Bogotá"
-   },
-   "offer": null,
-   "verification": {
-    "status": "verificada",
-    "reasons": [
-     "El enlace pertenece a un dominio oficial del organizador.",
-     "Proviene de una fuente oficial configurada.",
-     "El enlace respondió correctamente en la última verificación."
-    ],
-    "checked_at": "2026-12-08T00:11:41-05:00",
-    "link_ok": true,
-    "official_domain": true,
-    "terms_found": false,
-    "link_failures": 0
-   },
-   "risk": {
-    "level": "bajo",
-    "flags": [],
-    "sensitive_data_warning": false
-   },
-   "urls": {
-    "source": "https://bogota.gov.co/boletin-oferta-internacional/uit-2026-participa-desde-bogota-en-sesiones-internacionales",
-    "participate": "https://bogota.gov.co/boletin-oferta-internacional/uit-2026-participa-desde-bogota-en-sesiones-internacionales",
-    "terms": null,
-    "official": null,
-    "image": "https://bogota.gov.co/sites/default/files/2026-11/2026-02-092_home.png"
-   },
-   "sources": [
-    {
-     "url": "https://bogota.gov.co/boletin-oferta-internacional/uit-2026-participa-desde-bogota-en-sesiones-internacionales",
-     "name": "Bogotá.gov.co (oficial)",
-     "type": "official",
-     "seen_at": "2026-11-25T23:15:21-05:00"
-    }
-   ],
-   "language": "es",
-   "translated": false,
-   "extraction": {
-    "method": "heuristica",
-    "relevance": 0.97,
-    "model": null
-   },
-   "discovered_at": "2026-11-25T23:15:21-05:00",
-   "updated_at": "2026-11-25T23:15:21-05:00",
-   "last_verified": "2026-12-08T00:11:41-05:00",
-   "last_seen": "2026-12-01T02:02:01-05:00",
-   "history": [],
-   "priority": {
-    "score": 71,
-    "level": "alta",
-    "breakdown": {
-     "valor": {
-      "points": 9,
-      "max": 25,
-      "note": "valor no publicado"
-     },
-     "gratuidad": {
-      "points": 22,
-      "max": 25,
-      "note": "gratis_registro"
-     },
-     "facilidad": {
-      "points": 13,
-      "max": 15,
-      "note": "registro"
-     },
-     "vigencia": {
-      "points": 6,
-      "max": 10,
-      "note": "abre próximamente"
-     },
-     "cobertura": {
-      "points": 10,
-      "max": 10,
-      "note": "bogota"
-     },
-     "credibilidad": {
-      "points": 10,
-      "max": 10,
-      "note": "verificada"
-     },
-     "claridad": {
-      "points": 1,
-      "max": 5,
-      "note": "sin términos enlazados"
-     }
-    }
-   }
-  },
-  {
    "id": "op_735fc3861d74",
    "title": "Creative Bureaucracy Festival 2026: participa gratis desde Bogotá",
    "summary": "¿Y si las mejores ideas para transformar las instituciones públicas surgieran de compartir experiencias con personas de otros países? La creatividad y la colaboración pueden abrir nuevas puertas para construir ciudades más cercanas a su ciudadanía.",
@@ -11901,7 +11210,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-07T10:39:12-05:00",
+    "checked_at": "2026-12-11T01:01:27-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -11936,7 +11245,7 @@
    },
    "discovered_at": "2026-11-18T16:18:58-05:00",
    "updated_at": "2026-11-18T16:18:58-05:00",
-   "last_verified": "2026-12-07T10:39:12-05:00",
+   "last_verified": "2026-12-11T01:01:27-05:00",
    "last_seen": "2026-11-19T08:25:49-05:00",
    "history": [],
    "priority": {
@@ -12055,7 +11364,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-08T00:11:21-05:00",
+    "checked_at": "2026-12-11T01:01:37-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -12090,7 +11399,7 @@
    },
    "discovered_at": "2026-11-18T16:19:04-05:00",
    "updated_at": "2026-11-18T16:19:04-05:00",
-   "last_verified": "2026-12-08T00:11:21-05:00",
+   "last_verified": "2026-12-11T01:01:37-05:00",
    "last_seen": "2026-11-19T08:25:49-05:00",
    "history": [],
    "priority": {
@@ -12275,7 +11584,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (28 días restantes)"
+      "note": "vigente (27 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -12435,7 +11744,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (6 días restantes)"
+      "note": "vigente (5 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -12701,7 +12010,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-07T10:39:13-05:00",
+    "checked_at": "2026-12-11T01:01:29-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -12736,7 +12045,7 @@
    },
    "discovered_at": "2026-11-27T03:47:03-05:00",
    "updated_at": "2026-11-27T03:47:03-05:00",
-   "last_verified": "2026-12-07T10:39:13-05:00",
+   "last_verified": "2026-12-11T01:01:29-05:00",
    "last_seen": "2026-12-01T02:02:01-05:00",
    "history": [],
    "priority": {
@@ -13082,6 +12391,165 @@
    }
   },
   {
+   "id": "op_0d97395dbabd",
+   "title": "UIT 2026: participa desde Bogotá en el Seminario Mundial de Radiocomunicaciones",
+   "summary": "¿Te gustaría conocer cómo se toman las decisiones que permiten conectar al mundo? Desde Bogotá puedes participar en un encuentro internacional sobre las tecnologías que hacen posibles las comunicaciones.",
+   "section": "estado",
+   "category": "jovenes",
+   "tags": [],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Alcaldía de Bogotá",
+    "type": "gobierno",
+    "domain": "bogota.gov.co",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": true,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "bogota",
+    "cities": [
+     "Bogotá"
+    ]
+   },
+   "requirements": [],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-11-25T17:03:05-05:00",
+    "start": "2026-12-11",
+    "end": null,
+    "draw": null
+   },
+   "status": "activa",
+   "gov": {
+    "program_status": "proxima",
+    "entity": "Alcaldía de Bogotá"
+   },
+   "offer": null,
+   "verification": {
+    "status": "verificada",
+    "reasons": [
+     "El enlace pertenece a un dominio oficial del organizador.",
+     "Proviene de una fuente oficial configurada.",
+     "El enlace respondió correctamente en la última verificación."
+    ],
+    "checked_at": "2026-12-08T00:11:41-05:00",
+    "link_ok": true,
+    "official_domain": true,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://bogota.gov.co/boletin-oferta-internacional/uit-2026-participa-desde-bogota-en-sesiones-internacionales",
+    "participate": "https://bogota.gov.co/boletin-oferta-internacional/uit-2026-participa-desde-bogota-en-sesiones-internacionales",
+    "terms": null,
+    "official": null,
+    "image": "https://bogota.gov.co/sites/default/files/2026-11/2026-02-092_home.png"
+   },
+   "sources": [
+    {
+     "url": "https://bogota.gov.co/boletin-oferta-internacional/uit-2026-participa-desde-bogota-en-sesiones-internacionales",
+     "name": "Bogotá.gov.co (oficial)",
+     "type": "official",
+     "seen_at": "2026-11-25T23:15:21-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 0.97,
+    "model": null
+   },
+   "discovered_at": "2026-11-25T23:15:21-05:00",
+   "updated_at": "2026-11-25T23:15:21-05:00",
+   "last_verified": "2026-12-08T00:11:41-05:00",
+   "last_seen": "2026-12-01T02:02:01-05:00",
+   "history": [
+    {
+     "at": "2026-12-11T01:01:44-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "proxima",
+     "to": "activa"
+    }
+   ],
+   "priority": {
+    "score": 70,
+    "level": "alta",
+    "breakdown": {
+     "valor": {
+      "points": 9,
+      "max": 25,
+      "note": "valor no publicado"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 13,
+      "max": 15,
+      "note": "registro"
+     },
+     "vigencia": {
+      "points": 5,
+      "max": 10,
+      "note": "sin fecha límite publicada"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "bogota"
+     },
+     "credibilidad": {
+      "points": 10,
+      "max": 10,
+      "note": "verificada"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
    "id": "op_40c06005906c",
    "title": "Banco de Personas Expertas",
    "summary": "El Programa Distrital de Estímulos - PDE cuenta con un tipo de convocatoria pública denominada Banco de Personas Expertas para el sector cultura. Esta convocatoria está dirigida a personas que cuentan con un amplio conocimiento del sector artístico y cultural, y reconoce la…",
@@ -13157,7 +12625,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-07T10:39:08-05:00",
+    "checked_at": "2026-12-11T01:01:23-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -13198,8 +12666,8 @@
    },
    "discovered_at": "2026-11-18T16:18:47-05:00",
    "updated_at": "2026-11-18T16:18:47-05:00",
-   "last_verified": "2026-12-07T10:39:08-05:00",
-   "last_seen": "2026-12-10T05:32:58-05:00",
+   "last_verified": "2026-12-11T01:01:23-05:00",
+   "last_seen": "2026-12-11T01:01:13-05:00",
    "history": [],
    "priority": {
     "score": 69,
@@ -13725,170 +13193,12 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (5 días restantes)"
+      "note": "vigente (4 días restantes)"
      },
      "cobertura": {
       "points": 6,
       "max": 10,
       "note": "desconocida"
-     },
-     "credibilidad": {
-      "points": 6,
-      "max": 10,
-      "note": "pendiente"
-     },
-     "claridad": {
-      "points": 1,
-      "max": 5,
-      "note": "sin términos enlazados"
-     }
-    }
-   }
-  },
-  {
-   "id": "op_3bbb32c2d2ea",
-   "title": "El Ministerio de Vivienda abrió la convocatoria para ofrecer inmuebles nuevos a hogares afectados por el terremoto",
-   "summary": "La cartera busca ampliar las soluciones habitacionales en cinco departamentos mediante proyectos VIS y VIP terminados, cuya inscripción estará disponible hasta el 10 de diciembre a través del portal institucional",
-   "section": "estado",
-   "category": "vivienda",
-   "tags": [
-    "Convocatorias públicas",
-    "Vivienda"
-   ],
-   "mechanics": [],
-   "kind": "Programa público",
-   "organizer": {
-    "name": "Ministerio de Vivienda",
-    "type": "gobierno",
-    "domain": "minvivienda.gov.co",
-    "known": true
-   },
-   "prize": {
-    "description": null,
-    "value_cop": null,
-    "value_text": null,
-    "value_source": null,
-    "winners": null,
-    "odds_text": null
-   },
-   "cost": {
-    "type": "gratis_registro",
-    "label": "Gratis con registro",
-    "free": true,
-    "certainty": "inferido",
-    "requires_purchase": null,
-    "requires_registration": true,
-    "requires_social": false,
-    "requires_activity": true,
-    "requires_subscription": false,
-    "requires_deposit": false,
-    "purchase_threshold_text": null,
-    "notes": [
-     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
-    ]
-   },
-   "eligibility": {
-    "who": null,
-    "min_age": null,
-    "age_text": null,
-    "coverage": "regional",
-    "cities": [
-     "Cali"
-    ]
-   },
-   "requirements": [
-    "La convocatoria está dirigida a personas naturales y jurídicas, nacionales o extranjeras legalmente constituidas en Colombia, incluidas entidades públicas.",
-    "Los proyectos deberán corresponder a viviendas urbanas nuevas, terminadas al 100% y que no hayan sido habitadas.",
-    "También tendrán que contar con las licencias de construcción y una certificación de seguridad y habitabilidad posterior al terremoto, expedida por un ingeniero civil autorizado.",
-    "La inscripción deberá realizarse exclusivamente a través del portal de Minvivienda.",
-    "La cartera informará posteriormente los requisitos y los pasos que deberán cumplir las familias afectadas para participar en la asignación de las viviendas."
-   ],
-   "documents": [],
-   "steps": [],
-   "steps_source": null,
-   "dates": {
-    "published": "2026-11-28T12:14:41-05:00",
-    "start": "2026-08-10",
-    "end": "2026-12-10",
-    "draw": null
-   },
-   "status": "activa",
-   "gov": {
-    "program_status": "abierta",
-    "entity": "Ministerio de Vivienda"
-   },
-   "offer": null,
-   "verification": {
-    "status": "pendiente",
-    "reasons": [
-     "Falta confirmar condiciones en la página oficial."
-    ],
-    "checked_at": "2026-12-08T00:11:19-05:00",
-    "link_ok": true,
-    "official_domain": false,
-    "terms_found": false,
-    "link_failures": 0
-   },
-   "risk": {
-    "level": "bajo",
-    "flags": [],
-    "sensitive_data_warning": false
-   },
-   "urls": {
-    "source": "https://www.infobae.com/colombia/2026/11/28/el-ministerio-de-vivienda-abrio-la-convocatoria-para-ofrecer-inmuebles-nuevos-a-hogares-afectados-por-el-terremoto/",
-    "participate": null,
-    "terms": null,
-    "official": null,
-    "image": "https://www.infobae.com/resizer/v2/TVMNX73UFREPZKOJKI3SSAR4S4.jpeg?auth=121551c108337090bc929302646073fad63c8092c89956b66780943099a53f5f&smart=true&width=1200&height=630&quality=85"
-   },
-   "sources": [
-    {
-     "url": "https://www.infobae.com/colombia/2026/11/28/el-ministerio-de-vivienda-abrio-la-convocatoria-para-ofrecer-inmuebles-nuevos-a-hogares-afectados-por-el-terremoto/",
-     "name": "Infobae Colombia (feed)",
-     "type": "news",
-     "seen_at": "2026-11-28T16:49:59-05:00"
-    }
-   ],
-   "language": "es",
-   "translated": false,
-   "extraction": {
-    "method": "heuristica",
-    "relevance": 1.0,
-    "model": null
-   },
-   "discovered_at": "2026-11-28T16:49:59-05:00",
-   "updated_at": "2026-11-28T16:49:59-05:00",
-   "last_verified": "2026-12-08T00:11:19-05:00",
-   "last_seen": "2026-11-29T08:34:38-05:00",
-   "history": [],
-   "priority": {
-    "score": 69,
-    "level": "media",
-    "breakdown": {
-     "valor": {
-      "points": 18,
-      "max": 25,
-      "note": "valor no publicado (estimado por tipo de premio)"
-     },
-     "gratuidad": {
-      "points": 22,
-      "max": 25,
-      "note": "gratis_registro"
-     },
-     "facilidad": {
-      "points": 8,
-      "max": 15,
-      "note": "registro, actividad"
-     },
-     "vigencia": {
-      "points": 9,
-      "max": 10,
-      "note": "vence en 0 día(s): revisar ya"
-     },
-     "cobertura": {
-      "points": 5,
-      "max": 10,
-      "note": "regional"
      },
      "credibilidad": {
       "points": 6,
@@ -14960,7 +14270,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (43 días restantes)"
+      "note": "vigente (42 días restantes)"
      },
      "cobertura": {
       "points": 6,
@@ -15085,7 +14395,7 @@
    "discovered_at": "2026-11-18T17:21:45-05:00",
    "updated_at": "2026-11-18T17:21:45-05:00",
    "last_verified": "2026-12-08T13:45:11-05:00",
-   "last_seen": "2026-12-10T05:32:58-05:00",
+   "last_seen": "2026-12-11T01:01:13-05:00",
    "history": [],
    "priority": {
     "score": 68,
@@ -15263,7 +14573,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (9 días restantes)"
+      "note": "vigente (8 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -15511,7 +14821,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-08T00:11:20-05:00",
+    "checked_at": "2026-12-11T01:01:36-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -15546,7 +14856,7 @@
    },
    "discovered_at": "2026-11-18T16:19:03-05:00",
    "updated_at": "2026-11-18T16:19:03-05:00",
-   "last_verified": "2026-12-08T00:11:20-05:00",
+   "last_verified": "2026-12-11T01:01:36-05:00",
    "last_seen": "2026-11-19T08:25:49-05:00",
    "history": [],
    "priority": {
@@ -15723,7 +15033,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (8 días restantes)"
+      "note": "vigente (7 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -15737,6 +15047,166 @@
      },
      "claridad": {
       "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_f4fd7467a483",
+   "title": "Viva la final del fútbol colombiano con Nissan y El Pulso del Fútbol: consulte aquí cómo participar",
+   "summary": "Viva la experiencia del partido de ida en Bogotá o la fecha de vuelta en Bucaramanga junto con un acompañante. Le contamos cómo puede participar y qué incluye la experiencia.",
+   "section": "concursos",
+   "category": "carros",
+   "tags": [
+    "Carros",
+    "Entradas a eventos"
+   ],
+   "mechanics": [
+    "trivia"
+   ],
+   "kind": "Concurso",
+   "organizer": {
+    "name": "Organizador no identificado",
+    "type": "desconocido",
+    "domain": null,
+    "known": false
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "desconocido",
+    "label": "Costo sin confirmar",
+    "free": false,
+    "certainty": "desconocido",
+    "requires_purchase": null,
+    "requires_registration": false,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": []
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": 18,
+    "age_text": "mayores de 18 años",
+    "coverage": "bogota",
+    "cities": [
+     "Bogotá",
+     "Bucaramanga"
+    ]
+   },
+   "requirements": [
+    "Lo que debe hacer para participar es seguir a @NissanColombia en Instagram.",
+    "Luego, busque la publicación del concurso y deje un comentario creativo relacionando la NISSAN QASHQAI e-POWER con el fútbol.",
+    "Posteriormente, sintonice El Pulso del Fútbol el día de selección de la ciudad que le interesa: el viernes 11 de diciembre será para Bogotá y el martes 15 de diciembre para Bucaramanga.",
+    "Durante el programa se seleccionará el comentario más creativo. La dinámica al aire incluirá dos preguntas, una sobre Nissan y otra sobre la final. Según el reglamento, ganará quien primero responda correctamente ambas…"
+   ],
+   "documents": [],
+   "steps": [
+    "Lo que debe hacer para participar es seguir a @NissanColombia en Instagram.",
+    "Luego, busque la publicación del concurso y deje un comentario creativo relacionando la NISSAN QASHQAI e-POWER con el fútbol.",
+    "Posteriormente, sintonice El Pulso del Fútbol el día de selección de la ciudad que le interesa: el viernes 11 de diciembre será para Bogotá y el martes 15 de diciembre para Bucaramanga.",
+    "Durante el programa se seleccionará el comentario más creativo. La dinámica al aire incluirá dos preguntas, una sobre Nissan y otra sobre la final. Según el reglamento, ganará quien primero responda correctamente ambas preguntas, y el…"
+   ],
+   "steps_source": "fuente_secundaria",
+   "dates": {
+    "published": "2026-12-10T21:32:10-05:00",
+    "start": "2026-12-10",
+    "end": null,
+    "draw": null
+   },
+   "status": "sin_confirmar",
+   "gov": null,
+   "offer": null,
+   "verification": {
+    "status": "pendiente",
+    "reasons": [
+     "Organizador no identificado con certeza."
+    ],
+    "checked_at": "2026-12-11T01:01:14-05:00",
+    "link_ok": null,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://caracol.com.co/2026/12/11/viva-la-final-del-futbol-colombiano-con-nissan-y-el-pulso-del-futbol-consulte-aqui-como-participar/",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://caracol.com.co/resizer/v2/HHVLT22VT5GIXNPSG2WNP5Y52M.jpeg?auth=0cf0f92852f247334aa3ef4d06c7a9aea5c8202d945aa23ecb8b01e7da44d742&quality=70&width=1200&height=675&smart=true"
+   },
+   "sources": [
+    {
+     "url": "https://caracol.com.co/2026/12/11/viva-la-final-del-futbol-colombiano-con-nissan-y-el-pulso-del-futbol-consulte-aqui-como-participar/",
+     "name": "Caracol Radio (feed)",
+     "type": "news",
+     "seen_at": "2026-12-11T01:01:14-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 0.93,
+    "model": null
+   },
+   "discovered_at": "2026-12-11T01:01:14-05:00",
+   "updated_at": "2026-12-11T01:01:14-05:00",
+   "last_verified": "2026-12-11T01:01:14-05:00",
+   "last_seen": "2026-12-11T01:01:14-05:00",
+   "history": [],
+   "priority": {
+    "score": 68,
+    "level": "media",
+    "breakdown": {
+     "valor": {
+      "points": 22,
+      "max": 25,
+      "note": "valor no publicado (estimado por tipo de premio)"
+     },
+     "gratuidad": {
+      "points": 9,
+      "max": 25,
+      "note": "desconocido"
+     },
+     "facilidad": {
+      "points": 13,
+      "max": 15,
+      "note": "pocos requisitos"
+     },
+     "vigencia": {
+      "points": 5,
+      "max": 10,
+      "note": "sin fecha límite publicada"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "bogota"
+     },
+     "credibilidad": {
+      "points": 6,
+      "max": 10,
+      "note": "pendiente"
+     },
+     "claridad": {
+      "points": 3,
       "max": 5,
       "note": "sin términos enlazados"
      }
@@ -16612,7 +16082,7 @@
      "El enlace respondió correctamente en la última verificación.",
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-07T10:39:13-05:00",
+    "checked_at": "2026-12-11T01:01:29-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -16647,8 +16117,8 @@
    },
    "discovered_at": "2026-11-18T16:18:52-05:00",
    "updated_at": "2026-11-18T16:18:52-05:00",
-   "last_verified": "2026-12-07T10:39:13-05:00",
-   "last_seen": "2026-12-10T05:32:58-05:00",
+   "last_verified": "2026-12-11T01:01:29-05:00",
+   "last_seen": "2026-12-11T01:01:13-05:00",
    "history": [],
    "priority": {
     "score": 67,
@@ -17071,7 +16541,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-08T00:11:19-05:00",
+    "checked_at": "2026-12-11T01:01:35-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -17106,7 +16576,7 @@
    },
    "discovered_at": "2026-11-28T16:50:00-05:00",
    "updated_at": "2026-11-28T16:50:00-05:00",
-   "last_verified": "2026-12-08T00:11:19-05:00",
+   "last_verified": "2026-12-11T01:01:35-05:00",
    "last_seen": "2026-11-29T22:31:26-05:00",
    "history": [],
    "priority": {
@@ -17131,7 +16601,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (8 días restantes)"
+      "note": "vigente (7 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -17452,7 +16922,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (10 días restantes)"
+      "note": "vigente (9 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -17619,6 +17089,169 @@
      },
      "claridad": {
       "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_7bd5103ebcbf",
+   "title": "Pagarán incentivos por cuidar el agua en Bogotá y Cundinamarca: requisitos y cómo postularse",
+   "summary": "La Secretaría de Ambiente reabrió el programa de pagos por servicios hídricos dirigido a dueños de predios, poseedores y grupos rurales. Conozca cómo postularse:",
+   "section": "estado",
+   "category": "servicios_publicos",
+   "tags": [
+    "Convocatorias públicas",
+    "Servicios públicos"
+   ],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Organizador no identificado",
+    "type": "desconocido",
+    "domain": null,
+    "known": false
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": false,
+    "requires_social": true,
+    "requires_activity": true,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "Pide interactuar en redes sociales (seguir, comentar o etiquetar).",
+     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "bogota",
+    "cities": [
+     "Bogotá",
+     "Montería"
+    ]
+   },
+   "requirements": [
+    "En Bogotá: Áreas rurales seleccionadas de Usme, Sumapaz y Ciudad Bolívar .",
+    "En Cundinamarca: Sectores delimitados en cinco municipios como La Calera, Guasca, Guatavita, Sesquilé y Fómeque ."
+   ],
+   "documents": [
+    "Documento de identidad (cédula)",
+    "RUT"
+   ],
+   "steps": [
+    "Completar el formulario oficial: Descargar y llenar todos los campos del formato habilitado de la entidad.",
+    "Enviar la carpeta digital: Unificar todo en archivos PDF y remitirlos al correo de la Secretaría bajo el asunto ‘Postulación Programa PSAH’ ."
+   ],
+   "steps_source": "fuente_secundaria",
+   "dates": {
+    "published": "2026-12-10T17:43:44-05:00",
+    "start": null,
+    "end": "2027-01-13",
+    "draw": null
+   },
+   "status": "activa",
+   "gov": {
+    "program_status": "abierta",
+    "entity": "Organizador no identificado"
+   },
+   "offer": null,
+   "verification": {
+    "status": "pendiente",
+    "reasons": [
+     "Organizador no identificado con certeza."
+    ],
+    "checked_at": "2026-12-11T01:01:15-05:00",
+    "link_ok": null,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://caracol.com.co/2026/12/10/nueva-convocatoria-con-incentivo-a-personas-por-cuidar-el-agua-en-bogota-y-cundinamarca/",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://caracol.com.co/resizer/v2/Y445IL3LW5DW3DLAILDFYA6DR4.png?auth=e98bef252cbec968292b96e71ef68863de7e556b7af1e56d18a49774ce6a2046&quality=70&width=1200&height=675&focal=956,1065"
+   },
+   "sources": [
+    {
+     "url": "https://caracol.com.co/2026/12/10/nueva-convocatoria-con-incentivo-a-personas-por-cuidar-el-agua-en-bogota-y-cundinamarca/",
+     "name": "Caracol Radio (feed)",
+     "type": "news",
+     "seen_at": "2026-12-11T01:01:15-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 0.48,
+    "model": null
+   },
+   "discovered_at": "2026-12-11T01:01:15-05:00",
+   "updated_at": "2026-12-11T01:01:15-05:00",
+   "last_verified": "2026-12-11T01:01:15-05:00",
+   "last_seen": "2026-12-11T01:01:15-05:00",
+   "history": [],
+   "priority": {
+    "score": 66,
+    "level": "media",
+    "breakdown": {
+     "valor": {
+      "points": 9,
+      "max": 25,
+      "note": "valor no publicado"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 8,
+      "max": 15,
+      "note": "actividad, redes sociales"
+     },
+     "vigencia": {
+      "points": 8,
+      "max": 10,
+      "note": "vigente (33 días restantes)"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "bogota"
+     },
+     "credibilidad": {
+      "points": 6,
+      "max": 10,
+      "note": "pendiente"
+     },
+     "claridad": {
+      "points": 3,
       "max": 5,
       "note": "sin términos enlazados"
      }
@@ -18739,7 +18372,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (36 días restantes)"
+      "note": "vigente (35 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -19157,8 +18790,8 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-08T00:11:12-05:00",
-    "link_ok": null,
+    "checked_at": "2026-12-11T01:01:31-05:00",
+    "link_ok": true,
     "official_domain": false,
     "terms_found": false,
     "link_failures": 0
@@ -19192,7 +18825,7 @@
    },
    "discovered_at": "2026-12-08T00:11:12-05:00",
    "updated_at": "2026-12-08T00:11:12-05:00",
-   "last_verified": "2026-12-08T00:11:12-05:00",
+   "last_verified": "2026-12-11T01:01:31-05:00",
    "last_seen": "2026-12-08T00:11:12-05:00",
    "history": [],
    "priority": {
@@ -19223,159 +18856,6 @@
       "points": 5,
       "max": 10,
       "note": "regional"
-     },
-     "credibilidad": {
-      "points": 6,
-      "max": 10,
-      "note": "pendiente"
-     },
-     "claridad": {
-      "points": 1,
-      "max": 5,
-      "note": "sin términos enlazados"
-     }
-    }
-   }
-  },
-  {
-   "id": "op_f25000f29378",
-   "title": "Idartes presenta experiencia musical y artística gratuita con DJ XVI_Project en el teatro Jorge Eliécer Gaitán de Bogotá",
-   "summary": "Disfruta música en vivo y arte en el teatro Jorge Eliécer Gaitán con DJ XVI_Project. Evento gratuito, 10 de diciembre, entrada libre.",
-   "section": "bonos",
-   "category": "eventos_gratis",
-   "tags": [
-    "Cultura y estímulos",
-    "Eventos y entradas gratis",
-    "Experiencias y visitas"
-   ],
-   "mechanics": [
-    "creativo"
-   ],
-   "kind": "Beneficio",
-   "organizer": {
-    "name": "Alcaldía de Bogotá",
-    "type": "gobierno",
-    "domain": "bogota.gov.co",
-    "known": true
-   },
-   "prize": {
-    "description": null,
-    "value_cop": null,
-    "value_text": null,
-    "value_source": null,
-    "winners": null,
-    "odds_text": null
-   },
-   "cost": {
-    "type": "gratis_actividad",
-    "label": "Gratis con actividad",
-    "free": true,
-    "certainty": "explicito",
-    "requires_purchase": false,
-    "requires_registration": false,
-    "requires_social": true,
-    "requires_activity": true,
-    "requires_subscription": false,
-    "requires_deposit": false,
-    "purchase_threshold_text": null,
-    "notes": [
-     "La fuente lo indica: «entrada libre».",
-     "Pide interactuar en redes sociales (seguir, comentar o etiquetar)."
-    ]
-   },
-   "eligibility": {
-    "who": null,
-    "min_age": null,
-    "age_text": null,
-    "coverage": "bogota",
-    "cities": [
-     "Bogotá"
-    ]
-   },
-   "requirements": [],
-   "documents": [],
-   "steps": [],
-   "steps_source": null,
-   "dates": {
-    "published": "2026-12-09T12:56:14-05:00",
-    "start": null,
-    "end": "2026-12-10",
-    "draw": null
-   },
-   "status": "activa",
-   "gov": null,
-   "offer": null,
-   "verification": {
-    "status": "pendiente",
-    "reasons": [
-     "Falta confirmar condiciones en la página oficial."
-    ],
-    "checked_at": "2026-12-09T16:21:05-05:00",
-    "link_ok": null,
-    "official_domain": false,
-    "terms_found": false,
-    "link_failures": 0
-   },
-   "risk": {
-    "level": "bajo",
-    "flags": [],
-    "sensitive_data_warning": false
-   },
-   "urls": {
-    "source": "https://www.pulzo.com/nacion/bogota/evento-gratuito-de-musica-y-arte-con-dj-xvi_project-en-el-teatro-jorge-eliecer-gaitan-bogota-2026-PP5375847A",
-    "participate": null,
-    "terms": null,
-    "official": null,
-    "image": "https://d2yoo3qu6vrk5d.cloudfront.net/pulzo-lite/images-resized/PP5375847A-h-o.jpg"
-   },
-   "sources": [
-    {
-     "url": "https://www.pulzo.com/nacion/bogota/evento-gratuito-de-musica-y-arte-con-dj-xvi_project-en-el-teatro-jorge-eliecer-gaitan-bogota-2026-PP5375847A",
-     "name": "Noticias · eventos gratis Bogotá",
-     "type": "news",
-     "seen_at": "2026-12-09T16:21:05-05:00"
-    }
-   ],
-   "language": "es",
-   "translated": false,
-   "extraction": {
-    "method": "heuristica",
-    "relevance": 0.69,
-    "model": null
-   },
-   "discovered_at": "2026-12-09T16:21:05-05:00",
-   "updated_at": "2026-12-09T16:21:05-05:00",
-   "last_verified": "2026-12-09T16:21:05-05:00",
-   "last_seen": "2026-12-09T16:21:05-05:00",
-   "history": [],
-   "priority": {
-    "score": 63,
-    "level": "media",
-    "breakdown": {
-     "valor": {
-      "points": 9,
-      "max": 25,
-      "note": "valor no publicado"
-     },
-     "gratuidad": {
-      "points": 18,
-      "max": 25,
-      "note": "gratis_actividad"
-     },
-     "facilidad": {
-      "points": 10,
-      "max": 15,
-      "note": "actividad, redes sociales"
-     },
-     "vigencia": {
-      "points": 9,
-      "max": 10,
-      "note": "vence en 0 día(s): revisar ya"
-     },
-     "cobertura": {
-      "points": 10,
-      "max": 10,
-      "note": "bogota"
      },
      "credibilidad": {
       "points": 6,
@@ -20455,7 +19935,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (5 días restantes)"
+      "note": "vigente (4 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -20696,7 +20176,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-07T10:39:04-05:00",
+    "checked_at": "2026-12-11T01:01:17-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -20731,7 +20211,7 @@
    },
    "discovered_at": "2026-11-25T16:50:26-05:00",
    "updated_at": "2026-11-25T16:50:26-05:00",
-   "last_verified": "2026-12-07T10:39:04-05:00",
+   "last_verified": "2026-12-11T01:01:17-05:00",
    "last_seen": "2026-11-25T16:50:26-05:00",
    "history": [
     {
@@ -20764,7 +20244,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (225 días restantes)"
+      "note": "vigente (224 días restantes)"
      },
      "cobertura": {
       "points": 6,
@@ -21817,7 +21297,7 @@
    "discovered_at": "2026-12-07T10:38:47-05:00",
    "updated_at": "2026-12-07T10:38:47-05:00",
    "last_verified": "2026-12-10T05:33:15-05:00",
-   "last_seen": "2026-12-10T05:32:58-05:00",
+   "last_seen": "2026-12-11T01:01:13-05:00",
    "history": [],
    "priority": {
     "score": 60,
@@ -21841,7 +21321,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (15 días restantes)"
+      "note": "vigente (14 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -22308,162 +21788,12 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (5 días restantes)"
+      "note": "vigente (4 días restantes)"
      },
      "cobertura": {
       "points": 10,
       "max": 10,
       "note": "nacional"
-     },
-     "credibilidad": {
-      "points": 6,
-      "max": 10,
-      "note": "pendiente"
-     },
-     "claridad": {
-      "points": 1,
-      "max": 5,
-      "note": "sin términos enlazados"
-     }
-    }
-   }
-  },
-  {
-   "id": "op_721268491b17",
-   "title": "Premio Ambiental ‘DiQueSí’ abre convocatoria para reconocer iniciativas que transforman el territorio",
-   "summary": "Desde empresas privadas hasta comunidades con iniciativas ambientales podrán postular sus proyectos en las tres ecorregiones de la jurisdicción.",
-   "section": "concursos",
-   "category": "viajes",
-   "tags": [
-    "Convocatorias públicas",
-    "Servicios públicos"
-   ],
-   "mechanics": [],
-   "kind": "Concurso",
-   "organizer": {
-    "name": "Organizador no identificado",
-    "type": "desconocido",
-    "domain": null,
-    "known": false
-   },
-   "prize": {
-    "description": null,
-    "value_cop": null,
-    "value_text": null,
-    "value_source": null,
-    "winners": null,
-    "odds_text": null
-   },
-   "cost": {
-    "type": "desconocido",
-    "label": "Costo sin confirmar",
-    "free": false,
-    "certainty": "desconocido",
-    "requires_purchase": null,
-    "requires_registration": false,
-    "requires_social": false,
-    "requires_activity": false,
-    "requires_subscription": false,
-    "requires_deposit": false,
-    "purchase_threshold_text": null,
-    "notes": []
-   },
-   "eligibility": {
-    "who": null,
-    "min_age": null,
-    "age_text": null,
-    "coverage": "regional",
-    "cities": [
-     "Cartagena"
-    ]
-   },
-   "requirements": [
-    "Las iniciativas deberán presentar evidencias que permitan verificar los impactos alcanzados, la población o los ecosistemas beneficiados, los aliados involucrados y la sostenibilidad de las acciones desarrolladas.",
-    "La verificación y subsanación de requisitos se realizará los días 1 y 2 de diciembre;"
-   ],
-   "documents": [],
-   "steps": [],
-   "steps_source": null,
-   "dates": {
-    "published": "2026-11-20T09:44:03-05:00",
-    "start": "2026-11-19",
-    "end": "2026-12-10",
-    "draw": null
-   },
-   "status": "activa",
-   "gov": null,
-   "offer": null,
-   "verification": {
-    "status": "pendiente",
-    "reasons": [
-     "Organizador no identificado con certeza."
-    ],
-    "checked_at": "2026-12-09T16:24:14-05:00",
-    "link_ok": true,
-    "official_domain": false,
-    "terms_found": false,
-    "link_failures": 0
-   },
-   "risk": {
-    "level": "bajo",
-    "flags": [],
-    "sensitive_data_warning": false
-   },
-   "urls": {
-    "source": "https://www.eluniversal.com.co/cartagena/2026/11/20/premio-ambiental-diquesi-abre-convocatoria-para-reconocer-iniciativas-que-transforman-el-territorio/",
-    "participate": null,
-    "terms": null,
-    "official": null,
-    "image": "https://www.eluniversal.com.co/resizer/v2/FDVLE2YCHJE5FMTUZX2M3PETQE.jpeg?auth=1fab29443b2e6a108a20f9dbf14000429441ecc0fad544c9cd96d635545f0ad5&smart=true&width=1200&height=630&quality=70"
-   },
-   "sources": [
-    {
-     "url": "https://www.eluniversal.com.co/cartagena/2026/11/20/premio-ambiental-diquesi-abre-convocatoria-para-reconocer-iniciativas-que-transforman-el-territorio/",
-     "name": "El Universal (feed)",
-     "type": "news",
-     "seen_at": "2026-11-20T16:55:49-05:00"
-    }
-   ],
-   "language": "es",
-   "translated": false,
-   "extraction": {
-    "method": "heuristica",
-    "relevance": 1.0,
-    "model": null
-   },
-   "discovered_at": "2026-11-20T16:55:49-05:00",
-   "updated_at": "2026-11-20T16:55:49-05:00",
-   "last_verified": "2026-12-09T16:24:14-05:00",
-   "last_seen": "2026-11-20T22:17:32-05:00",
-   "history": [],
-   "priority": {
-    "score": 60,
-    "level": "media",
-    "breakdown": {
-     "valor": {
-      "points": 16,
-      "max": 25,
-      "note": "valor no publicado (estimado por tipo de premio)"
-     },
-     "gratuidad": {
-      "points": 9,
-      "max": 25,
-      "note": "desconocido"
-     },
-     "facilidad": {
-      "points": 14,
-      "max": 15,
-      "note": "pocos requisitos"
-     },
-     "vigencia": {
-      "points": 9,
-      "max": 10,
-      "note": "vence en 0 día(s): revisar ya"
-     },
-     "cobertura": {
-      "points": 5,
-      "max": 10,
-      "note": "regional"
      },
      "credibilidad": {
       "points": 6,
@@ -22599,7 +21929,7 @@
    "discovered_at": "2026-11-18T16:18:58-05:00",
    "updated_at": "2026-12-04T20:06:29-05:00",
    "last_verified": "2026-12-08T23:54:59-05:00",
-   "last_seen": "2026-12-10T05:32:58-05:00",
+   "last_seen": "2026-12-11T01:01:13-05:00",
    "history": [
     {
      "at": "2026-12-04T20:06:29-05:00",
@@ -23249,7 +22579,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (13 días restantes)"
+      "note": "vigente (12 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -23529,7 +22859,7 @@
    "discovered_at": "2026-11-18T17:21:46-05:00",
    "updated_at": "2026-11-18T17:21:46-05:00",
    "last_verified": "2026-12-08T23:54:43-05:00",
-   "last_seen": "2026-12-10T05:32:58-05:00",
+   "last_seen": "2026-12-11T01:01:13-05:00",
    "history": [],
    "priority": {
     "score": 58,
@@ -23553,7 +22883,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (80 días restantes)"
+      "note": "vigente (79 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -23996,7 +23326,7 @@
    "discovered_at": "2026-11-18T16:18:40-05:00",
    "updated_at": "2026-11-18T16:18:40-05:00",
    "last_verified": "2026-12-10T05:33:22-05:00",
-   "last_seen": "2026-12-10T05:32:58-05:00",
+   "last_seen": "2026-12-11T01:01:13-05:00",
    "history": [],
    "priority": {
     "score": 57,
@@ -24020,7 +23350,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (21 días restantes)"
+      "note": "vigente (20 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -24423,7 +23753,7 @@
      "El enlace respondió correctamente en la última verificación.",
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-07T10:39:06-05:00",
+    "checked_at": "2026-12-11T01:01:20-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -24458,7 +23788,7 @@
    },
    "discovered_at": "2026-11-18T16:18:44-05:00",
    "updated_at": "2026-11-18T16:18:44-05:00",
-   "last_verified": "2026-12-07T10:39:06-05:00",
+   "last_verified": "2026-12-11T01:01:20-05:00",
    "last_seen": "2026-11-27T14:35:38-05:00",
    "history": [],
    "priority": {
@@ -24483,7 +23813,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (6 días restantes)"
+      "note": "vigente (5 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -24630,7 +23960,7 @@
    "discovered_at": "2026-11-18T16:18:39-05:00",
    "updated_at": "2026-11-18T16:18:39-05:00",
    "last_verified": "2026-12-10T05:33:21-05:00",
-   "last_seen": "2026-12-10T05:32:58-05:00",
+   "last_seen": "2026-12-11T01:01:13-05:00",
    "history": [],
    "priority": {
     "score": 57,
@@ -24654,7 +23984,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (21 días restantes)"
+      "note": "vigente (20 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -25139,7 +24469,7 @@
      "vigencia": {
       "points": 9,
       "max": 10,
-      "note": "vence en 3 día(s): revisar ya"
+      "note": "vence en 2 día(s): revisar ya"
      },
      "cobertura": {
       "points": 5,
@@ -25302,7 +24632,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (20 días restantes)"
+      "note": "vigente (19 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -25461,7 +24791,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (19 días restantes)"
+      "note": "vigente (18 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -25766,7 +25096,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (15 días restantes)"
+      "note": "vigente (14 días restantes)"
      },
      "cobertura": {
       "points": 6,
@@ -25908,7 +25238,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (517 días restantes)"
+      "note": "vigente (516 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -26008,7 +25338,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-08T00:11:26-05:00",
+    "checked_at": "2026-12-11T01:01:42-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -26043,7 +25373,7 @@
    },
    "discovered_at": "2026-12-04T01:54:32-05:00",
    "updated_at": "2026-12-04T01:54:32-05:00",
-   "last_verified": "2026-12-08T00:11:26-05:00",
+   "last_verified": "2026-12-11T01:01:42-05:00",
    "last_seen": "2026-12-04T01:54:32-05:00",
    "history": [],
    "priority": {
@@ -26551,7 +25881,7 @@
    "discovered_at": "2026-12-01T02:02:04-05:00",
    "updated_at": "2026-12-09T16:21:01-05:00",
    "last_verified": "2026-12-09T16:21:01-05:00",
-   "last_seen": "2026-12-10T05:32:58-05:00",
+   "last_seen": "2026-12-11T01:01:13-05:00",
    "history": [
     {
      "at": "2026-12-04T01:54:29-05:00",
@@ -26886,7 +26216,7 @@
      "El enlace respondió correctamente en la última verificación.",
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-08T00:11:19-05:00",
+    "checked_at": "2026-12-11T01:01:36-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -26927,8 +26257,8 @@
    },
    "discovered_at": "2026-11-18T16:18:36-05:00",
    "updated_at": "2026-11-28T16:49:59-05:00",
-   "last_verified": "2026-12-08T00:11:19-05:00",
-   "last_seen": "2026-12-10T05:32:58-05:00",
+   "last_verified": "2026-12-11T01:01:36-05:00",
+   "last_seen": "2026-12-11T01:01:13-05:00",
    "history": [
     {
      "at": "2026-11-28T16:49:59-05:00",
@@ -26967,7 +26297,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (21 días restantes)"
+      "note": "vigente (20 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -27095,7 +26425,7 @@
    "discovered_at": "2026-11-18T17:21:48-05:00",
    "updated_at": "2026-11-18T17:21:48-05:00",
    "last_verified": "2026-12-08T23:54:47-05:00",
-   "last_seen": "2026-12-10T05:32:58-05:00",
+   "last_seen": "2026-12-11T01:01:13-05:00",
    "history": [],
    "priority": {
     "score": 55,
@@ -27416,7 +26746,7 @@
    "discovered_at": "2026-11-18T16:18:38-05:00",
    "updated_at": "2026-11-18T16:18:38-05:00",
    "last_verified": "2026-12-10T05:33:19-05:00",
-   "last_seen": "2026-12-10T05:32:58-05:00",
+   "last_seen": "2026-12-11T01:01:13-05:00",
    "history": [],
    "priority": {
     "score": 55,
@@ -27440,7 +26770,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (21 días restantes)"
+      "note": "vigente (20 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -27582,7 +26912,7 @@
    "discovered_at": "2026-12-09T16:20:59-05:00",
    "updated_at": "2026-12-09T16:20:59-05:00",
    "last_verified": "2026-12-09T16:20:59-05:00",
-   "last_seen": "2026-12-10T05:32:58-05:00",
+   "last_seen": "2026-12-11T01:01:13-05:00",
    "history": [],
    "priority": {
     "score": 54,
@@ -27606,7 +26936,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (5 días restantes)"
+      "note": "vigente (4 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -27744,7 +27074,7 @@
    "discovered_at": "2026-12-09T16:20:57-05:00",
    "updated_at": "2026-12-09T16:20:57-05:00",
    "last_verified": "2026-12-09T16:20:57-05:00",
-   "last_seen": "2026-12-10T05:32:58-05:00",
+   "last_seen": "2026-12-11T01:01:13-05:00",
    "history": [],
    "priority": {
     "score": 54,
@@ -27768,7 +27098,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (14 días restantes)"
+      "note": "vigente (13 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -27870,7 +27200,7 @@
      "El enlace respondió correctamente en la última verificación.",
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-07T10:39:06-05:00",
+    "checked_at": "2026-12-11T01:01:21-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -27911,8 +27241,8 @@
    },
    "discovered_at": "2026-11-18T16:18:44-05:00",
    "updated_at": "2026-11-18T16:18:44-05:00",
-   "last_verified": "2026-12-07T10:39:06-05:00",
-   "last_seen": "2026-12-10T05:32:58-05:00",
+   "last_verified": "2026-12-11T01:01:21-05:00",
+   "last_seen": "2026-12-11T01:01:13-05:00",
    "history": [],
    "priority": {
     "score": 54,
@@ -28260,156 +27590,6 @@
    }
   },
   {
-   "id": "op_9bd0df8fde22",
-   "title": "Concurso ‘Navidad en palabras e imágenes’ impulsa la creatividad infantil y juvenil en Santa Fe, La Candelaria y Usaquén",
-   "summary": "Concurso 'Navidad en palabras e imágenes' de Bogotá premia relatos e ilustraciones navideñas de niños y adolescentes. ¡Inscríbete aquí!",
-   "section": "concursos",
-   "category": "entradas",
-   "tags": [
-    "Convocatorias públicas"
-   ],
-   "mechanics": [
-    "creativo"
-   ],
-   "kind": "Concurso",
-   "organizer": {
-    "name": "Organizador no identificado",
-    "type": "desconocido",
-    "domain": null,
-    "known": false
-   },
-   "prize": {
-    "description": null,
-    "value_cop": null,
-    "value_text": null,
-    "value_source": null,
-    "winners": 6,
-    "odds_text": null
-   },
-   "cost": {
-    "type": "desconocido",
-    "label": "Costo sin confirmar",
-    "free": false,
-    "certainty": "desconocido",
-    "requires_purchase": null,
-    "requires_registration": true,
-    "requires_social": true,
-    "requires_activity": true,
-    "requires_subscription": false,
-    "requires_deposit": false,
-    "purchase_threshold_text": null,
-    "notes": [
-     "Pide interactuar en redes sociales (seguir, comentar o etiquetar)."
-    ]
-   },
-   "eligibility": {
-    "who": null,
-    "min_age": null,
-    "age_text": null,
-    "coverage": "bogota",
-    "cities": [
-     "Bogotá"
-    ]
-   },
-   "requirements": [],
-   "documents": [],
-   "steps": [],
-   "steps_source": null,
-   "dates": {
-    "published": "2026-11-24T17:36:04-05:00",
-    "start": "2026-11-24",
-    "end": "2026-12-14",
-    "draw": null
-   },
-   "status": "activa",
-   "gov": null,
-   "offer": null,
-   "verification": {
-    "status": "pendiente",
-    "reasons": [
-     "Organizador no identificado con certeza."
-    ],
-    "checked_at": "2026-12-08T13:44:51-05:00",
-    "link_ok": true,
-    "official_domain": false,
-    "terms_found": false,
-    "link_failures": 0
-   },
-   "risk": {
-    "level": "bajo",
-    "flags": [],
-    "sensitive_data_warning": false
-   },
-   "urls": {
-    "source": "https://www.pulzo.com/nacion/bogota/concurso-navidad-en-palabras-e-imagenes-bogota-2026-inscripcion-requisitos-y-premios-PP5363602A",
-    "participate": null,
-    "terms": null,
-    "official": null,
-    "image": "https://d2yoo3qu6vrk5d.cloudfront.net/pulzo-lite/images-resized/PP5363602A-h-o.jpg"
-   },
-   "sources": [
-    {
-     "url": "https://www.pulzo.com/nacion/bogota/concurso-navidad-en-palabras-e-imagenes-bogota-2026-inscripcion-requisitos-y-premios-PP5363602A",
-     "name": "Noticias · Familia concursos",
-     "type": "news",
-     "seen_at": "2026-11-24T19:52:51-05:00"
-    }
-   ],
-   "language": "es",
-   "translated": false,
-   "extraction": {
-    "method": "heuristica",
-    "relevance": 1.0,
-    "model": null
-   },
-   "discovered_at": "2026-11-24T19:52:51-05:00",
-   "updated_at": "2026-11-24T19:52:51-05:00",
-   "last_verified": "2026-12-08T13:44:51-05:00",
-   "last_seen": "2026-11-29T16:51:06-05:00",
-   "history": [],
-   "priority": {
-    "score": 53,
-    "level": "media",
-    "breakdown": {
-     "valor": {
-      "points": 9,
-      "max": 25,
-      "note": "valor no publicado"
-     },
-     "gratuidad": {
-      "points": 9,
-      "max": 25,
-      "note": "desconocido"
-     },
-     "facilidad": {
-      "points": 8,
-      "max": 15,
-      "note": "registro, actividad, redes sociales"
-     },
-     "vigencia": {
-      "points": 10,
-      "max": 10,
-      "note": "vigente (4 días restantes)"
-     },
-     "cobertura": {
-      "points": 10,
-      "max": 10,
-      "note": "bogota"
-     },
-     "credibilidad": {
-      "points": 6,
-      "max": 10,
-      "note": "pendiente"
-     },
-     "claridad": {
-      "points": 1,
-      "max": 5,
-      "note": "sin términos enlazados"
-     }
-    }
-   }
-  },
-  {
    "id": "op_68524c41e3de",
    "title": "Qbano y Nequi",
    "summary": "Disfruta tus favoritos de Qbano pagando con tu Tarjeta Nequi Visa y recibe un 15% de descuento inmediato 🚨¡Pilas!: avisa al pedir que pagarás con tu Tarjeta Nequi Visa para activar el descuento.",
@@ -28530,7 +27710,7 @@
    "discovered_at": "2026-11-18T16:18:37-05:00",
    "updated_at": "2026-11-18T16:18:37-05:00",
    "last_verified": "2026-12-10T05:33:18-05:00",
-   "last_seen": "2026-12-10T05:32:58-05:00",
+   "last_seen": "2026-12-11T01:01:13-05:00",
    "history": [],
    "priority": {
     "score": 53,
@@ -28554,12 +27734,162 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (117 días restantes)"
+      "note": "vigente (116 días restantes)"
      },
      "cobertura": {
       "points": 10,
       "max": 10,
       "note": "nacional"
+     },
+     "credibilidad": {
+      "points": 6,
+      "max": 10,
+      "note": "pendiente"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_9bd0df8fde22",
+   "title": "Concurso ‘Navidad en palabras e imágenes’ impulsa la creatividad infantil y juvenil en Santa Fe, La Candelaria y Usaquén",
+   "summary": "Concurso 'Navidad en palabras e imágenes' de Bogotá premia relatos e ilustraciones navideñas de niños y adolescentes. ¡Inscríbete aquí!",
+   "section": "concursos",
+   "category": "entradas",
+   "tags": [
+    "Convocatorias públicas"
+   ],
+   "mechanics": [
+    "creativo"
+   ],
+   "kind": "Concurso",
+   "organizer": {
+    "name": "Organizador no identificado",
+    "type": "desconocido",
+    "domain": null,
+    "known": false
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": 6,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "desconocido",
+    "label": "Costo sin confirmar",
+    "free": false,
+    "certainty": "desconocido",
+    "requires_purchase": null,
+    "requires_registration": true,
+    "requires_social": true,
+    "requires_activity": true,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "Pide interactuar en redes sociales (seguir, comentar o etiquetar)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "bogota",
+    "cities": [
+     "Bogotá"
+    ]
+   },
+   "requirements": [],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-11-24T17:36:04-05:00",
+    "start": "2026-11-24",
+    "end": "2026-12-14",
+    "draw": null
+   },
+   "status": "activa",
+   "gov": null,
+   "offer": null,
+   "verification": {
+    "status": "pendiente",
+    "reasons": [
+     "Organizador no identificado con certeza."
+    ],
+    "checked_at": "2026-12-08T13:44:51-05:00",
+    "link_ok": true,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.pulzo.com/nacion/bogota/concurso-navidad-en-palabras-e-imagenes-bogota-2026-inscripcion-requisitos-y-premios-PP5363602A",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://d2yoo3qu6vrk5d.cloudfront.net/pulzo-lite/images-resized/PP5363602A-h-o.jpg"
+   },
+   "sources": [
+    {
+     "url": "https://www.pulzo.com/nacion/bogota/concurso-navidad-en-palabras-e-imagenes-bogota-2026-inscripcion-requisitos-y-premios-PP5363602A",
+     "name": "Noticias · Familia concursos",
+     "type": "news",
+     "seen_at": "2026-11-24T19:52:51-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2026-11-24T19:52:51-05:00",
+   "updated_at": "2026-11-24T19:52:51-05:00",
+   "last_verified": "2026-12-08T13:44:51-05:00",
+   "last_seen": "2026-11-29T16:51:06-05:00",
+   "history": [],
+   "priority": {
+    "score": 52,
+    "level": "media",
+    "breakdown": {
+     "valor": {
+      "points": 9,
+      "max": 25,
+      "note": "valor no publicado"
+     },
+     "gratuidad": {
+      "points": 9,
+      "max": 25,
+      "note": "desconocido"
+     },
+     "facilidad": {
+      "points": 8,
+      "max": 15,
+      "note": "registro, actividad, redes sociales"
+     },
+     "vigencia": {
+      "points": 9,
+      "max": 10,
+      "note": "vence en 3 día(s): revisar ya"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "bogota"
      },
      "credibilidad": {
       "points": 6,
@@ -28652,8 +27982,8 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-08T00:11:11-05:00",
-    "link_ok": null,
+    "checked_at": "2026-12-11T01:01:30-05:00",
+    "link_ok": true,
     "official_domain": false,
     "terms_found": false,
     "link_failures": 0
@@ -28687,7 +28017,7 @@
    },
    "discovered_at": "2026-12-08T00:11:11-05:00",
    "updated_at": "2026-12-08T00:11:11-05:00",
-   "last_verified": "2026-12-08T00:11:11-05:00",
+   "last_verified": "2026-12-11T01:01:30-05:00",
    "last_seen": "2026-12-08T00:11:11-05:00",
    "history": [],
    "priority": {
@@ -28712,7 +28042,7 @@
      "vigencia": {
       "points": 9,
       "max": 10,
-      "note": "vence en 1 día(s): revisar ya"
+      "note": "vence en 0 día(s): revisar ya"
      },
      "cobertura": {
       "points": 5,
@@ -29009,7 +28339,7 @@
    "discovered_at": "2026-11-26T18:06:31-05:00",
    "updated_at": "2026-11-26T18:06:31-05:00",
    "last_verified": "2026-12-09T16:24:14-05:00",
-   "last_seen": "2026-12-10T05:32:58-05:00",
+   "last_seen": "2026-12-11T01:01:13-05:00",
    "history": [
     {
      "at": "2026-12-02T00:56:59-05:00",
@@ -29041,7 +28371,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (82 días restantes)"
+      "note": "vigente (81 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -29207,7 +28537,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (32 días restantes)"
+      "note": "vigente (31 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -29519,6 +28849,176 @@
    }
   },
   {
+   "id": "op_08018cf1ae1f",
+   "title": "Hoy es la Ciclovía Nocturna en Bogotá: karaoke sobre ruedas y actividades navideñas gratis, ¿cómo participar?",
+   "summary": "Bogotá celebrará este jueves 10 de diciembre una edición especial de su Ciclovía Nocturna, que llega a su versión número 50 con programación en activi...",
+   "section": "bonos",
+   "category": "otros_beneficios",
+   "tags": [
+    "Temporadas (Black Friday, Día sin IVA…)"
+   ],
+   "kind": "Beneficio",
+   "organizer": {
+    "name": "Organizador no identificado",
+    "type": "desconocido",
+    "domain": null,
+    "known": false
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "desconocido",
+    "label": "Costo sin confirmar",
+    "free": false,
+    "certainty": "desconocido",
+    "requires_purchase": null,
+    "requires_registration": false,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": []
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "desconocida",
+    "cities": []
+   },
+   "requirements": [],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "hace 32 minutos",
+    "start": null,
+    "end": null,
+    "draw": null
+   },
+   "status": "sin_confirmar",
+   "gov": null,
+   "offer": {
+    "discount_pct": null,
+    "original_price": null,
+    "promo_price": null,
+    "code": null,
+    "pct_verified": false
+   },
+   "verification": {
+    "status": "no_verificable",
+    "reasons": [
+     "Tiene términos y condiciones consultables.",
+     "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
+    ],
+    "checked_at": "2026-12-11T01:01:15-05:00",
+    "link_ok": null,
+    "official_domain": false,
+    "terms_found": true,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.elcolombiano.com/colombia/hoy-ciclovia-nocturna-bogota-karaoke-actividades-navidenas-gratis-como-participar-horarios-LB44672845",
+    "participate": null,
+    "terms": "https://www.elcolombiano.com/terminos-y-condiciones",
+    "official": null,
+    "image": "https://estaticos.elcolombiano.com/binrepository/1050x551/0c0/0d0/none/11101/WGTE/y-es-la-ciclovia-nocturna-en-bogota_52344940_20261210101604.jpg"
+   },
+   "sources": [
+    {
+     "url": "https://www.elcolombiano.com/negocios/black-friday-2026-colombia-fechas-ofertas-productos-descuentos-OL43489061",
+     "name": "Noticias · Black Friday Colombia",
+     "type": "news",
+     "seen_at": "2026-11-18T16:19:11-05:00"
+    },
+    {
+     "url": "https://www.elcolombiano.com/colombia/concurso-docente-2026-cnsc-fechas-inscripcion-pruebas-OD41420086",
+     "name": "Noticias · El Corral concursos",
+     "type": "news",
+     "seen_at": "2026-12-08T23:54:37-05:00"
+    },
+    {
+     "url": "https://www.elcolombiano.com/colombia/hoy-ciclovia-nocturna-bogota-karaoke-actividades-navidenas-gratis-como-participar-horarios-LB44672845",
+     "name": "El Colombiano (feed)",
+     "type": "news",
+     "seen_at": "2026-12-11T01:01:15-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 0.78,
+    "model": null
+   },
+   "discovered_at": "2026-11-18T16:19:11-05:00",
+   "updated_at": "2026-12-08T23:54:37-05:00",
+   "last_verified": "2026-12-11T01:01:15-05:00",
+   "last_seen": "2026-12-11T01:01:15-05:00",
+   "history": [
+    {
+     "at": "2026-12-08T23:54:37-05:00",
+     "field": "cost.type",
+     "label": "Costo",
+     "from": "requiere_compra",
+     "to": "desconocido"
+    }
+   ],
+   "priority": {
+    "score": 51,
+    "level": "media",
+    "breakdown": {
+     "valor": {
+      "points": 9,
+      "max": 25,
+      "note": "valor no publicado"
+     },
+     "gratuidad": {
+      "points": 9,
+      "max": 25,
+      "note": "desconocido"
+     },
+     "facilidad": {
+      "points": 15,
+      "max": 15,
+      "note": "pocos requisitos"
+     },
+     "vigencia": {
+      "points": 5,
+      "max": 10,
+      "note": "sin fecha límite publicada"
+     },
+     "cobertura": {
+      "points": 6,
+      "max": 10,
+      "note": "desconocida"
+     },
+     "credibilidad": {
+      "points": 2,
+      "max": 10,
+      "note": "no_verificable"
+     },
+     "claridad": {
+      "points": 5,
+      "max": 5,
+      "note": "términos publicados"
+     }
+    }
+   }
+  },
+  {
    "id": "op_fabbae62a777",
    "title": "Miss y Míster Huellitas UNAC 2026: cómo participar en el concurso virtual por el aniversario de la Unidad Nacional Canina",
    "summary": "Para celebrar el trigésimo octavo aniversario de la Unidad Nacional Canina (UNAC), la Policía Nacional abrió un concurso virtual dirigido a los habitantes de Quito que deseen mostrar el carisma y la personalidad de sus perros. LEA TAMBIÉN: Quito: rescatan a tres perros que…",
@@ -29808,7 +29308,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (111 días restantes)"
+      "note": "vigente (110 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -30060,11 +29560,11 @@
      "El enlace respondió correctamente en la última verificación.",
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-08T00:11:10-05:00",
-    "link_ok": true,
+    "checked_at": "2026-12-11T01:01:30-05:00",
+    "link_ok": false,
     "official_domain": true,
     "terms_found": false,
-    "link_failures": 0
+    "link_failures": 1
    },
    "risk": {
     "level": "bajo",
@@ -30095,8 +29595,8 @@
    },
    "discovered_at": "2026-12-08T00:11:10-05:00",
    "updated_at": "2026-12-08T00:11:10-05:00",
-   "last_verified": "2026-12-08T00:11:10-05:00",
-   "last_seen": "2026-12-10T05:32:58-05:00",
+   "last_verified": "2026-12-11T01:01:30-05:00",
+   "last_seen": "2026-12-11T01:01:13-05:00",
    "history": [],
    "priority": {
     "score": 50,
@@ -30120,7 +29620,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (21 días restantes)"
+      "note": "vigente (20 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -30134,6 +29634,151 @@
      },
      "claridad": {
       "points": 3,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_c4bdfcce8d9a",
+   "title": "Capturan a alias Pedrinchi, señalado de participar en dos acciones terroristas en Nariño",
+   "summary": "El presidente Abelardo De la Espriella afirmó que el detenido sería integrante de la estructura Franco Benavides de las disidencias de las Farc y estaría relacionado con hechos contra la Fuerza Pública en la vía Panamericana y en Chachagüí.",
+   "section": "bonos",
+   "category": "transporte",
+   "tags": [],
+   "mechanics": [],
+   "kind": "Beneficio",
+   "organizer": {
+    "name": "Organizador no identificado",
+    "type": "desconocido",
+    "domain": null,
+    "known": false
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "desconocido",
+    "label": "Costo sin confirmar",
+    "free": false,
+    "certainty": "desconocido",
+    "requires_purchase": null,
+    "requires_registration": false,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": []
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "regional",
+    "cities": [
+     "Pasto",
+     "Popayán"
+    ]
+   },
+   "requirements": [],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-10T21:45:27-05:00",
+    "start": "2026-12-02",
+    "end": null,
+    "draw": null
+   },
+   "status": "sin_confirmar",
+   "gov": null,
+   "offer": null,
+   "verification": {
+    "status": "pendiente",
+    "reasons": [
+     "Organizador no identificado con certeza."
+    ],
+    "checked_at": "2026-12-11T01:01:14-05:00",
+    "link_ok": null,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.elheraldo.co/colombia/2026/12/11/capturan-a-alias-pedrinchi-senalado-de-participar-en-dos-acciones-terroristas-en-narino/",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://www.elheraldo.co/resizer/v2/FJT67EFGNVERBIDADZBRFUNUIQ.jpg?smart=true&auth=6ab8f5997fbf6ddf4e5ebff597672dd66722cd1bb20110466819ccd3fbbd882b&width=1200&height=675"
+   },
+   "sources": [
+    {
+     "url": "https://www.elheraldo.co/colombia/2026/12/11/capturan-a-alias-pedrinchi-senalado-de-participar-en-dos-acciones-terroristas-en-narino/",
+     "name": "El Heraldo (feed)",
+     "type": "news",
+     "seen_at": "2026-12-11T01:01:14-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 0.37,
+    "model": null
+   },
+   "discovered_at": "2026-12-11T01:01:14-05:00",
+   "updated_at": "2026-12-11T01:01:14-05:00",
+   "last_verified": "2026-12-11T01:01:14-05:00",
+   "last_seen": "2026-12-11T01:01:14-05:00",
+   "history": [],
+   "priority": {
+    "score": 50,
+    "level": "media",
+    "breakdown": {
+     "valor": {
+      "points": 9,
+      "max": 25,
+      "note": "valor no publicado"
+     },
+     "gratuidad": {
+      "points": 9,
+      "max": 25,
+      "note": "desconocido"
+     },
+     "facilidad": {
+      "points": 15,
+      "max": 15,
+      "note": "pocos requisitos"
+     },
+     "vigencia": {
+      "points": 5,
+      "max": 10,
+      "note": "sin fecha límite publicada"
+     },
+     "cobertura": {
+      "points": 5,
+      "max": 10,
+      "note": "regional"
+     },
+     "credibilidad": {
+      "points": 6,
+      "max": 10,
+      "note": "pendiente"
+     },
+     "claridad": {
+      "points": 1,
       "max": 5,
       "note": "sin términos enlazados"
      }
@@ -30282,172 +29927,6 @@
       "points": 1,
       "max": 5,
       "note": "sin términos enlazados"
-     }
-    }
-   }
-  },
-  {
-   "id": "op_08018cf1ae1f",
-   "title": "Concurso docente 2026: CNSC cambia fechas de inscripción y pruebas",
-   "summary": "La Comisión Nacional del Servicio Civil (CNSC) modificó el cronograma previsto para el concurso de docentes y directivos docentes de 2026, un proceso ...",
-   "section": "concursos",
-   "category": "otros_premios",
-   "tags": [
-    "Temporadas (Black Friday, Día sin IVA…)"
-   ],
-   "kind": "Concurso",
-   "organizer": {
-    "name": "Organizador no identificado",
-    "type": "desconocido",
-    "domain": null,
-    "known": false
-   },
-   "prize": {
-    "description": null,
-    "value_cop": null,
-    "value_text": null,
-    "value_source": null,
-    "winners": null,
-    "odds_text": null
-   },
-   "cost": {
-    "type": "desconocido",
-    "label": "Costo sin confirmar",
-    "free": false,
-    "certainty": "desconocido",
-    "requires_purchase": null,
-    "requires_registration": false,
-    "requires_social": false,
-    "requires_activity": false,
-    "requires_subscription": false,
-    "requires_deposit": false,
-    "purchase_threshold_text": null,
-    "notes": []
-   },
-   "eligibility": {
-    "who": null,
-    "min_age": null,
-    "age_text": null,
-    "coverage": "regional",
-    "cities": [
-     "Medellín"
-    ]
-   },
-   "requirements": [],
-   "documents": [],
-   "steps": [],
-   "steps_source": null,
-   "dates": {
-    "published": "2026-9-23 10:44:42",
-    "start": null,
-    "end": null,
-    "draw": null
-   },
-   "status": "sin_confirmar",
-   "gov": null,
-   "offer": {
-    "discount_pct": null,
-    "original_price": null,
-    "promo_price": null,
-    "code": null,
-    "pct_verified": false
-   },
-   "verification": {
-    "status": "no_verificable",
-    "reasons": [
-     "Tiene términos y condiciones consultables.",
-     "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
-    ],
-    "checked_at": "2026-12-08T23:54:37-05:00",
-    "link_ok": null,
-    "official_domain": false,
-    "terms_found": true,
-    "link_failures": 0
-   },
-   "risk": {
-    "level": "bajo",
-    "flags": [],
-    "sensitive_data_warning": false
-   },
-   "urls": {
-    "source": "https://www.elcolombiano.com/colombia/concurso-docente-2026-cnsc-fechas-inscripcion-pruebas-OD41420086",
-    "participate": null,
-    "terms": "https://www.elcolombiano.com/terminos-y-condiciones",
-    "official": null,
-    "image": "https://estaticos.elcolombiano.com/binrepository/600x380/0c0/1280d720/none/11101/TYGK/hlasierra-hlasierra_51699384_20260923100832.jpg"
-   },
-   "sources": [
-    {
-     "url": "https://www.elcolombiano.com/negocios/black-friday-2026-colombia-fechas-ofertas-productos-descuentos-OL43489061",
-     "name": "Noticias · Black Friday Colombia",
-     "type": "news",
-     "seen_at": "2026-11-18T16:19:11-05:00"
-    },
-    {
-     "url": "https://www.elcolombiano.com/colombia/concurso-docente-2026-cnsc-fechas-inscripcion-pruebas-OD41420086",
-     "name": "Noticias · El Corral concursos",
-     "type": "news",
-     "seen_at": "2026-12-08T23:54:37-05:00"
-    }
-   ],
-   "language": "es",
-   "translated": false,
-   "extraction": {
-    "method": "heuristica",
-    "relevance": 0.58,
-    "model": null
-   },
-   "discovered_at": "2026-11-18T16:19:11-05:00",
-   "updated_at": "2026-12-08T23:54:37-05:00",
-   "last_verified": "2026-12-08T23:54:37-05:00",
-   "last_seen": "2026-12-09T16:20:57-05:00",
-   "history": [
-    {
-     "at": "2026-12-08T23:54:37-05:00",
-     "field": "cost.type",
-     "label": "Costo",
-     "from": "requiere_compra",
-     "to": "desconocido"
-    }
-   ],
-   "priority": {
-    "score": 50,
-    "level": "media",
-    "breakdown": {
-     "valor": {
-      "points": 9,
-      "max": 25,
-      "note": "valor no publicado"
-     },
-     "gratuidad": {
-      "points": 9,
-      "max": 25,
-      "note": "desconocido"
-     },
-     "facilidad": {
-      "points": 15,
-      "max": 15,
-      "note": "pocos requisitos"
-     },
-     "vigencia": {
-      "points": 5,
-      "max": 10,
-      "note": "sin fecha límite publicada"
-     },
-     "cobertura": {
-      "points": 5,
-      "max": 10,
-      "note": "regional"
-     },
-     "credibilidad": {
-      "points": 2,
-      "max": 10,
-      "note": "no_verificable"
-     },
-     "claridad": {
-      "points": 5,
-      "max": 5,
-      "note": "términos publicados"
      }
     }
    }
@@ -31273,162 +30752,6 @@
    }
   },
   {
-   "id": "op_f8156ab9c852",
-   "title": "¿Quiere estudiar sin pagar matrícula? Cundinamarca abre convocatoria, cierra el 10 de diciembre",
-   "summary": "Abren la convocatoria Cundinamarca Más Profesional para el primer semestre de 2027. Menores de 45 años pueden acceder a créditos condonables.",
-   "section": "estado",
-   "category": "convocatorias",
-   "tags": [
-    "Becas y educación",
-    "Convocatorias públicas",
-    "Jóvenes"
-   ],
-   "mechanics": [],
-   "kind": "Programa público",
-   "organizer": {
-    "name": "Gobernación de Cundinamarca",
-    "type": "gobierno",
-    "domain": "cundinamarca.gov.co",
-    "known": true
-   },
-   "prize": {
-    "description": null,
-    "value_cop": null,
-    "value_text": null,
-    "value_source": null,
-    "winners": null,
-    "odds_text": null
-   },
-   "cost": {
-    "type": "requiere_compra",
-    "label": "Requiere compra",
-    "free": false,
-    "certainty": "explicito",
-    "requires_purchase": true,
-    "requires_registration": false,
-    "requires_social": true,
-    "requires_activity": true,
-    "requires_subscription": false,
-    "requires_deposit": false,
-    "purchase_threshold_text": null,
-    "notes": [
-     "La fuente indica condición de compra: «descuentos del 30%»."
-    ]
-   },
-   "eligibility": {
-    "who": null,
-    "min_age": null,
-    "age_text": null,
-    "coverage": "bogota",
-    "cities": [
-     "Bogotá"
-    ]
-   },
-   "requirements": [
-    "El programa esta dirigido a quienes quieren iniciar o continuar estudios profesionales, tecnológicos y técnicos.",
-    "¿Cómo puede aplicar y ser beneficiario de Más Profesional? Los interesados deben entrar a la página web de la Gobernación de Cundinamarca, consultar los requisitos de la línea que les corresponda y postularse antes de…"
-   ],
-   "documents": [],
-   "steps": [],
-   "steps_source": null,
-   "dates": {
-    "published": "2026-12-03T11:47:00-05:00",
-    "start": null,
-    "end": "2026-12-10",
-    "draw": null
-   },
-   "status": "activa",
-   "gov": {
-    "program_status": "abierta",
-    "entity": "Gobernación de Cundinamarca"
-   },
-   "offer": null,
-   "verification": {
-    "status": "pendiente",
-    "reasons": [
-     "Falta confirmar condiciones en la página oficial."
-    ],
-    "checked_at": "2026-12-08T00:11:29-05:00",
-    "link_ok": true,
-    "official_domain": false,
-    "terms_found": false,
-    "link_failures": 0
-   },
-   "risk": {
-    "level": "bajo",
-    "flags": [],
-    "sensitive_data_warning": false
-   },
-   "urls": {
-    "source": "https://www.publimetro.co/bogota/2026/12/03/quiere-estudiar-sin-pagar-matricula-cundinamarca-abre-convocatoria-cierra-el-10-de-diciembre/",
-    "participate": null,
-    "terms": null,
-    "official": null,
-    "image": "https://www.publimetro.co/resizer/v2/FQCDUAKE6ZDH7I4TOCEFOEQGJI.jpg?smart=true&auth=88e364fa442fb96d5c62ce0b98430e5f37e28d90143a3c70195adfabde1b1763&width=1200&height=630"
-   },
-   "sources": [
-    {
-     "url": "https://www.publimetro.co/bogota/2026/12/03/quiere-estudiar-sin-pagar-matricula-cundinamarca-abre-convocatoria-cierra-el-10-de-diciembre/",
-     "name": "Publimetro (feed)",
-     "type": "news",
-     "seen_at": "2026-12-04T01:54:34-05:00"
-    }
-   ],
-   "language": "es",
-   "translated": false,
-   "extraction": {
-    "method": "heuristica",
-    "relevance": 0.77,
-    "model": null
-   },
-   "discovered_at": "2026-12-04T01:54:34-05:00",
-   "updated_at": "2026-12-04T01:54:34-05:00",
-   "last_verified": "2026-12-08T00:11:29-05:00",
-   "last_seen": "2026-12-04T12:08:42-05:00",
-   "history": [],
-   "priority": {
-    "score": 48,
-    "level": "media",
-    "breakdown": {
-     "valor": {
-      "points": 9,
-      "max": 25,
-      "note": "valor no publicado"
-     },
-     "gratuidad": {
-      "points": 4,
-      "max": 25,
-      "note": "requiere_compra"
-     },
-     "facilidad": {
-      "points": 9,
-      "max": 15,
-      "note": "actividad, redes sociales"
-     },
-     "vigencia": {
-      "points": 9,
-      "max": 10,
-      "note": "vence en 0 día(s): revisar ya"
-     },
-     "cobertura": {
-      "points": 10,
-      "max": 10,
-      "note": "bogota"
-     },
-     "credibilidad": {
-      "points": 6,
-      "max": 10,
-      "note": "pendiente"
-     },
-     "claridad": {
-      "points": 1,
-      "max": 5,
-      "note": "sin términos enlazados"
-     }
-    }
-   }
-  },
-  {
    "id": "op_5d559b9e8d02",
    "title": "Cali participará en el Asian Bird Fair 2026 en China",
    "summary": "El aviturismo mueve más de 74 mil millones de dólares al año en todo el mundo.",
@@ -32034,7 +31357,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (57 días restantes)"
+      "note": "vigente (56 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -32123,7 +31446,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-08T00:11:20-05:00",
+    "checked_at": "2026-12-11T01:01:37-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -32158,7 +31481,7 @@
    },
    "discovered_at": "2026-11-27T03:47:03-05:00",
    "updated_at": "2026-11-27T03:47:03-05:00",
-   "last_verified": "2026-12-08T00:11:20-05:00",
+   "last_verified": "2026-12-11T01:01:37-05:00",
    "last_seen": "2026-11-27T14:35:38-05:00",
    "history": [],
    "priority": {
@@ -32933,6 +32256,157 @@
    }
   },
   {
+   "id": "op_0e4574ea3689",
+   "title": "Sorteo del Mundial Femenino 2027: fecha, hora y dónde verlo EN VIVO para conocer los rivales de Colombia",
+   "summary": "La Selección Colombia Femenina conocerá su camino y rivales en la Copa Mundial de Brasil 2027. Ya hay bombos y repechajes definidos.",
+   "section": "concursos",
+   "category": "entradas",
+   "tags": [
+    "Entradas a eventos"
+   ],
+   "mechanics": [
+    "sorteo"
+   ],
+   "kind": "Concurso",
+   "organizer": {
+    "name": "Organizador no identificado",
+    "type": "desconocido",
+    "domain": null,
+    "known": false
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": 3,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "desconocido",
+    "label": "Costo sin confirmar",
+    "free": false,
+    "certainty": "desconocido",
+    "requires_purchase": null,
+    "requires_registration": false,
+    "requires_social": true,
+    "requires_activity": true,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "Pide interactuar en redes sociales (seguir, comentar o etiquetar)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "desconocida",
+    "cities": []
+   },
+   "requirements": [
+    "Para el equipo dirigido por Angelo Marsiglia será un momento clave, pues comenzará a tomar forma el camino que deberá recorrer en su cuarta participación en un Mundial de mayores.",
+    "periodista se cayó de frente ante el presidente por querer darle un regalito El sorteo comenzará a las 11:30 de la mañana, hora colombiana , y podrá seguirse a través de las plataformas oficiales de la FIFA."
+   ],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-10T11:18:49-05:00",
+    "start": "2027-02-23",
+    "end": "2027-07-25",
+    "draw": null
+   },
+   "status": "proxima",
+   "gov": null,
+   "offer": null,
+   "verification": {
+    "status": "pendiente",
+    "reasons": [
+     "Organizador no identificado con certeza."
+    ],
+    "checked_at": "2026-12-11T01:01:15-05:00",
+    "link_ok": null,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.publimetro.co/deportes/2026/12/10/sorteo-del-mundial-femenino-2027-fecha-hora-y-donde-verlo-en-vivo-para-conocer-los-rivales-de-colombia/",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://www.publimetro.co/resizer/v2/7XZ5U42RHRCYLHPRTM3H7Q53SA.jpg?smart=true&auth=85c85368d9e7d442babc5685a7788cf15a1fa126b7e815ac534a96ebfd25f2fb&width=1200&height=630"
+   },
+   "sources": [
+    {
+     "url": "https://www.publimetro.co/deportes/2026/12/10/sorteo-del-mundial-femenino-2027-fecha-hora-y-donde-verlo-en-vivo-para-conocer-los-rivales-de-colombia/",
+     "name": "Publimetro (feed)",
+     "type": "news",
+     "seen_at": "2026-12-11T01:01:15-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 0.53,
+    "model": null
+   },
+   "discovered_at": "2026-12-11T01:01:15-05:00",
+   "updated_at": "2026-12-11T01:01:15-05:00",
+   "last_verified": "2026-12-11T01:01:15-05:00",
+   "last_seen": "2026-12-11T01:01:15-05:00",
+   "history": [],
+   "priority": {
+    "score": 46,
+    "level": "media",
+    "breakdown": {
+     "valor": {
+      "points": 9,
+      "max": 25,
+      "note": "valor no publicado"
+     },
+     "gratuidad": {
+      "points": 9,
+      "max": 25,
+      "note": "desconocido"
+     },
+     "facilidad": {
+      "points": 9,
+      "max": 15,
+      "note": "actividad, redes sociales"
+     },
+     "vigencia": {
+      "points": 6,
+      "max": 10,
+      "note": "abre próximamente"
+     },
+     "cobertura": {
+      "points": 6,
+      "max": 10,
+      "note": "desconocida"
+     },
+     "credibilidad": {
+      "points": 6,
+      "max": 10,
+      "note": "pendiente"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
    "id": "op_783d6fbd92f5",
    "title": "Black Friday 2026: LATAM, JetSMART y Wingo anuncian descuentos en tiquetes para viajar en Colombia y el exterior",
    "summary": "Las promociones representan distintas alternativas para quienes desean programar sus viajes durante los próximos meses y parte de 2027.",
@@ -33105,7 +32579,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (202 días restantes)"
+      "note": "vigente (201 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -33200,7 +32674,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-07T10:39:05-05:00",
+    "checked_at": "2026-12-11T01:01:19-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -33235,7 +32709,7 @@
    },
    "discovered_at": "2026-11-25T16:50:26-05:00",
    "updated_at": "2026-11-25T16:50:26-05:00",
-   "last_verified": "2026-12-07T10:39:05-05:00",
+   "last_verified": "2026-12-11T01:01:19-05:00",
    "last_seen": "2026-11-25T23:15:19-05:00",
    "history": [],
    "priority": {
@@ -33348,8 +32822,8 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-08T00:11:12-05:00",
-    "link_ok": null,
+    "checked_at": "2026-12-11T01:01:32-05:00",
+    "link_ok": true,
     "official_domain": false,
     "terms_found": false,
     "link_failures": 0
@@ -33383,7 +32857,7 @@
    },
    "discovered_at": "2026-12-08T00:11:12-05:00",
    "updated_at": "2026-12-08T00:11:12-05:00",
-   "last_verified": "2026-12-08T00:11:12-05:00",
+   "last_verified": "2026-12-11T01:01:32-05:00",
    "last_seen": "2026-12-10T05:32:58-05:00",
    "history": [],
    "priority": {
@@ -33573,7 +33047,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (202 días restantes)"
+      "note": "vigente (201 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -33665,7 +33139,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-07T10:39:03-05:00",
+    "checked_at": "2026-12-11T01:01:16-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -33700,7 +33174,7 @@
    },
    "discovered_at": "2026-11-25T16:50:25-05:00",
    "updated_at": "2026-11-25T16:50:25-05:00",
-   "last_verified": "2026-12-07T10:39:03-05:00",
+   "last_verified": "2026-12-11T01:01:16-05:00",
    "last_seen": "2026-11-27T03:47:03-05:00",
    "history": [],
    "priority": {
@@ -33888,7 +33362,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (90 días restantes)"
+      "note": "vigente (89 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -34767,7 +34241,7 @@
      "El enlace respondió correctamente en la última verificación.",
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-08T00:11:22-05:00",
+    "checked_at": "2026-12-11T01:01:38-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -34808,8 +34282,8 @@
    },
    "discovered_at": "2026-11-28T16:50:00-05:00",
    "updated_at": "2026-11-28T16:50:00-05:00",
-   "last_verified": "2026-12-08T00:11:22-05:00",
-   "last_seen": "2026-12-10T05:32:58-05:00",
+   "last_verified": "2026-12-11T01:01:38-05:00",
+   "last_seen": "2026-12-11T01:01:13-05:00",
    "history": [],
    "priority": {
     "score": 42,
@@ -35172,7 +34646,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (99 días restantes)"
+      "note": "vigente (98 días restantes)"
      },
      "cobertura": {
       "points": 6,
@@ -35971,7 +35445,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (202 días restantes)"
+      "note": "vigente (201 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -41289,6 +40763,233 @@
    }
   },
   {
+   "id": "op_f54bd67955d6",
+   "title": "Convocatoria Damnificados Vivienda Nueva Sismo",
+   "summary": "Antes de iniciar su postulación, consulte los requisitos para participar en esta convocatoria en la siguiente circular:",
+   "section": "estado",
+   "category": "vivienda",
+   "tags": [
+    "Convocatorias públicas",
+    "Vivienda"
+   ],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Ministerio de Vivienda",
+    "type": "gobierno",
+    "domain": "minvivienda.gov.co",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": true,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": "$5.000 millones",
+    "notes": [
+     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": 18,
+    "age_text": "mayor de edad",
+    "coverage": "regional",
+    "cities": []
+   },
+   "requirements": [
+    "Tener una vivienda que haya quedado destruida o inhabitable por el sismo o sus réplicas.",
+    "Que el inmueble esté ubicado en Caldas, Chocó, Quindío, Risaralda o Valle del Cauca.",
+    "Que el solicitante fuera propietario, poseedor durante cinco años o más, o tuviera leasing habitacional sobre la vivienda afectada.",
+    "Que los ingresos mensuales de todo el hogar no superen los cuatro salarios mínimos.",
+    "Que el jefe del hogar sea mayor de edad."
+   ],
+   "documents": [
+    "Documento de identidad (cédula)"
+   ],
+   "steps": [
+    "Ingresar a la página web del Ministerio de Vivienda www.minvivienda.gov.co , y acceder al enlace habilitado para la convocatoria.",
+    "Diligenciar el formulario con la información de todas las personas que conforman el hogar y vivirán en la nueva vivienda.",
+    "Imprimir el formulario, obtener la firma de todos los integrantes mayores de edad y cargarlo junto con los documentos requeridos.",
+    "Guardar la constancia de radicación, que servirá como comprobante de la postulación.",
+    "Consultar el resultado en la plataforma y en el correo electrónico registrado."
+   ],
+   "steps_source": "fuente_secundaria",
+   "dates": {
+    "published": "2026-12-01T20:36:36-05:00",
+    "start": "2026-08-10",
+    "end": "2026-12-10",
+    "draw": null
+   },
+   "status": "vencida",
+   "gov": {
+    "program_status": "cerrada",
+    "entity": "Ministerio de Vivienda"
+   },
+   "offer": null,
+   "verification": {
+    "status": "vencida",
+    "reasons": [
+     "El enlace pertenece a un dominio oficial del organizador.",
+     "El enlace respondió correctamente en la última verificación."
+    ],
+    "checked_at": "2026-12-09T16:24:02-05:00",
+    "link_ok": true,
+    "official_domain": true,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.elheraldo.co/colombia/2026/12/02/minvivienda-abre-convocatoria-para-familias-damnificadas-por-el-terremoto-podran-acceder-a-subsidios-para-vivienda-nueva/",
+    "participate": "https://subsidiosfonvivienda.minvivienda.gov.co/mvct/postulacion/formulario?convocatoria=convocatoria_damnificados_vivienda_nueva_sismo&83452940cbc30803f65a39766afc5c5c=19e06b41143bc0e0a7b65be39427a734",
+    "terms": null,
+    "official": "https://subsidiosfonvivienda.minvivienda.gov.co/mvct/postulacion/formulario?convocatoria=convocatoria_damnificados_vivienda_nueva_sismo&83452940cbc30803f65a39766afc5c5c=19e06b41143bc0e0a7b65be39427a734",
+    "image": "https://www.elheraldo.co/resizer/v2/5RGAZCBXCJFEPMHZ77YFZ4URU4.jpg?smart=true&auth=3f3f067c4fdba8f18ed9e8a21a5011304fe36862026124883d97e476205cff72&width=1200&height=675"
+   },
+   "sources": [
+    {
+     "url": "https://www.eluniversal.com.co/colombia/2026/11/27/abren-convocatoria-de-vivienda-para-damnificados-por-el-terremoto/",
+     "name": "El Universal (feed)",
+     "type": "news",
+     "seen_at": "2026-11-28T22:06:21-05:00"
+    },
+    {
+     "url": "https://caracol.com.co/2026/12/02/terremoto-minvivienda-abre-convocatoria-a-damnificados-para-que-accedan-a-vivienda-nueva/",
+     "name": "Noticias · subsidios de vivienda",
+     "type": "news",
+     "seen_at": "2026-12-02T00:56:36-05:00"
+    },
+    {
+     "url": "https://www.elheraldo.co/colombia/2026/12/02/minvivienda-abre-convocatoria-para-familias-damnificadas-por-el-terremoto-podran-acceder-a-subsidios-para-vivienda-nueva/",
+     "name": "Noticias · subsidios de vivienda",
+     "type": "news",
+     "seen_at": "2026-12-02T00:56:37-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2026-11-28T22:06:21-05:00",
+   "updated_at": "2026-12-02T00:56:37-05:00",
+   "last_verified": "2026-12-09T16:24:02-05:00",
+   "last_seen": "2026-12-02T00:56:37-05:00",
+   "history": [
+    {
+     "at": "2026-12-02T00:56:36-05:00",
+     "field": "dates.end",
+     "label": "Fecha de finalización",
+     "from": null,
+     "to": "2026-12-10"
+    },
+    {
+     "at": "2026-12-02T00:56:36-05:00",
+     "field": "dates.start",
+     "label": "Fecha de inicio",
+     "from": null,
+     "to": "2026-08-10"
+    },
+    {
+     "at": "2026-12-02T00:56:36-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "sin_confirmar",
+     "to": "activa"
+    },
+    {
+     "at": "2026-12-02T00:56:36-05:00",
+     "field": "urls.participate",
+     "label": "Enlace de participación",
+     "from": null,
+     "to": "https://caracol.com.co/2026/11/29/fundacion-pequeno-corazon-y-manizales-comparte-restauran-vivienda-a-familia-afectada-por-terremoto/"
+    },
+    {
+     "at": "2026-12-02T00:56:37-05:00",
+     "field": "verification.status",
+     "label": "Verificación",
+     "from": "pendiente",
+     "to": "verificada"
+    },
+    {
+     "at": "2026-12-02T00:56:37-05:00",
+     "field": "urls.participate",
+     "label": "Enlace de participación",
+     "from": "https://caracol.com.co/2026/11/29/fundacion-pequeno-corazon-y-manizales-comparte-restauran-vivienda-a-familia-afectada-por-terremoto/",
+     "to": "https://subsidiosfonvivienda.minvivienda.gov.co/mvct/postulacion/formulario?convocatoria=convocatoria_damnificados_vivienda_nueva_sismo&83452940cbc30803f65a39766afc5c5c=19e06b41143bc0e0a7b65be39427a734"
+    },
+    {
+     "at": "2026-12-11T01:01:44-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "activa",
+     "to": "vencida"
+    }
+   ],
+   "priority": {
+    "score": 10,
+    "level": "baja",
+    "breakdown": {
+     "valor": {
+      "points": 18,
+      "max": 25,
+      "note": "valor no publicado (estimado por tipo de premio)"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 11,
+      "max": 15,
+      "note": "registro"
+     },
+     "vigencia": {
+      "points": 0,
+      "max": 10,
+      "note": "terminada"
+     },
+     "cobertura": {
+      "points": 5,
+      "max": 10,
+      "note": "regional"
+     },
+     "credibilidad": {
+      "points": 0,
+      "max": 10,
+      "note": "vencida"
+     },
+     "claridad": {
+      "points": 3,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
    "id": "op_cdbe47a848e6",
    "title": "Convocatoria Navidad es Cultura 2026: incentivos de hasta 20 millones para artistas locales",
    "summary": "Serán tres las convocatorias para combinar el talento artístico local con las actividades programadas para Navidad en Bogotá",
@@ -41765,6 +41466,172 @@
       "points": 10,
       "max": 10,
       "note": "bogota"
+     },
+     "credibilidad": {
+      "points": 0,
+      "max": 10,
+      "note": "vencida"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_3bbb32c2d2ea",
+   "title": "El Ministerio de Vivienda abrió la convocatoria para ofrecer inmuebles nuevos a hogares afectados por el terremoto",
+   "summary": "La cartera busca ampliar las soluciones habitacionales en cinco departamentos mediante proyectos VIS y VIP terminados, cuya inscripción estará disponible hasta el 10 de diciembre a través del portal institucional",
+   "section": "estado",
+   "category": "vivienda",
+   "tags": [
+    "Convocatorias públicas",
+    "Vivienda"
+   ],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Ministerio de Vivienda",
+    "type": "gobierno",
+    "domain": "minvivienda.gov.co",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": true,
+    "requires_social": false,
+    "requires_activity": true,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "regional",
+    "cities": [
+     "Cali"
+    ]
+   },
+   "requirements": [
+    "La convocatoria está dirigida a personas naturales y jurídicas, nacionales o extranjeras legalmente constituidas en Colombia, incluidas entidades públicas.",
+    "Los proyectos deberán corresponder a viviendas urbanas nuevas, terminadas al 100% y que no hayan sido habitadas.",
+    "También tendrán que contar con las licencias de construcción y una certificación de seguridad y habitabilidad posterior al terremoto, expedida por un ingeniero civil autorizado.",
+    "La inscripción deberá realizarse exclusivamente a través del portal de Minvivienda.",
+    "La cartera informará posteriormente los requisitos y los pasos que deberán cumplir las familias afectadas para participar en la asignación de las viviendas."
+   ],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-11-28T12:14:41-05:00",
+    "start": "2026-08-10",
+    "end": "2026-12-10",
+    "draw": null
+   },
+   "status": "vencida",
+   "gov": {
+    "program_status": "cerrada",
+    "entity": "Ministerio de Vivienda"
+   },
+   "offer": null,
+   "verification": {
+    "status": "vencida",
+    "reasons": [
+     "Falta confirmar condiciones en la página oficial."
+    ],
+    "checked_at": "2026-12-11T01:01:35-05:00",
+    "link_ok": true,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.infobae.com/colombia/2026/11/28/el-ministerio-de-vivienda-abrio-la-convocatoria-para-ofrecer-inmuebles-nuevos-a-hogares-afectados-por-el-terremoto/",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://www.infobae.com/resizer/v2/TVMNX73UFREPZKOJKI3SSAR4S4.jpeg?auth=121551c108337090bc929302646073fad63c8092c89956b66780943099a53f5f&smart=true&width=1200&height=630&quality=85"
+   },
+   "sources": [
+    {
+     "url": "https://www.infobae.com/colombia/2026/11/28/el-ministerio-de-vivienda-abrio-la-convocatoria-para-ofrecer-inmuebles-nuevos-a-hogares-afectados-por-el-terremoto/",
+     "name": "Infobae Colombia (feed)",
+     "type": "news",
+     "seen_at": "2026-11-28T16:49:59-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2026-11-28T16:49:59-05:00",
+   "updated_at": "2026-11-28T16:49:59-05:00",
+   "last_verified": "2026-12-11T01:01:35-05:00",
+   "last_seen": "2026-11-29T08:34:38-05:00",
+   "history": [
+    {
+     "at": "2026-12-11T01:01:44-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "activa",
+     "to": "vencida"
+    }
+   ],
+   "priority": {
+    "score": 10,
+    "level": "baja",
+    "breakdown": {
+     "valor": {
+      "points": 18,
+      "max": 25,
+      "note": "valor no publicado (estimado por tipo de premio)"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 8,
+      "max": 15,
+      "note": "registro, actividad"
+     },
+     "vigencia": {
+      "points": 0,
+      "max": 10,
+      "note": "terminada"
+     },
+     "cobertura": {
+      "points": 5,
+      "max": 10,
+      "note": "regional"
      },
      "credibilidad": {
       "points": 0,
@@ -43298,7 +43165,7 @@
    "discovered_at": "2026-11-27T21:48:11-05:00",
    "updated_at": "2026-11-27T21:48:11-05:00",
    "last_verified": "2026-11-29T08:34:44-05:00",
-   "last_seen": "2026-12-10T05:32:58-05:00",
+   "last_seen": "2026-12-11T01:01:13-05:00",
    "history": [
     {
      "at": "2026-11-30T10:46:05-05:00",
@@ -43344,6 +43211,172 @@
      },
      "claridad": {
       "points": 3,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_3e131e203cbe",
+   "title": "Familias que perdieron sus viviendas por el terremoto del 10 de agosto podrán solicitar un subsidio del Gobierno para comprar casa nueva.",
+   "summary": "Familias que perdieron sus viviendas por el terremoto del 10 de agosto podrán solicitar un subsidio del Gobierno para comprar casa nueva.",
+   "section": "estado",
+   "category": "vivienda",
+   "tags": [
+    "Vivienda"
+   ],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Organizador no identificado",
+    "type": "desconocido",
+    "domain": null,
+    "known": false
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": true,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": 18,
+    "age_text": "mayor de edad",
+    "coverage": "regional",
+    "cities": [
+     "Santa Marta"
+    ]
+   },
+   "requirements": [
+    "Se trata de un subsidio para comprar una vivienda nueva, dirigido a familias de Caldas, Chocó, Quindío, Risaralda y Valle del Cauca cuyas casas quedaron destruidas o inhabitables por la emergencia.",
+    "Los hogares deben cumplir una serie de requisitos para poder participar.",
+    "¿Qué familias pueden solicitar el subsidio? La convocatoria está dirigida a hogares que perdieron su vivienda o ya no pueden vivir en ella por los daños que dejó el terremoto del 10 de agosto o alguna de sus réplicas.",
+    "Quien solicita la ayuda debe ser propietario, poseedor del inmueble durante al menos cinco años o tener un contrato de leasing habitacional.",
+    "El jefe del hogar debe ser mayor de edad.",
+    "En caso de tener leasing habitacional, deberá adjuntar el contrato."
+   ],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-02T00:13:04-05:00",
+    "start": "2026-08-10",
+    "end": "2026-12-10",
+    "draw": null
+   },
+   "status": "vencida",
+   "gov": {
+    "program_status": "cerrada",
+    "entity": "Organizador no identificado"
+   },
+   "offer": null,
+   "verification": {
+    "status": "vencida",
+    "reasons": [
+     "Organizador no identificado con certeza."
+    ],
+    "checked_at": "2026-12-09T16:24:02-05:00",
+    "link_ok": true,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.colombia.com/actualidad/nacionales/perdio-su-casa-por-el-terremoto-asi-puede-solicitar-el-subsidio-del-gobierno-615077",
+    "participate": "https://www.colombia.com/actualidad/nacionales/perdio-su-casa-por-el-terremoto-asi-puede-solicitar-el-subsidio-del-gobierno-615077",
+    "terms": null,
+    "official": null,
+    "image": "https://cdn.colombia.com/sdi/2026/12/02/perdio-su-casa-por-el-terremoto-asi-puede-solicitar-el-subsidio-del-gobierno-1368555.jpg"
+   },
+   "sources": [
+    {
+     "url": "https://www.colombia.com/actualidad/nacionales/perdio-su-casa-por-el-terremoto-asi-puede-solicitar-el-subsidio-del-gobierno-615077",
+     "name": "Noticias · subsidios de vivienda",
+     "type": "news",
+     "seen_at": "2026-12-02T00:56:36-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2026-12-02T00:56:36-05:00",
+   "updated_at": "2026-12-02T00:56:36-05:00",
+   "last_verified": "2026-12-09T16:24:02-05:00",
+   "last_seen": "2026-12-10T05:32:58-05:00",
+   "history": [
+    {
+     "at": "2026-12-11T01:01:44-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "activa",
+     "to": "vencida"
+    }
+   ],
+   "priority": {
+    "score": 10,
+    "level": "baja",
+    "breakdown": {
+     "valor": {
+      "points": 18,
+      "max": 25,
+      "note": "valor no publicado (estimado por tipo de premio)"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 10,
+      "max": 15,
+      "note": "registro"
+     },
+     "vigencia": {
+      "points": 0,
+      "max": 10,
+      "note": "terminada"
+     },
+     "cobertura": {
+      "points": 5,
+      "max": 10,
+      "note": "regional"
+     },
+     "credibilidad": {
+      "points": 0,
+      "max": 10,
+      "note": "vencida"
+     },
+     "claridad": {
+      "points": 1,
       "max": 5,
       "note": "sin términos enlazados"
      }
@@ -44174,6 +44207,167 @@
    }
   },
   {
+   "id": "op_f25000f29378",
+   "title": "Idartes presenta experiencia musical y artística gratuita con DJ XVI_Project en el teatro Jorge Eliécer Gaitán de Bogotá",
+   "summary": "Disfruta música en vivo y arte en el teatro Jorge Eliécer Gaitán con DJ XVI_Project. Evento gratuito, 10 de diciembre, entrada libre.",
+   "section": "bonos",
+   "category": "eventos_gratis",
+   "tags": [
+    "Cultura y estímulos",
+    "Eventos y entradas gratis",
+    "Experiencias y visitas"
+   ],
+   "mechanics": [
+    "creativo"
+   ],
+   "kind": "Beneficio",
+   "organizer": {
+    "name": "Alcaldía de Bogotá",
+    "type": "gobierno",
+    "domain": "bogota.gov.co",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_actividad",
+    "label": "Gratis con actividad",
+    "free": true,
+    "certainty": "explicito",
+    "requires_purchase": false,
+    "requires_registration": false,
+    "requires_social": true,
+    "requires_activity": true,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "La fuente lo indica: «entrada libre».",
+     "Pide interactuar en redes sociales (seguir, comentar o etiquetar)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "bogota",
+    "cities": [
+     "Bogotá"
+    ]
+   },
+   "requirements": [],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-09T12:56:14-05:00",
+    "start": null,
+    "end": "2026-12-10",
+    "draw": null
+   },
+   "status": "vencida",
+   "gov": null,
+   "offer": null,
+   "verification": {
+    "status": "vencida",
+    "reasons": [
+     "Falta confirmar condiciones en la página oficial."
+    ],
+    "checked_at": "2026-12-09T16:21:05-05:00",
+    "link_ok": null,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.pulzo.com/nacion/bogota/evento-gratuito-de-musica-y-arte-con-dj-xvi_project-en-el-teatro-jorge-eliecer-gaitan-bogota-2026-PP5375847A",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://d2yoo3qu6vrk5d.cloudfront.net/pulzo-lite/images-resized/PP5375847A-h-o.jpg"
+   },
+   "sources": [
+    {
+     "url": "https://www.pulzo.com/nacion/bogota/evento-gratuito-de-musica-y-arte-con-dj-xvi_project-en-el-teatro-jorge-eliecer-gaitan-bogota-2026-PP5375847A",
+     "name": "Noticias · eventos gratis Bogotá",
+     "type": "news",
+     "seen_at": "2026-12-09T16:21:05-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 0.69,
+    "model": null
+   },
+   "discovered_at": "2026-12-09T16:21:05-05:00",
+   "updated_at": "2026-12-09T16:21:05-05:00",
+   "last_verified": "2026-12-09T16:21:05-05:00",
+   "last_seen": "2026-12-09T16:21:05-05:00",
+   "history": [
+    {
+     "at": "2026-12-11T01:01:44-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "activa",
+     "to": "vencida"
+    }
+   ],
+   "priority": {
+    "score": 10,
+    "level": "baja",
+    "breakdown": {
+     "valor": {
+      "points": 9,
+      "max": 25,
+      "note": "valor no publicado"
+     },
+     "gratuidad": {
+      "points": 18,
+      "max": 25,
+      "note": "gratis_actividad"
+     },
+     "facilidad": {
+      "points": 10,
+      "max": 15,
+      "note": "actividad, redes sociales"
+     },
+     "vigencia": {
+      "points": 0,
+      "max": 10,
+      "note": "terminada"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "bogota"
+     },
+     "credibilidad": {
+      "points": 0,
+      "max": 10,
+      "note": "vencida"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
    "id": "op_7eeca6bda01a",
    "title": "Infinix Colombia lanza descuentos de hasta 60% en sus celulares para Black Friday",
    "summary": "Infinix Colombia, celulares Infinix, Black Friday, celulares, Note Edge, HOT 70 Pro, edición limitada HOT 70 Pro, Free Fire, Note 60 Pro",
@@ -44978,7 +45172,7 @@
    "discovered_at": "2026-11-18T16:18:55-05:00",
    "updated_at": "2026-11-18T16:18:55-05:00",
    "last_verified": "2026-11-19T17:17:31-05:00",
-   "last_seen": "2026-12-10T05:32:58-05:00",
+   "last_seen": "2026-12-11T01:01:13-05:00",
    "history": [
     {
      "at": "2026-11-20T08:04:57-05:00",
@@ -45671,6 +45865,164 @@
    }
   },
   {
+   "id": "op_721268491b17",
+   "title": "Premio Ambiental ‘DiQueSí’ abre convocatoria para reconocer iniciativas que transforman el territorio",
+   "summary": "Desde empresas privadas hasta comunidades con iniciativas ambientales podrán postular sus proyectos en las tres ecorregiones de la jurisdicción.",
+   "section": "concursos",
+   "category": "viajes",
+   "tags": [
+    "Convocatorias públicas",
+    "Servicios públicos"
+   ],
+   "mechanics": [],
+   "kind": "Concurso",
+   "organizer": {
+    "name": "Organizador no identificado",
+    "type": "desconocido",
+    "domain": null,
+    "known": false
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "desconocido",
+    "label": "Costo sin confirmar",
+    "free": false,
+    "certainty": "desconocido",
+    "requires_purchase": null,
+    "requires_registration": false,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": []
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "regional",
+    "cities": [
+     "Cartagena"
+    ]
+   },
+   "requirements": [
+    "Las iniciativas deberán presentar evidencias que permitan verificar los impactos alcanzados, la población o los ecosistemas beneficiados, los aliados involucrados y la sostenibilidad de las acciones desarrolladas.",
+    "La verificación y subsanación de requisitos se realizará los días 1 y 2 de diciembre;"
+   ],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-11-20T09:44:03-05:00",
+    "start": "2026-11-19",
+    "end": "2026-12-10",
+    "draw": null
+   },
+   "status": "vencida",
+   "gov": null,
+   "offer": null,
+   "verification": {
+    "status": "vencida",
+    "reasons": [
+     "Organizador no identificado con certeza."
+    ],
+    "checked_at": "2026-12-09T16:24:14-05:00",
+    "link_ok": true,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.eluniversal.com.co/cartagena/2026/11/20/premio-ambiental-diquesi-abre-convocatoria-para-reconocer-iniciativas-que-transforman-el-territorio/",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://www.eluniversal.com.co/resizer/v2/FDVLE2YCHJE5FMTUZX2M3PETQE.jpeg?auth=1fab29443b2e6a108a20f9dbf14000429441ecc0fad544c9cd96d635545f0ad5&smart=true&width=1200&height=630&quality=70"
+   },
+   "sources": [
+    {
+     "url": "https://www.eluniversal.com.co/cartagena/2026/11/20/premio-ambiental-diquesi-abre-convocatoria-para-reconocer-iniciativas-que-transforman-el-territorio/",
+     "name": "El Universal (feed)",
+     "type": "news",
+     "seen_at": "2026-11-20T16:55:49-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2026-11-20T16:55:49-05:00",
+   "updated_at": "2026-11-20T16:55:49-05:00",
+   "last_verified": "2026-12-09T16:24:14-05:00",
+   "last_seen": "2026-11-20T22:17:32-05:00",
+   "history": [
+    {
+     "at": "2026-12-11T01:01:44-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "activa",
+     "to": "vencida"
+    }
+   ],
+   "priority": {
+    "score": 10,
+    "level": "baja",
+    "breakdown": {
+     "valor": {
+      "points": 16,
+      "max": 25,
+      "note": "valor no publicado (estimado por tipo de premio)"
+     },
+     "gratuidad": {
+      "points": 9,
+      "max": 25,
+      "note": "desconocido"
+     },
+     "facilidad": {
+      "points": 14,
+      "max": 15,
+      "note": "pocos requisitos"
+     },
+     "vigencia": {
+      "points": 0,
+      "max": 10,
+      "note": "terminada"
+     },
+     "cobertura": {
+      "points": 5,
+      "max": 10,
+      "note": "regional"
+     },
+     "credibilidad": {
+      "points": 0,
+      "max": 10,
+      "note": "vencida"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
    "id": "op_0ba02eadd013",
    "title": "Premio Vida y Obra 2026 en el Valle del Cauca amplía su convocatoria para reconocer trayectorias culturales",
    "summary": "$120 millones para reconocer el legado cultural en la región.",
@@ -46104,7 +46456,7 @@
    "discovered_at": "2026-11-25T16:50:25-05:00",
    "updated_at": "2026-11-25T16:50:25-05:00",
    "last_verified": "2026-12-10T05:33:22-05:00",
-   "last_seen": "2026-12-10T05:32:58-05:00",
+   "last_seen": "2026-12-11T01:01:13-05:00",
    "history": [
     {
      "at": "2026-11-26T09:01:27-05:00",
@@ -48388,7 +48740,7 @@
    "discovered_at": "2026-11-18T17:21:34-05:00",
    "updated_at": "2026-11-18T17:21:34-05:00",
    "last_verified": "2026-11-25T23:15:42-05:00",
-   "last_seen": "2026-12-10T05:32:58-05:00",
+   "last_seen": "2026-12-11T01:01:13-05:00",
    "history": [
     {
      "at": "2026-11-26T09:01:27-05:00",
@@ -48434,6 +48786,340 @@
      },
      "claridad": {
       "points": 3,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_4d271270bbee",
+   "title": "¿Perdió su vivienda por el terremoto del 10 de agosto? Así puede solicitar subsidio de Minvivienda",
+   "summary": "Las familias que perdieron sus viviendas o cuyos inmuebles quedaron inhabitables por el terremoto del pasado 10 de agosto de 2026 podrán solicitar un subsidio para adquirir una vivienda nueva. ¿Cuáles son los requisitos? Le contamos.",
+   "section": "estado",
+   "category": "vivienda",
+   "tags": [
+    "Vivienda"
+   ],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Ministerio de Vivienda",
+    "type": "gobierno",
+    "domain": "minvivienda.gov.co",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": true,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": 18,
+    "age_text": "mayor de edad",
+    "coverage": "regional",
+    "cities": []
+   },
+   "requirements": [
+    "Tener una vivienda que haya quedado destruida o inhabitable por el sismo o sus réplicas.",
+    "Que el inmueble afectado esté ubicado en Caldas, Chocó, Quindío, Risaralda o Valle del Cauca.",
+    "Haber sido propietario de la vivienda, poseedor del inmueble durante cinco años o más o contar con un contrato de leasing habitacional sobre este.",
+    "Que los ingresos mensuales de todos los integrantes del hogar no superen los cuatro salarios mínimos.",
+    "Que el jefe del hogar sea mayor de edad."
+   ],
+   "documents": [],
+   "steps": [
+    "Ingrese a la página web de Minvivienda en www.minvivienda.gov.co y busque el banner principal de la convocatoria.",
+    "Diligencie los datos del hogar e incluya la información de todas las personas que conforman la familia y que vivirán en la nueva vivienda.",
+    "Imprima el formulario y reúna las firmas de todos los integrantes mayores de edad.",
+    "Adjunte los documentos para acreditar el cumplimiento de los requisitos.",
+    "Una vez finalizado el procedimiento, conserve el comprobante de radicación para tener soporte de la solicitud.",
+    "Revise la plataforma y el correo electrónico registrado para conocer el resultado de la postulación."
+   ],
+   "steps_source": "fuente_secundaria",
+   "dates": {
+    "published": "2026-12-04T14:10:09-05:00",
+    "start": "2026-08-10",
+    "end": "2026-12-10",
+    "draw": null
+   },
+   "status": "vencida",
+   "gov": {
+    "program_status": "cerrada",
+    "entity": "Ministerio de Vivienda"
+   },
+   "offer": null,
+   "verification": {
+    "status": "vencida",
+    "reasons": [
+     "Falta confirmar condiciones en la página oficial."
+    ],
+    "checked_at": "2026-12-08T23:55:11-05:00",
+    "link_ok": true,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.noticiascaracol.com/economia/perdio-su-vivienda-por-el-terremoto-del-10-de-agosto-asi-puede-solicitar-subsidio-de-minvivienda-so35",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://caracoltv.brightspotcdn.com/dims4/default/1c62f46/2147483647/strip/true/crop/1280x720+0+0/resize/1280x720!/format/webp/quality/75/?url=https%3A%2F%2Fcaracol-brightspot.s3.us-west-2.amazonaws.com%2Ff1%2F18%2Fed141c7c4868a4c09e78c1281ca2%2Fsubsidio.jpg"
+   },
+   "sources": [
+    {
+     "url": "https://www.noticiascaracol.com/economia/perdio-su-vivienda-por-el-terremoto-del-10-de-agosto-asi-puede-solicitar-subsidio-de-minvivienda-so35",
+     "name": "Noticias · subsidios de vivienda",
+     "type": "news",
+     "seen_at": "2026-12-04T20:06:31-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2026-12-04T20:06:31-05:00",
+   "updated_at": "2026-12-04T20:06:31-05:00",
+   "last_verified": "2026-12-08T23:55:11-05:00",
+   "last_seen": "2026-12-10T05:32:58-05:00",
+   "history": [
+    {
+     "at": "2026-12-11T01:01:44-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "activa",
+     "to": "vencida"
+    }
+   ],
+   "priority": {
+    "score": 10,
+    "level": "baja",
+    "breakdown": {
+     "valor": {
+      "points": 18,
+      "max": 25,
+      "note": "valor no publicado (estimado por tipo de premio)"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 11,
+      "max": 15,
+      "note": "registro"
+     },
+     "vigencia": {
+      "points": 0,
+      "max": 10,
+      "note": "terminada"
+     },
+     "cobertura": {
+      "points": 5,
+      "max": 10,
+      "note": "regional"
+     },
+     "credibilidad": {
+      "points": 0,
+      "max": 10,
+      "note": "vencida"
+     },
+     "claridad": {
+      "points": 3,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_f8156ab9c852",
+   "title": "¿Quiere estudiar sin pagar matrícula? Cundinamarca abre convocatoria, cierra el 10 de diciembre",
+   "summary": "Abren la convocatoria Cundinamarca Más Profesional para el primer semestre de 2027. Menores de 45 años pueden acceder a créditos condonables.",
+   "section": "estado",
+   "category": "convocatorias",
+   "tags": [
+    "Becas y educación",
+    "Convocatorias públicas",
+    "Jóvenes"
+   ],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Gobernación de Cundinamarca",
+    "type": "gobierno",
+    "domain": "cundinamarca.gov.co",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "requiere_compra",
+    "label": "Requiere compra",
+    "free": false,
+    "certainty": "explicito",
+    "requires_purchase": true,
+    "requires_registration": false,
+    "requires_social": true,
+    "requires_activity": true,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "La fuente indica condición de compra: «descuentos del 30%»."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "bogota",
+    "cities": [
+     "Bogotá"
+    ]
+   },
+   "requirements": [
+    "El programa esta dirigido a quienes quieren iniciar o continuar estudios profesionales, tecnológicos y técnicos.",
+    "¿Cómo puede aplicar y ser beneficiario de Más Profesional? Los interesados deben entrar a la página web de la Gobernación de Cundinamarca, consultar los requisitos de la línea que les corresponda y postularse antes de…"
+   ],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-03T11:47:00-05:00",
+    "start": null,
+    "end": "2026-12-10",
+    "draw": null
+   },
+   "status": "vencida",
+   "gov": {
+    "program_status": "cerrada",
+    "entity": "Gobernación de Cundinamarca"
+   },
+   "offer": null,
+   "verification": {
+    "status": "vencida",
+    "reasons": [
+     "Falta confirmar condiciones en la página oficial."
+    ],
+    "checked_at": "2026-12-08T00:11:29-05:00",
+    "link_ok": true,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.publimetro.co/bogota/2026/12/03/quiere-estudiar-sin-pagar-matricula-cundinamarca-abre-convocatoria-cierra-el-10-de-diciembre/",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://www.publimetro.co/resizer/v2/FQCDUAKE6ZDH7I4TOCEFOEQGJI.jpg?smart=true&auth=88e364fa442fb96d5c62ce0b98430e5f37e28d90143a3c70195adfabde1b1763&width=1200&height=630"
+   },
+   "sources": [
+    {
+     "url": "https://www.publimetro.co/bogota/2026/12/03/quiere-estudiar-sin-pagar-matricula-cundinamarca-abre-convocatoria-cierra-el-10-de-diciembre/",
+     "name": "Publimetro (feed)",
+     "type": "news",
+     "seen_at": "2026-12-04T01:54:34-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 0.77,
+    "model": null
+   },
+   "discovered_at": "2026-12-04T01:54:34-05:00",
+   "updated_at": "2026-12-04T01:54:34-05:00",
+   "last_verified": "2026-12-08T00:11:29-05:00",
+   "last_seen": "2026-12-04T12:08:42-05:00",
+   "history": [
+    {
+     "at": "2026-12-11T01:01:44-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "activa",
+     "to": "vencida"
+    }
+   ],
+   "priority": {
+    "score": 10,
+    "level": "baja",
+    "breakdown": {
+     "valor": {
+      "points": 9,
+      "max": 25,
+      "note": "valor no publicado"
+     },
+     "gratuidad": {
+      "points": 4,
+      "max": 25,
+      "note": "requiere_compra"
+     },
+     "facilidad": {
+      "points": 9,
+      "max": 15,
+      "note": "actividad, redes sociales"
+     },
+     "vigencia": {
+      "points": 0,
+      "max": 10,
+      "note": "terminada"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "bogota"
+     },
+     "credibilidad": {
+      "points": 0,
+      "max": 10,
+      "note": "vencida"
+     },
+     "claridad": {
+      "points": 1,
       "max": 5,
       "note": "sin términos enlazados"
      }
