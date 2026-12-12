@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T18:45:14-05:00",
+ "generated_at": "2026-12-12T09:58:36-05:00",
  "changes": [
   {
    "at": "2026-11-18T17:21:56-05:00",
@@ -1602,6 +1602,69 @@
    "to": "vencida",
    "id": "op_f8156ab9c852",
    "title": "¿Quiere estudiar sin pagar matrícula? Cundinamarca abre convocatoria, cierra el 10 de diciembre"
+  },
+  {
+   "at": "2026-12-12T09:58:05-05:00",
+   "field": "dates.end",
+   "label": "Fecha de finalización",
+   "from": "2026-12-02",
+   "to": "2026-12-17",
+   "id": "op_34db6b50af59",
+   "title": "¿Qué hacer este fin de semana en Bogotá? Conciertos, planes gratuitos y recorridos navideños para disfrutar la ciudad"
+  },
+  {
+   "at": "2026-12-12T09:58:05-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "vencida",
+   "to": "activa",
+   "id": "op_34db6b50af59",
+   "title": "¿Qué hacer este fin de semana en Bogotá? Conciertos, planes gratuitos y recorridos navideños para disfrutar la ciudad"
+  },
+  {
+   "at": "2026-12-12T09:58:05-05:00",
+   "field": "verification.status",
+   "label": "Verificación",
+   "from": "vencida",
+   "to": "pendiente",
+   "id": "op_34db6b50af59",
+   "title": "¿Qué hacer este fin de semana en Bogotá? Conciertos, planes gratuitos y recorridos navideños para disfrutar la ciudad"
+  },
+  {
+   "at": "2026-12-12T09:58:05-05:00",
+   "field": "cost.type",
+   "label": "Costo",
+   "from": "requiere_condiciones",
+   "to": "desconocido",
+   "id": "op_34db6b50af59",
+   "title": "¿Qué hacer este fin de semana en Bogotá? Conciertos, planes gratuitos y recorridos navideños para disfrutar la ciudad"
+  },
+  {
+   "at": "2026-12-12T09:58:36-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_1c2420506fa0",
+   "title": "La Alcaldía de Medellín amplía su oferta de vivienda con más de 500 subsidios para familias y jóvenes"
+  },
+  {
+   "at": "2026-12-12T09:58:36-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "proxima",
+   "to": "activa",
+   "id": "op_e5de41f44253",
+   "title": "Conciertos gratuitos de Trip Trip Trip en bibliotecas de Bogotá: experiencias de música de cámara e historias del 2 al 12 de diciembre"
+  },
+  {
+   "at": "2026-12-12T09:58:36-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_0072c5bbe4f2",
+   "title": "James Rodríguez anunció partido de las estrellas en Colombia: así será la elección de los jugadores que participarán"
   }
  ]
 }
