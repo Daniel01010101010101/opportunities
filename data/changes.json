@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T09:58:36-05:00",
+ "generated_at": "2026-12-13T01:32:33-05:00",
  "changes": [
   {
    "at": "2026-11-18T17:21:56-05:00",
@@ -1665,6 +1665,51 @@
    "to": "vencida",
    "id": "op_0072c5bbe4f2",
    "title": "James Rodríguez anunció partido de las estrellas en Colombia: así será la elección de los jugadores que participarán"
+  },
+  {
+   "at": "2026-12-13T01:32:31-05:00",
+   "field": "dates.end",
+   "label": "Fecha de finalización",
+   "from": "2027-05-05",
+   "to": "2027-04-30",
+   "id": "op_f90840d5fe2c",
+   "title": "¿Busca estudiar en el exterior? UNESCO y otras organizaciones abren convocatoria para 2027"
+  },
+  {
+   "at": "2026-12-13T01:32:32-05:00",
+   "field": "dates.end",
+   "label": "Fecha de finalización",
+   "from": "2026-12-13",
+   "to": "2027-03-06",
+   "id": "op_61ee028418f5",
+   "title": "Consulta las becas apoyos de financiación: hay cinco convocatorias con el Boletín de Oferta Internacional de Bogotá"
+  },
+  {
+   "at": "2026-12-13T01:32:33-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "proxima",
+   "to": "activa",
+   "id": "op_4edee09cdaa3",
+   "title": "Planes gratis con niños en Bogotá este 13 y 14 de diciembre"
+  },
+  {
+   "at": "2026-12-13T01:32:33-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_689e962c3388",
+   "title": "Noticias de navidad en Bogotá en Bogotá"
+  },
+  {
+   "at": "2026-12-13T01:32:33-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "proxima",
+   "to": "activa",
+   "id": "op_2d7ee012e88f",
+   "title": "Cemento País participará en la XIX Feria Inmobiliaria"
   }
  ]
 }
