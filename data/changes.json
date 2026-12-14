@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T18:58:49-05:00",
+ "generated_at": "2026-12-14T09:25:43-05:00",
  "changes": [
   {
    "at": "2026-11-18T17:21:56-05:00",
@@ -1710,6 +1710,24 @@
    "to": "activa",
    "id": "op_2d7ee012e88f",
    "title": "Cemento País participará en la XIX Feria Inmobiliaria"
+  },
+  {
+   "at": "2026-12-14T09:25:43-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_4edee09cdaa3",
+   "title": "Planes gratis con niños en Bogotá este 13 y 14 de diciembre"
+  },
+  {
+   "at": "2026-12-14T09:25:43-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_bf2b9d2be5ca",
+   "title": "¿Quiere participar en el Festival del Pastel Cartagenero 2026? Abren inscripciones"
   }
  ]
 }
