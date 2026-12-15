@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T09:25:43-05:00",
+ "generated_at": "2026-12-15T07:52:04-05:00",
  "changes": [
   {
    "at": "2026-11-18T17:21:56-05:00",
@@ -1728,6 +1728,69 @@
    "to": "vencida",
    "id": "op_bf2b9d2be5ca",
    "title": "¿Quiere participar en el Festival del Pastel Cartagenero 2026? Abren inscripciones"
+  },
+  {
+   "at": "2026-12-15T07:51:25-05:00",
+   "field": "dates.start",
+   "label": "Fecha de inicio",
+   "from": "2026-12-09",
+   "to": "2026-12-12",
+   "id": "op_f4973c75b93a",
+   "title": "Estrena Nevecón pagando en Alkosto, Ktronix o Alkomprar con Nequi"
+  },
+  {
+   "at": "2026-12-15T07:51:25-05:00",
+   "field": "urls.participate",
+   "label": "Enlace de participación",
+   "from": "https://www.nequi.com.co/promociones/descuento-en-alkosto-ktronik-y-alkomprar",
+   "to": "https://www.nequi.com.co/promociones/oferta-corbeta---nequi",
+   "id": "op_f4973c75b93a",
+   "title": "Estrena Nevecón pagando en Alkosto, Ktronix o Alkomprar con Nequi"
+  },
+  {
+   "at": "2026-12-15T07:51:45-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "retirada",
+   "id": "op_c3e7370fe05e",
+   "title": "1, 2, 3, por el Aguinaldo"
+  },
+  {
+   "at": "2026-12-15T07:52:04-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "proxima",
+   "to": "activa",
+   "id": "op_1221089674eb",
+   "title": "Viviendas en Bogotá tendrán su Black Friday 2026: descuentos de hasta $80 millones, subsidios y opciones para comprar nuevo"
+  },
+  {
+   "at": "2026-12-15T07:52:04-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "proxima",
+   "to": "activa",
+   "id": "op_878e2c94981d",
+   "title": "Bogotá canta la Navidad con la Filarmónica, gratis y en familia del 10 al 15 diciembre"
+  },
+  {
+   "at": "2026-12-15T07:52:04-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "proxima",
+   "to": "activa",
+   "id": "op_1fdf4ef6d96b",
+   "title": "Ider lanza concurso Mejor Fotografía Deportiva Premio Julio Castaño"
+  },
+  {
+   "at": "2026-12-15T07:52:04-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_9bd0df8fde22",
+   "title": "Concurso ‘Navidad en palabras e imágenes’ impulsa la creatividad infantil y juvenil en Santa Fe, La Candelaria y Usaquén"
   }
  ]
 }
