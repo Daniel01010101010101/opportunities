@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T07:52:04-05:00",
+ "generated_at": "2026-12-16T02:04:53-05:00",
  "changes": [
   {
    "at": "2026-11-18T17:21:56-05:00",
@@ -1791,6 +1791,114 @@
    "to": "vencida",
    "id": "op_9bd0df8fde22",
    "title": "Concurso ‘Navidad en palabras e imágenes’ impulsa la creatividad infantil y juvenil en Santa Fe, La Candelaria y Usaquén"
+  },
+  {
+   "at": "2026-12-16T02:04:20-05:00",
+   "field": "dates.end",
+   "label": "Fecha de finalización",
+   "from": "2026-11-28",
+   "to": "2026-12-17",
+   "id": "op_80b69883a091",
+   "title": "Renta Ciudadana: beneficiarios tienen plazo hasta el 17 de diciembre para llenar requisitos"
+  },
+  {
+   "at": "2026-12-16T02:04:20-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "vencida",
+   "to": "activa",
+   "id": "op_80b69883a091",
+   "title": "Renta Ciudadana: beneficiarios tienen plazo hasta el 17 de diciembre para llenar requisitos"
+  },
+  {
+   "at": "2026-12-16T02:04:20-05:00",
+   "field": "verification.status",
+   "label": "Verificación",
+   "from": "vencida",
+   "to": "pendiente",
+   "id": "op_80b69883a091",
+   "title": "Renta Ciudadana: beneficiarios tienen plazo hasta el 17 de diciembre para llenar requisitos"
+  },
+  {
+   "at": "2026-12-16T02:04:20-05:00",
+   "field": "urls.participate",
+   "label": "Enlace de participación",
+   "from": "https://www.elpais.com.co/economia/trasnochon-navideno-subastaran-cerca-de-50-vehiculos-usados-de-unico-dueno-y-sin-dano-estructural-asi-puede-participar-1720.html",
+   "to": "https://www.elpais.com.co/economia/renta-ciudadana-y-devolucion-del-iva-prosperidad-social-confirmo-las-fechas-del-quinto-pago-de-2026-consulte-cuando-reclamarlo-0807.html",
+   "id": "op_80b69883a091",
+   "title": "Renta Ciudadana: beneficiarios tienen plazo hasta el 17 de diciembre para llenar requisitos"
+  },
+  {
+   "at": "2026-12-16T02:04:53-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_be403943c219",
+   "title": "Alcaldía de Bogotá ofrecerá becas en maestrías y doctorados para 2027: puede aplicar hasta diciembre"
+  },
+  {
+   "at": "2026-12-16T02:04:53-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_720f3ed21ecd",
+   "title": "Claro empresas abre convocatoria gratuita para promocionar emprendimientos colombianos en Navidad"
+  },
+  {
+   "at": "2026-12-16T02:04:53-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_a7b2ed9bdac7",
+   "title": "Abren convocatoria para llevar el talento de 16 artesanos cartageneros a FAREX 2027"
+  },
+  {
+   "at": "2026-12-16T02:04:53-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_878e2c94981d",
+   "title": "Bogotá canta la Navidad con la Filarmónica, gratis y en familia del 10 al 15 diciembre"
+  },
+  {
+   "at": "2026-12-16T02:04:53-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_a1ad015b8111",
+   "title": "Ejército Nacional amplió plazo para inscribirse al curso de Oficial de las Armas; ¿cuánto gana un subteniente en 2026?"
+  },
+  {
+   "at": "2026-12-16T02:04:53-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_6260073375ee",
+   "title": "Novelistas de Colombia pueden participar ganar 2 millones de pesos (y publicación) con este concurso"
+  },
+  {
+   "at": "2026-12-16T02:04:53-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "proxima",
+   "to": "activa",
+   "id": "op_69f1142a3384",
+   "title": "Concurso 'La mejor cuadra navideña': así pueden participar los vecinos de Antonio Nariño en Bogotá y qué premios hay"
+  },
+  {
+   "at": "2026-12-16T02:04:53-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_b5e3bface827",
+   "title": "Asegurarte te premia"
   }
  ]
 }
