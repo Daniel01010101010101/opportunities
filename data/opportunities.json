@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T20:30:52-05:00",
- "count": 360,
+ "generated_at": "2026-12-17T03:36:14-05:00",
+ "count": 364,
  "items": [
   {
    "id": "op_824f3d5cb76a",
@@ -125,7 +125,7 @@
    "last_seen": "2026-11-26T09:00:43-05:00",
    "history": [],
    "priority": {
-    "score": 86,
+    "score": 85,
     "level": "alta",
     "breakdown": {
      "valor": {
@@ -144,9 +144,9 @@
       "note": "registro"
      },
      "vigencia": {
-      "points": 10,
+      "points": 9,
       "max": 10,
-      "note": "vigente (4 días restantes)"
+      "note": "vence en 3 día(s): revisar ya"
      },
      "cobertura": {
       "points": 10,
@@ -301,7 +301,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (27 días restantes)"
+      "note": "vigente (26 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -458,7 +458,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (25 días restantes)"
+      "note": "vigente (24 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -614,7 +614,7 @@
      "vigencia": {
       "points": 9,
       "max": 10,
-      "note": "vence en 2 día(s): revisar ya"
+      "note": "vence en 1 día(s): revisar ya"
      },
      "cobertura": {
       "points": 10,
@@ -770,7 +770,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (30 días restantes)"
+      "note": "vigente (29 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -924,7 +924,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (26 días restantes)"
+      "note": "vigente (25 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -1055,7 +1055,7 @@
    "discovered_at": "2026-12-16T20:30:20-05:00",
    "updated_at": "2026-12-16T20:30:20-05:00",
    "last_verified": "2026-12-16T20:30:20-05:00",
-   "last_seen": "2026-12-16T20:30:20-05:00",
+   "last_seen": "2026-12-17T03:35:44-05:00",
    "history": [],
    "priority": {
     "score": 82,
@@ -1079,7 +1079,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (47 días restantes)"
+      "note": "vigente (46 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -1235,7 +1235,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (66 días restantes)"
+      "note": "vigente (65 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -1391,7 +1391,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (61 días restantes)"
+      "note": "vigente (60 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -1548,7 +1548,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (29 días restantes)"
+      "note": "vigente (28 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -1702,7 +1702,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (15 días restantes)"
+      "note": "vigente (14 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -1834,7 +1834,7 @@
    "discovered_at": "2026-12-16T02:04:19-05:00",
    "updated_at": "2026-12-16T02:04:19-05:00",
    "last_verified": "2026-12-16T02:04:19-05:00",
-   "last_seen": "2026-12-16T20:30:19-05:00",
+   "last_seen": "2026-12-17T03:35:44-05:00",
    "history": [],
    "priority": {
     "score": 81,
@@ -1858,7 +1858,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (74 días restantes)"
+      "note": "vigente (73 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -2013,7 +2013,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (37 días restantes)"
+      "note": "vigente (36 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -2662,7 +2662,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (78 días restantes)"
+      "note": "vigente (77 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -2794,7 +2794,7 @@
    "discovered_at": "2026-12-16T02:04:22-05:00",
    "updated_at": "2026-12-16T02:04:22-05:00",
    "last_verified": "2026-12-16T02:04:22-05:00",
-   "last_seen": "2026-12-16T20:30:19-05:00",
+   "last_seen": "2026-12-17T03:35:44-05:00",
    "history": [],
    "priority": {
     "score": 79,
@@ -3640,7 +3640,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (15 días restantes)"
+      "note": "vigente (14 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -3777,7 +3777,7 @@
    "discovered_at": "2026-11-18T17:21:44-05:00",
    "updated_at": "2026-11-18T17:21:44-05:00",
    "last_verified": "2026-12-16T14:02:56-05:00",
-   "last_seen": "2026-12-16T20:30:19-05:00",
+   "last_seen": "2026-12-17T03:35:44-05:00",
    "history": [],
    "priority": {
     "score": 77,
@@ -3892,7 +3892,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-13T18:58:27-05:00",
+    "checked_at": "2026-12-17T03:35:58-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -3927,7 +3927,7 @@
    },
    "discovered_at": "2026-12-02T00:56:37-05:00",
    "updated_at": "2026-12-02T00:56:37-05:00",
-   "last_verified": "2026-12-13T18:58:27-05:00",
+   "last_verified": "2026-12-17T03:35:58-05:00",
    "last_seen": "2026-12-04T01:54:28-05:00",
    "history": [],
    "priority": {
@@ -4049,7 +4049,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-13T18:58:28-05:00",
+    "checked_at": "2026-12-17T03:35:59-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -4084,7 +4084,7 @@
    },
    "discovered_at": "2026-12-02T00:56:38-05:00",
    "updated_at": "2026-12-02T00:56:38-05:00",
-   "last_verified": "2026-12-13T18:58:28-05:00",
+   "last_verified": "2026-12-17T03:35:59-05:00",
    "last_seen": "2026-12-04T01:54:28-05:00",
    "history": [],
    "priority": {
@@ -4109,7 +4109,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (15 días restantes)"
+      "note": "vigente (14 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -4123,201 +4123,6 @@
      },
      "claridad": {
       "points": 1,
-      "max": 5,
-      "note": "sin términos enlazados"
-     }
-    }
-   }
-  },
-  {
-   "id": "op_a0a7580fb5db",
-   "title": "La Alcaldía de Bogotá habilitó más de 450 cupos para un nuevo curso gratuito sobre IA",
-   "summary": "La Alcaldía Mayor de Bogotá anunció una nueva convocatoria de Talento Capital Formación 10.1 para el desarrollo de habilidades digitales. Le contamos todos los detalles aquí.",
-   "section": "estado",
-   "category": "becas",
-   "tags": [
-    "Becas y educación",
-    "Convocatorias públicas",
-    "Viajes"
-   ],
-   "mechanics": [],
-   "kind": "Programa público",
-   "organizer": {
-    "name": "Alcaldía de Bogotá",
-    "type": "gobierno",
-    "domain": "bogota.gov.co",
-    "known": true
-   },
-   "prize": {
-    "description": null,
-    "value_cop": null,
-    "value_text": null,
-    "value_source": null,
-    "winners": 500,
-    "odds_text": null
-   },
-   "cost": {
-    "type": "gratis_registro",
-    "label": "Gratis con registro",
-    "free": true,
-    "certainty": "explicito",
-    "requires_purchase": false,
-    "requires_registration": true,
-    "requires_social": false,
-    "requires_activity": false,
-    "requires_subscription": false,
-    "requires_deposit": false,
-    "purchase_threshold_text": null,
-    "notes": [
-     "La fuente lo indica: «sin costo»."
-    ]
-   },
-   "eligibility": {
-    "who": null,
-    "min_age": null,
-    "age_text": null,
-    "coverage": "bogota",
-    "cities": [
-     "Bogotá"
-    ]
-   },
-   "requirements": [
-    "Tener 18 años cumplidos al cierre de las inscripciones.",
-    "Residir en Bogotá.",
-    "Ser bachiller.",
-    "No haber abandonado una formación de Talento Capital Formación durante el último año.",
-    "No encontrarse en proceso de formalización ni ser beneficiarios activos de otra formación de talento capital al cierre de las inscripciones."
-   ],
-   "documents": [
-    "Certificado SISBÉN",
-    "Hoja de vida"
-   ],
-   "steps": [
-    "Acceda a la plataforma SICORE del portal de ATENEA y cree una cuenta con los datos personales o inicie sesión.",
-    "Ingrese al módulo de hoja de vida, complete la información solicitada y cargue los documentos requeridos.",
-    "Diríjase al módulo de inscripciones y seleccione la convocatoria Talento Capital Formación 10.1.",
-    "Revise la información registrada y envíela."
-   ],
-   "steps_source": "fuente_secundaria",
-   "dates": {
-    "published": "2026-11-28T12:46:44-05:00",
-    "start": "2026-11-23",
-    "end": "2026-12-20",
-    "draw": null
-   },
-   "status": "activa",
-   "gov": {
-    "program_status": "abierta",
-    "entity": "Alcaldía de Bogotá"
-   },
-   "offer": null,
-   "verification": {
-    "status": "pendiente",
-    "reasons": [
-     "Falta confirmar condiciones en la página oficial."
-    ],
-    "checked_at": "2026-12-16T20:30:41-05:00",
-    "link_ok": true,
-    "official_domain": false,
-    "terms_found": false,
-    "link_failures": 0
-   },
-   "risk": {
-    "level": "bajo",
-    "flags": [],
-    "sensitive_data_warning": false
-   },
-   "urls": {
-    "source": "https://caracol.com.co/2026/11/28/la-alcaldia-de-bogota-habilito-mas-de-450-cupos-para-un-nuevo-curso-gratuito-sobre-ia/",
-    "participate": "https://caracol.com.co/2026/11/23/alcaldia-de-bogota-lanzo-becas-credito-para-estudiantes-estrato-1-al-4-inscripcion-cierra-pronto/",
-    "terms": null,
-    "official": null,
-    "image": "https://caracol.com.co/resizer/v2/KMATBYZ5HZDDDIH7HIP73ZK6K4.png?auth=2cea116349502de2774cd827db50ace7bb2e2af31198f9b8f2829d798bc9b3a0&quality=70&width=1200&height=675&smart=true"
-   },
-   "sources": [
-    {
-     "url": "https://caracol.com.co/2026/11/23/alcaldia-de-bogota-lanzo-becas-credito-para-estudiantes-estrato-1-al-4-inscripcion-cierra-pronto/",
-     "name": "Noticias · becas Bogotá",
-     "type": "news",
-     "seen_at": "2026-11-24T19:52:53-05:00"
-    },
-    {
-     "url": "https://caracol.com.co/2026/11/28/la-alcaldia-de-bogota-habilito-mas-de-450-cupos-para-un-nuevo-curso-gratuito-sobre-ia/",
-     "name": "Noticias · Alcaldía de Bogotá beneficios",
-     "type": "news",
-     "seen_at": "2026-11-29T08:34:39-05:00"
-    }
-   ],
-   "language": "es",
-   "translated": false,
-   "extraction": {
-    "method": "heuristica",
-    "relevance": 1.0,
-    "model": null
-   },
-   "discovered_at": "2026-11-24T19:52:53-05:00",
-   "updated_at": "2026-11-29T08:34:39-05:00",
-   "last_verified": "2026-12-16T20:30:41-05:00",
-   "last_seen": "2026-12-12T09:58:04-05:00",
-   "history": [
-    {
-     "at": "2026-11-29T08:34:39-05:00",
-     "field": "dates.end",
-     "label": "Fecha de finalización",
-     "from": "2026-12-29",
-     "to": "2026-12-20"
-    },
-    {
-     "at": "2026-11-29T08:34:39-05:00",
-     "field": "dates.start",
-     "label": "Fecha de inicio",
-     "from": "2026-11-24",
-     "to": "2026-11-23"
-    },
-    {
-     "at": "2026-11-29T08:34:39-05:00",
-     "field": "urls.participate",
-     "label": "Enlace de participación",
-     "from": "https://caracol.com.co/2026/09/28/quiere-estudiar-en-espana-icetex-abrio-becas-para-maestria-cuanto-cubre-requisitos-e-inscripcion/",
-     "to": "https://caracol.com.co/2026/11/23/alcaldia-de-bogota-lanzo-becas-credito-para-estudiantes-estrato-1-al-4-inscripcion-cierra-pronto/"
-    }
-   ],
-   "priority": {
-    "score": 77,
-    "level": "alta",
-    "breakdown": {
-     "valor": {
-      "points": 16,
-      "max": 25,
-      "note": "valor no publicado (estimado por tipo de premio)"
-     },
-     "gratuidad": {
-      "points": 22,
-      "max": 25,
-      "note": "gratis_registro"
-     },
-     "facilidad": {
-      "points": 10,
-      "max": 15,
-      "note": "registro"
-     },
-     "vigencia": {
-      "points": 10,
-      "max": 10,
-      "note": "vigente (4 días restantes)"
-     },
-     "cobertura": {
-      "points": 10,
-      "max": 10,
-      "note": "bogota"
-     },
-     "credibilidad": {
-      "points": 6,
-      "max": 10,
-      "note": "pendiente"
-     },
-     "claridad": {
-      "points": 3,
       "max": 5,
       "note": "sin términos enlazados"
      }
@@ -4459,7 +4264,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (26 días restantes)"
+      "note": "vigente (25 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -4614,7 +4419,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (46 días restantes)"
+      "note": "vigente (45 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -4772,7 +4577,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (21 días restantes)"
+      "note": "vigente (20 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -4928,7 +4733,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (6 días restantes)"
+      "note": "vigente (5 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -5082,7 +4887,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (27 días restantes)"
+      "note": "vigente (26 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -5096,6 +4901,201 @@
      },
      "claridad": {
       "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_a0a7580fb5db",
+   "title": "La Alcaldía de Bogotá habilitó más de 450 cupos para un nuevo curso gratuito sobre IA",
+   "summary": "La Alcaldía Mayor de Bogotá anunció una nueva convocatoria de Talento Capital Formación 10.1 para el desarrollo de habilidades digitales. Le contamos todos los detalles aquí.",
+   "section": "estado",
+   "category": "becas",
+   "tags": [
+    "Becas y educación",
+    "Convocatorias públicas",
+    "Viajes"
+   ],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Alcaldía de Bogotá",
+    "type": "gobierno",
+    "domain": "bogota.gov.co",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": 500,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "explicito",
+    "requires_purchase": false,
+    "requires_registration": true,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "La fuente lo indica: «sin costo»."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "bogota",
+    "cities": [
+     "Bogotá"
+    ]
+   },
+   "requirements": [
+    "Tener 18 años cumplidos al cierre de las inscripciones.",
+    "Residir en Bogotá.",
+    "Ser bachiller.",
+    "No haber abandonado una formación de Talento Capital Formación durante el último año.",
+    "No encontrarse en proceso de formalización ni ser beneficiarios activos de otra formación de talento capital al cierre de las inscripciones."
+   ],
+   "documents": [
+    "Certificado SISBÉN",
+    "Hoja de vida"
+   ],
+   "steps": [
+    "Acceda a la plataforma SICORE del portal de ATENEA y cree una cuenta con los datos personales o inicie sesión.",
+    "Ingrese al módulo de hoja de vida, complete la información solicitada y cargue los documentos requeridos.",
+    "Diríjase al módulo de inscripciones y seleccione la convocatoria Talento Capital Formación 10.1.",
+    "Revise la información registrada y envíela."
+   ],
+   "steps_source": "fuente_secundaria",
+   "dates": {
+    "published": "2026-11-28T12:46:44-05:00",
+    "start": "2026-11-23",
+    "end": "2026-12-20",
+    "draw": null
+   },
+   "status": "activa",
+   "gov": {
+    "program_status": "abierta",
+    "entity": "Alcaldía de Bogotá"
+   },
+   "offer": null,
+   "verification": {
+    "status": "pendiente",
+    "reasons": [
+     "Falta confirmar condiciones en la página oficial."
+    ],
+    "checked_at": "2026-12-16T20:30:41-05:00",
+    "link_ok": true,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://caracol.com.co/2026/11/28/la-alcaldia-de-bogota-habilito-mas-de-450-cupos-para-un-nuevo-curso-gratuito-sobre-ia/",
+    "participate": "https://caracol.com.co/2026/11/23/alcaldia-de-bogota-lanzo-becas-credito-para-estudiantes-estrato-1-al-4-inscripcion-cierra-pronto/",
+    "terms": null,
+    "official": null,
+    "image": "https://caracol.com.co/resizer/v2/KMATBYZ5HZDDDIH7HIP73ZK6K4.png?auth=2cea116349502de2774cd827db50ace7bb2e2af31198f9b8f2829d798bc9b3a0&quality=70&width=1200&height=675&smart=true"
+   },
+   "sources": [
+    {
+     "url": "https://caracol.com.co/2026/11/23/alcaldia-de-bogota-lanzo-becas-credito-para-estudiantes-estrato-1-al-4-inscripcion-cierra-pronto/",
+     "name": "Noticias · becas Bogotá",
+     "type": "news",
+     "seen_at": "2026-11-24T19:52:53-05:00"
+    },
+    {
+     "url": "https://caracol.com.co/2026/11/28/la-alcaldia-de-bogota-habilito-mas-de-450-cupos-para-un-nuevo-curso-gratuito-sobre-ia/",
+     "name": "Noticias · Alcaldía de Bogotá beneficios",
+     "type": "news",
+     "seen_at": "2026-11-29T08:34:39-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2026-11-24T19:52:53-05:00",
+   "updated_at": "2026-11-29T08:34:39-05:00",
+   "last_verified": "2026-12-16T20:30:41-05:00",
+   "last_seen": "2026-12-17T03:35:44-05:00",
+   "history": [
+    {
+     "at": "2026-11-29T08:34:39-05:00",
+     "field": "dates.end",
+     "label": "Fecha de finalización",
+     "from": "2026-12-29",
+     "to": "2026-12-20"
+    },
+    {
+     "at": "2026-11-29T08:34:39-05:00",
+     "field": "dates.start",
+     "label": "Fecha de inicio",
+     "from": "2026-11-24",
+     "to": "2026-11-23"
+    },
+    {
+     "at": "2026-11-29T08:34:39-05:00",
+     "field": "urls.participate",
+     "label": "Enlace de participación",
+     "from": "https://caracol.com.co/2026/09/28/quiere-estudiar-en-espana-icetex-abrio-becas-para-maestria-cuanto-cubre-requisitos-e-inscripcion/",
+     "to": "https://caracol.com.co/2026/11/23/alcaldia-de-bogota-lanzo-becas-credito-para-estudiantes-estrato-1-al-4-inscripcion-cierra-pronto/"
+    }
+   ],
+   "priority": {
+    "score": 76,
+    "level": "alta",
+    "breakdown": {
+     "valor": {
+      "points": 16,
+      "max": 25,
+      "note": "valor no publicado (estimado por tipo de premio)"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 10,
+      "max": 15,
+      "note": "registro"
+     },
+     "vigencia": {
+      "points": 9,
+      "max": 10,
+      "note": "vence en 3 día(s): revisar ya"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "bogota"
+     },
+     "credibilidad": {
+      "points": 6,
+      "max": 10,
+      "note": "pendiente"
+     },
+     "claridad": {
+      "points": 3,
       "max": 5,
       "note": "sin términos enlazados"
      }
@@ -5235,7 +5235,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (30 días restantes)"
+      "note": "vigente (29 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -5388,7 +5388,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (299 días restantes)"
+      "note": "vigente (298 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -5541,7 +5541,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (42 días restantes)"
+      "note": "vigente (41 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -5632,7 +5632,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-13T18:58:23-05:00",
+    "checked_at": "2026-12-17T03:35:56-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -5667,7 +5667,7 @@
    },
    "discovered_at": "2026-12-02T00:56:35-05:00",
    "updated_at": "2026-12-02T00:56:35-05:00",
-   "last_verified": "2026-12-13T18:58:23-05:00",
+   "last_verified": "2026-12-17T03:35:56-05:00",
    "last_seen": "2026-12-04T12:08:42-05:00",
    "history": [],
    "priority": {
@@ -5940,7 +5940,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-13T18:58:36-05:00",
+    "checked_at": "2026-12-17T03:36:05-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -5975,7 +5975,7 @@
    },
    "discovered_at": "2026-11-19T17:17:08-05:00",
    "updated_at": "2026-11-19T17:17:08-05:00",
-   "last_verified": "2026-12-13T18:58:36-05:00",
+   "last_verified": "2026-12-17T03:36:05-05:00",
    "last_seen": "2026-11-22T07:43:01-05:00",
    "history": [],
    "priority": {
@@ -6000,7 +6000,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (61 días restantes)"
+      "note": "vigente (60 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -6126,7 +6126,7 @@
    "discovered_at": "2026-11-18T16:18:58-05:00",
    "updated_at": "2026-11-18T16:18:58-05:00",
    "last_verified": "2026-12-15T07:51:41-05:00",
-   "last_seen": "2026-12-16T14:02:39-05:00",
+   "last_seen": "2026-12-17T03:35:44-05:00",
    "history": [],
    "priority": {
     "score": 75,
@@ -6150,7 +6150,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (76 días restantes)"
+      "note": "vigente (75 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -6277,7 +6277,7 @@
    "discovered_at": "2026-12-16T02:04:19-05:00",
    "updated_at": "2026-12-16T02:04:19-05:00",
    "last_verified": "2026-12-16T02:04:19-05:00",
-   "last_seen": "2026-12-16T20:30:19-05:00",
+   "last_seen": "2026-12-17T03:35:44-05:00",
    "history": [],
    "priority": {
     "score": 75,
@@ -6301,7 +6301,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (25 días restantes)"
+      "note": "vigente (24 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -6452,7 +6452,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (44 días restantes)"
+      "note": "vigente (43 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -6606,7 +6606,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (42 días restantes)"
+      "note": "vigente (41 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -6749,7 +6749,7 @@
    "discovered_at": "2026-11-18T16:18:57-05:00",
    "updated_at": "2026-11-18T16:18:57-05:00",
    "last_verified": "2026-12-15T07:51:40-05:00",
-   "last_seen": "2026-12-16T14:02:39-05:00",
+   "last_seen": "2026-12-17T03:35:44-05:00",
    "history": [],
    "priority": {
     "score": 75,
@@ -6926,7 +6926,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (105 días restantes)"
+      "note": "vigente (104 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -7078,7 +7078,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (33 días restantes)"
+      "note": "vigente (32 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -7537,7 +7537,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (28 días restantes)"
+      "note": "vigente (27 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -7693,7 +7693,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (182 días restantes)"
+      "note": "vigente (181 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -8359,7 +8359,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (57 días restantes)"
+      "note": "vigente (56 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -8450,7 +8450,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-13T18:58:29-05:00",
+    "checked_at": "2026-12-17T03:36:00-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -8485,7 +8485,7 @@
    },
    "discovered_at": "2026-12-02T00:56:39-05:00",
    "updated_at": "2026-12-02T00:56:39-05:00",
-   "last_verified": "2026-12-13T18:58:29-05:00",
+   "last_verified": "2026-12-17T03:36:00-05:00",
    "last_seen": "2026-12-03T02:42:34-05:00",
    "history": [],
    "priority": {
@@ -8672,7 +8672,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (15 días restantes)"
+      "note": "vigente (14 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -8828,7 +8828,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (85 días restantes)"
+      "note": "vigente (84 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -8954,7 +8954,7 @@
    "discovered_at": "2026-11-18T16:18:54-05:00",
    "updated_at": "2026-11-18T16:18:54-05:00",
    "last_verified": "2026-12-15T07:51:37-05:00",
-   "last_seen": "2026-12-16T14:02:39-05:00",
+   "last_seen": "2026-12-17T03:35:44-05:00",
    "history": [],
    "priority": {
     "score": 74,
@@ -9104,7 +9104,7 @@
    "discovered_at": "2026-11-18T16:18:53-05:00",
    "updated_at": "2026-11-18T16:18:53-05:00",
    "last_verified": "2026-12-15T07:51:36-05:00",
-   "last_seen": "2026-12-16T14:02:39-05:00",
+   "last_seen": "2026-12-17T03:35:44-05:00",
    "history": [],
    "priority": {
     "score": 74,
@@ -9279,7 +9279,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (25 días restantes)"
+      "note": "vigente (24 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -9436,7 +9436,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (46 días restantes)"
+      "note": "vigente (45 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -9566,7 +9566,7 @@
    "discovered_at": "2026-12-16T20:30:19-05:00",
    "updated_at": "2026-12-16T20:30:19-05:00",
    "last_verified": "2026-12-16T20:30:19-05:00",
-   "last_seen": "2026-12-16T20:30:19-05:00",
+   "last_seen": "2026-12-17T03:35:44-05:00",
    "history": [],
    "priority": {
     "score": 74,
@@ -9590,7 +9590,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (42 días restantes)"
+      "note": "vigente (41 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -9923,6 +9923,162 @@
    }
   },
   {
+   "id": "op_3df01194dd11",
+   "title": "Becas en Maestrías en prestigiosa universidad de España: estos son los requisitos",
+   "summary": "La entidad de educación otorgará 150 becas del 50% en maestrías vía web. Así puede aplicar.",
+   "section": "estado",
+   "category": "becas",
+   "tags": [
+    "Becas y educación"
+   ],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "ICETEX",
+    "type": "gobierno",
+    "domain": "icetex.gov.co",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": true,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": 22,
+    "age_text": "entre 22 y 64 años",
+    "coverage": "nacional",
+    "cities": []
+   },
+   "requirements": [
+    "Ser colombiano y tener entre 22 y 64 años al cierre de la convocatoria.",
+    "Contar con título profesional universitario debidamente registrado y reconocido.",
+    "Acreditar un promedio acumulado de pregrado mínimo de 3,7 sobre 5,0, sin aproximaciones.",
+    "Demostrar al menos 12 meses de experiencia profesional, contados desde la obtención del título universitario.",
+    "Tener carta de admisión definitiva expedida por la Universidad Antonio de Nebrija para uno de los programas incluidos.",
+    "Estar al día con las obligaciones financieras del Icetex, en caso de tener créditos o fondos administrados por la entidad."
+   ],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-16T14:54:48-05:00",
+    "start": null,
+    "end": "2027-02-04",
+    "draw": null
+   },
+   "status": "activa",
+   "gov": {
+    "program_status": "abierta",
+    "entity": "ICETEX"
+   },
+   "offer": null,
+   "verification": {
+    "status": "pendiente",
+    "reasons": [
+     "Falta confirmar condiciones en la página oficial."
+    ],
+    "checked_at": "2026-12-17T03:35:44-05:00",
+    "link_ok": null,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.lafm.com.co/actualidad/universidad-antonio-de-nebrija-ofrece-becas-para-colombianos-en-espana-420453",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://files.lafm.com.co/media/news-images/2026/12/16/200832/portadas-55-1200x675.jpg?w=1280"
+   },
+   "sources": [
+    {
+     "url": "https://www.lafm.com.co/actualidad/universidad-antonio-de-nebrija-ofrece-becas-para-colombianos-en-espana-420453",
+     "name": "Noticias · ICETEX y becas",
+     "type": "news",
+     "seen_at": "2026-12-17T03:35:44-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2026-12-17T03:35:44-05:00",
+   "updated_at": "2026-12-17T03:35:44-05:00",
+   "last_verified": "2026-12-17T03:35:44-05:00",
+   "last_seen": "2026-12-17T03:35:44-05:00",
+   "history": [],
+   "priority": {
+    "score": 73,
+    "level": "alta",
+    "breakdown": {
+     "valor": {
+      "points": 16,
+      "max": 25,
+      "note": "valor no publicado (estimado por tipo de premio)"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 10,
+      "max": 15,
+      "note": "registro"
+     },
+     "vigencia": {
+      "points": 8,
+      "max": 10,
+      "note": "vigente (49 días restantes)"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "nacional"
+     },
+     "credibilidad": {
+      "points": 6,
+      "max": 10,
+      "note": "pendiente"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
    "id": "op_003b2438711b",
    "title": "Concurso Internacional de Artes Plásticas 2027: lleva tu talento al mundo",
    "summary": "¿Te gusta dibujar, pintar o expresar tus emociones a través del arte? Tu creatividad puede cruzar fronteras y llegar hasta Francia. Esta convocatoria internacional invita a niñas, niños y jóvenes de Bogotá a compartir su talento con el mundo.",
@@ -9997,7 +10153,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-13T18:58:46-05:00",
+    "checked_at": "2026-12-17T03:36:14-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -10032,7 +10188,7 @@
    },
    "discovered_at": "2026-11-19T17:17:09-05:00",
    "updated_at": "2026-11-19T17:17:09-05:00",
-   "last_verified": "2026-12-13T18:58:46-05:00",
+   "last_verified": "2026-12-17T03:36:14-05:00",
    "last_seen": "2026-11-20T22:17:32-05:00",
    "history": [],
    "priority": {
@@ -10057,7 +10213,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (68 días restantes)"
+      "note": "vigente (67 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -10340,7 +10496,7 @@
    "discovered_at": "2026-11-18T16:18:46-05:00",
    "updated_at": "2026-11-18T16:18:46-05:00",
    "last_verified": "2026-12-15T07:51:35-05:00",
-   "last_seen": "2026-12-16T14:02:39-05:00",
+   "last_seen": "2026-12-17T03:35:44-05:00",
    "history": [],
    "priority": {
     "score": 73,
@@ -10527,7 +10683,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (55 días restantes)"
+      "note": "vigente (54 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -10738,7 +10894,7 @@
      "vigencia": {
       "points": 9,
       "max": 10,
-      "note": "vence en 1 día(s): revisar ya"
+      "note": "vence en 0 día(s): revisar ya"
      },
      "cobertura": {
       "points": 10,
@@ -11244,7 +11400,7 @@
    "discovered_at": "2026-12-16T02:04:21-05:00",
    "updated_at": "2026-12-16T02:04:21-05:00",
    "last_verified": "2026-12-16T02:04:21-05:00",
-   "last_seen": "2026-12-16T20:30:19-05:00",
+   "last_seen": "2026-12-17T03:35:44-05:00",
    "history": [],
    "priority": {
     "score": 72,
@@ -11402,7 +11558,7 @@
    "discovered_at": "2026-11-18T16:18:49-05:00",
    "updated_at": "2026-11-18T16:18:49-05:00",
    "last_verified": "2026-12-15T07:51:38-05:00",
-   "last_seen": "2026-12-16T14:02:39-05:00",
+   "last_seen": "2026-12-17T03:35:44-05:00",
    "history": [],
    "priority": {
     "score": 72,
@@ -11560,7 +11716,7 @@
    "discovered_at": "2026-11-18T16:18:45-05:00",
    "updated_at": "2026-11-18T16:18:45-05:00",
    "last_verified": "2026-12-14T09:25:42-05:00",
-   "last_seen": "2026-12-16T14:02:39-05:00",
+   "last_seen": "2026-12-17T03:35:44-05:00",
    "history": [],
    "priority": {
     "score": 72,
@@ -12158,7 +12314,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-13T18:58:12-05:00",
+    "checked_at": "2026-12-17T03:35:50-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -12193,7 +12349,7 @@
    },
    "discovered_at": "2026-12-13T18:58:12-05:00",
    "updated_at": "2026-12-13T18:58:12-05:00",
-   "last_verified": "2026-12-13T18:58:12-05:00",
+   "last_verified": "2026-12-17T03:35:50-05:00",
    "last_seen": "2026-12-15T07:51:23-05:00",
    "history": [],
    "priority": {
@@ -12218,7 +12374,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (7 días restantes)"
+      "note": "vigente (6 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -12730,7 +12886,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (80 días restantes)"
+      "note": "vigente (79 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -12969,7 +13125,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-13T18:58:25-05:00",
+    "checked_at": "2026-12-17T03:35:57-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -13004,7 +13160,7 @@
    },
    "discovered_at": "2026-11-25T06:28:59-05:00",
    "updated_at": "2026-11-25T06:28:59-05:00",
-   "last_verified": "2026-12-13T18:58:25-05:00",
+   "last_verified": "2026-12-17T03:35:57-05:00",
    "last_seen": "2026-11-25T23:15:19-05:00",
    "history": [],
    "priority": {
@@ -13192,7 +13348,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (14 días restantes)"
+      "note": "vigente (13 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -13348,7 +13504,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (122 días restantes)"
+      "note": "vigente (121 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -13634,7 +13790,7 @@
    "discovered_at": "2026-12-15T07:51:30-05:00",
    "updated_at": "2026-12-15T07:51:30-05:00",
    "last_verified": "2026-12-15T07:51:30-05:00",
-   "last_seen": "2026-12-15T07:51:30-05:00",
+   "last_seen": "2026-12-17T03:35:44-05:00",
    "history": [],
    "priority": {
     "score": 71,
@@ -13946,7 +14102,7 @@
    "discovered_at": "2026-12-15T07:51:31-05:00",
    "updated_at": "2026-12-15T07:51:31-05:00",
    "last_verified": "2026-12-15T07:51:31-05:00",
-   "last_seen": "2026-12-15T07:51:31-05:00",
+   "last_seen": "2026-12-17T03:35:44-05:00",
    "history": [],
    "priority": {
     "score": 70,
@@ -14100,7 +14256,7 @@
    "discovered_at": "2026-12-12T09:58:06-05:00",
    "updated_at": "2026-12-12T09:58:06-05:00",
    "last_verified": "2026-12-16T14:02:44-05:00",
-   "last_seen": "2026-12-15T07:51:23-05:00",
+   "last_seen": "2026-12-17T03:35:44-05:00",
    "history": [],
    "priority": {
     "score": 70,
@@ -14590,7 +14746,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (22 días restantes)"
+      "note": "vigente (21 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -14884,7 +15040,7 @@
    "discovered_at": "2026-12-15T07:51:26-05:00",
    "updated_at": "2026-12-15T07:51:26-05:00",
    "last_verified": "2026-12-15T07:51:26-05:00",
-   "last_seen": "2026-12-16T02:04:18-05:00",
+   "last_seen": "2026-12-17T03:35:44-05:00",
    "history": [],
    "priority": {
     "score": 70,
@@ -14908,7 +15064,7 @@
      "vigencia": {
       "points": 9,
       "max": 10,
-      "note": "vence en 1 día(s): revisar ya"
+      "note": "vence en 0 día(s): revisar ya"
      },
      "cobertura": {
       "points": 10,
@@ -15663,7 +15819,7 @@
    "discovered_at": "2026-11-18T16:18:47-05:00",
    "updated_at": "2026-11-18T16:18:47-05:00",
    "last_verified": "2026-12-15T07:51:37-05:00",
-   "last_seen": "2026-12-16T14:02:39-05:00",
+   "last_seen": "2026-12-17T03:35:44-05:00",
    "history": [],
    "priority": {
     "score": 69,
@@ -15949,7 +16105,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-13T18:58:31-05:00",
+    "checked_at": "2026-12-17T03:36:03-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -15984,7 +16140,7 @@
    },
    "discovered_at": "2026-11-22T15:49:46-05:00",
    "updated_at": "2026-11-22T15:49:46-05:00",
-   "last_verified": "2026-12-13T18:58:31-05:00",
+   "last_verified": "2026-12-17T03:36:03-05:00",
    "last_seen": "2026-11-25T06:28:59-05:00",
    "history": [],
    "priority": {
@@ -16023,166 +16179,6 @@
      },
      "claridad": {
       "points": 3,
-      "max": 5,
-      "note": "sin términos enlazados"
-     }
-    }
-   }
-  },
-  {
-   "id": "op_92df3eb814f1",
-   "title": "Icetex y Universitat Oberta de Catalunya abren convocatoria de 50 becas para maestrías virtuales hasta 2026",
-   "summary": "Icetex y UOC ofrecen 50 becas para maestrías virtuales, cubriendo 45% de la matrícula. Requisitos, plazos y programas ¡Infórmate!",
-   "section": "estado",
-   "category": "becas",
-   "tags": [
-    "Becas y educación",
-    "Convocatorias públicas"
-   ],
-   "mechanics": [],
-   "kind": "Programa público",
-   "organizer": {
-    "name": "ICETEX",
-    "type": "gobierno",
-    "domain": "icetex.gov.co",
-    "known": true
-   },
-   "prize": {
-    "description": null,
-    "value_cop": null,
-    "value_text": null,
-    "value_source": null,
-    "winners": 50,
-    "odds_text": null
-   },
-   "cost": {
-    "type": "gratis_registro",
-    "label": "Gratis con registro",
-    "free": true,
-    "certainty": "inferido",
-    "requires_purchase": null,
-    "requires_registration": true,
-    "requires_social": true,
-    "requires_activity": true,
-    "requires_subscription": false,
-    "requires_deposit": false,
-    "purchase_threshold_text": null,
-    "notes": [
-     "Pide interactuar en redes sociales (seguir, comentar o etiquetar).",
-     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
-    ]
-   },
-   "eligibility": {
-    "who": null,
-    "min_age": 21,
-    "age_text": "mayores de 21 años",
-    "coverage": "nacional",
-    "cities": []
-   },
-   "requirements": [
-    "De acuerdo con el Icetex, las personas interesadas deben ser mayores de 21 años y menores de 65 años, contar con título universitario de pregrado y haber tenido un promedio mínimo de 3,6 sobre 5,0 en su carrera, sin…",
-    "Puede hallar más información y requisitos detallados en el sitio web oficial del Icetex.",
-    "Sin embargo, no aplica para tasas de gestión, servicios de apoyo o asignaturas que deban repetirse;"
-   ],
-   "documents": [
-    "Documento de identidad (cédula)",
-    "Certificado de notas",
-    "Hoja de vida",
-    "Carta de motivación"
-   ],
-   "steps": [],
-   "steps_source": null,
-   "dates": {
-    "published": "2026-11-19T16:50:46-05:00",
-    "start": null,
-    "end": "2026-12-16",
-    "draw": null
-   },
-   "status": "activa",
-   "gov": {
-    "program_status": "abierta",
-    "entity": "ICETEX"
-   },
-   "offer": null,
-   "verification": {
-    "status": "pendiente",
-    "reasons": [
-     "Falta confirmar condiciones en la página oficial."
-    ],
-    "checked_at": "2026-12-16T20:30:31-05:00",
-    "link_ok": true,
-    "official_domain": false,
-    "terms_found": false,
-    "link_failures": 0
-   },
-   "risk": {
-    "level": "bajo",
-    "flags": [],
-    "sensitive_data_warning": false
-   },
-   "urls": {
-    "source": "https://www.pulzo.com/empleo/becas-icetex-2026-para-maestrias-virtuales-uoc-requisitos-fechas-y-programas-desde-colombia-PP5359771A",
-    "participate": null,
-    "terms": null,
-    "official": null,
-    "image": "https://d2yoo3qu6vrk5d.cloudfront.net/pulzo-lite/images-resized/PP5359771A-h-o.jpg"
-   },
-   "sources": [
-    {
-     "url": "https://www.pulzo.com/empleo/becas-icetex-2026-para-maestrias-virtuales-uoc-requisitos-fechas-y-programas-desde-colombia-PP5359771A",
-     "name": "Noticias · ICETEX y becas",
-     "type": "news",
-     "seen_at": "2026-11-20T08:04:55-05:00"
-    }
-   ],
-   "language": "es",
-   "translated": false,
-   "extraction": {
-    "method": "heuristica",
-    "relevance": 1.0,
-    "model": null
-   },
-   "discovered_at": "2026-11-20T08:04:55-05:00",
-   "updated_at": "2026-11-20T08:04:55-05:00",
-   "last_verified": "2026-12-16T20:30:31-05:00",
-   "last_seen": "2026-12-01T02:02:01-05:00",
-   "history": [],
-   "priority": {
-    "score": 69,
-    "level": "media",
-    "breakdown": {
-     "valor": {
-      "points": 16,
-      "max": 25,
-      "note": "valor no publicado (estimado por tipo de premio)"
-     },
-     "gratuidad": {
-      "points": 22,
-      "max": 25,
-      "note": "gratis_registro"
-     },
-     "facilidad": {
-      "points": 5,
-      "max": 15,
-      "note": "registro, actividad, redes sociales"
-     },
-     "vigencia": {
-      "points": 9,
-      "max": 10,
-      "note": "vence en 0 día(s): revisar ya"
-     },
-     "cobertura": {
-      "points": 10,
-      "max": 10,
-      "note": "nacional"
-     },
-     "credibilidad": {
-      "points": 6,
-      "max": 10,
-      "note": "pendiente"
-     },
-     "claridad": {
-      "points": 1,
       "max": 5,
       "note": "sin términos enlazados"
      }
@@ -16722,7 +16718,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-13T18:58:38-05:00",
+    "checked_at": "2026-12-17T03:36:07-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -16757,7 +16753,7 @@
    },
    "discovered_at": "2026-11-20T16:55:49-05:00",
    "updated_at": "2026-11-20T16:55:49-05:00",
-   "last_verified": "2026-12-13T18:58:38-05:00",
+   "last_verified": "2026-12-17T03:36:07-05:00",
    "last_seen": "2026-11-25T06:28:59-05:00",
    "history": [],
    "priority": {
@@ -16871,7 +16867,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-13T18:58:38-05:00",
+    "checked_at": "2026-12-17T03:36:07-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -16906,7 +16902,7 @@
    },
    "discovered_at": "2026-11-20T16:55:51-05:00",
    "updated_at": "2026-11-20T16:55:51-05:00",
-   "last_verified": "2026-12-13T18:58:38-05:00",
+   "last_verified": "2026-12-17T03:36:07-05:00",
    "last_seen": "2026-11-25T06:28:59-05:00",
    "history": [],
    "priority": {
@@ -17211,7 +17207,7 @@
    "discovered_at": "2026-11-18T22:36:49-05:00",
    "updated_at": "2026-11-18T22:36:49-05:00",
    "last_verified": "2026-12-16T20:30:28-05:00",
-   "last_seen": "2026-12-15T07:51:23-05:00",
+   "last_seen": "2026-12-17T03:35:44-05:00",
    "history": [
     {
      "at": "2026-11-28T08:13:21-05:00",
@@ -17396,7 +17392,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (37 días restantes)"
+      "note": "vigente (36 días restantes)"
      },
      "cobertura": {
       "points": 6,
@@ -17521,7 +17517,7 @@
    "discovered_at": "2026-11-18T17:21:45-05:00",
    "updated_at": "2026-11-18T17:21:45-05:00",
    "last_verified": "2026-12-16T14:02:55-05:00",
-   "last_seen": "2026-12-16T20:30:19-05:00",
+   "last_seen": "2026-12-17T03:35:44-05:00",
    "history": [],
    "priority": {
     "score": 68,
@@ -17671,7 +17667,7 @@
    "discovered_at": "2026-11-27T21:48:11-05:00",
    "updated_at": "2026-11-27T21:48:11-05:00",
    "last_verified": "2026-12-16T20:30:51-05:00",
-   "last_seen": "2026-12-15T07:51:23-05:00",
+   "last_seen": "2026-12-17T03:35:44-05:00",
    "history": [],
    "priority": {
     "score": 68,
@@ -18016,7 +18012,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (28 días restantes)"
+      "note": "vigente (27 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -18149,7 +18145,7 @@
    "discovered_at": "2026-12-15T07:51:32-05:00",
    "updated_at": "2026-12-15T07:51:32-05:00",
    "last_verified": "2026-12-15T07:51:32-05:00",
-   "last_seen": "2026-12-15T07:51:32-05:00",
+   "last_seen": "2026-12-17T03:35:44-05:00",
    "history": [],
    "priority": {
     "score": 68,
@@ -18586,7 +18582,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-13T18:58:30-05:00",
+    "checked_at": "2026-12-17T03:36:02-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -18621,7 +18617,7 @@
    },
    "discovered_at": "2026-12-02T00:56:38-05:00",
    "updated_at": "2026-12-02T00:56:38-05:00",
-   "last_verified": "2026-12-13T18:58:30-05:00",
+   "last_verified": "2026-12-17T03:36:02-05:00",
    "last_seen": "2026-12-06T08:41:59-05:00",
    "history": [],
    "priority": {
@@ -18911,7 +18907,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-13T18:58:35-05:00",
+    "checked_at": "2026-12-17T03:36:05-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -18946,7 +18942,7 @@
    },
    "discovered_at": "2026-11-21T15:41:35-05:00",
    "updated_at": "2026-11-21T15:41:35-05:00",
-   "last_verified": "2026-12-13T18:58:35-05:00",
+   "last_verified": "2026-12-17T03:36:05-05:00",
    "last_seen": "2026-11-29T08:34:38-05:00",
    "history": [
     {
@@ -19108,7 +19104,7 @@
    "discovered_at": "2026-12-07T10:38:50-05:00",
    "updated_at": "2026-12-07T10:38:50-05:00",
    "last_verified": "2026-12-14T09:25:25-05:00",
-   "last_seen": "2026-12-15T07:51:23-05:00",
+   "last_seen": "2026-12-17T03:35:44-05:00",
    "history": [],
    "priority": {
     "score": 67,
@@ -19445,7 +19441,7 @@
      "vigencia": {
       "points": 9,
       "max": 10,
-      "note": "vence en 3 día(s): revisar ya"
+      "note": "vence en 2 día(s): revisar ya"
      },
      "cobertura": {
       "points": 10,
@@ -19597,7 +19593,7 @@
      "vigencia": {
       "points": 9,
       "max": 10,
-      "note": "vence en 2 día(s): revisar ya"
+      "note": "vence en 1 día(s): revisar ya"
      },
      "cobertura": {
       "points": 5,
@@ -19723,7 +19719,7 @@
    "discovered_at": "2026-11-18T16:18:52-05:00",
    "updated_at": "2026-11-18T16:18:52-05:00",
    "last_verified": "2026-12-15T07:51:45-05:00",
-   "last_seen": "2026-12-16T14:02:39-05:00",
+   "last_seen": "2026-12-17T03:35:44-05:00",
    "history": [],
    "priority": {
     "score": 67,
@@ -20072,6 +20068,166 @@
    }
   },
   {
+   "id": "op_23e4ff76289a",
+   "title": "Abierta la convocatoria de Incentivos de apoyo a la permanencia en la educación superior 2026",
+   "summary": "La Gobernación de Santander, en articulación con el ICETEX, abrirá una nueva convocatoria de este fondo departamental que proyecta beneficiar hasta 3.64",
+   "section": "estado",
+   "category": "becas",
+   "tags": [
+    "Becas y educación",
+    "Convocatorias públicas",
+    "Jóvenes"
+   ],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Sede Electrónica Gobernación de Santander",
+    "type": "gobierno",
+    "domain": "santander.gov.co",
+    "known": false
+   },
+   "prize": {
+    "description": null,
+    "value_cop": 600000,
+    "value_text": "$600.000",
+    "value_source": "pagina_oficial",
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": true,
+    "requires_social": false,
+    "requires_activity": true,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "regional",
+    "cities": []
+   },
+   "requirements": [
+    "La convocatoria está dirigida a estudiantes que hayan nacido en alguno de los 82 municipios no certificados de Santander o que se hayan graduado, a partir de 2020, de una institución educativa oficial o privada ubicada…",
+    "Proceso de inscripción Los interesados deberán diligenciar el formulario de inscripción disponible en el portal de solicitudes del ICETEX, a través del enlace:",
+    "El cumplimiento de los requisitos no garantiza la asignación del subsidio, pues esta depende del proceso de evaluación, selección y legalización."
+   ],
+   "documents": [
+    "Documento de identidad (cédula)",
+    "Certificado SISBÉN",
+    "Diploma o acta de grado"
+   ],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-11T00:00:00-05:00",
+    "start": "2026-12-11",
+    "end": "2027-02-04",
+    "draw": null
+   },
+   "status": "activa",
+   "gov": {
+    "program_status": "abierta",
+    "entity": "Sede Electrónica Gobernación de Santander"
+   },
+   "offer": null,
+   "verification": {
+    "status": "verificada",
+    "reasons": [
+     "El enlace pertenece a un dominio oficial del organizador.",
+     "El enlace respondió correctamente en la última verificación."
+    ],
+    "checked_at": "2026-12-17T03:35:47-05:00",
+    "link_ok": true,
+    "official_domain": true,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://santander.gov.co/publicaciones/11882/abierta-la-convocatoria-de-incentivos-de-apoyo-a-la-permanencia-en-la-educacion-superior-2026-ii/",
+    "participate": "https://santander.gov.co/publicaciones/11882/abierta-la-convocatoria-de-incentivos-de-apoyo-a-la-permanencia-en-la-educacion-superior-2026-ii/",
+    "terms": null,
+    "official": null,
+    "image": "https://santander.gov.co/info/santander_se/media/pubInt/thumbs/thMetapubInt_600X600_11882.jpg"
+   },
+   "sources": [
+    {
+     "url": "https://santander.gov.co/publicaciones/11882/abierta-la-convocatoria-de-incentivos-de-apoyo-a-la-permanencia-en-la-educacion-superior-2026-ii/",
+     "name": "Noticias · ICETEX y becas",
+     "type": "news",
+     "seen_at": "2026-12-17T03:35:47-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2026-12-17T03:35:47-05:00",
+   "updated_at": "2026-12-17T03:35:47-05:00",
+   "last_verified": "2026-12-17T03:35:47-05:00",
+   "last_seen": "2026-12-17T03:35:47-05:00",
+   "history": [],
+   "priority": {
+    "score": 66,
+    "level": "media",
+    "breakdown": {
+     "valor": {
+      "points": 12,
+      "max": 25,
+      "note": "valor publicado 600.000 COP"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 8,
+      "max": 15,
+      "note": "registro, actividad"
+     },
+     "vigencia": {
+      "points": 8,
+      "max": 10,
+      "note": "vigente (49 días restantes)"
+     },
+     "cobertura": {
+      "points": 5,
+      "max": 10,
+      "note": "regional"
+     },
+     "credibilidad": {
+      "points": 10,
+      "max": 10,
+      "note": "verificada"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
    "id": "op_7ae7ad5d2974",
    "title": "Abren convocatoria de Jóvenes a la E en Bogotá: apoyos para ingreso a educación superior en 2027",
    "summary": "Nueva convocatoria Jóvenes a la E en Bogotá: postúlate del 7 al 13 de noviembre y accede a apoyos económicos para tu educación superior.",
@@ -20207,161 +20363,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (30 días restantes)"
-     },
-     "cobertura": {
-      "points": 10,
-      "max": 10,
-      "note": "bogota"
-     },
-     "credibilidad": {
-      "points": 6,
-      "max": 10,
-      "note": "pendiente"
-     },
-     "claridad": {
-      "points": 1,
-      "max": 5,
-      "note": "sin términos enlazados"
-     }
-    }
-   }
-  },
-  {
-   "id": "op_275d8d7869fd",
-   "title": "Alcaldía de Bogotá abre convocatoria para 500 cupos en formación digital e inteligencia artificial a través de la Agencia Atenea",
-   "summary": "Convocatoria de Atenea ofrece 500 cupos gratuitos en Bogotá para cursos en IA, marketing digital y atención al cliente. Inscríbete ya.",
-   "section": "estado",
-   "category": "convocatorias",
-   "tags": [
-    "Convocatorias públicas"
-   ],
-   "mechanics": [],
-   "kind": "Programa público",
-   "organizer": {
-    "name": "Alcaldía de Bogotá",
-    "type": "gobierno",
-    "domain": "bogota.gov.co",
-    "known": true
-   },
-   "prize": {
-    "description": null,
-    "value_cop": null,
-    "value_text": null,
-    "value_source": null,
-    "winners": 500,
-    "odds_text": null
-   },
-   "cost": {
-    "type": "gratis_registro",
-    "label": "Gratis con registro",
-    "free": true,
-    "certainty": "explicito",
-    "requires_purchase": false,
-    "requires_registration": true,
-    "requires_social": true,
-    "requires_activity": true,
-    "requires_subscription": false,
-    "requires_deposit": false,
-    "purchase_threshold_text": null,
-    "notes": [
-     "La fuente lo indica: «sin costo».",
-     "Pide interactuar en redes sociales (seguir, comentar o etiquetar)."
-    ]
-   },
-   "eligibility": {
-    "who": null,
-    "min_age": 18,
-    "age_text": "mayores de 18 años",
-    "coverage": "bogota",
-    "cities": [
-     "Bogotá"
-    ]
-   },
-   "requirements": [
-    "El proceso se adelanta exclusivamente en la plataforma www.agenciaatenea.gov.co/convocatorias, donde se encuentran los requisitos, documentos y pasos para postularse antes del 20 de diciembre de 2026, a las 11:59 p."
-   ],
-   "documents": [],
-   "steps": [],
-   "steps_source": null,
-   "dates": {
-    "published": "2026-12-13T12:06:26-05:00",
-    "start": null,
-    "end": "2026-12-20",
-    "draw": null
-   },
-   "status": "activa",
-   "gov": {
-    "program_status": "abierta",
-    "entity": "Alcaldía de Bogotá"
-   },
-   "offer": null,
-   "verification": {
-    "status": "pendiente",
-    "reasons": [
-     "Falta confirmar condiciones en la página oficial."
-    ],
-    "checked_at": "2026-12-15T07:51:28-05:00",
-    "link_ok": null,
-    "official_domain": false,
-    "terms_found": false,
-    "link_failures": 0
-   },
-   "risk": {
-    "level": "bajo",
-    "flags": [],
-    "sensitive_data_warning": false
-   },
-   "urls": {
-    "source": "https://www.pulzo.com/nacion/bogota/convocatoria-bogota-500-cupos-gratis-en-cursos-de-inteligencia-artificial-de-la-agencia-atenea-PP5378868A",
-    "participate": null,
-    "terms": null,
-    "official": null,
-    "image": "https://d2yoo3qu6vrk5d.cloudfront.net/pulzo-lite/images-resized/PP5378868A-h-o.jpg"
-   },
-   "sources": [
-    {
-     "url": "https://www.pulzo.com/nacion/bogota/convocatoria-bogota-500-cupos-gratis-en-cursos-de-inteligencia-artificial-de-la-agencia-atenea-PP5378868A",
-     "name": "Noticias · Alcaldía de Bogotá beneficios",
-     "type": "news",
-     "seen_at": "2026-12-15T07:51:28-05:00"
-    }
-   ],
-   "language": "es",
-   "translated": false,
-   "extraction": {
-    "method": "heuristica",
-    "relevance": 1.0,
-    "model": null
-   },
-   "discovered_at": "2026-12-15T07:51:28-05:00",
-   "updated_at": "2026-12-15T07:51:28-05:00",
-   "last_verified": "2026-12-15T07:51:28-05:00",
-   "last_seen": "2026-12-15T07:51:28-05:00",
-   "history": [],
-   "priority": {
-    "score": 66,
-    "level": "media",
-    "breakdown": {
-     "valor": {
-      "points": 9,
-      "max": 25,
-      "note": "valor no publicado"
-     },
-     "gratuidad": {
-      "points": 22,
-      "max": 25,
-      "note": "gratis_registro"
-     },
-     "facilidad": {
-      "points": 8,
-      "max": 15,
-      "note": "registro, actividad, redes sociales"
-     },
-     "vigencia": {
-      "points": 10,
-      "max": 10,
-      "note": "vigente (4 días restantes)"
+      "note": "vigente (29 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -20521,168 +20523,6 @@
       "points": 5,
       "max": 10,
       "note": "sin fecha límite publicada"
-     },
-     "cobertura": {
-      "points": 10,
-      "max": 10,
-      "note": "bogota"
-     },
-     "credibilidad": {
-      "points": 6,
-      "max": 10,
-      "note": "pendiente"
-     },
-     "claridad": {
-      "points": 1,
-      "max": 5,
-      "note": "sin términos enlazados"
-     }
-    }
-   }
-  },
-  {
-   "id": "op_d09245104172",
-   "title": "Bogotá abre 500 cupos gratuitos para estudiar inteligencia artificial aplicada al trabajo",
-   "summary": "Con el propósito de cerrar brechas digitales y preparar a la ciudadanía para las nuevas demandas del mercado laboral, la Alcaldía Mayor de Bogotá",
-   "section": "estado",
-   "category": "empleo",
-   "tags": [
-    "Empleo"
-   ],
-   "mechanics": [],
-   "kind": "Programa público",
-   "organizer": {
-    "name": "Bogotá",
-    "type": "desconocido",
-    "domain": null,
-    "known": false
-   },
-   "prize": {
-    "description": null,
-    "value_cop": null,
-    "value_text": null,
-    "value_source": null,
-    "winners": 500,
-    "odds_text": null
-   },
-   "cost": {
-    "type": "gratis_registro",
-    "label": "Gratis con registro",
-    "free": true,
-    "certainty": "explicito",
-    "requires_purchase": false,
-    "requires_registration": true,
-    "requires_social": false,
-    "requires_activity": true,
-    "requires_subscription": false,
-    "requires_deposit": false,
-    "purchase_threshold_text": null,
-    "notes": [
-     "La fuente lo indica: «sin costo»."
-    ]
-   },
-   "eligibility": {
-    "who": null,
-    "min_age": 18,
-    "age_text": "mayores de 18 años",
-    "coverage": "bogota",
-    "cities": [
-     "Bogotá"
-    ]
-   },
-   "requirements": [
-    "Esta oferta educativa está dirigida a quienes deseen prepararse para los actuales desafíos del mercado laboral, priorizando el desarrollo de habilidades en inteligencia artificial y su aplicación en el sector servicios.",
-    "Para participar, es indispensable cumplir ciertos requisitos:",
-    "Quienes se postulen deben contar con acceso a internet y un dispositivo para cursar la formación virtual.",
-    "Es fundamental verificar que cumplen con los requisitos mencionados y diligenciar el proceso de inscripción dentro de las fechas establecidas."
-   ],
-   "documents": [],
-   "steps": [],
-   "steps_source": null,
-   "dates": {
-    "published": "2026-12-06T11:35:05-05:00",
-    "start": "2026-11-23",
-    "end": "2026-12-20",
-    "draw": null
-   },
-   "status": "activa",
-   "gov": {
-    "program_status": "abierta",
-    "entity": "Bogotá"
-   },
-   "offer": null,
-   "verification": {
-    "status": "pendiente",
-    "reasons": [
-     "Organizador no identificado con certeza."
-    ],
-    "checked_at": "2026-12-14T09:25:24-05:00",
-    "link_ok": true,
-    "official_domain": false,
-    "terms_found": false,
-    "link_failures": 0
-   },
-   "risk": {
-    "level": "bajo",
-    "flags": [],
-    "sensitive_data_warning": false
-   },
-   "urls": {
-    "source": "https://www.diariodelsur.com.co/noticias/bogota-abre-500-cupos-gratuitos-para-estudiar-inteligencia-artificial-aplicada-al-trabajo",
-    "participate": null,
-    "terms": null,
-    "official": null,
-    "image": "https://gec.hsbnoticias.com/uploads/articles/b6436a75-641d-490d-a931-e87387ef8d3a.webp"
-   },
-   "sources": [
-    {
-     "url": "https://www.pulzo.com/nacion/bogota/convocatoria-talento-capital-formacion-10-1-en-bogota-500-cupos-en-ia-y-habilidades-digitales-PP5366406A",
-     "name": "Noticias · Alcaldía de Bogotá beneficios",
-     "type": "news",
-     "seen_at": "2026-11-27T21:48:12-05:00"
-    },
-    {
-     "url": "https://www.diariodelsur.com.co/noticias/bogota-abre-500-cupos-gratuitos-para-estudiar-inteligencia-artificial-aplicada-al-trabajo",
-     "name": "Noticias · Alcaldía de Bogotá beneficios",
-     "type": "news",
-     "seen_at": "2026-12-07T10:38:49-05:00"
-    }
-   ],
-   "language": "es",
-   "translated": false,
-   "extraction": {
-    "method": "heuristica",
-    "relevance": 0.61,
-    "model": null
-   },
-   "discovered_at": "2026-11-27T21:48:12-05:00",
-   "updated_at": "2026-11-27T21:48:12-05:00",
-   "last_verified": "2026-12-14T09:25:24-05:00",
-   "last_seen": "2026-12-09T16:20:57-05:00",
-   "history": [],
-   "priority": {
-    "score": 66,
-    "level": "media",
-    "breakdown": {
-     "valor": {
-      "points": 9,
-      "max": 25,
-      "note": "valor no publicado"
-     },
-     "gratuidad": {
-      "points": 22,
-      "max": 25,
-      "note": "gratis_registro"
-     },
-     "facilidad": {
-      "points": 8,
-      "max": 15,
-      "note": "registro, actividad"
-     },
-     "vigencia": {
-      "points": 10,
-      "max": 10,
-      "note": "vigente (4 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -21142,7 +20982,7 @@
      "vigencia": {
       "points": 9,
       "max": 10,
-      "note": "vence en 2 día(s): revisar ya"
+      "note": "vence en 1 día(s): revisar ya"
      },
      "cobertura": {
       "points": 5,
@@ -21163,79 +21003,81 @@
    }
   },
   {
-   "id": "op_7cec83e49e73",
-   "title": "Alcaldía de Barranquilla amplía el plazo para participar en el Portafolio de Estímulos del Carnaval 2027",
-   "summary": "La convocatoria respalda iniciativas de creación, circulación y salvaguarda de las tradiciones de la fiesta.",
+   "id": "op_275d8d7869fd",
+   "title": "Alcaldía de Bogotá abre convocatoria para 500 cupos en formación digital e inteligencia artificial a través de la Agencia Atenea",
+   "summary": "Convocatoria de Atenea ofrece 500 cupos gratuitos en Bogotá para cursos en IA, marketing digital y atención al cliente. Inscríbete ya.",
    "section": "estado",
-   "category": "cultura",
+   "category": "convocatorias",
    "tags": [
-    "Cultura y estímulos"
+    "Convocatorias públicas"
    ],
    "mechanics": [],
    "kind": "Programa público",
    "organizer": {
-    "name": "Organizador no identificado",
-    "type": "desconocido",
-    "domain": null,
-    "known": false
+    "name": "Alcaldía de Bogotá",
+    "type": "gobierno",
+    "domain": "bogota.gov.co",
+    "known": true
    },
    "prize": {
     "description": null,
     "value_cop": null,
     "value_text": null,
     "value_source": null,
-    "winners": null,
+    "winners": 500,
     "odds_text": null
    },
    "cost": {
     "type": "gratis_registro",
     "label": "Gratis con registro",
     "free": true,
-    "certainty": "inferido",
-    "requires_purchase": null,
+    "certainty": "explicito",
+    "requires_purchase": false,
     "requires_registration": true,
-    "requires_social": false,
-    "requires_activity": false,
+    "requires_social": true,
+    "requires_activity": true,
     "requires_subscription": false,
     "requires_deposit": false,
     "purchase_threshold_text": null,
     "notes": [
-     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
+     "La fuente lo indica: «sin costo».",
+     "Pide interactuar en redes sociales (seguir, comentar o etiquetar)."
     ]
    },
    "eligibility": {
     "who": null,
-    "min_age": null,
-    "age_text": null,
-    "coverage": "regional",
+    "min_age": 18,
+    "age_text": "mayores de 18 años",
+    "coverage": "bogota",
     "cities": [
-     "Barranquilla",
-     "Montería"
+     "Bogotá"
     ]
    },
-   "requirements": [],
+   "requirements": [
+    "El proceso se adelanta exclusivamente en la plataforma www.agenciaatenea.gov.co/convocatorias, donde se encuentran los requisitos, documentos y pasos para postularse antes del 20 de diciembre de 2026, a las 11:59 p."
+   ],
    "documents": [],
    "steps": [],
    "steps_source": null,
    "dates": {
-    "published": "2026-12-11T10:31:21-05:00",
+    "published": "2026-12-13T12:06:26-05:00",
     "start": null,
-    "end": "2026-12-16",
+    "end": "2026-12-20",
     "draw": null
    },
    "status": "activa",
    "gov": {
     "program_status": "abierta",
-    "entity": "Organizador no identificado"
+    "entity": "Alcaldía de Bogotá"
    },
    "offer": null,
    "verification": {
     "status": "pendiente",
     "reasons": [
-     "Organizador no identificado con certeza."
+     "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-16T02:04:26-05:00",
-    "link_ok": true,
+    "checked_at": "2026-12-15T07:51:28-05:00",
+    "link_ok": null,
     "official_domain": false,
     "terms_found": false,
     "link_failures": 0
@@ -21246,31 +21088,31 @@
     "sensitive_data_warning": false
    },
    "urls": {
-    "source": "https://www.elheraldo.co/sociedad/2026/12/11/alcaldia-de-barranquilla-amplia-el-plazo-para-participar-en-el-portafolio-de-estimulos-del-carnaval-2027/",
+    "source": "https://www.pulzo.com/nacion/bogota/convocatoria-bogota-500-cupos-gratis-en-cursos-de-inteligencia-artificial-de-la-agencia-atenea-PP5378868A",
     "participate": null,
     "terms": null,
     "official": null,
-    "image": "https://www.elheraldo.co/resizer/v2/XFS4JXNEWNGJHHMKPWC766YNNU.jpeg?smart=true&auth=e736c05e96d445ffa7003b294fbe9452136ee5b48acd024ca96494b5cb97917b&width=1200&height=675"
+    "image": "https://d2yoo3qu6vrk5d.cloudfront.net/pulzo-lite/images-resized/PP5378868A-h-o.jpg"
    },
    "sources": [
     {
-     "url": "https://www.elheraldo.co/sociedad/2026/12/11/alcaldia-de-barranquilla-amplia-el-plazo-para-participar-en-el-portafolio-de-estimulos-del-carnaval-2027/",
-     "name": "El Heraldo (feed)",
+     "url": "https://www.pulzo.com/nacion/bogota/convocatoria-bogota-500-cupos-gratis-en-cursos-de-inteligencia-artificial-de-la-agencia-atenea-PP5378868A",
+     "name": "Noticias · Alcaldía de Bogotá beneficios",
      "type": "news",
-     "seen_at": "2026-12-11T18:44:36-05:00"
+     "seen_at": "2026-12-15T07:51:28-05:00"
     }
    ],
    "language": "es",
    "translated": false,
    "extraction": {
     "method": "heuristica",
-    "relevance": 0.98,
+    "relevance": 1.0,
     "model": null
    },
-   "discovered_at": "2026-12-11T18:44:36-05:00",
-   "updated_at": "2026-12-11T18:44:36-05:00",
-   "last_verified": "2026-12-16T02:04:26-05:00",
-   "last_seen": "2026-12-12T09:58:04-05:00",
+   "discovered_at": "2026-12-15T07:51:28-05:00",
+   "updated_at": "2026-12-15T07:51:28-05:00",
+   "last_verified": "2026-12-15T07:51:28-05:00",
+   "last_seen": "2026-12-17T03:35:44-05:00",
    "history": [],
    "priority": {
     "score": 65,
@@ -21287,19 +21129,19 @@
       "note": "gratis_registro"
      },
      "facilidad": {
-      "points": 13,
+      "points": 8,
       "max": 15,
-      "note": "registro"
+      "note": "registro, actividad, redes sociales"
      },
      "vigencia": {
       "points": 9,
       "max": 10,
-      "note": "vence en 0 día(s): revisar ya"
+      "note": "vence en 3 día(s): revisar ya"
      },
      "cobertura": {
-      "points": 5,
+      "points": 10,
       "max": 10,
-      "note": "regional"
+      "note": "bogota"
      },
      "credibilidad": {
       "points": 6,
@@ -21486,6 +21328,168 @@
       "points": 10,
       "max": 10,
       "note": "nacional"
+     },
+     "credibilidad": {
+      "points": 6,
+      "max": 10,
+      "note": "pendiente"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_d09245104172",
+   "title": "Bogotá abre 500 cupos gratuitos para estudiar inteligencia artificial aplicada al trabajo",
+   "summary": "Con el propósito de cerrar brechas digitales y preparar a la ciudadanía para las nuevas demandas del mercado laboral, la Alcaldía Mayor de Bogotá",
+   "section": "estado",
+   "category": "empleo",
+   "tags": [
+    "Empleo"
+   ],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Bogotá",
+    "type": "desconocido",
+    "domain": null,
+    "known": false
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": 500,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "explicito",
+    "requires_purchase": false,
+    "requires_registration": true,
+    "requires_social": false,
+    "requires_activity": true,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "La fuente lo indica: «sin costo»."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": 18,
+    "age_text": "mayores de 18 años",
+    "coverage": "bogota",
+    "cities": [
+     "Bogotá"
+    ]
+   },
+   "requirements": [
+    "Esta oferta educativa está dirigida a quienes deseen prepararse para los actuales desafíos del mercado laboral, priorizando el desarrollo de habilidades en inteligencia artificial y su aplicación en el sector servicios.",
+    "Para participar, es indispensable cumplir ciertos requisitos:",
+    "Quienes se postulen deben contar con acceso a internet y un dispositivo para cursar la formación virtual.",
+    "Es fundamental verificar que cumplen con los requisitos mencionados y diligenciar el proceso de inscripción dentro de las fechas establecidas."
+   ],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-06T11:35:05-05:00",
+    "start": "2026-11-23",
+    "end": "2026-12-20",
+    "draw": null
+   },
+   "status": "activa",
+   "gov": {
+    "program_status": "abierta",
+    "entity": "Bogotá"
+   },
+   "offer": null,
+   "verification": {
+    "status": "pendiente",
+    "reasons": [
+     "Organizador no identificado con certeza."
+    ],
+    "checked_at": "2026-12-14T09:25:24-05:00",
+    "link_ok": true,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.diariodelsur.com.co/noticias/bogota-abre-500-cupos-gratuitos-para-estudiar-inteligencia-artificial-aplicada-al-trabajo",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://gec.hsbnoticias.com/uploads/articles/b6436a75-641d-490d-a931-e87387ef8d3a.webp"
+   },
+   "sources": [
+    {
+     "url": "https://www.pulzo.com/nacion/bogota/convocatoria-talento-capital-formacion-10-1-en-bogota-500-cupos-en-ia-y-habilidades-digitales-PP5366406A",
+     "name": "Noticias · Alcaldía de Bogotá beneficios",
+     "type": "news",
+     "seen_at": "2026-11-27T21:48:12-05:00"
+    },
+    {
+     "url": "https://www.diariodelsur.com.co/noticias/bogota-abre-500-cupos-gratuitos-para-estudiar-inteligencia-artificial-aplicada-al-trabajo",
+     "name": "Noticias · Alcaldía de Bogotá beneficios",
+     "type": "news",
+     "seen_at": "2026-12-07T10:38:49-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 0.61,
+    "model": null
+   },
+   "discovered_at": "2026-11-27T21:48:12-05:00",
+   "updated_at": "2026-11-27T21:48:12-05:00",
+   "last_verified": "2026-12-14T09:25:24-05:00",
+   "last_seen": "2026-12-09T16:20:57-05:00",
+   "history": [],
+   "priority": {
+    "score": 65,
+    "level": "media",
+    "breakdown": {
+     "valor": {
+      "points": 9,
+      "max": 25,
+      "note": "valor no publicado"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 8,
+      "max": 15,
+      "note": "registro, actividad"
+     },
+     "vigencia": {
+      "points": 9,
+      "max": 10,
+      "note": "vence en 3 día(s): revisar ya"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "bogota"
      },
      "credibilidad": {
       "points": 6,
@@ -21799,7 +21803,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (6 días restantes)"
+      "note": "vigente (5 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -22441,7 +22445,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (28 días restantes)"
+      "note": "vigente (27 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -22569,7 +22573,7 @@
    "discovered_at": "2026-12-16T20:30:20-05:00",
    "updated_at": "2026-12-16T20:30:20-05:00",
    "last_verified": "2026-12-16T20:30:20-05:00",
-   "last_seen": "2026-12-16T20:30:20-05:00",
+   "last_seen": "2026-12-17T03:35:44-05:00",
    "history": [],
    "priority": {
     "score": 64,
@@ -22593,160 +22597,7 @@
      "vigencia": {
       "points": 9,
       "max": 10,
-      "note": "vence en 2 día(s): revisar ya"
-     },
-     "cobertura": {
-      "points": 5,
-      "max": 10,
-      "note": "regional"
-     },
-     "credibilidad": {
-      "points": 6,
-      "max": 10,
-      "note": "pendiente"
-     },
-     "claridad": {
-      "points": 1,
-      "max": 5,
-      "note": "sin términos enlazados"
-     }
-    }
-   }
-  },
-  {
-   "id": "op_82b2963dcb67",
-   "title": "MinVivienda abre nueva convocatoria para viviendas de damnificados por terremoto",
-   "summary": "El Gobierno busca ampliar la oferta habitacional para los hogares afectados por el sismo del 10 de agosto. Los constructores podrán postular proyectos VIS ...",
-   "section": "estado",
-   "category": "convocatorias",
-   "tags": [
-    "Convocatorias públicas"
-   ],
-   "mechanics": [],
-   "kind": "Programa público",
-   "organizer": {
-    "name": "Ministerio de Vivienda",
-    "type": "gobierno",
-    "domain": "minvivienda.gov.co",
-    "known": true
-   },
-   "prize": {
-    "description": null,
-    "value_cop": null,
-    "value_text": null,
-    "value_source": null,
-    "winners": null,
-    "odds_text": null
-   },
-   "cost": {
-    "type": "gratis_registro",
-    "label": "Gratis con registro",
-    "free": true,
-    "certainty": "inferido",
-    "requires_purchase": null,
-    "requires_registration": true,
-    "requires_social": false,
-    "requires_activity": false,
-    "requires_subscription": false,
-    "requires_deposit": false,
-    "purchase_threshold_text": null,
-    "notes": [
-     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
-    ]
-   },
-   "eligibility": {
-    "who": null,
-    "min_age": null,
-    "age_text": null,
-    "coverage": "regional",
-    "cities": []
-   },
-   "requirements": [
-    "La convocatoria está dirigida a iniciativas cuyas fechas de terminación estén previstas para los próximos tres, seis, nueve y 12 meses, con el objetivo de ampliar la disponibilidad de inmuebles para las familias…",
-    "Actualmente, la entidad revisa el cumplimiento de los requisitos establecidos y, en caso de solicitar subsanaciones, los participantes tendrán plazo hasta el 16 de diciembre para realizarlas.",
-    "del 12 de diciembre, fecha límite para completar el proceso de inscripción y entrar en la etapa de verificación de requisitos."
-   ],
-   "documents": [],
-   "steps": [],
-   "steps_source": null,
-   "dates": {
-    "published": "2026-12-11T15:01:26-05:00",
-    "start": "2026-08-10",
-    "end": "2026-12-16",
-    "draw": null
-   },
-   "status": "activa",
-   "gov": {
-    "program_status": "abierta",
-    "entity": "Ministerio de Vivienda"
-   },
-   "offer": null,
-   "verification": {
-    "status": "pendiente",
-    "reasons": [
-     "Falta confirmar condiciones en la página oficial."
-    ],
-    "checked_at": "2026-12-16T02:04:25-05:00",
-    "link_ok": true,
-    "official_domain": false,
-    "terms_found": false,
-    "link_failures": 0
-   },
-   "risk": {
-    "level": "bajo",
-    "flags": [],
-    "sensitive_data_warning": false
-   },
-   "urls": {
-    "source": "https://www.larepublica.co/economia/minvivienda-abre-nueva-convocatoria-para-viviendas-de-damnificados-por-terremoto-4545060",
-    "participate": null,
-    "terms": null,
-    "official": null,
-    "image": "https://img.lalr.co/cms/2026/12/11150107/FOTO.png?size=xl&ratio=r40_21&f=jpg"
-   },
-   "sources": [
-    {
-     "url": "https://www.larepublica.co/economia/minvivienda-abre-nueva-convocatoria-para-viviendas-de-damnificados-por-terremoto-4545060",
-     "name": "La República (feed)",
-     "type": "news",
-     "seen_at": "2026-12-11T18:44:35-05:00"
-    }
-   ],
-   "language": "es",
-   "translated": false,
-   "extraction": {
-    "method": "heuristica",
-    "relevance": 1.0,
-    "model": null
-   },
-   "discovered_at": "2026-12-11T18:44:35-05:00",
-   "updated_at": "2026-12-11T18:44:35-05:00",
-   "last_verified": "2026-12-16T02:04:25-05:00",
-   "last_seen": "2026-12-12T09:58:04-05:00",
-   "history": [],
-   "priority": {
-    "score": 64,
-    "level": "media",
-    "breakdown": {
-     "valor": {
-      "points": 9,
-      "max": 25,
-      "note": "valor no publicado"
-     },
-     "gratuidad": {
-      "points": 22,
-      "max": 25,
-      "note": "gratis_registro"
-     },
-     "facilidad": {
-      "points": 12,
-      "max": 15,
-      "note": "registro"
-     },
-     "vigencia": {
-      "points": 9,
-      "max": 10,
-      "note": "vence en 0 día(s): revisar ya"
+      "note": "vence en 1 día(s): revisar ya"
      },
      "cobertura": {
       "points": 5,
@@ -23226,7 +23077,7 @@
      "vigencia": {
       "points": 9,
       "max": 10,
-      "note": "vence en 1 día(s): revisar ya"
+      "note": "vence en 0 día(s): revisar ya"
      },
      "cobertura": {
       "points": 5,
@@ -24097,7 +23948,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-13T18:58:31-05:00",
+    "checked_at": "2026-12-17T03:36:03-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -24132,7 +23983,7 @@
    },
    "discovered_at": "2026-11-21T15:41:33-05:00",
    "updated_at": "2026-11-21T15:41:33-05:00",
-   "last_verified": "2026-12-13T18:58:31-05:00",
+   "last_verified": "2026-12-17T03:36:03-05:00",
    "last_seen": "2026-11-22T07:43:01-05:00",
    "history": [],
    "priority": {
@@ -24622,7 +24473,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (219 días restantes)"
+      "note": "vigente (218 días restantes)"
      },
      "cobertura": {
       "points": 6,
@@ -24864,7 +24715,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-13T18:58:14-05:00",
+    "checked_at": "2026-12-17T03:35:51-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -24899,7 +24750,7 @@
    },
    "discovered_at": "2026-11-27T21:48:11-05:00",
    "updated_at": "2026-11-27T21:48:11-05:00",
-   "last_verified": "2026-12-13T18:58:14-05:00",
+   "last_verified": "2026-12-17T03:35:51-05:00",
    "last_seen": "2026-11-28T08:12:55-05:00",
    "history": [],
    "priority": {
@@ -25013,7 +24864,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-13T18:58:39-05:00",
+    "checked_at": "2026-12-17T03:36:09-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -25048,7 +24899,7 @@
    },
    "discovered_at": "2026-11-20T16:55:52-05:00",
    "updated_at": "2026-11-20T16:55:52-05:00",
-   "last_verified": "2026-12-13T18:58:39-05:00",
+   "last_verified": "2026-12-17T03:36:09-05:00",
    "last_seen": "2026-11-20T16:55:52-05:00",
    "history": [],
    "priority": {
@@ -25160,7 +25011,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-13T18:58:25-05:00",
+    "checked_at": "2026-12-17T03:35:57-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -25195,7 +25046,7 @@
    },
    "discovered_at": "2026-11-27T21:48:14-05:00",
    "updated_at": "2026-11-27T21:48:14-05:00",
-   "last_verified": "2026-12-13T18:58:25-05:00",
+   "last_verified": "2026-12-17T03:35:57-05:00",
    "last_seen": "2026-11-27T21:48:14-05:00",
    "history": [],
    "priority": {
@@ -25514,7 +25365,7 @@
    "discovered_at": "2026-12-16T20:30:20-05:00",
    "updated_at": "2026-12-16T20:30:20-05:00",
    "last_verified": "2026-12-16T20:30:20-05:00",
-   "last_seen": "2026-12-16T20:30:20-05:00",
+   "last_seen": "2026-12-17T03:35:44-05:00",
    "history": [],
    "priority": {
     "score": 60,
@@ -25703,7 +25554,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (9 días restantes)"
+      "note": "vigente (8 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -25945,7 +25796,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-13T18:58:16-05:00",
+    "checked_at": "2026-12-17T03:35:52-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -25980,7 +25831,7 @@
    },
    "discovered_at": "2026-11-27T21:48:11-05:00",
    "updated_at": "2026-11-27T21:48:11-05:00",
-   "last_verified": "2026-12-13T18:58:16-05:00",
+   "last_verified": "2026-12-17T03:35:52-05:00",
    "last_seen": "2026-11-28T08:12:55-05:00",
    "history": [
     {
@@ -26154,7 +26005,7 @@
    "discovered_at": "2026-11-18T16:18:58-05:00",
    "updated_at": "2026-12-04T20:06:29-05:00",
    "last_verified": "2026-12-16T20:30:34-05:00",
-   "last_seen": "2026-12-16T20:30:19-05:00",
+   "last_seen": "2026-12-17T03:35:44-05:00",
    "history": [
     {
      "at": "2026-12-04T20:06:29-05:00",
@@ -26275,7 +26126,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-13T18:58:26-05:00",
+    "checked_at": "2026-12-17T03:35:57-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -26310,7 +26161,7 @@
    },
    "discovered_at": "2026-11-19T08:25:50-05:00",
    "updated_at": "2026-11-19T08:25:50-05:00",
-   "last_verified": "2026-12-13T18:58:26-05:00",
+   "last_verified": "2026-12-17T03:35:57-05:00",
    "last_seen": "2026-11-19T08:25:50-05:00",
    "history": [],
    "priority": {
@@ -26446,7 +26297,7 @@
      "Tiene términos y condiciones consultables.",
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-13T18:58:44-05:00",
+    "checked_at": "2026-12-17T03:36:13-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": true,
@@ -26481,7 +26332,7 @@
    },
    "discovered_at": "2026-11-26T18:06:32-05:00",
    "updated_at": "2026-11-26T18:06:32-05:00",
-   "last_verified": "2026-12-13T18:58:44-05:00",
+   "last_verified": "2026-12-17T03:36:13-05:00",
    "last_seen": "2026-11-27T14:35:38-05:00",
    "history": [],
    "priority": {
@@ -26963,7 +26814,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (7 días restantes)"
+      "note": "vigente (6 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -27267,7 +27118,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (74 días restantes)"
+      "note": "vigente (73 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -27454,6 +27305,163 @@
    }
   },
   {
+   "id": "op_399ba7c90acc",
+   "title": "Concurso docente 2026: abiertas las inscripciones para las vacantes reservadas a personas con discapacidad",
+   "summary": "Las personas con discapacidad que aspiran a uno de los empleos reservados del concurso de méritos para docentes y directivos docentes del sector oficial ya…",
+   "section": "concursos",
+   "category": "otros_premios",
+   "tags": [
+    "Convocatorias públicas",
+    "Empleo"
+   ],
+   "mechanics": [
+    "trivia"
+   ],
+   "kind": "Concurso",
+   "organizer": {
+    "name": "Organizador no identificado",
+    "type": "desconocido",
+    "domain": null,
+    "known": false
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_actividad",
+    "label": "Gratis con actividad",
+    "free": true,
+    "certainty": "explicito",
+    "requires_purchase": false,
+    "requires_registration": true,
+    "requires_social": false,
+    "requires_activity": true,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "La fuente lo indica: «sin costo»."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "regional",
+    "cities": [
+     "Bogotá",
+     "Medellín",
+     "Envigado",
+     "Riohacha"
+    ]
+   },
+   "requirements": [
+    "Tras la inscripción vendrán la verificación de requisitos mínimos y las pruebas escritas, previstas para el segundo semestre de 2027.",
+    "La CNSC recomienda a los aspirantes revisar en SIMO los requisitos de cada empleo antes de inscribirse."
+   ],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-11-28T10:34:09-05:00",
+    "start": "2026-11-06",
+    "end": "2027-01-15",
+    "draw": null
+   },
+   "status": "activa",
+   "gov": null,
+   "offer": null,
+   "verification": {
+    "status": "pendiente",
+    "reasons": [
+     "Organizador no identificado con certeza."
+    ],
+    "checked_at": "2026-12-17T03:35:44-05:00",
+    "link_ok": null,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://ifmnoticias.com/educacion/concurso-docente-2026-abiertas-las-inscripciones-para-las-vacantes-reservadas-a-/",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://storage.googleapis.com/ifmnoticias-media/articles/ai-edited/edited-1795879937598.webp"
+   },
+   "sources": [
+    {
+     "url": "https://ifmnoticias.com/educacion/concurso-docente-2026-abiertas-las-inscripciones-para-las-vacantes-reservadas-a-/",
+     "name": "Noticias · Familia concursos",
+     "type": "news",
+     "seen_at": "2026-12-17T03:35:44-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2026-12-17T03:35:44-05:00",
+   "updated_at": "2026-12-17T03:35:44-05:00",
+   "last_verified": "2026-12-17T03:35:44-05:00",
+   "last_seen": "2026-12-17T03:35:44-05:00",
+   "history": [],
+   "priority": {
+    "score": 58,
+    "level": "media",
+    "breakdown": {
+     "valor": {
+      "points": 9,
+      "max": 25,
+      "note": "valor no publicado"
+     },
+     "gratuidad": {
+      "points": 18,
+      "max": 25,
+      "note": "gratis_actividad"
+     },
+     "facilidad": {
+      "points": 9,
+      "max": 15,
+      "note": "registro, actividad"
+     },
+     "vigencia": {
+      "points": 10,
+      "max": 10,
+      "note": "vigente (29 días restantes)"
+     },
+     "cobertura": {
+      "points": 5,
+      "max": 10,
+      "note": "regional"
+     },
+     "credibilidad": {
+      "points": 6,
+      "max": 10,
+      "note": "pendiente"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
    "id": "op_4e6b1b776438",
    "title": "La Danza de los Millones vuelve esta noche con Laura Acuña: cómo inscribirse gratis y quién recibe la llamada",
    "summary": "Laura Acuña regresa con La Danza de los Millones a Caracol. Conoce cómo inscribirte gratis y tener la oportunidad de ganar hasta $120 millones",
@@ -27562,7 +27570,7 @@
    "discovered_at": "2026-12-16T20:30:21-05:00",
    "updated_at": "2026-12-16T20:30:21-05:00",
    "last_verified": "2026-12-16T20:30:21-05:00",
-   "last_seen": "2026-12-16T20:30:21-05:00",
+   "last_seen": "2026-12-17T03:35:44-05:00",
    "history": [],
    "priority": {
     "score": 58,
@@ -27883,7 +27891,7 @@
    "discovered_at": "2026-11-18T16:18:40-05:00",
    "updated_at": "2026-11-18T16:18:40-05:00",
    "last_verified": "2026-12-14T09:25:31-05:00",
-   "last_seen": "2026-12-16T20:30:19-05:00",
+   "last_seen": "2026-12-17T03:35:44-05:00",
    "history": [],
    "priority": {
     "score": 57,
@@ -27907,7 +27915,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (15 días restantes)"
+      "note": "vigente (14 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -28509,7 +28517,7 @@
    "discovered_at": "2026-11-18T16:18:39-05:00",
    "updated_at": "2026-11-18T16:18:39-05:00",
    "last_verified": "2026-12-14T09:25:30-05:00",
-   "last_seen": "2026-12-16T20:30:19-05:00",
+   "last_seen": "2026-12-17T03:35:44-05:00",
    "history": [],
    "priority": {
     "score": 57,
@@ -28533,7 +28541,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (15 días restantes)"
+      "note": "vigente (14 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -29006,7 +29014,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (14 días restantes)"
+      "note": "vigente (13 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -29105,11 +29113,11 @@
      "El enlace pertenece a un dominio oficial del organizador.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-13T01:32:33-05:00",
-    "link_ok": true,
+    "checked_at": "2026-12-17T03:35:49-05:00",
+    "link_ok": false,
     "official_domain": true,
     "terms_found": false,
-    "link_failures": 0
+    "link_failures": 1
    },
    "risk": {
     "level": "bajo",
@@ -29140,7 +29148,7 @@
    },
    "discovered_at": "2026-11-20T08:04:55-05:00",
    "updated_at": "2026-11-20T08:04:55-05:00",
-   "last_verified": "2026-12-13T01:32:33-05:00",
+   "last_verified": "2026-12-17T03:35:49-05:00",
    "last_seen": "2026-11-21T15:41:32-05:00",
    "history": [],
    "priority": {
@@ -29165,7 +29173,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (13 días restantes)"
+      "note": "vigente (12 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -29262,7 +29270,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-13T18:58:39-05:00",
+    "checked_at": "2026-12-17T03:36:09-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -29297,7 +29305,7 @@
    },
    "discovered_at": "2026-11-21T15:41:36-05:00",
    "updated_at": "2026-11-21T15:41:36-05:00",
-   "last_verified": "2026-12-13T18:58:39-05:00",
+   "last_verified": "2026-12-17T03:36:09-05:00",
    "last_seen": "2026-11-21T15:41:36-05:00",
    "history": [],
    "priority": {
@@ -29470,7 +29478,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (9 días restantes)"
+      "note": "vigente (8 días restantes)"
      },
      "cobertura": {
       "points": 6,
@@ -29552,7 +29560,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-13T18:58:27-05:00",
+    "checked_at": "2026-12-17T03:35:58-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -29587,7 +29595,7 @@
    },
    "discovered_at": "2026-11-23T22:00:24-05:00",
    "updated_at": "2026-11-23T22:00:24-05:00",
-   "last_verified": "2026-12-13T18:58:27-05:00",
+   "last_verified": "2026-12-17T03:35:58-05:00",
    "last_seen": "2026-11-23T22:00:24-05:00",
    "history": [],
    "priority": {
@@ -29612,7 +29620,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (511 días restantes)"
+      "note": "vigente (510 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -29786,168 +29794,6 @@
      },
      "claridad": {
       "points": 1,
-      "max": 5,
-      "note": "sin términos enlazados"
-     }
-    }
-   }
-  },
-  {
-   "id": "op_9bc664462026",
-   "title": "Nequi pone la diferencia",
-   "summary": "¡Recibe hasta $20.000 por transferir desde PayPal a Nequi! Si recibiste una invitación para participar, haz una transferencia exitosa de mínimo USD 150 en una sola operación y Nequi te abonará la diferencia.",
-   "section": "concursos",
-   "category": "dinero",
-   "tags": [
-    "Descuentos bancarios"
-   ],
-   "kind": "Concurso",
-   "organizer": {
-    "name": "Nequi",
-    "type": "billetera",
-    "domain": "nequi.com.co",
-    "known": true
-   },
-   "prize": {
-    "description": null,
-    "value_cop": 1000000,
-    "value_text": "$1.000.000",
-    "value_source": "pagina_oficial",
-    "winners": null,
-    "odds_text": null
-   },
-   "cost": {
-    "type": "requiere_compra",
-    "label": "Requiere compra",
-    "free": false,
-    "certainty": "explicito",
-    "requires_purchase": true,
-    "requires_registration": false,
-    "requires_social": false,
-    "requires_activity": false,
-    "requires_subscription": false,
-    "requires_deposit": false,
-    "purchase_threshold_text": "$200.000",
-    "notes": [
-     "La fuente indica condición de compra: «monto mínimo».",
-     "Monto mínimo mencionado: $200.000."
-    ]
-   },
-   "eligibility": {
-    "who": null,
-    "min_age": 18,
-    "age_text": "mayores de 18 años",
-    "coverage": "nacional",
-    "cities": [
-     "Medellín"
-    ]
-   },
-   "requirements": [
-    "Podrán participar en la Campaña, las personas que cumplan con los siguientes requisitos, además de cualquier otro(s) establecido(s) en estos TyC (en adelante los “Participantes”).",
-    "Ser mayores de 18 años y contar con capacidad legal para participar en la Campaña.",
-    "Tener una cuenta de ahorros o depósito de bajo monto en Nequi activo durante la Vigencia de la Campaña.",
-    "Los Participantes deberán:",
-    "No podrán participar los usuarios Nequi que tengan su depósito o cuenta Nequi bloqueada, embargada, o estén en mora por cualquier obligación a favor del Organizador o hayan incumplido un contrato con el Organizador.",
-    "No podrán participar los usuarios Nequi que tengan una relación laboral con el Organizador de forma directa o indirecta a través de alguno de los proveedores de el Organizador durante la vigencia de la Campaña."
-   ],
-   "documents": [],
-   "steps": [
-    "Recibe la invitación de Nequi para participar en la campaña.",
-    "Durante la vigencia, realiza una transferencia exitosa desde PayPal hacia Nequi por un valor mínimo de USD 150 en una sola operación .",
-    "¡Listo! Nequi validará que cumplas las condiciones y calculará el incentivo que te corresponde."
-   ],
-   "steps_source": "pagina_oficial",
-   "dates": {
-    "published": null,
-    "start": "2024-12-13",
-    "end": "2026-12-16",
-    "draw": null
-   },
-   "status": "activa",
-   "gov": null,
-   "offer": null,
-   "verification": {
-    "status": "pendiente",
-    "reasons": [
-     "El enlace pertenece a un dominio oficial del organizador.",
-     "Proviene de una fuente oficial configurada.",
-     "El enlace respondió correctamente en la última verificación.",
-     "Falta confirmar condiciones en la página oficial."
-    ],
-    "checked_at": "2026-12-15T07:51:35-05:00",
-    "link_ok": true,
-    "official_domain": true,
-    "terms_found": false,
-    "link_failures": 0
-   },
-   "risk": {
-    "level": "bajo",
-    "flags": [],
-    "sensitive_data_warning": false
-   },
-   "urls": {
-    "source": "https://www.nequi.com.co/promociones/nequi-pone-la-diferencia-2",
-    "participate": "https://www.nequi.com.co/promociones/nequi-pone-la-diferencia-2",
-    "terms": null,
-    "official": null,
-    "image": "https://cdn.prod.website-files.com/632b322905e108a14151cbdc/6af78669784a85a76e7982a5_751%20-%20Banner%20web.jpg"
-   },
-   "sources": [
-    {
-     "url": "https://www.nequi.com.co/promociones/nequi-pone-la-diferencia-2",
-     "name": "Nequi · promociones (oficial)",
-     "type": "official",
-     "seen_at": "2026-11-18T16:18:44-05:00"
-    }
-   ],
-   "language": "es",
-   "translated": false,
-   "extraction": {
-    "method": "heuristica",
-    "relevance": 1.0,
-    "model": null
-   },
-   "discovered_at": "2026-11-18T16:18:44-05:00",
-   "updated_at": "2026-11-18T16:18:44-05:00",
-   "last_verified": "2026-12-15T07:51:35-05:00",
-   "last_seen": "2026-11-27T14:35:38-05:00",
-   "history": [],
-   "priority": {
-    "score": 56,
-    "level": "media",
-    "breakdown": {
-     "valor": {
-      "points": 12,
-      "max": 25,
-      "note": "valor publicado 1.000.000 COP"
-     },
-     "gratuidad": {
-      "points": 4,
-      "max": 25,
-      "note": "requiere_compra"
-     },
-     "facilidad": {
-      "points": 12,
-      "max": 15,
-      "note": "pocos requisitos"
-     },
-     "vigencia": {
-      "points": 9,
-      "max": 10,
-      "note": "vence en 0 día(s): revisar ya"
-     },
-     "cobertura": {
-      "points": 10,
-      "max": 10,
-      "note": "nacional"
-     },
-     "credibilidad": {
-      "points": 6,
-      "max": 10,
-      "note": "pendiente"
-     },
-     "claridad": {
-      "points": 3,
       "max": 5,
       "note": "sin términos enlazados"
      }
@@ -30618,7 +30464,7 @@
    "discovered_at": "2026-12-15T07:51:30-05:00",
    "updated_at": "2026-12-15T07:51:30-05:00",
    "last_verified": "2026-12-15T07:51:30-05:00",
-   "last_seen": "2026-12-15T07:51:30-05:00",
+   "last_seen": "2026-12-17T03:35:44-05:00",
    "history": [
     {
      "at": "2026-12-16T02:04:53-05:00",
@@ -31099,7 +30945,7 @@
    "discovered_at": "2026-11-18T16:18:36-05:00",
    "updated_at": "2026-11-28T16:49:59-05:00",
    "last_verified": "2026-12-15T07:51:49-05:00",
-   "last_seen": "2026-12-16T20:30:19-05:00",
+   "last_seen": "2026-12-17T03:35:44-05:00",
    "history": [
     {
      "at": "2026-11-28T16:49:59-05:00",
@@ -31138,7 +30984,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (15 días restantes)"
+      "note": "vigente (14 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -31266,7 +31112,7 @@
    "discovered_at": "2026-11-18T17:21:48-05:00",
    "updated_at": "2026-11-18T17:21:48-05:00",
    "last_verified": "2026-12-16T20:30:23-05:00",
-   "last_seen": "2026-12-16T20:30:19-05:00",
+   "last_seen": "2026-12-17T03:35:44-05:00",
    "history": [],
    "priority": {
     "score": 55,
@@ -31587,7 +31433,7 @@
    "discovered_at": "2026-11-18T16:18:38-05:00",
    "updated_at": "2026-11-18T16:18:38-05:00",
    "last_verified": "2026-12-14T09:25:29-05:00",
-   "last_seen": "2026-12-16T20:30:19-05:00",
+   "last_seen": "2026-12-17T03:35:44-05:00",
    "history": [],
    "priority": {
     "score": 55,
@@ -31611,7 +31457,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (15 días restantes)"
+      "note": "vigente (14 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -31756,7 +31602,7 @@
    "discovered_at": "2026-12-15T07:51:23-05:00",
    "updated_at": "2026-12-15T07:51:23-05:00",
    "last_verified": "2026-12-15T07:51:23-05:00",
-   "last_seen": "2026-12-16T20:30:19-05:00",
+   "last_seen": "2026-12-17T03:35:44-05:00",
    "history": [],
    "priority": {
     "score": 54,
@@ -31780,7 +31626,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (15 días restantes)"
+      "note": "vigente (14 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -31923,7 +31769,7 @@
    "discovered_at": "2026-12-15T07:51:24-05:00",
    "updated_at": "2026-12-15T07:51:24-05:00",
    "last_verified": "2026-12-15T07:51:24-05:00",
-   "last_seen": "2026-12-16T20:30:19-05:00",
+   "last_seen": "2026-12-17T03:35:44-05:00",
    "history": [],
    "priority": {
     "score": 54,
@@ -31947,7 +31793,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (7 días restantes)"
+      "note": "vigente (6 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -32091,7 +31937,7 @@
    "discovered_at": "2026-11-18T16:18:44-05:00",
    "updated_at": "2026-11-18T16:18:44-05:00",
    "last_verified": "2026-12-15T07:51:36-05:00",
-   "last_seen": "2026-12-16T14:02:39-05:00",
+   "last_seen": "2026-12-17T03:35:44-05:00",
    "history": [],
    "priority": {
     "score": 54,
@@ -32436,7 +32282,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (26 días restantes)"
+      "note": "vigente (25 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -32704,7 +32550,7 @@
      "vigencia": {
       "points": 9,
       "max": 10,
-      "note": "vence en 1 día(s): revisar ya"
+      "note": "vence en 0 día(s): revisar ya"
      },
      "cobertura": {
       "points": 10,
@@ -32997,7 +32843,7 @@
    "discovered_at": "2026-12-09T16:20:57-05:00",
    "updated_at": "2026-12-15T07:51:25-05:00",
    "last_verified": "2026-12-15T07:51:25-05:00",
-   "last_seen": "2026-12-16T20:30:19-05:00",
+   "last_seen": "2026-12-17T03:35:44-05:00",
    "history": [
     {
      "at": "2026-12-15T07:51:25-05:00",
@@ -33036,7 +32882,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (8 días restantes)"
+      "note": "vigente (7 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -33177,7 +33023,7 @@
    "discovered_at": "2026-11-18T16:18:37-05:00",
    "updated_at": "2026-11-18T16:18:37-05:00",
    "last_verified": "2026-12-14T09:25:27-05:00",
-   "last_seen": "2026-12-16T20:30:19-05:00",
+   "last_seen": "2026-12-17T03:35:44-05:00",
    "history": [],
    "priority": {
     "score": 53,
@@ -33201,7 +33047,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (111 días restantes)"
+      "note": "vigente (110 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -33462,7 +33308,7 @@
      "El enlace respondió correctamente en la última verificación.",
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-13T18:58:41-05:00",
+    "checked_at": "2026-12-17T03:36:10-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -33497,7 +33343,7 @@
    },
    "discovered_at": "2026-11-26T18:06:31-05:00",
    "updated_at": "2026-11-26T18:06:31-05:00",
-   "last_verified": "2026-12-13T18:58:41-05:00",
+   "last_verified": "2026-12-17T03:36:10-05:00",
    "last_seen": "2026-12-14T09:25:12-05:00",
    "history": [
     {
@@ -33530,7 +33376,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (76 días restantes)"
+      "note": "vigente (75 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -33614,7 +33460,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-13T18:58:45-05:00",
+    "checked_at": "2026-12-17T03:36:13-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -33649,7 +33495,7 @@
    },
    "discovered_at": "2026-11-20T16:55:49-05:00",
    "updated_at": "2026-11-20T16:55:49-05:00",
-   "last_verified": "2026-12-13T18:58:45-05:00",
+   "last_verified": "2026-12-17T03:36:13-05:00",
    "last_seen": "2026-11-20T22:17:32-05:00",
    "history": [],
    "priority": {
@@ -33808,7 +33654,7 @@
    "discovered_at": "2026-12-16T20:30:20-05:00",
    "updated_at": "2026-12-16T20:30:20-05:00",
    "last_verified": "2026-12-16T20:30:20-05:00",
-   "last_seen": "2026-12-16T20:30:20-05:00",
+   "last_seen": "2026-12-17T03:35:44-05:00",
    "history": [],
    "priority": {
     "score": 52,
@@ -33955,7 +33801,7 @@
    "discovered_at": "2026-12-15T07:51:28-05:00",
    "updated_at": "2026-12-15T07:51:28-05:00",
    "last_verified": "2026-12-15T07:51:28-05:00",
-   "last_seen": "2026-12-16T20:30:19-05:00",
+   "last_seen": "2026-12-17T03:35:44-05:00",
    "history": [],
    "priority": {
     "score": 51,
@@ -33979,7 +33825,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (75 días restantes)"
+      "note": "vigente (74 días restantes)"
      },
      "cobertura": {
       "points": 6,
@@ -34416,7 +34262,7 @@
    "discovered_at": "2026-12-16T02:04:21-05:00",
    "updated_at": "2026-12-16T02:04:21-05:00",
    "last_verified": "2026-12-16T02:04:21-05:00",
-   "last_seen": "2026-12-16T20:30:19-05:00",
+   "last_seen": "2026-12-17T03:35:44-05:00",
    "history": [],
    "priority": {
     "score": 51,
@@ -34523,7 +34369,7 @@
      "Tiene términos y condiciones consultables.",
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-13T18:58:29-05:00",
+    "checked_at": "2026-12-17T03:36:01-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": true,
@@ -34558,7 +34404,7 @@
    },
    "discovered_at": "2026-11-25T06:29:00-05:00",
    "updated_at": "2026-11-25T06:29:00-05:00",
-   "last_verified": "2026-12-13T18:58:29-05:00",
+   "last_verified": "2026-12-17T03:36:01-05:00",
    "last_seen": "2026-12-08T00:11:09-05:00",
    "history": [],
    "priority": {
@@ -34750,7 +34596,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (105 días restantes)"
+      "note": "vigente (104 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -35127,7 +34973,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-13T18:58:43-05:00",
+    "checked_at": "2026-12-17T03:36:11-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -35162,7 +35008,7 @@
    },
    "discovered_at": "2026-12-10T05:32:59-05:00",
    "updated_at": "2026-12-10T05:32:59-05:00",
-   "last_verified": "2026-12-13T18:58:43-05:00",
+   "last_verified": "2026-12-17T03:36:11-05:00",
    "last_seen": "2026-12-10T05:32:59-05:00",
    "history": [],
    "priority": {
@@ -35198,161 +35044,6 @@
       "points": 2,
       "max": 10,
       "note": "no_verificable"
-     },
-     "claridad": {
-      "points": 1,
-      "max": 5,
-      "note": "sin términos enlazados"
-     }
-    }
-   }
-  },
-  {
-   "id": "op_244976a8efa6",
-   "title": "Shakira participará en el America Business Forum de Miami junto al músico will.i.am",
-   "summary": "La artista tendrá a cargo un coloquio sobre su trayectoria artística, su influencia cultural y especialmente su labor filantrópica, moderada por el músico y empresario tecnológico estadounidense will.i.am.",
-   "section": "bonos",
-   "category": "otros_beneficios",
-   "tags": [
-    "Viajes"
-   ],
-   "mechanics": [],
-   "kind": "Beneficio",
-   "organizer": {
-    "name": "Organizador no identificado",
-    "type": "desconocido",
-    "domain": null,
-    "known": false
-   },
-   "prize": {
-    "description": null,
-    "value_cop": null,
-    "value_text": null,
-    "value_source": null,
-    "winners": 4,
-    "odds_text": null
-   },
-   "cost": {
-    "type": "desconocido",
-    "label": "Costo sin confirmar",
-    "free": false,
-    "certainty": "desconocido",
-    "requires_purchase": null,
-    "requires_registration": false,
-    "requires_social": false,
-    "requires_activity": false,
-    "requires_subscription": false,
-    "requires_deposit": false,
-    "purchase_threshold_text": null,
-    "notes": []
-   },
-   "eligibility": {
-    "who": null,
-    "min_age": null,
-    "age_text": null,
-    "coverage": "regional",
-    "cities": [
-     "Barranquilla"
-    ]
-   },
-   "requirements": [
-    "En su primera edición en Estados Unidos, celebrada también en Miami en 2025, participaron el presidente estadounidense, Donald Trump;",
-    "los tenistas Serena Williams y Rafael Nadal, y el presidente de la FIFA, Gianni Infantino, entre otras personalidades."
-   ],
-   "documents": [],
-   "steps": [],
-   "steps_source": null,
-   "dates": {
-    "published": "2026-11-30T13:36:21-05:00",
-    "start": "2026-12-17",
-    "end": null,
-    "draw": null
-   },
-   "status": "proxima",
-   "gov": null,
-   "offer": null,
-   "verification": {
-    "status": "pendiente",
-    "reasons": [
-     "Organizador no identificado con certeza."
-    ],
-    "checked_at": "2026-12-16T14:03:01-05:00",
-    "link_ok": true,
-    "official_domain": false,
-    "terms_found": false,
-    "link_failures": 0
-   },
-   "risk": {
-    "level": "bajo",
-    "flags": [],
-    "sensitive_data_warning": false
-   },
-   "urls": {
-    "source": "https://www.elheraldo.co/entretenimiento/famosos/2026/11/30/shakira-participara-en-el-america-business-forum-de-miami-junto-al-musico-william/",
-    "participate": null,
-    "terms": null,
-    "official": null,
-    "image": "https://www.elheraldo.co/resizer/v2/TGQS6UHBO5HYNACUBD6AW5HHDU.jpeg?smart=true&auth=7935c2012ff5e264208ee32ed435814e33742af3dde31fd7e93f7b30494ae005&width=1200&height=675"
-   },
-   "sources": [
-    {
-     "url": "https://www.eluniversal.com.co/farandula/2026/11/30/shakira-participara-en-el-america-business-forum-de-miami-junto-al-musico-william/",
-     "name": "El Universal (feed)",
-     "type": "news",
-     "seen_at": "2026-12-01T02:02:01-05:00"
-    },
-    {
-     "url": "https://www.elheraldo.co/entretenimiento/famosos/2026/11/30/shakira-participara-en-el-america-business-forum-de-miami-junto-al-musico-william/",
-     "name": "El Heraldo (feed)",
-     "type": "news",
-     "seen_at": "2026-12-01T02:02:02-05:00"
-    }
-   ],
-   "language": "es",
-   "translated": false,
-   "extraction": {
-    "method": "heuristica",
-    "relevance": 0.45,
-    "model": null
-   },
-   "discovered_at": "2026-12-01T02:02:01-05:00",
-   "updated_at": "2026-12-01T02:02:01-05:00",
-   "last_verified": "2026-12-16T14:03:01-05:00",
-   "last_seen": "2026-12-01T02:02:02-05:00",
-   "history": [],
-   "priority": {
-    "score": 50,
-    "level": "media",
-    "breakdown": {
-     "valor": {
-      "points": 9,
-      "max": 25,
-      "note": "valor no publicado"
-     },
-     "gratuidad": {
-      "points": 9,
-      "max": 25,
-      "note": "desconocido"
-     },
-     "facilidad": {
-      "points": 14,
-      "max": 15,
-      "note": "pocos requisitos"
-     },
-     "vigencia": {
-      "points": 6,
-      "max": 10,
-      "note": "abre próximamente"
-     },
-     "cobertura": {
-      "points": 5,
-      "max": 10,
-      "note": "regional"
-     },
-     "credibilidad": {
-      "points": 6,
-      "max": 10,
-      "note": "pendiente"
      },
      "claridad": {
       "points": 1,
@@ -35687,6 +35378,169 @@
       "points": 2,
       "max": 10,
       "note": "no_verificable"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_244976a8efa6",
+   "title": "Shakira participará en el America Business Forum de Miami junto al músico will.i.am",
+   "summary": "La artista tendrá a cargo un coloquio sobre su trayectoria artística, su influencia cultural y especialmente su labor filantrópica, moderada por el músico y empresario tecnológico estadounidense will.i.am.",
+   "section": "bonos",
+   "category": "otros_beneficios",
+   "tags": [
+    "Viajes"
+   ],
+   "mechanics": [],
+   "kind": "Beneficio",
+   "organizer": {
+    "name": "Organizador no identificado",
+    "type": "desconocido",
+    "domain": null,
+    "known": false
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": 4,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "desconocido",
+    "label": "Costo sin confirmar",
+    "free": false,
+    "certainty": "desconocido",
+    "requires_purchase": null,
+    "requires_registration": false,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": []
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "regional",
+    "cities": [
+     "Barranquilla"
+    ]
+   },
+   "requirements": [
+    "En su primera edición en Estados Unidos, celebrada también en Miami en 2025, participaron el presidente estadounidense, Donald Trump;",
+    "los tenistas Serena Williams y Rafael Nadal, y el presidente de la FIFA, Gianni Infantino, entre otras personalidades."
+   ],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-11-30T13:36:21-05:00",
+    "start": "2026-12-17",
+    "end": null,
+    "draw": null
+   },
+   "status": "activa",
+   "gov": null,
+   "offer": null,
+   "verification": {
+    "status": "pendiente",
+    "reasons": [
+     "Organizador no identificado con certeza."
+    ],
+    "checked_at": "2026-12-16T14:03:01-05:00",
+    "link_ok": true,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.elheraldo.co/entretenimiento/famosos/2026/11/30/shakira-participara-en-el-america-business-forum-de-miami-junto-al-musico-william/",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://www.elheraldo.co/resizer/v2/TGQS6UHBO5HYNACUBD6AW5HHDU.jpeg?smart=true&auth=7935c2012ff5e264208ee32ed435814e33742af3dde31fd7e93f7b30494ae005&width=1200&height=675"
+   },
+   "sources": [
+    {
+     "url": "https://www.eluniversal.com.co/farandula/2026/11/30/shakira-participara-en-el-america-business-forum-de-miami-junto-al-musico-william/",
+     "name": "El Universal (feed)",
+     "type": "news",
+     "seen_at": "2026-12-01T02:02:01-05:00"
+    },
+    {
+     "url": "https://www.elheraldo.co/entretenimiento/famosos/2026/11/30/shakira-participara-en-el-america-business-forum-de-miami-junto-al-musico-william/",
+     "name": "El Heraldo (feed)",
+     "type": "news",
+     "seen_at": "2026-12-01T02:02:02-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 0.45,
+    "model": null
+   },
+   "discovered_at": "2026-12-01T02:02:01-05:00",
+   "updated_at": "2026-12-01T02:02:01-05:00",
+   "last_verified": "2026-12-16T14:03:01-05:00",
+   "last_seen": "2026-12-01T02:02:02-05:00",
+   "history": [
+    {
+     "at": "2026-12-17T03:36:14-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "proxima",
+     "to": "activa"
+    }
+   ],
+   "priority": {
+    "score": 49,
+    "level": "media",
+    "breakdown": {
+     "valor": {
+      "points": 9,
+      "max": 25,
+      "note": "valor no publicado"
+     },
+     "gratuidad": {
+      "points": 9,
+      "max": 25,
+      "note": "desconocido"
+     },
+     "facilidad": {
+      "points": 14,
+      "max": 15,
+      "note": "pocos requisitos"
+     },
+     "vigencia": {
+      "points": 5,
+      "max": 10,
+      "note": "sin fecha límite publicada"
+     },
+     "cobertura": {
+      "points": 5,
+      "max": 10,
+      "note": "regional"
+     },
+     "credibilidad": {
+      "points": 6,
+      "max": 10,
+      "note": "pendiente"
      },
      "claridad": {
       "points": 1,
@@ -36282,7 +36136,7 @@
    "discovered_at": "2026-12-16T20:30:20-05:00",
    "updated_at": "2026-12-16T20:30:20-05:00",
    "last_verified": "2026-12-16T20:30:20-05:00",
-   "last_seen": "2026-12-16T20:30:20-05:00",
+   "last_seen": "2026-12-17T03:35:44-05:00",
    "history": [],
    "priority": {
     "score": 48,
@@ -36424,7 +36278,7 @@
    "discovered_at": "2026-12-16T14:02:39-05:00",
    "updated_at": "2026-12-16T14:02:39-05:00",
    "last_verified": "2026-12-16T14:02:39-05:00",
-   "last_seen": "2026-12-16T20:30:19-05:00",
+   "last_seen": "2026-12-17T03:35:44-05:00",
    "history": [],
    "priority": {
     "score": 47,
@@ -36532,7 +36386,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-13T18:58:32-05:00",
+    "checked_at": "2026-12-17T03:36:03-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -36567,7 +36421,7 @@
    },
    "discovered_at": "2026-11-22T15:49:46-05:00",
    "updated_at": "2026-11-22T15:49:46-05:00",
-   "last_verified": "2026-12-13T18:58:32-05:00",
+   "last_verified": "2026-12-17T03:36:03-05:00",
    "last_seen": "2026-11-22T21:54:42-05:00",
    "history": [
     {
@@ -36684,8 +36538,8 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-13T18:58:12-05:00",
-    "link_ok": null,
+    "checked_at": "2026-12-17T03:35:51-05:00",
+    "link_ok": true,
     "official_domain": false,
     "terms_found": false,
     "link_failures": 0
@@ -36719,7 +36573,7 @@
    },
    "discovered_at": "2026-12-13T18:58:12-05:00",
    "updated_at": "2026-12-13T18:58:12-05:00",
-   "last_verified": "2026-12-13T18:58:12-05:00",
+   "last_verified": "2026-12-17T03:35:51-05:00",
    "last_seen": "2026-12-13T18:58:12-05:00",
    "history": [],
    "priority": {
@@ -36982,11 +36836,11 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-13T18:58:22-05:00",
-    "link_ok": false,
+    "checked_at": "2026-12-17T03:35:55-05:00",
+    "link_ok": true,
     "official_domain": false,
     "terms_found": false,
-    "link_failures": 1
+    "link_failures": 0
    },
    "risk": {
     "level": "bajo",
@@ -37017,7 +36871,7 @@
    },
    "discovered_at": "2026-11-27T21:48:13-05:00",
    "updated_at": "2026-11-27T21:48:13-05:00",
-   "last_verified": "2026-12-13T18:58:22-05:00",
+   "last_verified": "2026-12-17T03:35:55-05:00",
    "last_seen": "2026-12-09T16:20:57-05:00",
    "history": [],
    "priority": {
@@ -37218,7 +37072,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (51 días restantes)"
+      "note": "vigente (50 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -37599,7 +37453,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-13T18:58:33-05:00",
+    "checked_at": "2026-12-17T03:36:03-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -37634,7 +37488,7 @@
    },
    "discovered_at": "2026-11-21T15:41:34-05:00",
    "updated_at": "2026-11-21T15:41:34-05:00",
-   "last_verified": "2026-12-13T18:58:33-05:00",
+   "last_verified": "2026-12-17T03:36:03-05:00",
    "last_seen": "2026-11-22T21:54:42-05:00",
    "history": [],
    "priority": {
@@ -37811,7 +37665,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (15 días restantes)"
+      "note": "vigente (14 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -37900,7 +37754,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-13T18:58:43-05:00",
+    "checked_at": "2026-12-17T03:36:12-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -37935,7 +37789,7 @@
    },
    "discovered_at": "2026-11-20T16:55:48-05:00",
    "updated_at": "2026-11-20T16:55:48-05:00",
-   "last_verified": "2026-12-13T18:58:43-05:00",
+   "last_verified": "2026-12-17T03:36:12-05:00",
    "last_seen": "2026-11-21T07:49:31-05:00",
    "history": [],
    "priority": {
@@ -38736,7 +38590,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (196 días restantes)"
+      "note": "vigente (195 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -39358,7 +39212,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (196 días restantes)"
+      "note": "vigente (195 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -39495,7 +39349,7 @@
    "discovered_at": "2026-12-16T20:30:19-05:00",
    "updated_at": "2026-12-16T20:30:19-05:00",
    "last_verified": "2026-12-16T20:30:19-05:00",
-   "last_seen": "2026-12-16T20:30:19-05:00",
+   "last_seen": "2026-12-17T03:35:44-05:00",
    "history": [],
    "priority": {
     "score": 44,
@@ -39834,7 +39688,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (84 días restantes)"
+      "note": "vigente (83 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -40406,7 +40260,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-13T18:58:17-05:00",
+    "checked_at": "2026-12-17T03:35:53-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -40441,7 +40295,7 @@
    },
    "discovered_at": "2026-11-27T21:48:11-05:00",
    "updated_at": "2026-11-27T21:48:11-05:00",
-   "last_verified": "2026-12-13T18:58:17-05:00",
+   "last_verified": "2026-12-17T03:35:53-05:00",
    "last_seen": "2026-12-04T12:08:42-05:00",
    "history": [],
    "priority": {
@@ -40603,7 +40457,7 @@
    "discovered_at": "2026-11-28T16:50:00-05:00",
    "updated_at": "2026-11-28T16:50:00-05:00",
    "last_verified": "2026-12-15T07:51:52-05:00",
-   "last_seen": "2026-12-16T14:02:39-05:00",
+   "last_seen": "2026-12-17T03:35:44-05:00",
    "history": [],
    "priority": {
     "score": 42,
@@ -40885,7 +40739,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-13T18:58:18-05:00",
+    "checked_at": "2026-12-17T03:35:54-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -40926,7 +40780,7 @@
    },
    "discovered_at": "2026-11-24T19:52:52-05:00",
    "updated_at": "2026-11-27T21:48:11-05:00",
-   "last_verified": "2026-12-13T18:58:18-05:00",
+   "last_verified": "2026-12-17T03:35:54-05:00",
    "last_seen": "2026-11-29T08:34:38-05:00",
    "history": [
     {
@@ -40966,7 +40820,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (93 días restantes)"
+      "note": "vigente (92 días restantes)"
      },
      "cobertura": {
       "points": 6,
@@ -41305,6 +41159,164 @@
    }
   },
   {
+   "id": "op_f4b85b52c1a6",
+   "title": "Dian anuncia última subasta del año: estos son los artículos disponibles y así puede participar para comprarlos",
+   "summary": "La actividad se está llevarando a cabo desde las 8:00 de la mañana de este miércoles 16 hasta las 2:30 de la tarde del viernes 18 de diciembre.",
+   "section": "ofertas",
+   "category": "otras_ofertas",
+   "tags": [],
+   "mechanics": [],
+   "kind": "Oferta",
+   "organizer": {
+    "name": "Dian",
+    "type": "desconocido",
+    "domain": null,
+    "known": false
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "requiere_compra",
+    "label": "Requiere compra",
+    "free": false,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": false,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "Es una oferta comercial: el beneficio aplica sobre una compra."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "regional",
+    "cities": [
+     "Sincelejo"
+    ]
+   },
+   "requirements": [
+    "Así puede participar Las personas interesadas en presentar ofertas deberán inscribirse previamente en El Martillo, plataforma virtual administrada por el Banco Popular, donde se desarrollará el proceso.",
+    "Allí se encontrará información detallada de cada mercancía, incluyendo el número de lote, ubicación, precio inicial, características y requisitos de compra.",
+    "Plenaria de la Cámara de Representantes aprueba primer bloque de 14 artículos de la Ley de Rescate Otro requisito para ofertar es disponer de una cuenta de ahorros o corriente que permita realizar transacciones a…",
+    "El dinero destinado a participar en las pujas deberá cargarse desde el apartado “Mi Cuenta”, ingresando a la opción de pagos seguros en línea.",
+    "Al presentar la primera propuesta por un lote, el usuario deberá indicar cuál de sus depósitos utilizará."
+   ],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-16T20:22:02-05:00",
+    "start": "2026-12-18",
+    "end": null,
+    "draw": null
+   },
+   "status": "proxima",
+   "gov": null,
+   "offer": {
+    "discount_pct": null,
+    "original_price": null,
+    "promo_price": null,
+    "code": null,
+    "pct_verified": false
+   },
+   "verification": {
+    "status": "pendiente",
+    "reasons": [
+     "Organizador no identificado con certeza."
+    ],
+    "checked_at": "2026-12-17T03:35:45-05:00",
+    "link_ok": null,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.elheraldo.co/colombia/2026/12/17/dian-anuncia-ultima-subasta-del-ano-estos-son-los-articulos-disponibles-y-asi-puede-participar-para-comprarlos/",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://www.elheraldo.co/resizer/v2/EXW7S6RJJJABDDLB673OOVDPLU.png?smart=true&auth=ad2e03e648427fc1ed06344bb675aab5f0b5d4e31249b2b752618fa1bc43997e&width=1200&height=675"
+   },
+   "sources": [
+    {
+     "url": "https://www.elheraldo.co/colombia/2026/12/17/dian-anuncia-ultima-subasta-del-ano-estos-son-los-articulos-disponibles-y-asi-puede-participar-para-comprarlos/",
+     "name": "El Heraldo (feed)",
+     "type": "news",
+     "seen_at": "2026-12-17T03:35:45-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2026-12-17T03:35:45-05:00",
+   "updated_at": "2026-12-17T03:35:45-05:00",
+   "last_verified": "2026-12-17T03:35:45-05:00",
+   "last_seen": "2026-12-17T03:35:45-05:00",
+   "history": [],
+   "priority": {
+    "score": 40,
+    "level": "baja",
+    "breakdown": {
+     "valor": {
+      "points": 5,
+      "max": 25,
+      "note": "descuento sobre compra"
+     },
+     "gratuidad": {
+      "points": 4,
+      "max": 25,
+      "note": "requiere_compra"
+     },
+     "facilidad": {
+      "points": 13,
+      "max": 15,
+      "note": "pocos requisitos"
+     },
+     "vigencia": {
+      "points": 6,
+      "max": 10,
+      "note": "abre próximamente"
+     },
+     "cobertura": {
+      "points": 5,
+      "max": 10,
+      "note": "regional"
+     },
+     "credibilidad": {
+      "points": 6,
+      "max": 10,
+      "note": "pendiente"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
    "id": "op_637f5455bf27",
    "title": "Estos son los celulares con mayor descuento en el Black Friday: hasta de un millón de pesos",
    "summary": "Conozca los dispositivos con mayor descuento para esta jornada.",
@@ -41378,7 +41390,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-13T01:32:33-05:00",
+    "checked_at": "2026-12-17T03:35:49-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -41413,7 +41425,7 @@
    },
    "discovered_at": "2026-11-29T08:34:38-05:00",
    "updated_at": "2026-11-29T08:34:38-05:00",
-   "last_verified": "2026-12-13T01:32:33-05:00",
+   "last_verified": "2026-12-17T03:35:49-05:00",
    "last_seen": "2026-11-29T08:34:38-05:00",
    "history": [],
    "priority": {
@@ -41532,7 +41544,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-13T18:58:38-05:00",
+    "checked_at": "2026-12-17T03:36:08-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -41567,7 +41579,7 @@
    },
    "discovered_at": "2026-11-21T15:41:34-05:00",
    "updated_at": "2026-11-21T15:41:34-05:00",
-   "last_verified": "2026-12-13T18:58:38-05:00",
+   "last_verified": "2026-12-17T03:36:08-05:00",
    "last_seen": "2026-11-23T09:51:36-05:00",
    "history": [],
    "priority": {
@@ -41925,7 +41937,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (196 días restantes)"
+      "note": "vigente (195 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -42320,7 +42332,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-13T18:58:22-05:00",
+    "checked_at": "2026-12-17T03:35:55-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -42355,7 +42367,7 @@
    },
    "discovered_at": "2026-11-27T21:48:13-05:00",
    "updated_at": "2026-11-27T21:48:13-05:00",
-   "last_verified": "2026-12-13T18:58:22-05:00",
+   "last_verified": "2026-12-17T03:35:55-05:00",
    "last_seen": "2026-11-27T21:48:13-05:00",
    "history": [],
    "priority": {
@@ -42778,7 +42790,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-13T18:58:40-05:00",
+    "checked_at": "2026-12-17T03:36:10-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -42813,7 +42825,7 @@
    },
    "discovered_at": "2026-11-21T15:41:34-05:00",
    "updated_at": "2026-11-21T15:41:34-05:00",
-   "last_verified": "2026-12-13T18:58:40-05:00",
+   "last_verified": "2026-12-17T03:36:10-05:00",
    "last_seen": "2026-11-22T21:54:42-05:00",
    "history": [],
    "priority": {
@@ -42930,7 +42942,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-13T18:58:36-05:00",
+    "checked_at": "2026-12-17T03:36:07-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -42971,7 +42983,7 @@
    },
    "discovered_at": "2026-11-21T07:49:31-05:00",
    "updated_at": "2026-11-21T07:49:31-05:00",
-   "last_verified": "2026-12-13T18:58:36-05:00",
+   "last_verified": "2026-12-17T03:36:07-05:00",
    "last_seen": "2026-11-22T07:43:01-05:00",
    "history": [],
    "priority": {
@@ -43424,7 +43436,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-13T18:58:34-05:00",
+    "checked_at": "2026-12-17T03:36:04-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -43459,7 +43471,7 @@
    },
    "discovered_at": "2026-11-22T15:49:46-05:00",
    "updated_at": "2026-11-22T15:49:46-05:00",
-   "last_verified": "2026-12-13T18:58:34-05:00",
+   "last_verified": "2026-12-17T03:36:04-05:00",
    "last_seen": "2026-11-23T09:51:36-05:00",
    "history": [],
    "priority": {
@@ -43950,7 +43962,7 @@
    "discovered_at": "2026-12-08T00:11:10-05:00",
    "updated_at": "2026-12-08T00:11:10-05:00",
    "last_verified": "2026-12-15T07:51:45-05:00",
-   "last_seen": "2026-12-16T20:30:19-05:00",
+   "last_seen": "2026-12-17T03:35:44-05:00",
    "history": [
     {
      "at": "2026-12-15T07:51:45-05:00",
@@ -44456,6 +44468,166 @@
    "history": [
     {
      "at": "2026-12-16T02:04:53-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "activa",
+     "to": "vencida"
+    }
+   ],
+   "priority": {
+    "score": 10,
+    "level": "baja",
+    "breakdown": {
+     "valor": {
+      "points": 9,
+      "max": 25,
+      "note": "valor no publicado"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 13,
+      "max": 15,
+      "note": "registro"
+     },
+     "vigencia": {
+      "points": 0,
+      "max": 10,
+      "note": "terminada"
+     },
+     "cobertura": {
+      "points": 5,
+      "max": 10,
+      "note": "regional"
+     },
+     "credibilidad": {
+      "points": 0,
+      "max": 10,
+      "note": "vencida"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_7cec83e49e73",
+   "title": "Alcaldía de Barranquilla amplía el plazo para participar en el Portafolio de Estímulos del Carnaval 2027",
+   "summary": "La convocatoria respalda iniciativas de creación, circulación y salvaguarda de las tradiciones de la fiesta.",
+   "section": "estado",
+   "category": "cultura",
+   "tags": [
+    "Cultura y estímulos"
+   ],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Organizador no identificado",
+    "type": "desconocido",
+    "domain": null,
+    "known": false
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": true,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "regional",
+    "cities": [
+     "Barranquilla",
+     "Montería"
+    ]
+   },
+   "requirements": [],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-11T10:31:21-05:00",
+    "start": null,
+    "end": "2026-12-16",
+    "draw": null
+   },
+   "status": "vencida",
+   "gov": {
+    "program_status": "cerrada",
+    "entity": "Organizador no identificado"
+   },
+   "offer": null,
+   "verification": {
+    "status": "vencida",
+    "reasons": [
+     "Organizador no identificado con certeza."
+    ],
+    "checked_at": "2026-12-16T02:04:26-05:00",
+    "link_ok": true,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.elheraldo.co/sociedad/2026/12/11/alcaldia-de-barranquilla-amplia-el-plazo-para-participar-en-el-portafolio-de-estimulos-del-carnaval-2027/",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://www.elheraldo.co/resizer/v2/XFS4JXNEWNGJHHMKPWC766YNNU.jpeg?smart=true&auth=e736c05e96d445ffa7003b294fbe9452136ee5b48acd024ca96494b5cb97917b&width=1200&height=675"
+   },
+   "sources": [
+    {
+     "url": "https://www.elheraldo.co/sociedad/2026/12/11/alcaldia-de-barranquilla-amplia-el-plazo-para-participar-en-el-portafolio-de-estimulos-del-carnaval-2027/",
+     "name": "El Heraldo (feed)",
+     "type": "news",
+     "seen_at": "2026-12-11T18:44:36-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 0.98,
+    "model": null
+   },
+   "discovered_at": "2026-12-11T18:44:36-05:00",
+   "updated_at": "2026-12-11T18:44:36-05:00",
+   "last_verified": "2026-12-16T02:04:26-05:00",
+   "last_seen": "2026-12-12T09:58:04-05:00",
+   "history": [
+    {
+     "at": "2026-12-17T03:36:14-05:00",
      "field": "status",
      "label": "Estado",
      "from": "activa",
@@ -45130,7 +45302,7 @@
    "discovered_at": "2026-12-09T16:20:59-05:00",
    "updated_at": "2026-12-09T16:20:59-05:00",
    "last_verified": "2026-12-13T01:32:22-05:00",
-   "last_seen": "2026-12-16T20:30:19-05:00",
+   "last_seen": "2026-12-17T03:35:44-05:00",
    "history": [
     {
      "at": "2026-12-16T02:04:53-05:00",
@@ -46136,7 +46308,7 @@
    "discovered_at": "2026-11-22T21:54:42-05:00",
    "updated_at": "2026-11-22T21:54:42-05:00",
    "last_verified": "2026-11-24T10:01:02-05:00",
-   "last_seen": "2026-12-15T07:51:23-05:00",
+   "last_seen": "2026-12-17T03:35:44-05:00",
    "history": [
     {
      "at": "2026-11-24T10:01:32-05:00",
@@ -46304,7 +46476,7 @@
    "discovered_at": "2026-12-12T09:58:07-05:00",
    "updated_at": "2026-12-12T09:58:07-05:00",
    "last_verified": "2026-12-12T09:58:07-05:00",
-   "last_seen": "2026-12-15T07:51:23-05:00",
+   "last_seen": "2026-12-17T03:35:44-05:00",
    "history": [
     {
      "at": "2026-12-15T07:52:04-05:00",
@@ -46844,7 +47016,7 @@
    "discovered_at": "2026-11-18T16:19:10-05:00",
    "updated_at": "2026-11-24T19:52:52-05:00",
    "last_verified": "2026-11-24T19:52:52-05:00",
-   "last_seen": "2026-12-15T07:51:23-05:00",
+   "last_seen": "2026-12-17T03:35:44-05:00",
    "history": [
     {
      "at": "2026-11-24T19:52:52-05:00",
@@ -51904,7 +52076,7 @@
    "discovered_at": "2026-12-02T00:56:36-05:00",
    "updated_at": "2026-12-02T00:56:36-05:00",
    "last_verified": "2026-12-02T00:56:36-05:00",
-   "last_seen": "2026-12-15T07:51:23-05:00",
+   "last_seen": "2026-12-17T03:35:44-05:00",
    "history": [
     {
      "at": "2026-12-03T02:42:57-05:00",
@@ -51942,6 +52114,174 @@
       "points": 10,
       "max": 10,
       "note": "bogota"
+     },
+     "credibilidad": {
+      "points": 0,
+      "max": 10,
+      "note": "vencida"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_92df3eb814f1",
+   "title": "Icetex y Universitat Oberta de Catalunya abren convocatoria de 50 becas para maestrías virtuales hasta 2026",
+   "summary": "Icetex y UOC ofrecen 50 becas para maestrías virtuales, cubriendo 45% de la matrícula. Requisitos, plazos y programas ¡Infórmate!",
+   "section": "estado",
+   "category": "becas",
+   "tags": [
+    "Becas y educación",
+    "Convocatorias públicas"
+   ],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "ICETEX",
+    "type": "gobierno",
+    "domain": "icetex.gov.co",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": 50,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": true,
+    "requires_social": true,
+    "requires_activity": true,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "Pide interactuar en redes sociales (seguir, comentar o etiquetar).",
+     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": 21,
+    "age_text": "mayores de 21 años",
+    "coverage": "nacional",
+    "cities": []
+   },
+   "requirements": [
+    "De acuerdo con el Icetex, las personas interesadas deben ser mayores de 21 años y menores de 65 años, contar con título universitario de pregrado y haber tenido un promedio mínimo de 3,6 sobre 5,0 en su carrera, sin…",
+    "Puede hallar más información y requisitos detallados en el sitio web oficial del Icetex.",
+    "Sin embargo, no aplica para tasas de gestión, servicios de apoyo o asignaturas que deban repetirse;"
+   ],
+   "documents": [
+    "Documento de identidad (cédula)",
+    "Certificado de notas",
+    "Hoja de vida",
+    "Carta de motivación"
+   ],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-11-19T16:50:46-05:00",
+    "start": null,
+    "end": "2026-12-16",
+    "draw": null
+   },
+   "status": "vencida",
+   "gov": {
+    "program_status": "cerrada",
+    "entity": "ICETEX"
+   },
+   "offer": null,
+   "verification": {
+    "status": "vencida",
+    "reasons": [
+     "Falta confirmar condiciones en la página oficial."
+    ],
+    "checked_at": "2026-12-16T20:30:31-05:00",
+    "link_ok": true,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.pulzo.com/empleo/becas-icetex-2026-para-maestrias-virtuales-uoc-requisitos-fechas-y-programas-desde-colombia-PP5359771A",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://d2yoo3qu6vrk5d.cloudfront.net/pulzo-lite/images-resized/PP5359771A-h-o.jpg"
+   },
+   "sources": [
+    {
+     "url": "https://www.pulzo.com/empleo/becas-icetex-2026-para-maestrias-virtuales-uoc-requisitos-fechas-y-programas-desde-colombia-PP5359771A",
+     "name": "Noticias · ICETEX y becas",
+     "type": "news",
+     "seen_at": "2026-11-20T08:04:55-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2026-11-20T08:04:55-05:00",
+   "updated_at": "2026-11-20T08:04:55-05:00",
+   "last_verified": "2026-12-16T20:30:31-05:00",
+   "last_seen": "2026-12-17T03:35:44-05:00",
+   "history": [
+    {
+     "at": "2026-12-17T03:36:14-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "activa",
+     "to": "vencida"
+    }
+   ],
+   "priority": {
+    "score": 10,
+    "level": "baja",
+    "breakdown": {
+     "valor": {
+      "points": 16,
+      "max": 25,
+      "note": "valor no publicado (estimado por tipo de premio)"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 5,
+      "max": 15,
+      "note": "registro, actividad, redes sociales"
+     },
+     "vigencia": {
+      "points": 0,
+      "max": 10,
+      "note": "terminada"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "nacional"
      },
      "credibilidad": {
       "points": 0,
@@ -53147,6 +53487,167 @@
    }
   },
   {
+   "id": "op_82b2963dcb67",
+   "title": "MinVivienda abre nueva convocatoria para viviendas de damnificados por terremoto",
+   "summary": "El Gobierno busca ampliar la oferta habitacional para los hogares afectados por el sismo del 10 de agosto. Los constructores podrán postular proyectos VIS ...",
+   "section": "estado",
+   "category": "convocatorias",
+   "tags": [
+    "Convocatorias públicas"
+   ],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Ministerio de Vivienda",
+    "type": "gobierno",
+    "domain": "minvivienda.gov.co",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": true,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "regional",
+    "cities": []
+   },
+   "requirements": [
+    "La convocatoria está dirigida a iniciativas cuyas fechas de terminación estén previstas para los próximos tres, seis, nueve y 12 meses, con el objetivo de ampliar la disponibilidad de inmuebles para las familias…",
+    "Actualmente, la entidad revisa el cumplimiento de los requisitos establecidos y, en caso de solicitar subsanaciones, los participantes tendrán plazo hasta el 16 de diciembre para realizarlas.",
+    "del 12 de diciembre, fecha límite para completar el proceso de inscripción y entrar en la etapa de verificación de requisitos."
+   ],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-11T15:01:26-05:00",
+    "start": "2026-08-10",
+    "end": "2026-12-16",
+    "draw": null
+   },
+   "status": "vencida",
+   "gov": {
+    "program_status": "cerrada",
+    "entity": "Ministerio de Vivienda"
+   },
+   "offer": null,
+   "verification": {
+    "status": "vencida",
+    "reasons": [
+     "Falta confirmar condiciones en la página oficial."
+    ],
+    "checked_at": "2026-12-16T02:04:25-05:00",
+    "link_ok": true,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.larepublica.co/economia/minvivienda-abre-nueva-convocatoria-para-viviendas-de-damnificados-por-terremoto-4545060",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://img.lalr.co/cms/2026/12/11150107/FOTO.png?size=xl&ratio=r40_21&f=jpg"
+   },
+   "sources": [
+    {
+     "url": "https://www.larepublica.co/economia/minvivienda-abre-nueva-convocatoria-para-viviendas-de-damnificados-por-terremoto-4545060",
+     "name": "La República (feed)",
+     "type": "news",
+     "seen_at": "2026-12-11T18:44:35-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2026-12-11T18:44:35-05:00",
+   "updated_at": "2026-12-11T18:44:35-05:00",
+   "last_verified": "2026-12-16T02:04:25-05:00",
+   "last_seen": "2026-12-12T09:58:04-05:00",
+   "history": [
+    {
+     "at": "2026-12-17T03:36:14-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "activa",
+     "to": "vencida"
+    }
+   ],
+   "priority": {
+    "score": 10,
+    "level": "baja",
+    "breakdown": {
+     "valor": {
+      "points": 9,
+      "max": 25,
+      "note": "valor no publicado"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 12,
+      "max": 15,
+      "note": "registro"
+     },
+     "vigencia": {
+      "points": 0,
+      "max": 10,
+      "note": "terminada"
+     },
+     "cobertura": {
+      "points": 5,
+      "max": 10,
+      "note": "regional"
+     },
+     "credibilidad": {
+      "points": 0,
+      "max": 10,
+      "note": "vencida"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
    "id": "op_a26a6332e228",
    "title": "Misión gta: conquista el mejor puntaje",
    "summary": "Combustibles líquidos, aceites lubricantes, gas natural vehicular, etc. Ofrecemos variadas opciones para el consumo de combustible.",
@@ -53263,7 +53764,7 @@
    "discovered_at": "2026-11-18T16:18:55-05:00",
    "updated_at": "2026-11-18T16:18:55-05:00",
    "last_verified": "2026-11-19T17:17:31-05:00",
-   "last_seen": "2026-12-16T20:30:19-05:00",
+   "last_seen": "2026-12-17T03:35:44-05:00",
    "history": [
     {
      "at": "2026-11-20T08:04:57-05:00",
@@ -53311,6 +53812,176 @@
       "points": 5,
       "max": 5,
       "note": "términos publicados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_9bc664462026",
+   "title": "Nequi pone la diferencia",
+   "summary": "¡Recibe hasta $20.000 por transferir desde PayPal a Nequi! Si recibiste una invitación para participar, haz una transferencia exitosa de mínimo USD 150 en una sola operación y Nequi te abonará la diferencia.",
+   "section": "concursos",
+   "category": "dinero",
+   "tags": [
+    "Descuentos bancarios"
+   ],
+   "kind": "Concurso",
+   "organizer": {
+    "name": "Nequi",
+    "type": "billetera",
+    "domain": "nequi.com.co",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": 1000000,
+    "value_text": "$1.000.000",
+    "value_source": "pagina_oficial",
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "requiere_compra",
+    "label": "Requiere compra",
+    "free": false,
+    "certainty": "explicito",
+    "requires_purchase": true,
+    "requires_registration": false,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": "$200.000",
+    "notes": [
+     "La fuente indica condición de compra: «monto mínimo».",
+     "Monto mínimo mencionado: $200.000."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": 18,
+    "age_text": "mayores de 18 años",
+    "coverage": "nacional",
+    "cities": [
+     "Medellín"
+    ]
+   },
+   "requirements": [
+    "Podrán participar en la Campaña, las personas que cumplan con los siguientes requisitos, además de cualquier otro(s) establecido(s) en estos TyC (en adelante los “Participantes”).",
+    "Ser mayores de 18 años y contar con capacidad legal para participar en la Campaña.",
+    "Tener una cuenta de ahorros o depósito de bajo monto en Nequi activo durante la Vigencia de la Campaña.",
+    "Los Participantes deberán:",
+    "No podrán participar los usuarios Nequi que tengan su depósito o cuenta Nequi bloqueada, embargada, o estén en mora por cualquier obligación a favor del Organizador o hayan incumplido un contrato con el Organizador.",
+    "No podrán participar los usuarios Nequi que tengan una relación laboral con el Organizador de forma directa o indirecta a través de alguno de los proveedores de el Organizador durante la vigencia de la Campaña."
+   ],
+   "documents": [],
+   "steps": [
+    "Recibe la invitación de Nequi para participar en la campaña.",
+    "Durante la vigencia, realiza una transferencia exitosa desde PayPal hacia Nequi por un valor mínimo de USD 150 en una sola operación .",
+    "¡Listo! Nequi validará que cumplas las condiciones y calculará el incentivo que te corresponde."
+   ],
+   "steps_source": "pagina_oficial",
+   "dates": {
+    "published": null,
+    "start": "2024-12-13",
+    "end": "2026-12-16",
+    "draw": null
+   },
+   "status": "vencida",
+   "gov": null,
+   "offer": null,
+   "verification": {
+    "status": "vencida",
+    "reasons": [
+     "El enlace pertenece a un dominio oficial del organizador.",
+     "Proviene de una fuente oficial configurada.",
+     "El enlace respondió correctamente en la última verificación.",
+     "Falta confirmar condiciones en la página oficial."
+    ],
+    "checked_at": "2026-12-15T07:51:35-05:00",
+    "link_ok": true,
+    "official_domain": true,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.nequi.com.co/promociones/nequi-pone-la-diferencia-2",
+    "participate": "https://www.nequi.com.co/promociones/nequi-pone-la-diferencia-2",
+    "terms": null,
+    "official": null,
+    "image": "https://cdn.prod.website-files.com/632b322905e108a14151cbdc/6af78669784a85a76e7982a5_751%20-%20Banner%20web.jpg"
+   },
+   "sources": [
+    {
+     "url": "https://www.nequi.com.co/promociones/nequi-pone-la-diferencia-2",
+     "name": "Nequi · promociones (oficial)",
+     "type": "official",
+     "seen_at": "2026-11-18T16:18:44-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2026-11-18T16:18:44-05:00",
+   "updated_at": "2026-11-18T16:18:44-05:00",
+   "last_verified": "2026-12-15T07:51:35-05:00",
+   "last_seen": "2026-11-27T14:35:38-05:00",
+   "history": [
+    {
+     "at": "2026-12-17T03:36:14-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "activa",
+     "to": "vencida"
+    }
+   ],
+   "priority": {
+    "score": 10,
+    "level": "baja",
+    "breakdown": {
+     "valor": {
+      "points": 12,
+      "max": 25,
+      "note": "valor publicado 1.000.000 COP"
+     },
+     "gratuidad": {
+      "points": 4,
+      "max": 25,
+      "note": "requiere_compra"
+     },
+     "facilidad": {
+      "points": 12,
+      "max": 15,
+      "note": "pocos requisitos"
+     },
+     "vigencia": {
+      "points": 0,
+      "max": 10,
+      "note": "terminada"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "nacional"
+     },
+     "credibilidad": {
+      "points": 0,
+      "max": 10,
+      "note": "vencida"
+     },
+     "claridad": {
+      "points": 3,
+      "max": 5,
+      "note": "sin términos enlazados"
      }
     }
    }
@@ -54226,7 +54897,7 @@
    "discovered_at": "2026-12-12T09:58:04-05:00",
    "updated_at": "2026-12-12T09:58:04-05:00",
    "last_verified": "2026-12-12T09:58:04-05:00",
-   "last_seen": "2026-12-15T07:51:23-05:00",
+   "last_seen": "2026-12-17T03:35:44-05:00",
    "history": [
     {
      "at": "2026-12-13T01:32:33-05:00",
@@ -55765,7 +56436,7 @@
    "discovered_at": "2026-11-27T21:48:15-05:00",
    "updated_at": "2026-11-27T21:48:15-05:00",
    "last_verified": "2026-12-01T02:02:05-05:00",
-   "last_seen": "2026-12-15T07:51:23-05:00",
+   "last_seen": "2026-12-17T03:35:44-05:00",
    "history": [
     {
      "at": "2026-12-03T02:42:57-05:00",
@@ -57150,7 +57821,7 @@
    "discovered_at": "2026-11-18T17:21:34-05:00",
    "updated_at": "2026-11-18T17:21:34-05:00",
    "last_verified": "2026-11-25T23:15:42-05:00",
-   "last_seen": "2026-12-16T20:30:19-05:00",
+   "last_seen": "2026-12-17T03:35:44-05:00",
    "history": [
     {
      "at": "2026-11-26T09:01:27-05:00",

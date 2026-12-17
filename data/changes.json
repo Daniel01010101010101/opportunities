@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T20:30:52-05:00",
+ "generated_at": "2026-12-17T03:36:14-05:00",
  "changes": [
   {
    "at": "2026-11-18T17:21:56-05:00",
@@ -1899,6 +1899,51 @@
    "to": "vencida",
    "id": "op_b5e3bface827",
    "title": "Asegurarte te premia"
+  },
+  {
+   "at": "2026-12-17T03:36:14-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_92df3eb814f1",
+   "title": "Icetex y Universitat Oberta de Catalunya abren convocatoria de 50 becas para maestrías virtuales hasta 2026"
+  },
+  {
+   "at": "2026-12-17T03:36:14-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_7cec83e49e73",
+   "title": "Alcaldía de Barranquilla amplía el plazo para participar en el Portafolio de Estímulos del Carnaval 2027"
+  },
+  {
+   "at": "2026-12-17T03:36:14-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_82b2963dcb67",
+   "title": "MinVivienda abre nueva convocatoria para viviendas de damnificados por terremoto"
+  },
+  {
+   "at": "2026-12-17T03:36:14-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_9bc664462026",
+   "title": "Nequi pone la diferencia"
+  },
+  {
+   "at": "2026-12-17T03:36:14-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "proxima",
+   "to": "activa",
+   "id": "op_244976a8efa6",
+   "title": "Shakira participará en el America Business Forum de Miami junto al músico will.i.am"
   }
  ]
 }
