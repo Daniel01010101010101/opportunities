@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T11:24:12-05:00",
- "count": 392,
+ "generated_at": "2026-12-18T17:10:43-05:00",
+ "count": 399,
  "items": [
   {
    "id": "op_824f3d5cb76a",
@@ -635,6 +635,162 @@
    }
   },
   {
+   "id": "op_1b2aa6f628a6",
+   "title": "CAESCO 2027: 100 becas para formación internacional certificada",
+   "summary": "¿Quieres fortalecer tus conocimientos en geopolítica, comunicación digital, sostenibilidad o gestión pública? Desde #BogotáInternacional te invitamos a conocer esta oportunidad de formación con docentes de siete países.",
+   "section": "estado",
+   "category": "becas",
+   "tags": [
+    "Becas y educación"
+   ],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Alcaldía de Bogotá",
+    "type": "gobierno",
+    "domain": "bogota.gov.co",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": false,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "bogota",
+    "cities": [
+     "Bogotá"
+    ]
+   },
+   "requirements": [
+    "Quienes cumplan los requisitos de aprobación recibirán un certificado de CAESCO y una insignia digital verificable que podrán incorporar a su perfil profesional.",
+    "Los beneficiarios deberán cumplir la asistencia mínima y entregar el trabajo final."
+   ],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-18T14:45:38-05:00",
+    "start": null,
+    "end": "2027-01-03",
+    "draw": null
+   },
+   "status": "activa",
+   "gov": {
+    "program_status": "abierta",
+    "entity": "Alcaldía de Bogotá"
+   },
+   "offer": null,
+   "verification": {
+    "status": "verificada",
+    "reasons": [
+     "El enlace pertenece a un dominio oficial del organizador.",
+     "Proviene de una fuente oficial configurada.",
+     "El enlace respondió correctamente en la última verificación."
+    ],
+    "checked_at": "2026-12-18T17:10:12-05:00",
+    "link_ok": true,
+    "official_domain": true,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://bogota.gov.co/boletin-oferta-internacional/caesco-2027-100-becas-para-microcredenciales-internacionales",
+    "participate": "https://bogota.gov.co/boletin-oferta-internacional/caesco-2027-100-becas-para-microcredenciales-internacionales",
+    "terms": null,
+    "official": null,
+    "image": "https://bogota.gov.co/sites/default/files/2026-12/2026-02-127_home.png"
+   },
+   "sources": [
+    {
+     "url": "https://bogota.gov.co/boletin-oferta-internacional/caesco-2027-100-becas-para-microcredenciales-internacionales",
+     "name": "Bogotá.gov.co (oficial)",
+     "type": "official",
+     "seen_at": "2026-12-18T17:10:12-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2026-12-18T17:10:12-05:00",
+   "updated_at": "2026-12-18T17:10:12-05:00",
+   "last_verified": "2026-12-18T17:10:12-05:00",
+   "last_seen": "2026-12-18T17:10:12-05:00",
+   "history": [],
+   "priority": {
+    "score": 83,
+    "level": "alta",
+    "breakdown": {
+     "valor": {
+      "points": 16,
+      "max": 25,
+      "note": "valor no publicado (estimado por tipo de premio)"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 14,
+      "max": 15,
+      "note": "pocos requisitos"
+     },
+     "vigencia": {
+      "points": 10,
+      "max": 10,
+      "note": "vigente (16 días restantes)"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "bogota"
+     },
+     "credibilidad": {
+      "points": 10,
+      "max": 10,
+      "note": "verificada"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
    "id": "op_6b5f8c0f2903",
    "title": "Hungría ofrece becas de pregrado, maestría y doctorado para bogotanos",
    "summary": "¿Te imaginas estudiar en Europa sin pagar matrícula universitaria y recibir apoyo económico durante tu formación? Hungría abre sus puertas al talento bogotano con oportunidades para alcanzar nuevas metas académicas y profesionales.",
@@ -864,7 +1020,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-16T20:30:45-05:00",
+    "checked_at": "2026-12-18T17:10:30-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -899,7 +1055,7 @@
    },
    "discovered_at": "2026-12-09T16:21:06-05:00",
    "updated_at": "2026-12-09T16:21:06-05:00",
-   "last_verified": "2026-12-16T20:30:45-05:00",
+   "last_verified": "2026-12-18T17:10:30-05:00",
    "last_seen": "2026-12-11T01:01:13-05:00",
    "history": [],
    "priority": {
@@ -1080,6 +1236,161 @@
       "points": 8,
       "max": 10,
       "note": "vigente (45 días restantes)"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "bogota"
+     },
+     "credibilidad": {
+      "points": 10,
+      "max": 10,
+      "note": "verificada"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_a2194be7a83c",
+   "title": "Singapur 2027: beca del 100 % en matrícula para servidores públicos",
+   "summary": "¿Trabajas en el sector público y quieres conocer cómo uno de los países líderes en innovación tecnológica desarrolla sus servicios digitales? Desde #BogotáInternacional te invitamos a descubrir esta oportunidad de formación internacional.",
+   "section": "estado",
+   "category": "becas",
+   "tags": [
+    "Becas y educación"
+   ],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Alcaldía de Bogotá",
+    "type": "gobierno",
+    "domain": "bogota.gov.co",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": false,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "bogota",
+    "cities": [
+     "Bogotá"
+    ]
+   },
+   "requirements": [
+    "Ser mayor de 25 y menor de 55 años, contar con título profesional universitario, acreditar un promedio académico mínimo de 3,7 sobre 5, demostrar al menos tres años de experiencia relacionada y certificar un nivel de…"
+   ],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-18T15:07:00-05:00",
+    "start": null,
+    "end": "2027-02-08",
+    "draw": null
+   },
+   "status": "activa",
+   "gov": {
+    "program_status": "abierta",
+    "entity": "Alcaldía de Bogotá"
+   },
+   "offer": null,
+   "verification": {
+    "status": "verificada",
+    "reasons": [
+     "El enlace pertenece a un dominio oficial del organizador.",
+     "Proviene de una fuente oficial configurada.",
+     "El enlace respondió correctamente en la última verificación."
+    ],
+    "checked_at": "2026-12-18T17:10:10-05:00",
+    "link_ok": true,
+    "official_domain": true,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://bogota.gov.co/boletin-oferta-internacional/singapur-2027-beca-del-100-en-transformacion-digital",
+    "participate": "https://bogota.gov.co/boletin-oferta-internacional/singapur-2027-beca-del-100-en-transformacion-digital",
+    "terms": null,
+    "official": null,
+    "image": "https://bogota.gov.co/sites/default/files/2026-12/2026-02-129_home.png"
+   },
+   "sources": [
+    {
+     "url": "https://bogota.gov.co/boletin-oferta-internacional/singapur-2027-beca-del-100-en-transformacion-digital",
+     "name": "Bogotá.gov.co (oficial)",
+     "type": "official",
+     "seen_at": "2026-12-18T17:10:10-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 0.89,
+    "model": null
+   },
+   "discovered_at": "2026-12-18T17:10:10-05:00",
+   "updated_at": "2026-12-18T17:10:10-05:00",
+   "last_verified": "2026-12-18T17:10:10-05:00",
+   "last_seen": "2026-12-18T17:10:10-05:00",
+   "history": [],
+   "priority": {
+    "score": 82,
+    "level": "alta",
+    "breakdown": {
+     "valor": {
+      "points": 16,
+      "max": 25,
+      "note": "valor no publicado (estimado por tipo de premio)"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 15,
+      "max": 15,
+      "note": "pocos requisitos"
+     },
+     "vigencia": {
+      "points": 8,
+      "max": 10,
+      "note": "vigente (52 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -1331,7 +1642,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-16T20:30:47-05:00",
+    "checked_at": "2026-12-18T17:10:32-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -1366,7 +1677,7 @@
    },
    "discovered_at": "2026-12-09T16:21:08-05:00",
    "updated_at": "2026-12-09T16:21:08-05:00",
-   "last_verified": "2026-12-16T20:30:47-05:00",
+   "last_verified": "2026-12-18T17:10:32-05:00",
    "last_seen": "2026-12-10T05:32:58-05:00",
    "history": [],
    "priority": {
@@ -2653,6 +2964,160 @@
    }
   },
   {
+   "id": "op_51f1f00aa6ac",
+   "title": "Global Youth Climate Summit 2027: USD 1.000 para proyectos climáticos juveniles",
+   "summary": "¿Tienes una idea para combatir el cambio climático y transformar tu comunidad? Desde #BogotáInternacional te invitamos a participar en un encuentro internacional que conecta a jóvenes comprometidos con el futuro del planeta.",
+   "section": "estado",
+   "category": "becas",
+   "tags": [],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Alcaldía de Bogotá",
+    "type": "gobierno",
+    "domain": "bogota.gov.co",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": 400,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": true,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": 18,
+    "age_text": "entre 18 y 32 años",
+    "coverage": "bogota",
+    "cities": [
+     "Bogotá"
+    ]
+   },
+   "requirements": [
+    "Los participantes podrán fortalecer sus competencias de liderazgo, ampliar sus redes internacionales y obtener un certificado de participación.",
+    "Quienes deseen competir por la financiación deberán presentar adicionalmente una propuesta de máximo 500 palabras."
+   ],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-18T15:31:17-05:00",
+    "start": null,
+    "end": "2027-01-31",
+    "draw": null
+   },
+   "status": "activa",
+   "gov": {
+    "program_status": "abierta",
+    "entity": "Alcaldía de Bogotá"
+   },
+   "offer": null,
+   "verification": {
+    "status": "verificada",
+    "reasons": [
+     "El enlace pertenece a un dominio oficial del organizador.",
+     "Proviene de una fuente oficial configurada.",
+     "El enlace respondió correctamente en la última verificación."
+    ],
+    "checked_at": "2026-12-18T17:10:07-05:00",
+    "link_ok": true,
+    "official_domain": true,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://bogota.gov.co/boletin-oferta-internacional/global-youth-climate-summit-2027-apoyos-de-usd-1000",
+    "participate": "https://bogota.gov.co/boletin-oferta-internacional/global-youth-climate-summit-2027-apoyos-de-usd-1000",
+    "terms": null,
+    "official": null,
+    "image": "https://bogota.gov.co/sites/default/files/2026-12/2026-02-131_home.png"
+   },
+   "sources": [
+    {
+     "url": "https://bogota.gov.co/boletin-oferta-internacional/global-youth-climate-summit-2027-apoyos-de-usd-1000",
+     "name": "Bogotá.gov.co (oficial)",
+     "type": "official",
+     "seen_at": "2026-12-18T17:10:07-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 0.64,
+    "model": null
+   },
+   "discovered_at": "2026-12-18T17:10:07-05:00",
+   "updated_at": "2026-12-18T17:10:07-05:00",
+   "last_verified": "2026-12-18T17:10:07-05:00",
+   "last_seen": "2026-12-18T17:10:07-05:00",
+   "history": [],
+   "priority": {
+    "score": 79,
+    "level": "alta",
+    "breakdown": {
+     "valor": {
+      "points": 16,
+      "max": 25,
+      "note": "valor no publicado (estimado por tipo de premio)"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 12,
+      "max": 15,
+      "note": "registro"
+     },
+     "vigencia": {
+      "points": 8,
+      "max": 10,
+      "note": "vigente (44 días restantes)"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "bogota"
+     },
+     "credibilidad": {
+      "points": 10,
+      "max": 10,
+      "note": "verificada"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
    "id": "op_a6c0e90fce98",
    "title": "Postúlate a las ofertas que trae el Boletín de Oferta Internacional de Bogotá",
    "summary": "¡En Bogotá, mi Ciudad, mi Casa conectamos proyectos y emprendimientos con apoyos y financiación! Conoce con el Boletín de Oferta Internacional de Bogotá que reúne cursos virtuales, convocatorias de becas, apoyos financieros y hasta competencias internacionales, a las que puedes…",
@@ -3069,7 +3534,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-16T20:30:32-05:00",
+    "checked_at": "2026-12-18T17:10:19-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -3104,7 +3569,7 @@
    },
    "discovered_at": "2026-12-04T20:06:28-05:00",
    "updated_at": "2026-12-04T20:06:28-05:00",
-   "last_verified": "2026-12-16T20:30:32-05:00",
+   "last_verified": "2026-12-18T17:10:19-05:00",
    "last_seen": "2026-12-08T23:54:35-05:00",
    "history": [],
    "priority": {
@@ -3546,7 +4011,7 @@
      "El enlace pertenece a un dominio oficial del organizador.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-16T20:30:47-05:00",
+    "checked_at": "2026-12-18T17:10:32-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -3587,7 +4052,7 @@
    },
    "discovered_at": "2026-11-18T22:36:49-05:00",
    "updated_at": "2026-12-09T16:21:08-05:00",
-   "last_verified": "2026-12-16T20:30:47-05:00",
+   "last_verified": "2026-12-18T17:10:32-05:00",
    "last_seen": "2026-12-12T09:58:04-05:00",
    "history": [
     {
@@ -4090,7 +4555,7 @@
    "discovered_at": "2026-11-18T17:21:44-05:00",
    "updated_at": "2026-11-18T17:21:44-05:00",
    "last_verified": "2026-12-18T11:22:37-05:00",
-   "last_seen": "2026-12-18T11:22:31-05:00",
+   "last_seen": "2026-12-18T17:10:06-05:00",
    "history": [],
    "priority": {
     "score": 77,
@@ -5140,7 +5605,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-16T20:30:31-05:00",
+    "checked_at": "2026-12-18T17:10:17-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -5175,7 +5640,7 @@
    },
    "discovered_at": "2026-12-04T20:06:27-05:00",
    "updated_at": "2026-12-04T20:06:27-05:00",
-   "last_verified": "2026-12-16T20:30:31-05:00",
+   "last_verified": "2026-12-18T17:10:17-05:00",
    "last_seen": "2026-12-08T23:54:35-05:00",
    "history": [],
    "priority": {
@@ -5461,7 +5926,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-16T20:30:41-05:00",
+    "checked_at": "2026-12-18T17:10:27-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -5502,7 +5967,7 @@
    },
    "discovered_at": "2026-11-24T19:52:53-05:00",
    "updated_at": "2026-11-29T08:34:39-05:00",
-   "last_verified": "2026-12-16T20:30:41-05:00",
+   "last_verified": "2026-12-18T17:10:27-05:00",
    "last_seen": "2026-12-18T03:29:55-05:00",
    "history": [
     {
@@ -5837,7 +6302,7 @@
    "discovered_at": "2026-12-17T17:12:38-05:00",
    "updated_at": "2026-12-17T17:12:38-05:00",
    "last_verified": "2026-12-17T17:12:38-05:00",
-   "last_seen": "2026-12-18T11:22:31-05:00",
+   "last_seen": "2026-12-18T17:10:06-05:00",
    "history": [],
    "priority": {
     "score": 75,
@@ -7325,7 +7790,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-16T20:30:36-05:00",
+    "checked_at": "2026-12-18T17:10:22-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -7360,7 +7825,7 @@
    },
    "discovered_at": "2026-12-04T20:06:30-05:00",
    "updated_at": "2026-12-04T20:06:30-05:00",
-   "last_verified": "2026-12-16T20:30:36-05:00",
+   "last_verified": "2026-12-18T17:10:22-05:00",
    "last_seen": "2026-12-08T23:54:35-05:00",
    "history": [],
    "priority": {
@@ -7479,7 +7944,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-16T20:30:38-05:00",
+    "checked_at": "2026-12-18T17:10:23-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -7514,7 +7979,7 @@
    },
    "discovered_at": "2026-12-04T20:06:32-05:00",
    "updated_at": "2026-12-04T20:06:32-05:00",
-   "last_verified": "2026-12-16T20:30:38-05:00",
+   "last_verified": "2026-12-18T17:10:23-05:00",
    "last_seen": "2026-12-07T10:38:47-05:00",
    "history": [],
    "priority": {
@@ -7639,7 +8104,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-16T20:30:40-05:00",
+    "checked_at": "2026-12-18T17:10:27-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -7674,7 +8139,7 @@
    },
    "discovered_at": "2026-12-04T20:06:32-05:00",
    "updated_at": "2026-12-04T20:06:32-05:00",
-   "last_verified": "2026-12-16T20:30:40-05:00",
+   "last_verified": "2026-12-18T17:10:27-05:00",
    "last_seen": "2026-12-18T11:22:31-05:00",
    "history": [
     {
@@ -7967,7 +8432,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-16T20:30:48-05:00",
+    "checked_at": "2026-12-18T17:10:34-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -8002,7 +8467,7 @@
    },
    "discovered_at": "2026-12-09T16:21:09-05:00",
    "updated_at": "2026-12-09T16:21:09-05:00",
-   "last_verified": "2026-12-16T20:30:48-05:00",
+   "last_verified": "2026-12-18T17:10:34-05:00",
    "last_seen": "2026-12-09T16:21:09-05:00",
    "history": [],
    "priority": {
@@ -8578,7 +9043,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-16T20:30:46-05:00",
+    "checked_at": "2026-12-18T17:10:31-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -8613,7 +9078,7 @@
    },
    "discovered_at": "2026-12-09T16:21:07-05:00",
    "updated_at": "2026-12-09T16:21:07-05:00",
-   "last_verified": "2026-12-16T20:30:46-05:00",
+   "last_verified": "2026-12-18T17:10:31-05:00",
    "last_seen": "2026-12-11T01:01:13-05:00",
    "history": [],
    "priority": {
@@ -8895,7 +9360,7 @@
      "El enlace pertenece a un dominio oficial del organizador.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-16T20:30:49-05:00",
+    "checked_at": "2026-12-18T17:10:35-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -8936,7 +9401,7 @@
    },
    "discovered_at": "2026-12-01T02:02:06-05:00",
    "updated_at": "2026-12-09T16:21:10-05:00",
-   "last_verified": "2026-12-16T20:30:49-05:00",
+   "last_verified": "2026-12-18T17:10:35-05:00",
    "last_seen": "2026-12-09T16:21:10-05:00",
    "history": [
     {
@@ -9869,7 +10334,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-16T20:30:43-05:00",
+    "checked_at": "2026-12-18T17:10:29-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -9904,7 +10369,7 @@
    },
    "discovered_at": "2026-12-09T16:21:03-05:00",
    "updated_at": "2026-12-09T16:21:03-05:00",
-   "last_verified": "2026-12-16T20:30:43-05:00",
+   "last_verified": "2026-12-18T17:10:29-05:00",
    "last_seen": "2026-12-11T01:01:13-05:00",
    "history": [],
    "priority": {
@@ -10940,7 +11405,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-16T20:30:30-05:00",
+    "checked_at": "2026-12-18T17:10:17-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -10975,7 +11440,7 @@
    },
    "discovered_at": "2026-12-04T20:06:26-05:00",
    "updated_at": "2026-12-04T20:06:26-05:00",
-   "last_verified": "2026-12-16T20:30:30-05:00",
+   "last_verified": "2026-12-18T17:10:17-05:00",
    "last_seen": "2026-12-08T23:54:35-05:00",
    "history": [],
    "priority": {
@@ -11253,8 +11718,8 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-17T03:35:44-05:00",
-    "link_ok": null,
+    "checked_at": "2026-12-18T17:10:38-05:00",
+    "link_ok": true,
     "official_domain": false,
     "terms_found": false,
     "link_failures": 0
@@ -11288,7 +11753,7 @@
    },
    "discovered_at": "2026-12-17T03:35:44-05:00",
    "updated_at": "2026-12-17T03:35:44-05:00",
-   "last_verified": "2026-12-17T03:35:44-05:00",
+   "last_verified": "2026-12-18T17:10:38-05:00",
    "last_seen": "2026-12-18T03:29:55-05:00",
    "history": [],
    "priority": {
@@ -11324,6 +11789,159 @@
       "points": 6,
       "max": 10,
       "note": "pendiente"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_0d2f2fa7c891",
+   "title": "CAF 2027: curso gratuito y certificado sobre biodiversidad urbana",
+   "summary": "¿Cómo integrar la naturaleza en la planificación urbana y construir ciudades más sostenibles? Desde #BogotáInternacional te invitamos a conocer una oportunidad de formación que fortalece las capacidades de los gobiernos locales para afrontar los desafíos ambientales urbanos.",
+   "section": "estado",
+   "category": "convocatorias",
+   "tags": [],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Alcaldía de Bogotá",
+    "type": "gobierno",
+    "domain": "bogota.gov.co",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "explicito",
+    "requires_purchase": false,
+    "requires_registration": true,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "La fuente lo indica: «acceso gratuito»."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "bogota",
+    "cities": [
+     "Bogotá"
+    ]
+   },
+   "requirements": [
+    "La formación está disponible en español, inglés y portugués, y permite obtener un certificado digital de finalización."
+   ],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-18T14:56:07-05:00",
+    "start": null,
+    "end": "2027-12-31",
+    "draw": null
+   },
+   "status": "activa",
+   "gov": {
+    "program_status": "abierta",
+    "entity": "Alcaldía de Bogotá"
+   },
+   "offer": null,
+   "verification": {
+    "status": "verificada",
+    "reasons": [
+     "El enlace pertenece a un dominio oficial del organizador.",
+     "Proviene de una fuente oficial configurada.",
+     "El enlace respondió correctamente en la última verificación."
+    ],
+    "checked_at": "2026-12-18T17:10:11-05:00",
+    "link_ok": true,
+    "official_domain": true,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://bogota.gov.co/boletin-oferta-internacional/caf-2027-curso-gratuito-de-gestion-urbana-y-biodiversidad",
+    "participate": "https://bogota.gov.co/boletin-oferta-internacional/caf-2027-curso-gratuito-de-gestion-urbana-y-biodiversidad",
+    "terms": null,
+    "official": null,
+    "image": "https://bogota.gov.co/sites/default/files/2026-12/2026-02-128_home.png"
+   },
+   "sources": [
+    {
+     "url": "https://bogota.gov.co/boletin-oferta-internacional/caf-2027-curso-gratuito-de-gestion-urbana-y-biodiversidad",
+     "name": "Bogotá.gov.co (oficial)",
+     "type": "official",
+     "seen_at": "2026-12-18T17:10:11-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2026-12-18T17:10:11-05:00",
+   "updated_at": "2026-12-18T17:10:11-05:00",
+   "last_verified": "2026-12-18T17:10:11-05:00",
+   "last_seen": "2026-12-18T17:10:11-05:00",
+   "history": [],
+   "priority": {
+    "score": 73,
+    "level": "alta",
+    "breakdown": {
+     "valor": {
+      "points": 9,
+      "max": 25,
+      "note": "valor no publicado"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 13,
+      "max": 15,
+      "note": "registro"
+     },
+     "vigencia": {
+      "points": 8,
+      "max": 10,
+      "note": "vigente (378 días restantes)"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "bogota"
+     },
+     "credibilidad": {
+      "points": 10,
+      "max": 10,
+      "note": "verificada"
      },
      "claridad": {
       "points": 1,
@@ -12282,7 +12900,7 @@
    "discovered_at": "2026-12-17T17:12:37-05:00",
    "updated_at": "2026-12-17T17:12:37-05:00",
    "last_verified": "2026-12-17T17:12:37-05:00",
-   "last_seen": "2026-12-18T11:22:31-05:00",
+   "last_seen": "2026-12-18T17:10:06-05:00",
    "history": [],
    "priority": {
     "score": 72,
@@ -12485,6 +13103,318 @@
      },
      "claridad": {
       "points": 3,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_cf616280547f",
+   "title": "Francia 2027: intercambio internacional para asistentes de español",
+   "summary": "¿Te gustaría enseñar español en Francia, fortalecer tus competencias profesionales y compartir la riqueza cultural de Colombia? Desde #BogotáInternacional te invitamos a conocer esta oportunidad de intercambio educativo y cultural.",
+   "section": "estado",
+   "category": "jovenes",
+   "tags": [
+    "Jóvenes"
+   ],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Alcaldía de Bogotá",
+    "type": "gobierno",
+    "domain": "bogota.gov.co",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": false,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": 21,
+    "age_text": "entre 21 y 35 años",
+    "coverage": "bogota",
+    "cities": [
+     "Bogotá"
+    ]
+   },
+   "requirements": [
+    "Los participantes podrán acceder a una remuneración mensual, fortalecer sus competencias pedagógicas, perfeccionar sus conocimientos del francés, ampliar sus redes profesionales y obtener un certificado de asistencia.",
+    "Los participantes deberán retornar a Colombia al finalizar el programa y presentar un informe de su experiencia."
+   ],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-18T14:36:26-05:00",
+    "start": "2027-10-01",
+    "end": "2028-04-30",
+    "draw": null
+   },
+   "status": "proxima",
+   "gov": {
+    "program_status": "proxima",
+    "entity": "Alcaldía de Bogotá"
+   },
+   "offer": null,
+   "verification": {
+    "status": "verificada",
+    "reasons": [
+     "El enlace pertenece a un dominio oficial del organizador.",
+     "Proviene de una fuente oficial configurada.",
+     "El enlace respondió correctamente en la última verificación."
+    ],
+    "checked_at": "2026-12-18T17:10:13-05:00",
+    "link_ok": true,
+    "official_domain": true,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://bogota.gov.co/boletin-oferta-internacional/francia-2027-intercambio-para-asistentes-de-espanol",
+    "participate": "https://bogota.gov.co/boletin-oferta-internacional/francia-2027-intercambio-para-asistentes-de-espanol",
+    "terms": null,
+    "official": null,
+    "image": "https://bogota.gov.co/sites/default/files/2026-12/2026-02-126_home.png"
+   },
+   "sources": [
+    {
+     "url": "https://bogota.gov.co/boletin-oferta-internacional/francia-2027-intercambio-para-asistentes-de-espanol",
+     "name": "Bogotá.gov.co (oficial)",
+     "type": "official",
+     "seen_at": "2026-12-18T17:10:13-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 0.6,
+    "model": null
+   },
+   "discovered_at": "2026-12-18T17:10:13-05:00",
+   "updated_at": "2026-12-18T17:10:13-05:00",
+   "last_verified": "2026-12-18T17:10:13-05:00",
+   "last_seen": "2026-12-18T17:10:13-05:00",
+   "history": [],
+   "priority": {
+    "score": 72,
+    "level": "alta",
+    "breakdown": {
+     "valor": {
+      "points": 9,
+      "max": 25,
+      "note": "valor no publicado"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 14,
+      "max": 15,
+      "note": "pocos requisitos"
+     },
+     "vigencia": {
+      "points": 6,
+      "max": 10,
+      "note": "abre próximamente"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "bogota"
+     },
+     "credibilidad": {
+      "points": 10,
+      "max": 10,
+      "note": "verificada"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_f1ab14746200",
+   "title": "Global Citizens Challenge 2027: intercambio cultural gratuito para jóvenes",
+   "summary": "¿Tienes entre 15 y 20 años y quieres conocer jóvenes de diferentes culturas sin salir de Bogotá? Desde #BogotáInternacional te invitamos a descubrir una experiencia internacional que conecta a las nuevas generaciones con el mundo.",
+   "section": "estado",
+   "category": "jovenes",
+   "tags": [
+    "Jóvenes"
+   ],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Alcaldía de Bogotá",
+    "type": "gobierno",
+    "domain": "bogota.gov.co",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "explicito",
+    "requires_purchase": false,
+    "requires_registration": true,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "La fuente lo indica: «participación gratuita»."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": 15,
+    "age_text": "entre 15 y 20 años",
+    "coverage": "bogota",
+    "cities": [
+     "Bogotá"
+    ]
+   },
+   "requirements": [
+    "También podrán participar docentes y líderes educativos mediante la inscripción de grupos de estudiantes.",
+    "Los participantes deberán dedicar aproximadamente diez horas al programa."
+   ],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-18T15:47:37-05:00",
+    "start": null,
+    "end": "2027-02-24",
+    "draw": null
+   },
+   "status": "activa",
+   "gov": {
+    "program_status": "abierta",
+    "entity": "Alcaldía de Bogotá"
+   },
+   "offer": null,
+   "verification": {
+    "status": "verificada",
+    "reasons": [
+     "El enlace pertenece a un dominio oficial del organizador.",
+     "Proviene de una fuente oficial configurada.",
+     "El enlace respondió correctamente en la última verificación."
+    ],
+    "checked_at": "2026-12-18T17:10:06-05:00",
+    "link_ok": true,
+    "official_domain": true,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://bogota.gov.co/boletin-oferta-internacional/global-citizens-challenge-2027-200-cupos-gratuitos-para-jovenes",
+    "participate": "https://bogota.gov.co/boletin-oferta-internacional/global-citizens-challenge-2027-200-cupos-gratuitos-para-jovenes",
+    "terms": null,
+    "official": null,
+    "image": "https://bogota.gov.co/sites/default/files/2026-12/2026-02-132_home.png"
+   },
+   "sources": [
+    {
+     "url": "https://bogota.gov.co/boletin-oferta-internacional/global-citizens-challenge-2027-200-cupos-gratuitos-para-jovenes",
+     "name": "Bogotá.gov.co (oficial)",
+     "type": "official",
+     "seen_at": "2026-12-18T17:10:06-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2026-12-18T17:10:06-05:00",
+   "updated_at": "2026-12-18T17:10:06-05:00",
+   "last_verified": "2026-12-18T17:10:06-05:00",
+   "last_seen": "2026-12-18T17:10:06-05:00",
+   "history": [],
+   "priority": {
+    "score": 72,
+    "level": "alta",
+    "breakdown": {
+     "valor": {
+      "points": 9,
+      "max": 25,
+      "note": "valor no publicado"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 12,
+      "max": 15,
+      "note": "registro"
+     },
+     "vigencia": {
+      "points": 8,
+      "max": 10,
+      "note": "vigente (68 días restantes)"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "bogota"
+     },
+     "credibilidad": {
+      "points": 10,
+      "max": 10,
+      "note": "verificada"
+     },
+     "claridad": {
+      "points": 1,
       "max": 5,
       "note": "sin términos enlazados"
      }
@@ -13514,7 +14444,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-17T03:35:50-05:00",
+    "checked_at": "2026-12-18T17:10:43-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -13549,7 +14479,7 @@
    },
    "discovered_at": "2026-12-13T18:58:12-05:00",
    "updated_at": "2026-12-13T18:58:12-05:00",
-   "last_verified": "2026-12-17T03:35:50-05:00",
+   "last_verified": "2026-12-18T17:10:43-05:00",
    "last_seen": "2026-12-15T07:51:23-05:00",
    "history": [],
    "priority": {
@@ -13918,6 +14848,245 @@
    }
   },
   {
+   "id": "op_c158ceee5521",
+   "title": "Australia 2027: becas de hasta el 100 % para maestrías y doctorados en RMIT",
+   "summary": "¿Sueñas con realizar una maestría o un doctorado en Australia? Desde #BogotáInternacional te invitamos a conocer esta oportunidad de financiación y formación académica internacional.",
+   "section": "estado",
+   "category": "becas",
+   "tags": [
+    "Becas y educación",
+    "Ciencia e innovación"
+   ],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Alcaldía de Bogotá",
+    "type": "gobierno",
+    "domain": "bogota.gov.co",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": 75000,
+    "value_text": "COP 75.000",
+    "value_source": "pagina_oficial",
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": true,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "bogota",
+    "cities": [
+     "Bogotá"
+    ]
+   },
+   "requirements": [
+    "tener nacionalidad colombiana, contar con un título de pregrado, gestionar la admisión al programa académico y ser seleccionado como beneficiario del Programa Crédito Beca de COLFUTURO.",
+    "También se deberá acreditar el dominio de un segundo idioma al momento de legalizar el crédito beca."
+   ],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-18T15:18:54-05:00",
+    "start": "2027-01-04",
+    "end": "2027-03-04",
+    "draw": null
+   },
+   "status": "proxima",
+   "gov": {
+    "program_status": "proxima",
+    "entity": "Alcaldía de Bogotá"
+   },
+   "offer": null,
+   "verification": {
+    "status": "verificada",
+    "reasons": [
+     "El enlace pertenece a un dominio oficial del organizador.",
+     "Proviene de una fuente oficial configurada.",
+     "El enlace respondió correctamente en la última verificación."
+    ],
+    "checked_at": "2026-12-18T17:10:08-05:00",
+    "link_ok": true,
+    "official_domain": true,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://bogota.gov.co/boletin-oferta-internacional/australia-2027-becas-de-hasta-el-100-de-matricula-en-rmit",
+    "participate": "https://bogota.gov.co/boletin-oferta-internacional/australia-2027-becas-de-hasta-el-100-de-matricula-en-rmit",
+    "terms": null,
+    "official": null,
+    "image": "https://bogota.gov.co/sites/default/files/2026-12/2026-02-130_home.png"
+   },
+   "sources": [
+    {
+     "url": "https://bogota.gov.co/boletin-oferta-internacional/hertie-school-2027-becas-de-hasta-el-100-en-alemania",
+     "name": "Bogotá.gov.co (oficial)",
+     "type": "official",
+     "seen_at": "2026-12-01T02:02:04-05:00"
+    },
+    {
+     "url": "https://bogota.gov.co/boletin-oferta-internacional/macquarie-y-colfuturo-2027-becas-del-50-para-bogota",
+     "name": "Bogotá.gov.co (oficial)",
+     "type": "official",
+     "seen_at": "2026-12-04T01:54:29-05:00"
+    },
+    {
+     "url": "https://bogota.gov.co/boletin-oferta-internacional/mcgill-university-2027-becas-de-hasta-el-100-en-canada",
+     "name": "Bogotá.gov.co (oficial)",
+     "type": "official",
+     "seen_at": "2026-12-09T16:21:01-05:00"
+    },
+    {
+     "url": "https://bogota.gov.co/boletin-oferta-internacional/australia-2027-becas-de-hasta-el-100-de-matricula-en-rmit",
+     "name": "Bogotá.gov.co (oficial)",
+     "type": "official",
+     "seen_at": "2026-12-18T17:10:08-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2026-12-01T02:02:04-05:00",
+   "updated_at": "2026-12-18T17:10:08-05:00",
+   "last_verified": "2026-12-18T17:10:08-05:00",
+   "last_seen": "2026-12-18T17:10:08-05:00",
+   "history": [
+    {
+     "at": "2026-12-04T01:54:29-05:00",
+     "field": "dates.start",
+     "label": "Fecha de inicio",
+     "from": null,
+     "to": "2027-01-04"
+    },
+    {
+     "at": "2026-12-04T01:54:29-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "activa",
+     "to": "proxima"
+    },
+    {
+     "at": "2026-12-04T01:54:29-05:00",
+     "field": "prize.value_cop",
+     "label": "Valor",
+     "from": null,
+     "to": 75000
+    },
+    {
+     "at": "2026-12-04T01:54:29-05:00",
+     "field": "urls.participate",
+     "label": "Enlace de participación",
+     "from": "https://bogota.gov.co/boletin-oferta-internacional/hertie-school-2027-becas-de-hasta-el-100-en-alemania",
+     "to": "https://bogota.gov.co/boletin-oferta-internacional/macquarie-y-colfuturo-2027-becas-del-50-para-bogota"
+    },
+    {
+     "at": "2026-12-04T01:54:29-05:00",
+     "field": "cost.type",
+     "label": "Costo",
+     "from": "gratis_registro",
+     "to": "requiere_condiciones"
+    },
+    {
+     "at": "2026-12-09T16:21:01-05:00",
+     "field": "urls.participate",
+     "label": "Enlace de participación",
+     "from": "https://bogota.gov.co/boletin-oferta-internacional/macquarie-y-colfuturo-2027-becas-del-50-para-bogota",
+     "to": "https://bogota.gov.co/boletin-oferta-internacional/mcgill-university-2027-becas-de-hasta-el-100-en-canada"
+    },
+    {
+     "at": "2026-12-09T16:21:01-05:00",
+     "field": "cost.type",
+     "label": "Costo",
+     "from": "requiere_condiciones",
+     "to": "requiere_compra"
+    },
+    {
+     "at": "2026-12-18T17:10:08-05:00",
+     "field": "urls.participate",
+     "label": "Enlace de participación",
+     "from": "https://bogota.gov.co/boletin-oferta-internacional/mcgill-university-2027-becas-de-hasta-el-100-en-canada",
+     "to": "https://bogota.gov.co/boletin-oferta-internacional/australia-2027-becas-de-hasta-el-100-de-matricula-en-rmit"
+    },
+    {
+     "at": "2026-12-18T17:10:08-05:00",
+     "field": "cost.type",
+     "label": "Costo",
+     "from": "requiere_compra",
+     "to": "gratis_registro"
+    }
+   ],
+   "priority": {
+    "score": 71,
+    "level": "alta",
+    "breakdown": {
+     "valor": {
+      "points": 10,
+      "max": 25,
+      "note": "valor publicado 75.000 COP"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 12,
+      "max": 15,
+      "note": "registro"
+     },
+     "vigencia": {
+      "points": 6,
+      "max": 10,
+      "note": "abre próximamente"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "bogota"
+     },
+     "credibilidad": {
+      "points": 10,
+      "max": 10,
+      "note": "verificada"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
    "id": "op_d2cb1f3ce6d9",
    "title": "Bogotá tendrá su primer Festival de Carranga 2026 con entrada gratis; fechas y artistas invitados",
    "summary": "La carranga nació en la década de los años 70 en Boyacá, impulsada por uno de sus referentes, Jorge Velosa, junto a la agrupación Los Carrangueros de Ráqui...",
@@ -14152,7 +15321,7 @@
      "El enlace pertenece a un dominio oficial del organizador.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-16T20:30:51-05:00",
+    "checked_at": "2026-12-18T17:10:36-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -14193,7 +15362,7 @@
    },
    "discovered_at": "2026-12-04T20:06:31-05:00",
    "updated_at": "2026-12-09T16:21:12-05:00",
-   "last_verified": "2026-12-16T20:30:51-05:00",
+   "last_verified": "2026-12-18T17:10:36-05:00",
    "last_seen": "2026-12-09T16:21:12-05:00",
    "history": [
     {
@@ -16055,7 +17224,7 @@
      "El enlace pertenece a un dominio oficial del organizador.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-16T20:30:48-05:00",
+    "checked_at": "2026-12-18T17:10:35-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -16090,7 +17259,7 @@
    },
    "discovered_at": "2026-12-09T16:21:07-05:00",
    "updated_at": "2026-12-09T16:21:07-05:00",
-   "last_verified": "2026-12-16T20:30:48-05:00",
+   "last_verified": "2026-12-18T17:10:35-05:00",
    "last_seen": "2026-12-15T07:51:23-05:00",
    "history": [],
    "priority": {
@@ -16363,7 +17532,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-16T20:30:52-05:00",
+    "checked_at": "2026-12-18T17:10:37-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -16398,7 +17567,7 @@
    },
    "discovered_at": "2026-11-27T21:48:12-05:00",
    "updated_at": "2026-11-27T21:48:12-05:00",
-   "last_verified": "2026-12-16T20:30:52-05:00",
+   "last_verified": "2026-12-18T17:10:37-05:00",
    "last_seen": "2026-11-29T08:34:38-05:00",
    "history": [],
    "priority": {
@@ -17460,7 +18629,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-16T20:30:31-05:00",
+    "checked_at": "2026-12-18T17:10:18-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -17501,7 +18670,7 @@
    },
    "discovered_at": "2026-11-18T16:19:13-05:00",
    "updated_at": "2026-11-18T16:19:13-05:00",
-   "last_verified": "2026-12-16T20:30:31-05:00",
+   "last_verified": "2026-12-18T17:10:18-05:00",
    "last_seen": "2026-11-19T08:25:50-05:00",
    "history": [],
    "priority": {
@@ -18222,7 +19391,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-16T20:30:28-05:00",
+    "checked_at": "2026-12-18T17:10:15-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -18257,7 +19426,7 @@
    },
    "discovered_at": "2026-11-18T22:36:49-05:00",
    "updated_at": "2026-11-18T22:36:49-05:00",
-   "last_verified": "2026-12-16T20:30:28-05:00",
+   "last_verified": "2026-12-18T17:10:15-05:00",
    "last_seen": "2026-12-17T03:35:44-05:00",
    "history": [
     {
@@ -18568,7 +19737,7 @@
    "discovered_at": "2026-11-18T17:21:45-05:00",
    "updated_at": "2026-11-18T17:21:45-05:00",
    "last_verified": "2026-12-18T11:22:35-05:00",
-   "last_seen": "2026-12-18T11:22:31-05:00",
+   "last_seen": "2026-12-18T17:10:06-05:00",
    "history": [],
    "priority": {
     "score": 68,
@@ -18837,7 +20006,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-16T20:30:51-05:00",
+    "checked_at": "2026-12-18T17:10:36-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -18872,7 +20041,7 @@
    },
    "discovered_at": "2026-11-27T21:48:11-05:00",
    "updated_at": "2026-11-27T21:48:11-05:00",
-   "last_verified": "2026-12-16T20:30:51-05:00",
+   "last_verified": "2026-12-18T17:10:36-05:00",
    "last_seen": "2026-12-18T03:29:55-05:00",
    "history": [],
    "priority": {
@@ -20592,7 +21761,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-16T20:30:50-05:00",
+    "checked_at": "2026-12-18T17:10:36-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -20627,7 +21796,7 @@
    },
    "discovered_at": "2026-12-09T16:21:09-05:00",
    "updated_at": "2026-12-09T16:21:09-05:00",
-   "last_verified": "2026-12-16T20:30:50-05:00",
+   "last_verified": "2026-12-18T17:10:36-05:00",
    "last_seen": "2026-12-12T09:58:04-05:00",
    "history": [],
    "priority": {
@@ -20932,7 +22101,7 @@
    "discovered_at": "2026-12-17T20:35:27-05:00",
    "updated_at": "2026-12-17T20:35:27-05:00",
    "last_verified": "2026-12-17T20:35:27-05:00",
-   "last_seen": "2026-12-18T11:22:31-05:00",
+   "last_seen": "2026-12-18T17:10:06-05:00",
    "history": [],
    "priority": {
     "score": 67,
@@ -21662,7 +22831,7 @@
      "El enlace pertenece a un dominio oficial del organizador.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-17T03:35:47-05:00",
+    "checked_at": "2026-12-18T17:10:40-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -21697,7 +22866,7 @@
    },
    "discovered_at": "2026-12-17T03:35:47-05:00",
    "updated_at": "2026-12-17T03:35:47-05:00",
-   "last_verified": "2026-12-17T03:35:47-05:00",
+   "last_verified": "2026-12-18T17:10:40-05:00",
    "last_seen": "2026-12-17T03:35:47-05:00",
    "history": [],
    "priority": {
@@ -21818,7 +22987,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-16T20:30:29-05:00",
+    "checked_at": "2026-12-18T17:10:16-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -21853,7 +23022,7 @@
    },
    "discovered_at": "2026-11-18T22:36:48-05:00",
    "updated_at": "2026-11-18T22:36:48-05:00",
-   "last_verified": "2026-12-16T20:30:29-05:00",
+   "last_verified": "2026-12-18T17:10:16-05:00",
    "last_seen": "2026-11-26T09:00:43-05:00",
    "history": [],
    "priority": {
@@ -22282,7 +23451,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-16T20:30:33-05:00",
+    "checked_at": "2026-12-18T17:10:19-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -22317,7 +23486,7 @@
    },
    "discovered_at": "2026-12-04T20:06:28-05:00",
    "updated_at": "2026-12-04T20:06:28-05:00",
-   "last_verified": "2026-12-16T20:30:33-05:00",
+   "last_verified": "2026-12-18T17:10:19-05:00",
    "last_seen": "2026-12-06T08:41:59-05:00",
    "history": [],
    "priority": {
@@ -24759,6 +25928,164 @@
    }
   },
   {
+   "id": "op_801da1d9a078",
+   "title": "El secretario que celebró un gol en pleno debate gana $79,5 millones: los sueldos más altos del Estado",
+   "summary": "El gerente del Fondo Adaptación, el superintendente financiero y los secretarios del Congreso encabezan los 14 cargos públicos que ganan más que un congresista en 2026.",
+   "section": "bonos",
+   "category": "otros_beneficios",
+   "tags": [],
+   "mechanics": [
+    "creativo"
+   ],
+   "kind": "Beneficio",
+   "organizer": {
+    "name": "Organizador no identificado",
+    "type": "desconocido",
+    "domain": null,
+    "known": false
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis",
+    "label": "100% gratis",
+    "free": true,
+    "certainty": "explicito",
+    "requires_purchase": false,
+    "requires_registration": false,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "La fuente lo indica: «sin costo»."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "regional",
+    "cities": [
+     "Medellín",
+     "Bucaramanga",
+     "Montería",
+     "Leticia"
+    ]
+   },
+   "requirements": [
+    "cinco cargos superan al presidente, y un ministro ni siquiera entra en la lista.",
+    "en julio, en el cierre del gobierno Petro, Javier Pava había quedado encargado de la gerencia tras la salida de Angie Rodríguez, la exdirectora del Dapre, quien ha hecho graves denuncias contra el expresidente Petro…",
+    "según La Silla Vacía, su nombre lo pusieron el expresidente César Gaviria y su hijo Simón .",
+    "El Congreso pone así tres de los cinco cargos que superan al presidente.",
+    "Las UTL del Congreso cuestan 274.000 millones de pesos al año Los cinco ganan más que el presidente Abelardo de la Espriella, a quien le corresponden 73,7 millones al mes, incluidas primas y bonificaciones.",
+    "Los demás cargos que superan a un congresista Detrás del presidente están los miembros de la Junta Directiva del Banco de la República, que tiene su propio régimen salarial."
+   ],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-18T11:30:00-05:00",
+    "start": "2026-12-16",
+    "end": null,
+    "draw": null
+   },
+   "status": "sin_confirmar",
+   "gov": null,
+   "offer": null,
+   "verification": {
+    "status": "pendiente",
+    "reasons": [
+     "Organizador no identificado con certeza."
+    ],
+    "checked_at": "2026-12-18T17:10:09-05:00",
+    "link_ok": null,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://cambiocolombia.com/poder/articulo/2026/12/cargos-publicos-que-ganan-mas-que-un-congresista-2026",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://d1x0qnenkl91hi.cloudfront.net/uploads/crops/full-width/article_44771_main_20260425172640_9becd702a3_full_width_89a78fa755_full-width.webp"
+   },
+   "sources": [
+    {
+     "url": "https://cambiocolombia.com/poder/articulo/2026/12/cargos-publicos-que-ganan-mas-que-un-congresista-2026/",
+     "name": "Cambio (feed)",
+     "type": "news",
+     "seen_at": "2026-12-18T17:10:09-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 0.37,
+    "model": null
+   },
+   "discovered_at": "2026-12-18T17:10:09-05:00",
+   "updated_at": "2026-12-18T17:10:09-05:00",
+   "last_verified": "2026-12-18T17:10:09-05:00",
+   "last_seen": "2026-12-18T17:10:09-05:00",
+   "history": [],
+   "priority": {
+    "score": 63,
+    "level": "media",
+    "breakdown": {
+     "valor": {
+      "points": 9,
+      "max": 25,
+      "note": "valor no publicado"
+     },
+     "gratuidad": {
+      "points": 25,
+      "max": 25,
+      "note": "gratis"
+     },
+     "facilidad": {
+      "points": 12,
+      "max": 15,
+      "note": "pocos requisitos"
+     },
+     "vigencia": {
+      "points": 5,
+      "max": 10,
+      "note": "sin fecha límite publicada"
+     },
+     "cobertura": {
+      "points": 5,
+      "max": 10,
+      "note": "regional"
+     },
+     "credibilidad": {
+      "points": 6,
+      "max": 10,
+      "note": "pendiente"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
    "id": "op_d29df7dc75c4",
    "title": "Feid celebrará la Noche de Velitas con un concierto gratuito en Medellín: también participarán ChocQuibTown, Luis Alfonso y el Binomio de…",
    "summary": "La cita de diciembre cruzará reguetón, vallenato, música popular y sonidos del Pacífico en una noche con invitados de varios géneros, mientras Ryan Castro sigue como posible aparición no confirmada",
@@ -26386,7 +27713,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-16T20:30:40-05:00",
+    "checked_at": "2026-12-18T17:10:27-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -26421,7 +27748,7 @@
    },
    "discovered_at": "2026-12-04T20:06:32-05:00",
    "updated_at": "2026-12-04T20:06:32-05:00",
-   "last_verified": "2026-12-16T20:30:40-05:00",
+   "last_verified": "2026-12-18T17:10:27-05:00",
    "last_seen": "2026-12-17T11:43:57-05:00",
    "history": [],
    "priority": {
@@ -26688,7 +28015,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-17T03:35:51-05:00",
+    "checked_at": "2026-12-18T17:10:43-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -26723,7 +28050,7 @@
    },
    "discovered_at": "2026-11-27T21:48:11-05:00",
    "updated_at": "2026-11-27T21:48:11-05:00",
-   "last_verified": "2026-12-17T03:35:51-05:00",
+   "last_verified": "2026-12-18T17:10:43-05:00",
    "last_seen": "2026-11-28T08:12:55-05:00",
    "history": [],
    "priority": {
@@ -27338,7 +28665,7 @@
    "discovered_at": "2026-12-16T20:30:20-05:00",
    "updated_at": "2026-12-16T20:30:20-05:00",
    "last_verified": "2026-12-18T11:24:03-05:00",
-   "last_seen": "2026-12-18T11:22:31-05:00",
+   "last_seen": "2026-12-18T17:10:06-05:00",
    "history": [],
    "priority": {
     "score": 60,
@@ -27936,7 +29263,7 @@
      "Tiene términos y condiciones consultables.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-16T20:30:34-05:00",
+    "checked_at": "2026-12-18T17:10:21-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": true,
@@ -27977,8 +29304,8 @@
    },
    "discovered_at": "2026-11-18T16:18:58-05:00",
    "updated_at": "2026-12-04T20:06:29-05:00",
-   "last_verified": "2026-12-16T20:30:34-05:00",
-   "last_seen": "2026-12-18T11:22:31-05:00",
+   "last_verified": "2026-12-18T17:10:21-05:00",
+   "last_seen": "2026-12-18T17:10:06-05:00",
    "history": [
     {
      "at": "2026-12-04T20:06:29-05:00",
@@ -28420,7 +29747,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-16T20:30:35-05:00",
+    "checked_at": "2026-12-18T17:10:22-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -28455,7 +29782,7 @@
    },
    "discovered_at": "2026-12-04T20:06:29-05:00",
    "updated_at": "2026-12-04T20:06:29-05:00",
-   "last_verified": "2026-12-16T20:30:35-05:00",
+   "last_verified": "2026-12-18T17:10:22-05:00",
    "last_seen": "2026-12-05T05:54:44-05:00",
    "history": [],
    "priority": {
@@ -28727,7 +30054,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-16T20:30:36-05:00",
+    "checked_at": "2026-12-18T17:10:23-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -28762,7 +30089,7 @@
    },
    "discovered_at": "2026-12-04T20:06:29-05:00",
    "updated_at": "2026-12-04T20:06:29-05:00",
-   "last_verified": "2026-12-16T20:30:36-05:00",
+   "last_verified": "2026-12-18T17:10:23-05:00",
    "last_seen": "2026-12-05T05:54:44-05:00",
    "history": [],
    "priority": {
@@ -28881,7 +30208,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-16T20:30:39-05:00",
+    "checked_at": "2026-12-18T17:10:25-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -28916,7 +30243,7 @@
    },
    "discovered_at": "2026-12-04T20:06:29-05:00",
    "updated_at": "2026-12-04T20:06:29-05:00",
-   "last_verified": "2026-12-16T20:30:39-05:00",
+   "last_verified": "2026-12-18T17:10:25-05:00",
    "last_seen": "2026-12-05T05:54:44-05:00",
    "history": [],
    "priority": {
@@ -29216,7 +30543,7 @@
    "discovered_at": "2026-11-18T17:21:46-05:00",
    "updated_at": "2026-11-18T17:21:46-05:00",
    "last_verified": "2026-12-18T11:23:58-05:00",
-   "last_seen": "2026-12-18T11:22:31-05:00",
+   "last_seen": "2026-12-18T17:10:06-05:00",
    "history": [],
    "priority": {
     "score": 58,
@@ -29503,8 +30830,8 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-17T03:35:44-05:00",
-    "link_ok": null,
+    "checked_at": "2026-12-18T17:10:38-05:00",
+    "link_ok": true,
     "official_domain": false,
     "terms_found": false,
     "link_failures": 0
@@ -29538,7 +30865,7 @@
    },
    "discovered_at": "2026-12-17T03:35:44-05:00",
    "updated_at": "2026-12-17T03:35:44-05:00",
-   "last_verified": "2026-12-17T03:35:44-05:00",
+   "last_verified": "2026-12-18T17:10:38-05:00",
    "last_seen": "2026-12-18T03:29:55-05:00",
    "history": [],
    "priority": {
@@ -30318,7 +31645,7 @@
    "discovered_at": "2026-11-18T16:18:40-05:00",
    "updated_at": "2026-11-18T16:18:40-05:00",
    "last_verified": "2026-12-17T11:44:23-05:00",
-   "last_seen": "2026-12-18T11:22:31-05:00",
+   "last_seen": "2026-12-18T17:10:06-05:00",
    "history": [],
    "priority": {
     "score": 57,
@@ -30577,7 +31904,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-16T20:30:41-05:00",
+    "checked_at": "2026-12-18T17:10:28-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -30612,7 +31939,7 @@
    },
    "discovered_at": "2026-12-04T20:06:33-05:00",
    "updated_at": "2026-12-04T20:06:33-05:00",
-   "last_verified": "2026-12-16T20:30:41-05:00",
+   "last_verified": "2026-12-18T17:10:28-05:00",
    "last_seen": "2026-12-13T01:31:55-05:00",
    "history": [
     {
@@ -30938,7 +32265,7 @@
    "discovered_at": "2026-12-17T11:43:57-05:00",
    "updated_at": "2026-12-17T11:43:57-05:00",
    "last_verified": "2026-12-17T11:43:57-05:00",
-   "last_seen": "2026-12-18T11:22:31-05:00",
+   "last_seen": "2026-12-18T17:10:06-05:00",
    "history": [],
    "priority": {
     "score": 57,
@@ -31109,7 +32436,7 @@
    "discovered_at": "2026-12-17T11:44:00-05:00",
    "updated_at": "2026-12-17T11:44:00-05:00",
    "last_verified": "2026-12-17T11:44:00-05:00",
-   "last_seen": "2026-12-18T11:22:31-05:00",
+   "last_seen": "2026-12-18T17:10:06-05:00",
    "history": [],
    "priority": {
     "score": 57,
@@ -31280,7 +32607,7 @@
    "discovered_at": "2026-11-18T16:18:39-05:00",
    "updated_at": "2026-11-18T16:18:39-05:00",
    "last_verified": "2026-12-17T11:44:20-05:00",
-   "last_seen": "2026-12-18T11:22:31-05:00",
+   "last_seen": "2026-12-18T17:10:06-05:00",
    "history": [],
    "priority": {
     "score": 57,
@@ -31876,11 +33203,11 @@
      "El enlace pertenece a un dominio oficial del organizador.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-17T03:35:49-05:00",
+    "checked_at": "2026-12-18T17:10:42-05:00",
     "link_ok": false,
     "official_domain": true,
     "terms_found": false,
-    "link_failures": 1
+    "link_failures": 2
    },
    "risk": {
     "level": "bajo",
@@ -31911,7 +33238,7 @@
    },
    "discovered_at": "2026-11-20T08:04:55-05:00",
    "updated_at": "2026-11-20T08:04:55-05:00",
-   "last_verified": "2026-12-17T03:35:49-05:00",
+   "last_verified": "2026-12-18T17:10:42-05:00",
    "last_seen": "2026-11-21T15:41:32-05:00",
    "history": [],
    "priority": {
@@ -32903,224 +34230,6 @@
    }
   },
   {
-   "id": "op_c158ceee5521",
-   "title": "Becas de hasta el 100 % para estudiar maestrías y doctorados en Canadá",
-   "summary": "Estudiar en el exterior puede abrir nuevas puertas, ampliar tus conocimientos y brindarte herramientas para transformar tu futuro y contribuir al desarrollo de nuestra ciudad.",
-   "section": "estado",
-   "category": "becas",
-   "tags": [
-    "Becas y educación"
-   ],
-   "mechanics": [],
-   "kind": "Programa público",
-   "organizer": {
-    "name": "Alcaldía de Bogotá",
-    "type": "gobierno",
-    "domain": "bogota.gov.co",
-    "known": true
-   },
-   "prize": {
-    "description": null,
-    "value_cop": 75000,
-    "value_text": "COP 75.000",
-    "value_source": "pagina_oficial",
-    "winners": null,
-    "odds_text": null
-   },
-   "cost": {
-    "type": "requiere_compra",
-    "label": "Requiere compra",
-    "free": false,
-    "certainty": "explicito",
-    "requires_purchase": true,
-    "requires_registration": false,
-    "requires_social": false,
-    "requires_activity": false,
-    "requires_subscription": false,
-    "requires_deposit": false,
-    "purchase_threshold_text": null,
-    "notes": [
-     "La fuente indica condición de compra: «descuento del 20 %»."
-    ]
-   },
-   "eligibility": {
-    "who": null,
-    "min_age": null,
-    "age_text": null,
-    "coverage": "bogota",
-    "cities": [
-     "Bogotá"
-    ]
-   },
-   "requirements": [
-    "tener nacionalidad colombiana, contar con un título de pregrado, gestionar la admisión al programa académico y ser seleccionado como beneficiario del Programa Crédito Beca de COLFUTURO.",
-    "También se deberá acreditar el dominio de un segundo idioma al momento de legalizar el crédito beca."
-   ],
-   "documents": [],
-   "steps": [],
-   "steps_source": null,
-   "dates": {
-    "published": "2026-12-09T15:12:02-05:00",
-    "start": "2027-01-04",
-    "end": "2027-03-04",
-    "draw": null
-   },
-   "status": "proxima",
-   "gov": {
-    "program_status": "proxima",
-    "entity": "Alcaldía de Bogotá"
-   },
-   "offer": null,
-   "verification": {
-    "status": "verificada",
-    "reasons": [
-     "El enlace pertenece a un dominio oficial del organizador.",
-     "Proviene de una fuente oficial configurada.",
-     "El enlace respondió correctamente en la última verificación."
-    ],
-    "checked_at": "2026-12-16T20:30:42-05:00",
-    "link_ok": true,
-    "official_domain": true,
-    "terms_found": false,
-    "link_failures": 0
-   },
-   "risk": {
-    "level": "bajo",
-    "flags": [],
-    "sensitive_data_warning": false
-   },
-   "urls": {
-    "source": "https://bogota.gov.co/boletin-oferta-internacional/mcgill-university-2027-becas-de-hasta-el-100-en-canada",
-    "participate": "https://bogota.gov.co/boletin-oferta-internacional/mcgill-university-2027-becas-de-hasta-el-100-en-canada",
-    "terms": null,
-    "official": null,
-    "image": "https://bogota.gov.co/sites/default/files/2026-12/2026-02-110_home.png"
-   },
-   "sources": [
-    {
-     "url": "https://bogota.gov.co/boletin-oferta-internacional/hertie-school-2027-becas-de-hasta-el-100-en-alemania",
-     "name": "Bogotá.gov.co (oficial)",
-     "type": "official",
-     "seen_at": "2026-12-01T02:02:04-05:00"
-    },
-    {
-     "url": "https://bogota.gov.co/boletin-oferta-internacional/macquarie-y-colfuturo-2027-becas-del-50-para-bogota",
-     "name": "Bogotá.gov.co (oficial)",
-     "type": "official",
-     "seen_at": "2026-12-04T01:54:29-05:00"
-    },
-    {
-     "url": "https://bogota.gov.co/boletin-oferta-internacional/mcgill-university-2027-becas-de-hasta-el-100-en-canada",
-     "name": "Bogotá.gov.co (oficial)",
-     "type": "official",
-     "seen_at": "2026-12-09T16:21:01-05:00"
-    }
-   ],
-   "language": "es",
-   "translated": false,
-   "extraction": {
-    "method": "heuristica",
-    "relevance": 1.0,
-    "model": null
-   },
-   "discovered_at": "2026-12-01T02:02:04-05:00",
-   "updated_at": "2026-12-09T16:21:01-05:00",
-   "last_verified": "2026-12-16T20:30:42-05:00",
-   "last_seen": "2026-12-11T01:01:13-05:00",
-   "history": [
-    {
-     "at": "2026-12-04T01:54:29-05:00",
-     "field": "dates.start",
-     "label": "Fecha de inicio",
-     "from": null,
-     "to": "2027-01-04"
-    },
-    {
-     "at": "2026-12-04T01:54:29-05:00",
-     "field": "status",
-     "label": "Estado",
-     "from": "activa",
-     "to": "proxima"
-    },
-    {
-     "at": "2026-12-04T01:54:29-05:00",
-     "field": "prize.value_cop",
-     "label": "Valor",
-     "from": null,
-     "to": 75000
-    },
-    {
-     "at": "2026-12-04T01:54:29-05:00",
-     "field": "urls.participate",
-     "label": "Enlace de participación",
-     "from": "https://bogota.gov.co/boletin-oferta-internacional/hertie-school-2027-becas-de-hasta-el-100-en-alemania",
-     "to": "https://bogota.gov.co/boletin-oferta-internacional/macquarie-y-colfuturo-2027-becas-del-50-para-bogota"
-    },
-    {
-     "at": "2026-12-04T01:54:29-05:00",
-     "field": "cost.type",
-     "label": "Costo",
-     "from": "gratis_registro",
-     "to": "requiere_condiciones"
-    },
-    {
-     "at": "2026-12-09T16:21:01-05:00",
-     "field": "urls.participate",
-     "label": "Enlace de participación",
-     "from": "https://bogota.gov.co/boletin-oferta-internacional/macquarie-y-colfuturo-2027-becas-del-50-para-bogota",
-     "to": "https://bogota.gov.co/boletin-oferta-internacional/mcgill-university-2027-becas-de-hasta-el-100-en-canada"
-    },
-    {
-     "at": "2026-12-09T16:21:01-05:00",
-     "field": "cost.type",
-     "label": "Costo",
-     "from": "requiere_condiciones",
-     "to": "requiere_compra"
-    }
-   ],
-   "priority": {
-    "score": 55,
-    "level": "media",
-    "breakdown": {
-     "valor": {
-      "points": 10,
-      "max": 25,
-      "note": "valor publicado 75.000 COP"
-     },
-     "gratuidad": {
-      "points": 4,
-      "max": 25,
-      "note": "requiere_compra"
-     },
-     "facilidad": {
-      "points": 14,
-      "max": 15,
-      "note": "pocos requisitos"
-     },
-     "vigencia": {
-      "points": 6,
-      "max": 10,
-      "note": "abre próximamente"
-     },
-     "cobertura": {
-      "points": 10,
-      "max": 10,
-      "note": "bogota"
-     },
-     "credibilidad": {
-      "points": 10,
-      "max": 10,
-      "note": "verificada"
-     },
-     "claridad": {
-      "points": 1,
-      "max": 5,
-      "note": "sin términos enlazados"
-     }
-    }
-   }
-  },
-  {
    "id": "op_69f1142a3384",
    "title": "Concurso 'La mejor cuadra navideña': así pueden participar los vecinos de Antonio Nariño en Bogotá y qué premios hay",
    "summary": "Participa en el concurso ‘La mejor cuadra navideña’ en Antonio Nariño y gana premios decorando tu barrio. ¡Inscríbete y celebra en comunidad!",
@@ -33387,7 +34496,7 @@
    "discovered_at": "2026-12-17T17:12:39-05:00",
    "updated_at": "2026-12-17T17:12:39-05:00",
    "last_verified": "2026-12-17T17:12:39-05:00",
-   "last_seen": "2026-12-18T11:22:31-05:00",
+   "last_seen": "2026-12-18T17:10:06-05:00",
    "history": [],
    "priority": {
     "score": 55,
@@ -33860,7 +34969,7 @@
    "discovered_at": "2026-11-18T16:18:36-05:00",
    "updated_at": "2026-11-28T16:49:59-05:00",
    "last_verified": "2026-12-17T20:35:29-05:00",
-   "last_seen": "2026-12-18T11:22:31-05:00",
+   "last_seen": "2026-12-18T17:10:06-05:00",
    "history": [
     {
      "at": "2026-11-28T16:49:59-05:00",
@@ -34027,7 +35136,7 @@
    "discovered_at": "2026-11-18T17:21:48-05:00",
    "updated_at": "2026-11-18T17:21:48-05:00",
    "last_verified": "2026-12-18T11:24:08-05:00",
-   "last_seen": "2026-12-18T11:22:31-05:00",
+   "last_seen": "2026-12-18T17:10:06-05:00",
    "history": [],
    "priority": {
     "score": 55,
@@ -34348,7 +35457,7 @@
    "discovered_at": "2026-11-18T16:18:38-05:00",
    "updated_at": "2026-11-18T16:18:38-05:00",
    "last_verified": "2026-12-17T11:44:19-05:00",
-   "last_seen": "2026-12-18T11:22:31-05:00",
+   "last_seen": "2026-12-18T17:10:06-05:00",
    "history": [],
    "priority": {
     "score": 55,
@@ -34517,7 +35626,7 @@
    "discovered_at": "2026-12-15T07:51:23-05:00",
    "updated_at": "2026-12-15T07:51:23-05:00",
    "last_verified": "2026-12-17T17:12:46-05:00",
-   "last_seen": "2026-12-18T11:22:31-05:00",
+   "last_seen": "2026-12-18T17:10:06-05:00",
    "history": [],
    "priority": {
     "score": 54,
@@ -35824,7 +36933,7 @@
    "discovered_at": "2026-12-09T16:20:57-05:00",
    "updated_at": "2026-12-15T07:51:25-05:00",
    "last_verified": "2026-12-17T17:12:48-05:00",
-   "last_seen": "2026-12-18T11:22:31-05:00",
+   "last_seen": "2026-12-18T17:10:06-05:00",
    "history": [
     {
      "at": "2026-12-15T07:51:25-05:00",
@@ -36004,7 +37113,7 @@
    "discovered_at": "2026-11-18T16:18:37-05:00",
    "updated_at": "2026-11-18T16:18:37-05:00",
    "last_verified": "2026-12-17T11:44:17-05:00",
-   "last_seen": "2026-12-18T11:22:31-05:00",
+   "last_seen": "2026-12-18T17:10:06-05:00",
    "history": [],
    "priority": {
     "score": 53,
@@ -36117,7 +37226,7 @@
      "Tiene términos y condiciones consultables.",
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-16T20:30:46-05:00",
+    "checked_at": "2026-12-18T17:10:32-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": true,
@@ -36152,7 +37261,7 @@
    },
    "discovered_at": "2026-12-09T16:21:05-05:00",
    "updated_at": "2026-12-09T16:21:05-05:00",
-   "last_verified": "2026-12-16T20:30:46-05:00",
+   "last_verified": "2026-12-18T17:10:32-05:00",
    "last_seen": "2026-12-15T07:51:23-05:00",
    "history": [],
    "priority": {
@@ -36782,7 +37891,7 @@
    "discovered_at": "2026-12-15T07:51:28-05:00",
    "updated_at": "2026-12-15T07:51:28-05:00",
    "last_verified": "2026-12-17T17:12:51-05:00",
-   "last_seen": "2026-12-18T11:22:31-05:00",
+   "last_seen": "2026-12-18T17:10:06-05:00",
    "history": [],
    "priority": {
     "score": 51,
@@ -37243,7 +38352,7 @@
    "discovered_at": "2026-12-16T02:04:21-05:00",
    "updated_at": "2026-12-16T02:04:21-05:00",
    "last_verified": "2026-12-17T20:35:48-05:00",
-   "last_seen": "2026-12-18T11:22:31-05:00",
+   "last_seen": "2026-12-18T17:10:06-05:00",
    "history": [],
    "priority": {
     "score": 51,
@@ -37663,7 +38772,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-16T20:30:39-05:00",
+    "checked_at": "2026-12-18T17:10:26-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -37698,7 +38807,7 @@
    },
    "discovered_at": "2026-12-04T20:06:30-05:00",
    "updated_at": "2026-12-04T20:06:30-05:00",
-   "last_verified": "2026-12-16T20:30:39-05:00",
+   "last_verified": "2026-12-18T17:10:26-05:00",
    "last_seen": "2026-12-05T15:41:38-05:00",
    "history": [],
    "priority": {
@@ -39408,7 +40517,7 @@
    "discovered_at": "2026-12-16T14:02:39-05:00",
    "updated_at": "2026-12-16T14:02:39-05:00",
    "last_verified": "2026-12-18T03:31:36-05:00",
-   "last_seen": "2026-12-18T11:22:31-05:00",
+   "last_seen": "2026-12-18T17:10:06-05:00",
    "history": [],
    "priority": {
     "score": 47,
@@ -44980,7 +46089,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-17T03:35:49-05:00",
+    "checked_at": "2026-12-18T17:10:42-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -45015,7 +46124,7 @@
    },
    "discovered_at": "2026-11-29T08:34:38-05:00",
    "updated_at": "2026-11-29T08:34:38-05:00",
-   "last_verified": "2026-12-17T03:35:49-05:00",
+   "last_verified": "2026-12-18T17:10:42-05:00",
    "last_seen": "2026-11-29T08:34:38-05:00",
    "history": [],
    "priority": {
@@ -45447,8 +46556,8 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-17T03:35:45-05:00",
-    "link_ok": null,
+    "checked_at": "2026-12-18T17:10:38-05:00",
+    "link_ok": true,
     "official_domain": false,
     "terms_found": false,
     "link_failures": 0
@@ -45482,7 +46591,7 @@
    },
    "discovered_at": "2026-12-17T03:35:45-05:00",
    "updated_at": "2026-12-17T03:35:45-05:00",
-   "last_verified": "2026-12-17T03:35:45-05:00",
+   "last_verified": "2026-12-18T17:10:38-05:00",
    "last_seen": "2026-12-17T11:43:57-05:00",
    "history": [
     {
@@ -45779,7 +46888,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-16T20:30:42-05:00",
+    "checked_at": "2026-12-18T17:10:29-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -45814,7 +46923,7 @@
    },
    "discovered_at": "2026-11-20T08:04:54-05:00",
    "updated_at": "2026-11-20T08:04:54-05:00",
-   "last_verified": "2026-12-16T20:30:42-05:00",
+   "last_verified": "2026-12-18T17:10:29-05:00",
    "last_seen": "2026-12-06T08:41:59-05:00",
    "history": [],
    "priority": {
@@ -47718,7 +48827,7 @@
    "discovered_at": "2026-12-08T00:11:10-05:00",
    "updated_at": "2026-12-08T00:11:10-05:00",
    "last_verified": "2026-12-15T07:51:45-05:00",
-   "last_seen": "2026-12-18T11:22:31-05:00",
+   "last_seen": "2026-12-18T17:10:06-05:00",
    "history": [
     {
      "at": "2026-12-15T07:51:45-05:00",
@@ -49223,7 +50332,7 @@
    "discovered_at": "2026-12-09T16:20:59-05:00",
    "updated_at": "2026-12-09T16:20:59-05:00",
    "last_verified": "2026-12-13T01:32:22-05:00",
-   "last_seen": "2026-12-18T11:22:31-05:00",
+   "last_seen": "2026-12-18T17:10:06-05:00",
    "history": [
     {
      "at": "2026-12-16T02:04:53-05:00",
@@ -57843,7 +58952,7 @@
    "discovered_at": "2026-11-18T16:18:55-05:00",
    "updated_at": "2026-11-18T16:18:55-05:00",
    "last_verified": "2026-11-19T17:17:31-05:00",
-   "last_seen": "2026-12-18T11:22:31-05:00",
+   "last_seen": "2026-12-18T17:10:06-05:00",
    "history": [
     {
      "at": "2026-11-20T08:04:57-05:00",
@@ -59618,7 +60727,7 @@
    "discovered_at": "2026-11-18T17:21:43-05:00",
    "updated_at": "2026-11-18T17:21:43-05:00",
    "last_verified": "2026-11-20T22:17:49-05:00",
-   "last_seen": "2026-12-17T17:12:37-05:00",
+   "last_seen": "2026-12-18T17:10:06-05:00",
    "history": [
     {
      "at": "2026-11-21T07:49:39-05:00",
@@ -62274,7 +63383,7 @@
    "discovered_at": "2026-11-18T17:21:34-05:00",
    "updated_at": "2026-11-18T17:21:34-05:00",
    "last_verified": "2026-11-25T23:15:42-05:00",
-   "last_seen": "2026-12-18T11:22:31-05:00",
+   "last_seen": "2026-12-18T17:10:06-05:00",
    "history": [
     {
      "at": "2026-11-26T09:01:27-05:00",

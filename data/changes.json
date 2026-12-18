@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T11:24:12-05:00",
+ "generated_at": "2026-12-18T17:10:43-05:00",
  "changes": [
   {
    "at": "2026-11-18T17:21:56-05:00",
@@ -2061,6 +2061,24 @@
    "to": "requiere_compra",
    "id": "op_34db6b50af59",
    "title": "Los regalos de Navidad llegan con descuentos de hasta el 70% en juguetería"
+  },
+  {
+   "at": "2026-12-18T17:10:08-05:00",
+   "field": "urls.participate",
+   "label": "Enlace de participación",
+   "from": "https://bogota.gov.co/boletin-oferta-internacional/mcgill-university-2027-becas-de-hasta-el-100-en-canada",
+   "to": "https://bogota.gov.co/boletin-oferta-internacional/australia-2027-becas-de-hasta-el-100-de-matricula-en-rmit",
+   "id": "op_c158ceee5521",
+   "title": "Australia 2027: becas de hasta el 100 % para maestrías y doctorados en RMIT"
+  },
+  {
+   "at": "2026-12-18T17:10:08-05:00",
+   "field": "cost.type",
+   "label": "Costo",
+   "from": "requiere_compra",
+   "to": "gratis_registro",
+   "id": "op_c158ceee5521",
+   "title": "Australia 2027: becas de hasta el 100 % para maestrías y doctorados en RMIT"
   }
  ]
 }
