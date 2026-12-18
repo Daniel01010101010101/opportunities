@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-17T20:36:00-05:00",
- "count": 385,
+ "generated_at": "2026-12-18T03:31:46-05:00",
+ "count": 387,
  "items": [
   {
    "id": "op_824f3d5cb76a",
@@ -146,7 +146,7 @@
      "vigencia": {
       "points": 9,
       "max": 10,
-      "note": "vence en 3 día(s): revisar ya"
+      "note": "vence en 2 día(s): revisar ya"
      },
      "cobertura": {
       "points": 10,
@@ -301,7 +301,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (26 días restantes)"
+      "note": "vigente (25 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -458,7 +458,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (24 días restantes)"
+      "note": "vigente (23 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -554,7 +554,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-16T02:04:50-05:00",
+    "checked_at": "2026-12-18T03:30:10-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -589,7 +589,7 @@
    },
    "discovered_at": "2026-11-18T17:21:34-05:00",
    "updated_at": "2026-11-18T17:21:34-05:00",
-   "last_verified": "2026-12-16T02:04:50-05:00",
+   "last_verified": "2026-12-18T03:30:10-05:00",
    "last_seen": "2026-11-20T08:04:54-05:00",
    "history": [],
    "priority": {
@@ -614,7 +614,7 @@
      "vigencia": {
       "points": 9,
       "max": 10,
-      "note": "vence en 1 día(s): revisar ya"
+      "note": "vence en 0 día(s): revisar ya"
      },
      "cobertura": {
       "points": 10,
@@ -770,7 +770,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (29 días restantes)"
+      "note": "vigente (28 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -924,7 +924,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (25 días restantes)"
+      "note": "vigente (24 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -1055,7 +1055,7 @@
    "discovered_at": "2026-12-16T20:30:20-05:00",
    "updated_at": "2026-12-16T20:30:20-05:00",
    "last_verified": "2026-12-16T20:30:20-05:00",
-   "last_seen": "2026-12-17T20:35:26-05:00",
+   "last_seen": "2026-12-18T03:29:55-05:00",
    "history": [],
    "priority": {
     "score": 82,
@@ -1079,7 +1079,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (46 días restantes)"
+      "note": "vigente (45 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -1235,7 +1235,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (65 días restantes)"
+      "note": "vigente (64 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -1391,7 +1391,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (60 días restantes)"
+      "note": "vigente (59 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -1548,7 +1548,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (28 días restantes)"
+      "note": "vigente (27 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -1702,7 +1702,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (14 días restantes)"
+      "note": "vigente (13 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -1858,7 +1858,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (73 días restantes)"
+      "note": "vigente (72 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -1953,7 +1953,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-16T02:04:51-05:00",
+    "checked_at": "2026-12-18T03:30:11-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -1988,7 +1988,7 @@
    },
    "discovered_at": "2026-12-04T12:08:42-05:00",
    "updated_at": "2026-12-04T12:08:42-05:00",
-   "last_verified": "2026-12-16T02:04:51-05:00",
+   "last_verified": "2026-12-18T03:30:11-05:00",
    "last_seen": "2026-12-07T10:38:47-05:00",
    "history": [],
    "priority": {
@@ -2013,7 +2013,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (36 días restantes)"
+      "note": "vigente (35 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -2300,7 +2300,7 @@
    "discovered_at": "2026-12-17T17:12:43-05:00",
    "updated_at": "2026-12-17T17:12:43-05:00",
    "last_verified": "2026-12-17T17:12:43-05:00",
-   "last_seen": "2026-12-17T20:35:26-05:00",
+   "last_seen": "2026-12-18T03:29:55-05:00",
    "history": [],
    "priority": {
     "score": 80,
@@ -2324,7 +2324,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (45 días restantes)"
+      "note": "vigente (44 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -2820,7 +2820,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (77 días restantes)"
+      "note": "vigente (76 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -3225,11 +3225,11 @@
      "El enlace pertenece a un dominio oficial del organizador.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-16T14:02:44-05:00",
+    "checked_at": "2026-12-18T03:31:39-05:00",
     "link_ok": false,
     "official_domain": true,
     "terms_found": false,
-    "link_failures": 1
+    "link_failures": 2
    },
    "risk": {
     "level": "bajo",
@@ -3260,7 +3260,7 @@
    },
    "discovered_at": "2026-12-12T09:58:05-05:00",
    "updated_at": "2026-12-12T09:58:05-05:00",
-   "last_verified": "2026-12-16T14:02:44-05:00",
+   "last_verified": "2026-12-18T03:31:39-05:00",
    "last_seen": "2026-12-15T07:51:23-05:00",
    "history": [],
    "priority": {
@@ -3758,7 +3758,7 @@
    "discovered_at": "2026-12-17T17:12:41-05:00",
    "updated_at": "2026-12-17T17:12:41-05:00",
    "last_verified": "2026-12-17T17:12:41-05:00",
-   "last_seen": "2026-12-17T20:35:26-05:00",
+   "last_seen": "2026-12-18T03:29:55-05:00",
    "history": [],
    "priority": {
     "score": 77,
@@ -3782,7 +3782,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (91 días restantes)"
+      "note": "vigente (90 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -3953,7 +3953,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (14 días restantes)"
+      "note": "vigente (13 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -4422,7 +4422,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (14 días restantes)"
+      "note": "vigente (13 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -4517,7 +4517,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-16T02:04:52-05:00",
+    "checked_at": "2026-12-18T03:30:13-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -4552,7 +4552,7 @@
    },
    "discovered_at": "2026-12-04T12:08:43-05:00",
    "updated_at": "2026-12-04T12:08:43-05:00",
-   "last_verified": "2026-12-16T02:04:52-05:00",
+   "last_verified": "2026-12-18T03:30:13-05:00",
    "last_seen": "2026-12-07T10:38:47-05:00",
    "history": [],
    "priority": {
@@ -4577,7 +4577,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (25 días restantes)"
+      "note": "vigente (24 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -4732,7 +4732,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (45 días restantes)"
+      "note": "vigente (44 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -4862,7 +4862,7 @@
    "discovered_at": "2026-12-17T17:12:40-05:00",
    "updated_at": "2026-12-17T17:12:40-05:00",
    "last_verified": "2026-12-17T17:12:40-05:00",
-   "last_seen": "2026-12-17T20:35:26-05:00",
+   "last_seen": "2026-12-18T03:29:55-05:00",
    "history": [],
    "priority": {
     "score": 76,
@@ -5044,7 +5044,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (20 días restantes)"
+      "note": "vigente (19 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -5200,7 +5200,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (5 días restantes)"
+      "note": "vigente (4 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -5354,7 +5354,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (26 días restantes)"
+      "note": "vigente (25 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -5503,7 +5503,7 @@
    "discovered_at": "2026-11-24T19:52:53-05:00",
    "updated_at": "2026-11-29T08:34:39-05:00",
    "last_verified": "2026-12-16T20:30:41-05:00",
-   "last_seen": "2026-12-17T03:35:44-05:00",
+   "last_seen": "2026-12-18T03:29:55-05:00",
    "history": [
     {
      "at": "2026-11-29T08:34:39-05:00",
@@ -5549,7 +5549,7 @@
      "vigencia": {
       "points": 9,
       "max": 10,
-      "note": "vence en 3 día(s): revisar ya"
+      "note": "vence en 2 día(s): revisar ya"
      },
      "cobertura": {
       "points": 10,
@@ -5684,7 +5684,7 @@
    "discovered_at": "2026-12-17T20:35:28-05:00",
    "updated_at": "2026-12-17T20:35:28-05:00",
    "last_verified": "2026-12-17T20:35:28-05:00",
-   "last_seen": "2026-12-17T20:35:28-05:00",
+   "last_seen": "2026-12-18T03:29:55-05:00",
    "history": [],
    "priority": {
     "score": 76,
@@ -5708,7 +5708,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (53 días restantes)"
+      "note": "vigente (52 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -5837,7 +5837,7 @@
    "discovered_at": "2026-12-17T17:12:38-05:00",
    "updated_at": "2026-12-17T17:12:38-05:00",
    "last_verified": "2026-12-17T17:12:38-05:00",
-   "last_seen": "2026-12-17T20:35:26-05:00",
+   "last_seen": "2026-12-18T03:29:55-05:00",
    "history": [],
    "priority": {
     "score": 75,
@@ -5991,7 +5991,7 @@
    "discovered_at": "2026-12-17T17:12:39-05:00",
    "updated_at": "2026-12-17T17:12:39-05:00",
    "last_verified": "2026-12-17T17:12:39-05:00",
-   "last_seen": "2026-12-17T20:35:26-05:00",
+   "last_seen": "2026-12-18T03:29:55-05:00",
    "history": [],
    "priority": {
     "score": 75,
@@ -6015,7 +6015,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (81 días restantes)"
+      "note": "vigente (80 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -6108,7 +6108,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-16T14:02:45-05:00",
+    "checked_at": "2026-12-18T03:31:39-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -6143,7 +6143,7 @@
    },
    "discovered_at": "2026-12-04T12:08:44-05:00",
    "updated_at": "2026-12-04T12:08:44-05:00",
-   "last_verified": "2026-12-16T14:02:45-05:00",
+   "last_verified": "2026-12-18T03:31:39-05:00",
    "last_seen": "2026-12-07T10:38:47-05:00",
    "history": [],
    "priority": {
@@ -6168,7 +6168,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (29 días restantes)"
+      "note": "vigente (28 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -6321,7 +6321,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (298 días restantes)"
+      "note": "vigente (297 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -6474,7 +6474,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (41 días restantes)"
+      "note": "vigente (40 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -6933,7 +6933,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (60 días restantes)"
+      "note": "vigente (59 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -7083,7 +7083,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (75 días restantes)"
+      "note": "vigente (74 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -7234,7 +7234,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (24 días restantes)"
+      "note": "vigente (23 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -7385,7 +7385,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (43 días restantes)"
+      "note": "vigente (42 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -7539,7 +7539,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (41 días restantes)"
+      "note": "vigente (40 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -7550,6 +7550,174 @@
       "points": 10,
       "max": 10,
       "note": "verificada"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_48ea627b99ad",
+   "title": "Ministerio de Vivienda abre convocatoria para recibir ofertas de casas nuevas para familias afectadas por sismo en cinco departamentos de…",
+   "summary": "Convocatoria para ofertar viviendas nuevas a familias damnificadas por sismo en Colombia. Requisitos, plazo y cómo postular aquí.",
+   "section": "estado",
+   "category": "vivienda",
+   "tags": [
+    "Convocatorias públicas",
+    "Vivienda"
+   ],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Ministerio de Vivienda",
+    "type": "gobierno",
+    "domain": "minvivienda.gov.co",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": false,
+    "requires_social": true,
+    "requires_activity": true,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "Pide interactuar en redes sociales (seguir, comentar o etiquetar).",
+     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": 18,
+    "age_text": "mayor de edad",
+    "coverage": "bogota",
+    "cities": [
+     "Bogotá",
+     "Cali"
+    ]
+   },
+   "requirements": [
+    "Otro requisito es que el solicitante haya sido propietario, poseedor por mínimo cinco años o haya tenido leasing habitacional sobre la vivienda dañada.",
+    "Además, el grupo familiar no puede tener ingresos superiores a cuatro salarios mínimos y el jefe del hogar debe ser mayor de edad.",
+    "¿Cuáles son los requisitos para postular viviendas en la convocatoria del Ministerio de Vivienda? Las viviendas deben ser nuevas, estar ubicadas en zonas urbanas, haber sido terminadas al 100 % y no haber sido habitadas.",
+    "Es necesario contar con licencias de construcción y presentar un certificado de habitabilidad seguro, firmado por un ingeniero civil después del sismo, tal como explicó el Ministerio de Vivienda en la convocatoria.",
+    "El jefe del hogar debe ser mayor de edad y los ingresos del grupo familiar no pueden superar los cuatro salarios mínimos."
+   ],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-02T11:41:04-05:00",
+    "start": "2026-12-18",
+    "end": "2026-12-22",
+    "draw": null
+   },
+   "status": "activa",
+   "gov": {
+    "program_status": "proxima",
+    "entity": "Ministerio de Vivienda"
+   },
+   "offer": null,
+   "verification": {
+    "status": "pendiente",
+    "reasons": [
+     "Falta confirmar condiciones en la página oficial."
+    ],
+    "checked_at": "2026-12-16T20:30:40-05:00",
+    "link_ok": true,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.pulzo.com/economia/vivienda/convocatoria-de-viviendas-nuevas-para-damnificados-por-sismo-en-valle-del-cauca-y-colombia-PP5370313A",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://d2yoo3qu6vrk5d.cloudfront.net/pulzo-lite/images-resized/PP5370313A-h-o.jpg"
+   },
+   "sources": [
+    {
+     "url": "https://www.pulzo.com/economia/vivienda/convocatoria-de-viviendas-nuevas-para-damnificados-por-sismo-en-valle-del-cauca-y-colombia-PP5370313A",
+     "name": "Noticias · subsidios de vivienda",
+     "type": "news",
+     "seen_at": "2026-12-04T20:06:32-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2026-12-04T20:06:32-05:00",
+   "updated_at": "2026-12-04T20:06:32-05:00",
+   "last_verified": "2026-12-16T20:30:40-05:00",
+   "last_seen": "2026-12-17T11:43:57-05:00",
+   "history": [
+    {
+     "at": "2026-12-18T03:31:46-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "proxima",
+     "to": "activa"
+    }
+   ],
+   "priority": {
+    "score": 75,
+    "level": "alta",
+    "breakdown": {
+     "valor": {
+      "points": 18,
+      "max": 25,
+      "note": "valor no publicado (estimado por tipo de premio)"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 8,
+      "max": 15,
+      "note": "actividad, redes sociales"
+     },
+     "vigencia": {
+      "points": 10,
+      "max": 10,
+      "note": "vigente (4 días restantes)"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "bogota"
+     },
+     "credibilidad": {
+      "points": 6,
+      "max": 10,
+      "note": "pendiente"
      },
      "claridad": {
       "points": 1,
@@ -7859,7 +8027,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (104 días restantes)"
+      "note": "vigente (103 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -8011,7 +8179,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (32 días restantes)"
+      "note": "vigente (31 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -8470,7 +8638,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (27 días restantes)"
+      "note": "vigente (26 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -8626,7 +8794,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (181 días restantes)"
+      "note": "vigente (180 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -9292,7 +9460,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (56 días restantes)"
+      "note": "vigente (55 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -9605,7 +9773,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (14 días restantes)"
+      "note": "vigente (13 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -9761,7 +9929,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (84 días restantes)"
+      "note": "vigente (83 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -10212,7 +10380,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (24 días restantes)"
+      "note": "vigente (23 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -10342,7 +10510,7 @@
    "discovered_at": "2026-12-17T17:12:44-05:00",
    "updated_at": "2026-12-17T17:12:44-05:00",
    "last_verified": "2026-12-17T17:12:44-05:00",
-   "last_seen": "2026-12-17T20:35:26-05:00",
+   "last_seen": "2026-12-18T03:29:55-05:00",
    "history": [],
    "priority": {
     "score": 74,
@@ -10366,7 +10534,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (78 días restantes)"
+      "note": "vigente (77 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -10523,7 +10691,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (45 días restantes)"
+      "note": "vigente (44 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -10653,7 +10821,7 @@
    "discovered_at": "2026-12-16T20:30:19-05:00",
    "updated_at": "2026-12-16T20:30:19-05:00",
    "last_verified": "2026-12-16T20:30:19-05:00",
-   "last_seen": "2026-12-17T20:35:26-05:00",
+   "last_seen": "2026-12-18T03:29:55-05:00",
    "history": [],
    "priority": {
     "score": 74,
@@ -10677,7 +10845,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (41 días restantes)"
+      "note": "vigente (40 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -11121,7 +11289,7 @@
    "discovered_at": "2026-12-17T03:35:44-05:00",
    "updated_at": "2026-12-17T03:35:44-05:00",
    "last_verified": "2026-12-17T03:35:44-05:00",
-   "last_seen": "2026-12-17T03:35:44-05:00",
+   "last_seen": "2026-12-18T03:29:55-05:00",
    "history": [],
    "priority": {
     "score": 73,
@@ -11145,7 +11313,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (49 días restantes)"
+      "note": "vigente (48 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -11300,7 +11468,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (67 días restantes)"
+      "note": "vigente (66 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -11770,7 +11938,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (54 días restantes)"
+      "note": "vigente (53 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -11781,217 +11949,6 @@
       "points": 10,
       "max": 10,
       "note": "verificada"
-     },
-     "claridad": {
-      "points": 1,
-      "max": 5,
-      "note": "sin términos enlazados"
-     }
-    }
-   }
-  },
-  {
-   "id": "op_80b69883a091",
-   "title": "Renta Ciudadana: beneficiarios tienen plazo hasta el 17 de diciembre para llenar requisitos",
-   "summary": "Prosperidad Social hizo un llamado a los hogares para que cumplan con el acta de compromiso y corresponsabilidad para seguir recibiendo el recurso en 2027.",
-   "section": "estado",
-   "category": "ayudas",
-   "tags": [
-    "Ayudas económicas"
-   ],
-   "kind": "Programa público",
-   "organizer": {
-    "name": "Claro Colombia",
-    "type": "telecom",
-    "domain": "claro.com.co",
-    "known": true
-   },
-   "prize": {
-    "description": null,
-    "value_cop": null,
-    "value_text": null,
-    "value_source": null,
-    "winners": null,
-    "odds_text": null
-   },
-   "cost": {
-    "type": "gratis_registro",
-    "label": "Gratis con registro",
-    "free": true,
-    "certainty": "inferido",
-    "requires_purchase": null,
-    "requires_registration": true,
-    "requires_social": false,
-    "requires_activity": false,
-    "requires_subscription": false,
-    "requires_deposit": false,
-    "purchase_threshold_text": null,
-    "notes": [
-     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
-    ]
-   },
-   "eligibility": {
-    "who": null,
-    "min_age": null,
-    "age_text": null,
-    "coverage": "bogota",
-    "cities": [
-     "Bogotá"
-    ]
-   },
-   "requirements": [
-    "beneficiarios tienen plazo hasta el 17 de diciembre para llenar requisitos Siga a EL PAÍS en Google Discover y no se pierda las últimas noticias En 2026, Renta Ciudadana realizó 6 pagos en total, porque los ciclos se…",
-    "beneficiarios tienen plazo hasta el 17 de diciembre para llenar requisitos 5 .",
-    "Requisitos para que los hogares reciban la renta ciudadana.",
-    "https://onx.la/delta1 Colprensa / El País Colprensa Regístrate gratis al boletín de noticias El País Renta ciudadana Hogares requisitos Descarga la APP ElPaís.com.co :",
-    "beneficiarios tienen plazo hasta el 17 de diciembre para llenar requisitos 5 ."
-   ],
-   "documents": [],
-   "steps": [],
-   "steps_source": null,
-   "dates": {
-    "published": "2026-12-15T19:59:57-05:00",
-    "start": "2026-11-28",
-    "end": "2026-12-17",
-    "draw": null
-   },
-   "status": "activa",
-   "gov": {
-    "program_status": "abierta",
-    "entity": "Claro Colombia"
-   },
-   "offer": null,
-   "verification": {
-    "status": "pendiente",
-    "reasons": [
-     "Falta confirmar condiciones en la página oficial."
-    ],
-    "checked_at": "2026-12-17T20:35:46-05:00",
-    "link_ok": true,
-    "official_domain": false,
-    "terms_found": false,
-    "link_failures": 0
-   },
-   "risk": {
-    "level": "bajo",
-    "flags": [],
-    "sensitive_data_warning": false
-   },
-   "urls": {
-    "source": "https://www.elpais.com.co/colombia/renta-ciudadana-beneficiarios-tienen-plazo-hasta-el-17-de-diciembre-para-llenar-requisitos-1557.html",
-    "participate": "https://www.elpais.com.co/economia/renta-ciudadana-y-devolucion-del-iva-prosperidad-social-confirmo-las-fechas-del-quinto-pago-de-2026-consulte-cuando-reclamarlo-0807.html",
-    "terms": null,
-    "official": null,
-    "image": "https://www.elpais.com.co/resizer/v2/CZMYBH4CQZAIXOEQLPOXF3CTPY.jpeg?auth=3c0ecff3ab44957d79199f1c6605300b4aa27bba3179b00312c8ce5bef0c4f55&smart=true&quality=75&width=1280&height=720"
-   },
-   "sources": [
-    {
-     "url": "https://www.elpais.com.co/economia/renta-ciudadana-y-devolucion-del-iva-prosperidad-social-confirmo-las-fechas-del-quinto-pago-de-2026-consulte-cuando-reclamarlo-0807.html",
-     "name": "Noticias · Prosperidad Social pagos",
-     "type": "news",
-     "seen_at": "2026-11-18T16:19:12-05:00"
-    },
-    {
-     "url": "https://www.elpais.com.co/economia/trasnochon-navideno-subastaran-cerca-de-50-vehiculos-usados-de-unico-dueno-y-sin-dano-estructural-asi-puede-participar-1720.html",
-     "name": "El País Cali (feed)",
-     "type": "news",
-     "seen_at": "2026-11-18T17:21:33-05:00"
-    },
-    {
-     "url": "https://www.elpais.com.co/colombia/renta-ciudadana-beneficiarios-tienen-plazo-hasta-el-17-de-diciembre-para-llenar-requisitos-1557.html",
-     "name": "El País Cali (feed)",
-     "type": "news",
-     "seen_at": "2026-12-16T02:04:20-05:00"
-    }
-   ],
-   "language": "es",
-   "translated": false,
-   "extraction": {
-    "method": "heuristica",
-    "relevance": 0.4,
-    "model": null
-   },
-   "discovered_at": "2026-11-18T16:19:12-05:00",
-   "updated_at": "2026-12-16T02:04:20-05:00",
-   "last_verified": "2026-12-17T20:35:46-05:00",
-   "last_seen": "2026-12-16T20:30:19-05:00",
-   "history": [
-    {
-     "at": "2026-11-28T08:13:21-05:00",
-     "field": "status",
-     "label": "Estado",
-     "from": "proxima",
-     "to": "activa"
-    },
-    {
-     "at": "2026-11-29T08:35:14-05:00",
-     "field": "status",
-     "label": "Estado",
-     "from": "activa",
-     "to": "vencida"
-    },
-    {
-     "at": "2026-12-16T02:04:20-05:00",
-     "field": "dates.end",
-     "label": "Fecha de finalización",
-     "from": "2026-11-28",
-     "to": "2026-12-17"
-    },
-    {
-     "at": "2026-12-16T02:04:20-05:00",
-     "field": "status",
-     "label": "Estado",
-     "from": "vencida",
-     "to": "activa"
-    },
-    {
-     "at": "2026-12-16T02:04:20-05:00",
-     "field": "verification.status",
-     "label": "Verificación",
-     "from": "vencida",
-     "to": "pendiente"
-    },
-    {
-     "at": "2026-12-16T02:04:20-05:00",
-     "field": "urls.participate",
-     "label": "Enlace de participación",
-     "from": "https://www.elpais.com.co/economia/trasnochon-navideno-subastaran-cerca-de-50-vehiculos-usados-de-unico-dueno-y-sin-dano-estructural-asi-puede-participar-1720.html",
-     "to": "https://www.elpais.com.co/economia/renta-ciudadana-y-devolucion-del-iva-prosperidad-social-confirmo-las-fechas-del-quinto-pago-de-2026-consulte-cuando-reclamarlo-0807.html"
-    }
-   ],
-   "priority": {
-    "score": 73,
-    "level": "alta",
-    "breakdown": {
-     "valor": {
-      "points": 14,
-      "max": 25,
-      "note": "valor no publicado (estimado por tipo de premio)"
-     },
-     "gratuidad": {
-      "points": 22,
-      "max": 25,
-      "note": "gratis_registro"
-     },
-     "facilidad": {
-      "points": 11,
-      "max": 15,
-      "note": "registro"
-     },
-     "vigencia": {
-      "points": 9,
-      "max": 10,
-      "note": "vence en 0 día(s): revisar ya"
-     },
-     "cobertura": {
-      "points": 10,
-      "max": 10,
-      "note": "bogota"
-     },
-     "credibilidad": {
-      "points": 6,
-      "max": 10,
-      "note": "pendiente"
      },
      "claridad": {
       "points": 1,
@@ -12325,7 +12282,7 @@
    "discovered_at": "2026-12-17T17:12:37-05:00",
    "updated_at": "2026-12-17T17:12:37-05:00",
    "last_verified": "2026-12-17T17:12:37-05:00",
-   "last_seen": "2026-12-17T20:35:26-05:00",
+   "last_seen": "2026-12-18T03:29:55-05:00",
    "history": [],
    "priority": {
     "score": 72,
@@ -12454,7 +12411,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-16T02:04:40-05:00",
+    "checked_at": "2026-12-18T03:30:03-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -12489,7 +12446,7 @@
    },
    "discovered_at": "2026-11-18T16:19:10-05:00",
    "updated_at": "2026-11-18T16:19:10-05:00",
-   "last_verified": "2026-12-16T02:04:40-05:00",
+   "last_verified": "2026-12-18T03:30:03-05:00",
    "last_seen": "2026-11-21T15:41:32-05:00",
    "history": [],
    "priority": {
@@ -13394,7 +13351,7 @@
      "El enlace pertenece a un dominio oficial del organizador.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-16T02:04:36-05:00",
+    "checked_at": "2026-12-18T03:29:57-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -13429,7 +13386,7 @@
    },
    "discovered_at": "2026-11-18T16:19:09-05:00",
    "updated_at": "2026-11-18T16:19:09-05:00",
-   "last_verified": "2026-12-16T02:04:36-05:00",
+   "last_verified": "2026-12-18T03:29:57-05:00",
    "last_seen": "2026-11-25T06:28:59-05:00",
    "history": [
     {
@@ -13617,7 +13574,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (6 días restantes)"
+      "note": "vigente (5 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -13800,6 +13757,167 @@
    }
   },
   {
+   "id": "op_5f3fe729732a",
+   "title": "Abren 150 becas para jóvenes líderes que impulsan proyectos sociales y ambientales en Colombia",
+   "summary": "El programa ofrece formación, mentorías y oportunidades de conexión internacional para jóvenes de seis países.",
+   "section": "estado",
+   "category": "becas",
+   "tags": [
+    "Becas y educación",
+    "Ciencia e innovación",
+    "Convocatorias públicas",
+    "Jóvenes"
+   ],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Organizador no identificado",
+    "type": "desconocido",
+    "domain": null,
+    "known": false
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": true,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": 18,
+    "age_text": "entre 18 y 25 años",
+    "coverage": "regional",
+    "cities": [
+     "Bogotá",
+     "Cali",
+     "Popayán",
+     "Sincelejo"
+    ]
+   },
+   "requirements": [
+    "Los aspirantes deberán presentar documento de identidad, certificado académico, dos referencias, un texto sobre su trayectoria y un video de máximo dos minutos."
+   ],
+   "documents": [
+    "Documento de identidad (cédula)"
+   ],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-17T15:51:25-05:00",
+    "start": null,
+    "end": "2027-03-08",
+    "draw": null
+   },
+   "status": "activa",
+   "gov": {
+    "program_status": "abierta",
+    "entity": "Organizador no identificado"
+   },
+   "offer": null,
+   "verification": {
+    "status": "pendiente",
+    "reasons": [
+     "Organizador no identificado con certeza."
+    ],
+    "checked_at": "2026-12-18T03:29:56-05:00",
+    "link_ok": null,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.elpais.com.co/colombia/abren-150-becas-para-jovenes-lideres-que-impulsan-proyectos-sociales-y-ambientales-en-colombia-1725.html",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://www.elpais.com.co/resizer/v2/34AQSXGCR5EORIO7MI3CXFFLBM.jpg?auth=503acfbfa903daca3944cb97cac256a90ec683d196b113241ed0073a0bea31b8&smart=true&quality=75&width=1280&height=720"
+   },
+   "sources": [
+    {
+     "url": "https://www.elpais.com.co/colombia/abren-150-becas-para-jovenes-lideres-que-impulsan-proyectos-sociales-y-ambientales-en-colombia-1725.html",
+     "name": "Noticias · becas Bogotá",
+     "type": "news",
+     "seen_at": "2026-12-18T03:29:56-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2026-12-18T03:29:56-05:00",
+   "updated_at": "2026-12-18T03:29:56-05:00",
+   "last_verified": "2026-12-18T03:29:56-05:00",
+   "last_seen": "2026-12-18T03:29:56-05:00",
+   "history": [],
+   "priority": {
+    "score": 71,
+    "level": "alta",
+    "breakdown": {
+     "valor": {
+      "points": 16,
+      "max": 25,
+      "note": "valor no publicado (estimado por tipo de premio)"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 13,
+      "max": 15,
+      "note": "registro"
+     },
+     "vigencia": {
+      "points": 8,
+      "max": 10,
+      "note": "vigente (80 días restantes)"
+     },
+     "cobertura": {
+      "points": 5,
+      "max": 10,
+      "note": "regional"
+     },
+     "credibilidad": {
+      "points": 6,
+      "max": 10,
+      "note": "pendiente"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
    "id": "op_d2cb1f3ce6d9",
    "title": "Bogotá tendrá su primer Festival de Carranga 2026 con entrada gratis; fechas y artistas invitados",
    "summary": "La carranga nació en la década de los años 70 en Boyacá, impulsada por uno de sus referentes, Jorge Velosa, junto a la agrupación Los Carrangueros de Ráqui...",
@@ -13869,7 +13987,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-16T14:02:53-05:00",
+    "checked_at": "2026-12-18T03:31:46-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -13904,7 +14022,7 @@
    },
    "discovered_at": "2026-11-18T16:19:13-05:00",
    "updated_at": "2026-11-18T16:19:13-05:00",
-   "last_verified": "2026-12-16T14:02:53-05:00",
+   "last_verified": "2026-12-18T03:31:46-05:00",
    "last_seen": "2026-12-09T16:20:57-05:00",
    "history": [],
    "priority": {
@@ -14129,7 +14247,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (79 días restantes)"
+      "note": "vigente (78 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -14219,7 +14337,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-16T14:02:48-05:00",
+    "checked_at": "2026-12-18T03:31:43-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -14254,7 +14372,7 @@
    },
    "discovered_at": "2026-12-04T12:08:43-05:00",
    "updated_at": "2026-12-04T12:08:43-05:00",
-   "last_verified": "2026-12-16T14:02:48-05:00",
+   "last_verified": "2026-12-18T03:31:43-05:00",
    "last_seen": "2026-12-04T12:08:43-05:00",
    "history": [],
    "priority": {
@@ -14531,7 +14649,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-16T02:04:41-05:00",
+    "checked_at": "2026-12-18T03:30:04-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -14566,7 +14684,7 @@
    },
    "discovered_at": "2026-11-24T19:52:50-05:00",
    "updated_at": "2026-11-24T19:52:50-05:00",
-   "last_verified": "2026-12-16T02:04:41-05:00",
+   "last_verified": "2026-12-18T03:30:04-05:00",
    "last_seen": "2026-12-07T10:38:47-05:00",
    "history": [],
    "priority": {
@@ -14591,7 +14709,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (13 días restantes)"
+      "note": "vigente (12 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -14747,7 +14865,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (121 días restantes)"
+      "note": "vigente (120 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -14758,166 +14876,6 @@
       "points": 10,
       "max": 10,
       "note": "verificada"
-     },
-     "claridad": {
-      "points": 1,
-      "max": 5,
-      "note": "sin términos enlazados"
-     }
-    }
-   }
-  },
-  {
-   "id": "op_48ea627b99ad",
-   "title": "Ministerio de Vivienda abre convocatoria para recibir ofertas de casas nuevas para familias afectadas por sismo en cinco departamentos de…",
-   "summary": "Convocatoria para ofertar viviendas nuevas a familias damnificadas por sismo en Colombia. Requisitos, plazo y cómo postular aquí.",
-   "section": "estado",
-   "category": "vivienda",
-   "tags": [
-    "Convocatorias públicas",
-    "Vivienda"
-   ],
-   "mechanics": [],
-   "kind": "Programa público",
-   "organizer": {
-    "name": "Ministerio de Vivienda",
-    "type": "gobierno",
-    "domain": "minvivienda.gov.co",
-    "known": true
-   },
-   "prize": {
-    "description": null,
-    "value_cop": null,
-    "value_text": null,
-    "value_source": null,
-    "winners": null,
-    "odds_text": null
-   },
-   "cost": {
-    "type": "gratis_registro",
-    "label": "Gratis con registro",
-    "free": true,
-    "certainty": "inferido",
-    "requires_purchase": null,
-    "requires_registration": false,
-    "requires_social": true,
-    "requires_activity": true,
-    "requires_subscription": false,
-    "requires_deposit": false,
-    "purchase_threshold_text": null,
-    "notes": [
-     "Pide interactuar en redes sociales (seguir, comentar o etiquetar).",
-     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
-    ]
-   },
-   "eligibility": {
-    "who": null,
-    "min_age": 18,
-    "age_text": "mayor de edad",
-    "coverage": "bogota",
-    "cities": [
-     "Bogotá",
-     "Cali"
-    ]
-   },
-   "requirements": [
-    "Otro requisito es que el solicitante haya sido propietario, poseedor por mínimo cinco años o haya tenido leasing habitacional sobre la vivienda dañada.",
-    "Además, el grupo familiar no puede tener ingresos superiores a cuatro salarios mínimos y el jefe del hogar debe ser mayor de edad.",
-    "¿Cuáles son los requisitos para postular viviendas en la convocatoria del Ministerio de Vivienda? Las viviendas deben ser nuevas, estar ubicadas en zonas urbanas, haber sido terminadas al 100 % y no haber sido habitadas.",
-    "Es necesario contar con licencias de construcción y presentar un certificado de habitabilidad seguro, firmado por un ingeniero civil después del sismo, tal como explicó el Ministerio de Vivienda en la convocatoria.",
-    "El jefe del hogar debe ser mayor de edad y los ingresos del grupo familiar no pueden superar los cuatro salarios mínimos."
-   ],
-   "documents": [],
-   "steps": [],
-   "steps_source": null,
-   "dates": {
-    "published": "2026-12-02T11:41:04-05:00",
-    "start": "2026-12-18",
-    "end": "2026-12-22",
-    "draw": null
-   },
-   "status": "proxima",
-   "gov": {
-    "program_status": "proxima",
-    "entity": "Ministerio de Vivienda"
-   },
-   "offer": null,
-   "verification": {
-    "status": "pendiente",
-    "reasons": [
-     "Falta confirmar condiciones en la página oficial."
-    ],
-    "checked_at": "2026-12-16T20:30:40-05:00",
-    "link_ok": true,
-    "official_domain": false,
-    "terms_found": false,
-    "link_failures": 0
-   },
-   "risk": {
-    "level": "bajo",
-    "flags": [],
-    "sensitive_data_warning": false
-   },
-   "urls": {
-    "source": "https://www.pulzo.com/economia/vivienda/convocatoria-de-viviendas-nuevas-para-damnificados-por-sismo-en-valle-del-cauca-y-colombia-PP5370313A",
-    "participate": null,
-    "terms": null,
-    "official": null,
-    "image": "https://d2yoo3qu6vrk5d.cloudfront.net/pulzo-lite/images-resized/PP5370313A-h-o.jpg"
-   },
-   "sources": [
-    {
-     "url": "https://www.pulzo.com/economia/vivienda/convocatoria-de-viviendas-nuevas-para-damnificados-por-sismo-en-valle-del-cauca-y-colombia-PP5370313A",
-     "name": "Noticias · subsidios de vivienda",
-     "type": "news",
-     "seen_at": "2026-12-04T20:06:32-05:00"
-    }
-   ],
-   "language": "es",
-   "translated": false,
-   "extraction": {
-    "method": "heuristica",
-    "relevance": 1.0,
-    "model": null
-   },
-   "discovered_at": "2026-12-04T20:06:32-05:00",
-   "updated_at": "2026-12-04T20:06:32-05:00",
-   "last_verified": "2026-12-16T20:30:40-05:00",
-   "last_seen": "2026-12-17T11:43:57-05:00",
-   "history": [],
-   "priority": {
-    "score": 71,
-    "level": "alta",
-    "breakdown": {
-     "valor": {
-      "points": 18,
-      "max": 25,
-      "note": "valor no publicado (estimado por tipo de premio)"
-     },
-     "gratuidad": {
-      "points": 22,
-      "max": 25,
-      "note": "gratis_registro"
-     },
-     "facilidad": {
-      "points": 8,
-      "max": 15,
-      "note": "actividad, redes sociales"
-     },
-     "vigencia": {
-      "points": 6,
-      "max": 10,
-      "note": "abre próximamente"
-     },
-     "cobertura": {
-      "points": 10,
-      "max": 10,
-      "note": "bogota"
-     },
-     "credibilidad": {
-      "points": 6,
-      "max": 10,
-      "note": "pendiente"
      },
      "claridad": {
       "points": 1,
@@ -15033,7 +14991,7 @@
    "discovered_at": "2026-12-15T07:51:30-05:00",
    "updated_at": "2026-12-15T07:51:30-05:00",
    "last_verified": "2026-12-17T17:12:53-05:00",
-   "last_seen": "2026-12-17T03:35:44-05:00",
+   "last_seen": "2026-12-18T03:29:55-05:00",
    "history": [],
    "priority": {
     "score": 71,
@@ -15146,7 +15104,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-16T02:04:41-05:00",
+    "checked_at": "2026-12-18T03:30:04-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -15181,7 +15139,7 @@
    },
    "discovered_at": "2026-11-24T19:52:49-05:00",
    "updated_at": "2026-11-24T19:52:49-05:00",
-   "last_verified": "2026-12-16T02:04:41-05:00",
+   "last_verified": "2026-12-18T03:30:04-05:00",
    "last_seen": "2026-11-25T06:28:59-05:00",
    "history": [],
    "priority": {
@@ -15345,7 +15303,7 @@
    "discovered_at": "2026-12-15T07:51:31-05:00",
    "updated_at": "2026-12-15T07:51:31-05:00",
    "last_verified": "2026-12-17T17:12:53-05:00",
-   "last_seen": "2026-12-17T03:35:44-05:00",
+   "last_seen": "2026-12-18T03:29:55-05:00",
    "history": [],
    "priority": {
     "score": 70,
@@ -15463,7 +15421,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-16T14:02:44-05:00",
+    "checked_at": "2026-12-18T03:31:39-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -15498,8 +15456,8 @@
    },
    "discovered_at": "2026-12-12T09:58:06-05:00",
    "updated_at": "2026-12-12T09:58:06-05:00",
-   "last_verified": "2026-12-16T14:02:44-05:00",
-   "last_seen": "2026-12-17T03:35:44-05:00",
+   "last_verified": "2026-12-18T03:31:39-05:00",
+   "last_seen": "2026-12-18T03:29:55-05:00",
    "history": [],
    "priority": {
     "score": 70,
@@ -15989,7 +15947,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (21 días restantes)"
+      "note": "vigente (20 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -16171,156 +16129,6 @@
      },
      "claridad": {
       "points": 3,
-      "max": 5,
-      "note": "sin términos enlazados"
-     }
-    }
-   }
-  },
-  {
-   "id": "op_fd2a98218c55",
-   "title": "La Alcaldía de Bogotá lanza el concurso ‘Navidad en palabras e imágenes’ para niñas, niños y adolescentes de Santa Fe, La Candelaria y…",
-   "summary": "Descubre el concurso ‘Navidad en palabras e imágenes’ para niñas y niños de Bogotá: premios, talleres y proceso de inscripción.",
-   "section": "estado",
-   "category": "ayudas",
-   "tags": [],
-   "mechanics": [],
-   "kind": "Programa público",
-   "organizer": {
-    "name": "Alcaldía de Bogotá",
-    "type": "gobierno",
-    "domain": "bogota.gov.co",
-    "known": true
-   },
-   "prize": {
-    "description": null,
-    "value_cop": null,
-    "value_text": null,
-    "value_source": null,
-    "winners": 6,
-    "odds_text": null
-   },
-   "cost": {
-    "type": "gratis_registro",
-    "label": "Gratis con registro",
-    "free": true,
-    "certainty": "inferido",
-    "requires_purchase": null,
-    "requires_registration": true,
-    "requires_social": true,
-    "requires_activity": true,
-    "requires_subscription": false,
-    "requires_deposit": false,
-    "purchase_threshold_text": null,
-    "notes": [
-     "Pide interactuar en redes sociales (seguir, comentar o etiquetar).",
-     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
-    ]
-   },
-   "eligibility": {
-    "who": null,
-    "min_age": 11,
-    "age_text": "entre 11 y 14 años",
-    "coverage": "bogota",
-    "cities": [
-     "Bogotá"
-    ]
-   },
-   "requirements": [],
-   "documents": [],
-   "steps": [],
-   "steps_source": null,
-   "dates": {
-    "published": "2026-12-15T07:06:16-05:00",
-    "start": null,
-    "end": "2026-12-17",
-    "draw": null
-   },
-   "status": "activa",
-   "gov": {
-    "program_status": "abierta",
-    "entity": "Alcaldía de Bogotá"
-   },
-   "offer": null,
-   "verification": {
-    "status": "pendiente",
-    "reasons": [
-     "Falta confirmar condiciones en la página oficial."
-    ],
-    "checked_at": "2026-12-17T17:12:49-05:00",
-    "link_ok": true,
-    "official_domain": false,
-    "terms_found": false,
-    "link_failures": 0
-   },
-   "risk": {
-    "level": "bajo",
-    "flags": [],
-    "sensitive_data_warning": false
-   },
-   "urls": {
-    "source": "https://www.pulzo.com/nacion/bogota/concurso-navidad-en-palabras-e-imagenes-incentiva-talento-infantil-y-juvenil-en-bogota-2026-PP5380271A",
-    "participate": null,
-    "terms": null,
-    "official": null,
-    "image": "https://d2yoo3qu6vrk5d.cloudfront.net/pulzo-lite/images-resized/PP5380271A-h-o.jpg"
-   },
-   "sources": [
-    {
-     "url": "https://www.pulzo.com/nacion/bogota/concurso-navidad-en-palabras-e-imagenes-incentiva-talento-infantil-y-juvenil-en-bogota-2026-PP5380271A",
-     "name": "Noticias · Familia concursos",
-     "type": "news",
-     "seen_at": "2026-12-15T07:51:26-05:00"
-    }
-   ],
-   "language": "es",
-   "translated": false,
-   "extraction": {
-    "method": "heuristica",
-    "relevance": 1.0,
-    "model": null
-   },
-   "discovered_at": "2026-12-15T07:51:26-05:00",
-   "updated_at": "2026-12-15T07:51:26-05:00",
-   "last_verified": "2026-12-17T17:12:49-05:00",
-   "last_seen": "2026-12-17T11:43:57-05:00",
-   "history": [],
-   "priority": {
-    "score": 70,
-    "level": "alta",
-    "breakdown": {
-     "valor": {
-      "points": 14,
-      "max": 25,
-      "note": "valor no publicado (estimado por tipo de premio)"
-     },
-     "gratuidad": {
-      "points": 22,
-      "max": 25,
-      "note": "gratis_registro"
-     },
-     "facilidad": {
-      "points": 8,
-      "max": 15,
-      "note": "registro, actividad, redes sociales"
-     },
-     "vigencia": {
-      "points": 9,
-      "max": 10,
-      "note": "vence en 0 día(s): revisar ya"
-     },
-     "cobertura": {
-      "points": 10,
-      "max": 10,
-      "note": "bogota"
-     },
-     "credibilidad": {
-      "points": 6,
-      "max": 10,
-      "note": "pendiente"
-     },
-     "claridad": {
-      "points": 1,
       "max": 5,
       "note": "sin términos enlazados"
      }
@@ -16856,7 +16664,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-16T02:04:41-05:00",
+    "checked_at": "2026-12-18T03:30:04-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -16891,7 +16699,7 @@
    },
    "discovered_at": "2026-11-25T23:15:21-05:00",
    "updated_at": "2026-11-25T23:15:21-05:00",
-   "last_verified": "2026-12-16T02:04:41-05:00",
+   "last_verified": "2026-12-18T03:30:04-05:00",
    "last_seen": "2026-12-01T02:02:01-05:00",
    "history": [
     {
@@ -17504,7 +17312,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-16T14:02:50-05:00",
+    "checked_at": "2026-12-18T03:31:43-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -17539,7 +17347,7 @@
    },
    "discovered_at": "2026-12-04T12:08:46-05:00",
    "updated_at": "2026-12-04T12:08:46-05:00",
-   "last_verified": "2026-12-16T14:02:50-05:00",
+   "last_verified": "2026-12-18T03:31:43-05:00",
    "last_seen": "2026-12-07T10:38:47-05:00",
    "history": [],
    "priority": {
@@ -18635,7 +18443,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (36 días restantes)"
+      "note": "vigente (35 días restantes)"
      },
      "cobertura": {
       "points": 6,
@@ -18910,7 +18718,7 @@
    "discovered_at": "2026-11-27T21:48:11-05:00",
    "updated_at": "2026-11-27T21:48:11-05:00",
    "last_verified": "2026-12-16T20:30:51-05:00",
-   "last_seen": "2026-12-17T03:35:44-05:00",
+   "last_seen": "2026-12-18T03:29:55-05:00",
    "history": [],
    "priority": {
     "score": 68,
@@ -19255,7 +19063,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (27 días restantes)"
+      "note": "vigente (26 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -19388,7 +19196,7 @@
    "discovered_at": "2026-12-15T07:51:32-05:00",
    "updated_at": "2026-12-15T07:51:32-05:00",
    "last_verified": "2026-12-17T17:12:55-05:00",
-   "last_seen": "2026-12-17T03:35:44-05:00",
+   "last_seen": "2026-12-18T03:29:55-05:00",
    "history": [],
    "priority": {
     "score": 68,
@@ -19991,7 +19799,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-16T02:04:37-05:00",
+    "checked_at": "2026-12-18T03:29:58-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -20026,7 +19834,7 @@
    },
    "discovered_at": "2026-11-18T16:19:09-05:00",
    "updated_at": "2026-11-18T16:19:09-05:00",
-   "last_verified": "2026-12-16T02:04:37-05:00",
+   "last_verified": "2026-12-18T03:29:58-05:00",
    "last_seen": "2026-12-15T07:51:23-05:00",
    "history": [],
    "priority": {
@@ -20347,7 +20155,7 @@
    "discovered_at": "2026-12-07T10:38:50-05:00",
    "updated_at": "2026-12-07T10:38:50-05:00",
    "last_verified": "2026-12-17T11:44:14-05:00",
-   "last_seen": "2026-12-17T03:35:44-05:00",
+   "last_seen": "2026-12-18T03:29:55-05:00",
    "history": [],
    "priority": {
     "score": 67,
@@ -20684,7 +20492,7 @@
      "vigencia": {
       "points": 9,
       "max": 10,
-      "note": "vence en 2 día(s): revisar ya"
+      "note": "vence en 1 día(s): revisar ya"
      },
      "cobertura": {
       "points": 10,
@@ -20986,7 +20794,7 @@
      "vigencia": {
       "points": 9,
       "max": 10,
-      "note": "vence en 1 día(s): revisar ya"
+      "note": "vence en 0 día(s): revisar ya"
      },
      "cobertura": {
       "points": 5,
@@ -21600,7 +21408,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (49 días restantes)"
+      "note": "vigente (48 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -21756,7 +21564,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (29 días restantes)"
+      "note": "vigente (28 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -22375,7 +22183,7 @@
      "vigencia": {
       "points": 9,
       "max": 10,
-      "note": "vence en 1 día(s): revisar ya"
+      "note": "vence en 0 día(s): revisar ya"
      },
      "cobertura": {
       "points": 5,
@@ -22505,7 +22313,7 @@
    "discovered_at": "2026-12-15T07:51:28-05:00",
    "updated_at": "2026-12-15T07:51:28-05:00",
    "last_verified": "2026-12-17T17:12:50-05:00",
-   "last_seen": "2026-12-17T03:35:44-05:00",
+   "last_seen": "2026-12-18T03:29:55-05:00",
    "history": [],
    "priority": {
     "score": 65,
@@ -22529,7 +22337,7 @@
      "vigencia": {
       "points": 9,
       "max": 10,
-      "note": "vence en 3 día(s): revisar ya"
+      "note": "vence en 2 día(s): revisar ya"
      },
      "cobertura": {
       "points": 10,
@@ -22877,7 +22685,7 @@
      "vigencia": {
       "points": 9,
       "max": 10,
-      "note": "vence en 3 día(s): revisar ya"
+      "note": "vence en 2 día(s): revisar ya"
      },
      "cobertura": {
       "points": 10,
@@ -23196,7 +23004,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (5 días restantes)"
+      "note": "vigente (4 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -23292,7 +23100,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-16T02:04:48-05:00",
+    "checked_at": "2026-12-18T03:30:09-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -23327,7 +23135,7 @@
    },
    "discovered_at": "2026-11-27T14:35:39-05:00",
    "updated_at": "2026-11-27T14:35:39-05:00",
-   "last_verified": "2026-12-16T02:04:48-05:00",
+   "last_verified": "2026-12-18T03:30:09-05:00",
    "last_seen": "2026-11-28T22:06:20-05:00",
    "history": [],
    "priority": {
@@ -23446,7 +23254,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-16T02:04:37-05:00",
+    "checked_at": "2026-12-18T03:29:58-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -23481,7 +23289,7 @@
    },
    "discovered_at": "2026-11-18T16:19:09-05:00",
    "updated_at": "2026-11-18T16:19:09-05:00",
-   "last_verified": "2026-12-16T02:04:37-05:00",
+   "last_verified": "2026-12-18T03:29:58-05:00",
    "last_seen": "2026-11-20T08:04:54-05:00",
    "history": [
     {
@@ -23619,7 +23427,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-16T02:04:48-05:00",
+    "checked_at": "2026-12-18T03:30:09-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -23654,7 +23462,7 @@
    },
    "discovered_at": "2026-11-18T16:19:12-05:00",
    "updated_at": "2026-11-18T16:19:12-05:00",
-   "last_verified": "2026-12-16T02:04:48-05:00",
+   "last_verified": "2026-12-18T03:30:09-05:00",
    "last_seen": "2026-11-18T16:19:12-05:00",
    "history": [],
    "priority": {
@@ -23778,7 +23586,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-16T14:02:45-05:00",
+    "checked_at": "2026-12-18T03:31:40-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -23813,7 +23621,7 @@
    },
    "discovered_at": "2026-12-12T09:58:07-05:00",
    "updated_at": "2026-12-12T09:58:07-05:00",
-   "last_verified": "2026-12-16T14:02:45-05:00",
+   "last_verified": "2026-12-18T03:31:40-05:00",
    "last_seen": "2026-12-12T09:58:07-05:00",
    "history": [],
    "priority": {
@@ -23838,7 +23646,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (27 días restantes)"
+      "note": "vigente (26 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -23990,7 +23798,7 @@
      "vigencia": {
       "points": 9,
       "max": 10,
-      "note": "vence en 1 día(s): revisar ya"
+      "note": "vence en 0 día(s): revisar ya"
      },
      "cobertura": {
       "points": 5,
@@ -24091,7 +23899,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-16T02:04:48-05:00",
+    "checked_at": "2026-12-18T03:30:09-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -24132,7 +23940,7 @@
    },
    "discovered_at": "2026-11-18T16:19:12-05:00",
    "updated_at": "2026-11-18T16:19:12-05:00",
-   "last_verified": "2026-12-16T02:04:48-05:00",
+   "last_verified": "2026-12-18T03:30:09-05:00",
    "last_seen": "2026-12-10T05:32:58-05:00",
    "history": [],
    "priority": {
@@ -24489,163 +24297,6 @@
    }
   },
   {
-   "id": "op_889456bdfeda",
-   "title": "Abren convocatoria de ayudas técnicas y tecnológicas para personas con discapacidad en Santander",
-   "summary": "Hasta el 17 de diciembre podrán inscribirse las víctimas del conflicto armado y demás personas con discapacidad que pertenezcan a la población focalizada por Fondo Paz.",
-   "section": "estado",
-   "category": "convocatorias",
-   "tags": [
-    "Convocatorias públicas"
-   ],
-   "mechanics": [],
-   "kind": "Programa público",
-   "organizer": {
-    "name": "Organizador no identificado",
-    "type": "desconocido",
-    "domain": null,
-    "known": false
-   },
-   "prize": {
-    "description": null,
-    "value_cop": null,
-    "value_text": null,
-    "value_source": null,
-    "winners": null,
-    "odds_text": null
-   },
-   "cost": {
-    "type": "gratis_registro",
-    "label": "Gratis con registro",
-    "free": true,
-    "certainty": "inferido",
-    "requires_purchase": null,
-    "requires_registration": true,
-    "requires_social": false,
-    "requires_activity": false,
-    "requires_subscription": false,
-    "requires_deposit": false,
-    "purchase_threshold_text": null,
-    "notes": [
-     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
-    ]
-   },
-   "eligibility": {
-    "who": null,
-    "min_age": null,
-    "age_text": null,
-    "coverage": "regional",
-    "cities": [
-     "Bucaramanga"
-    ]
-   },
-   "requirements": [
-    "Víctimas del conflicto armado.",
-    "Personas en proceso de reincorporación o reintegración.",
-    "Integrantes de la fuerza pública víctimas del conflicto armado.",
-    "Comparecientes ante la Jurisdicción Especial para la Paz (JEP).",
-    "Defensores de derechos humanos."
-   ],
-   "documents": [],
-   "steps": [],
-   "steps_source": null,
-   "dates": {
-    "published": "2026-12-14T21:03:45-05:00",
-    "start": null,
-    "end": "2026-12-17",
-    "draw": null
-   },
-   "status": "activa",
-   "gov": {
-    "program_status": "abierta",
-    "entity": "Organizador no identificado"
-   },
-   "offer": null,
-   "verification": {
-    "status": "pendiente",
-    "reasons": [
-     "Organizador no identificado con certeza."
-    ],
-    "checked_at": "2026-12-17T17:12:49-05:00",
-    "link_ok": true,
-    "official_domain": false,
-    "terms_found": false,
-    "link_failures": 0
-   },
-   "risk": {
-    "level": "bajo",
-    "flags": [],
-    "sensitive_data_warning": false
-   },
-   "urls": {
-    "source": "https://caracol.com.co/2026/12/15/abren-convocatoria-de-ayudas-tecnicas-y-tecnologicas-para-personas-con-discapacidad-en-santander/",
-    "participate": null,
-    "terms": null,
-    "official": null,
-    "image": "https://caracol.com.co/resizer/v2/ECWOBIBPIVEKLAFNJMFGXMQN2U.jpeg?auth=ebca6efe9e72301983fa816a746d7e6c32f48149531196dda1e8c8e3dac49a9c&quality=70&width=1200&height=675&smart=true"
-   },
-   "sources": [
-    {
-     "url": "https://caracol.com.co/2026/12/15/abren-convocatoria-de-ayudas-tecnicas-y-tecnologicas-para-personas-con-discapacidad-en-santander/",
-     "name": "Caracol Radio (feed)",
-     "type": "news",
-     "seen_at": "2026-12-15T07:51:27-05:00"
-    }
-   ],
-   "language": "es",
-   "translated": false,
-   "extraction": {
-    "method": "heuristica",
-    "relevance": 0.65,
-    "model": null
-   },
-   "discovered_at": "2026-12-15T07:51:27-05:00",
-   "updated_at": "2026-12-15T07:51:27-05:00",
-   "last_verified": "2026-12-17T17:12:49-05:00",
-   "last_seen": "2026-12-15T07:51:27-05:00",
-   "history": [],
-   "priority": {
-    "score": 63,
-    "level": "media",
-    "breakdown": {
-     "valor": {
-      "points": 9,
-      "max": 25,
-      "note": "valor no publicado"
-     },
-     "gratuidad": {
-      "points": 22,
-      "max": 25,
-      "note": "gratis_registro"
-     },
-     "facilidad": {
-      "points": 11,
-      "max": 15,
-      "note": "registro"
-     },
-     "vigencia": {
-      "points": 9,
-      "max": 10,
-      "note": "vence en 0 día(s): revisar ya"
-     },
-     "cobertura": {
-      "points": 5,
-      "max": 10,
-      "note": "regional"
-     },
-     "credibilidad": {
-      "points": 6,
-      "max": 10,
-      "note": "pendiente"
-     },
-     "claridad": {
-      "points": 1,
-      "max": 5,
-      "note": "sin términos enlazados"
-     }
-    }
-   }
-  },
-  {
    "id": "op_9a91461cef2c",
    "title": "Convocan a empresas estadounidenses para participar de la creación de un centro de datos y fibra óptica en el Atlántico",
    "summary": "La infraestructura permitirá proporcionar servicios críticos de nube y TI a Colombia, aprovechando los menores costos operativos y las condiciones favorables del mercado.",
@@ -24749,7 +24400,7 @@
    "discovered_at": "2026-12-17T17:12:40-05:00",
    "updated_at": "2026-12-17T17:12:40-05:00",
    "last_verified": "2026-12-17T17:12:40-05:00",
-   "last_seen": "2026-12-17T20:35:26-05:00",
+   "last_seen": "2026-12-18T03:29:55-05:00",
    "history": [],
    "priority": {
     "score": 63,
@@ -25020,7 +24671,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-16T02:04:48-05:00",
+    "checked_at": "2026-12-18T03:30:09-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -25055,7 +24706,7 @@
    },
    "discovered_at": "2026-11-18T16:19:12-05:00",
    "updated_at": "2026-11-18T16:19:12-05:00",
-   "last_verified": "2026-12-16T02:04:48-05:00",
+   "last_verified": "2026-12-18T03:30:09-05:00",
    "last_seen": "2026-11-19T08:25:49-05:00",
    "history": [],
    "priority": {
@@ -25328,7 +24979,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-16T02:04:38-05:00",
+    "checked_at": "2026-12-18T03:30:00-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -25363,7 +25014,7 @@
    },
    "discovered_at": "2026-11-30T10:42:56-05:00",
    "updated_at": "2026-11-30T10:42:56-05:00",
-   "last_verified": "2026-12-16T02:04:38-05:00",
+   "last_verified": "2026-12-18T03:30:00-05:00",
    "last_seen": "2026-11-30T10:42:56-05:00",
    "history": [],
    "priority": {
@@ -25643,7 +25294,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-16T02:04:50-05:00",
+    "checked_at": "2026-12-18T03:30:11-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -25678,7 +25329,7 @@
    },
    "discovered_at": "2026-11-18T16:19:10-05:00",
    "updated_at": "2026-11-18T16:19:10-05:00",
-   "last_verified": "2026-12-16T02:04:50-05:00",
+   "last_verified": "2026-12-18T03:30:11-05:00",
    "last_seen": "2026-11-27T21:48:10-05:00",
    "history": [],
    "priority": {
@@ -25957,7 +25608,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-16T02:04:53-05:00",
+    "checked_at": "2026-12-18T03:30:14-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -25992,7 +25643,7 @@
    },
    "discovered_at": "2026-11-18T16:19:11-05:00",
    "updated_at": "2026-11-18T16:19:11-05:00",
-   "last_verified": "2026-12-16T02:04:53-05:00",
+   "last_verified": "2026-12-18T03:30:14-05:00",
    "last_seen": "2026-11-28T08:12:55-05:00",
    "history": [],
    "priority": {
@@ -26326,7 +25977,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (218 días restantes)"
+      "note": "vigente (217 días restantes)"
      },
      "cobertura": {
       "points": 6,
@@ -26612,7 +26263,7 @@
    "discovered_at": "2026-12-17T11:43:58-05:00",
    "updated_at": "2026-12-17T11:43:58-05:00",
    "last_verified": "2026-12-17T11:43:58-05:00",
-   "last_seen": "2026-12-17T11:43:58-05:00",
+   "last_seen": "2026-12-18T03:29:55-05:00",
    "history": [],
    "priority": {
     "score": 61,
@@ -27373,7 +27024,7 @@
    "discovered_at": "2026-12-16T20:30:20-05:00",
    "updated_at": "2026-12-16T20:30:20-05:00",
    "last_verified": "2026-12-16T20:30:20-05:00",
-   "last_seen": "2026-12-17T20:35:26-05:00",
+   "last_seen": "2026-12-18T03:29:55-05:00",
    "history": [],
    "priority": {
     "score": 60,
@@ -27562,7 +27213,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (8 días restantes)"
+      "note": "vigente (7 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -27651,7 +27302,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-16T14:02:41-05:00",
+    "checked_at": "2026-12-18T03:31:36-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -27686,7 +27337,7 @@
    },
    "discovered_at": "2026-11-18T16:19:12-05:00",
    "updated_at": "2026-11-18T16:19:12-05:00",
-   "last_verified": "2026-12-16T14:02:41-05:00",
+   "last_verified": "2026-12-18T03:31:36-05:00",
    "last_seen": "2026-11-22T21:54:42-05:00",
    "history": [],
    "priority": {
@@ -28013,7 +27664,7 @@
    "discovered_at": "2026-11-18T16:18:58-05:00",
    "updated_at": "2026-12-04T20:06:29-05:00",
    "last_verified": "2026-12-16T20:30:34-05:00",
-   "last_seen": "2026-12-17T17:12:37-05:00",
+   "last_seen": "2026-12-18T03:29:55-05:00",
    "history": [
     {
      "at": "2026-12-04T20:06:29-05:00",
@@ -28606,7 +28257,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-16T14:02:51-05:00",
+    "checked_at": "2026-12-18T03:31:45-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -28641,7 +28292,7 @@
    },
    "discovered_at": "2026-12-04T12:08:45-05:00",
    "updated_at": "2026-12-04T12:08:45-05:00",
-   "last_verified": "2026-12-16T14:02:51-05:00",
+   "last_verified": "2026-12-18T03:31:45-05:00",
    "last_seen": "2026-12-07T10:38:47-05:00",
    "history": [
     {
@@ -28822,7 +28473,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (6 días restantes)"
+      "note": "vigente (5 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -29126,7 +28777,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (73 días restantes)"
+      "note": "vigente (72 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -29425,7 +29076,7 @@
    "discovered_at": "2026-12-17T03:35:44-05:00",
    "updated_at": "2026-12-17T03:35:44-05:00",
    "last_verified": "2026-12-17T03:35:44-05:00",
-   "last_seen": "2026-12-17T03:35:44-05:00",
+   "last_seen": "2026-12-18T03:29:55-05:00",
    "history": [],
    "priority": {
     "score": 58,
@@ -29449,7 +29100,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (29 días restantes)"
+      "note": "vigente (28 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -29725,7 +29376,7 @@
    "discovered_at": "2026-12-17T20:35:26-05:00",
    "updated_at": "2026-12-17T20:35:26-05:00",
    "last_verified": "2026-12-17T20:35:26-05:00",
-   "last_seen": "2026-12-17T20:35:26-05:00",
+   "last_seen": "2026-12-18T03:29:55-05:00",
    "history": [],
    "priority": {
     "score": 58,
@@ -30046,7 +29697,7 @@
    "discovered_at": "2026-11-18T16:18:40-05:00",
    "updated_at": "2026-11-18T16:18:40-05:00",
    "last_verified": "2026-12-17T11:44:23-05:00",
-   "last_seen": "2026-12-17T20:35:26-05:00",
+   "last_seen": "2026-12-18T03:29:55-05:00",
    "history": [],
    "priority": {
     "score": 57,
@@ -30070,7 +29721,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (14 días restantes)"
+      "note": "vigente (13 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -30465,7 +30116,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-16T02:04:44-05:00",
+    "checked_at": "2026-12-18T03:30:06-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -30500,7 +30151,7 @@
    },
    "discovered_at": "2026-11-24T19:52:50-05:00",
    "updated_at": "2026-11-24T19:52:50-05:00",
-   "last_verified": "2026-12-16T02:04:44-05:00",
+   "last_verified": "2026-12-18T03:30:06-05:00",
    "last_seen": "2026-11-25T16:50:24-05:00",
    "history": [],
    "priority": {
@@ -30666,7 +30317,7 @@
    "discovered_at": "2026-12-17T11:43:57-05:00",
    "updated_at": "2026-12-17T11:43:57-05:00",
    "last_verified": "2026-12-17T11:43:57-05:00",
-   "last_seen": "2026-12-17T20:35:26-05:00",
+   "last_seen": "2026-12-18T03:29:55-05:00",
    "history": [],
    "priority": {
     "score": 57,
@@ -30690,7 +30341,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (12 días restantes)"
+      "note": "vigente (11 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -30837,7 +30488,7 @@
    "discovered_at": "2026-12-17T11:44:00-05:00",
    "updated_at": "2026-12-17T11:44:00-05:00",
    "last_verified": "2026-12-17T11:44:00-05:00",
-   "last_seen": "2026-12-17T20:35:26-05:00",
+   "last_seen": "2026-12-18T03:29:55-05:00",
    "history": [],
    "priority": {
     "score": 57,
@@ -30861,7 +30512,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (14 días restantes)"
+      "note": "vigente (13 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -31008,7 +30659,7 @@
    "discovered_at": "2026-11-18T16:18:39-05:00",
    "updated_at": "2026-11-18T16:18:39-05:00",
    "last_verified": "2026-12-17T11:44:20-05:00",
-   "last_seen": "2026-12-17T20:35:26-05:00",
+   "last_seen": "2026-12-18T03:29:55-05:00",
    "history": [],
    "priority": {
     "score": 57,
@@ -31032,7 +30683,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (14 días restantes)"
+      "note": "vigente (13 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -31505,7 +31156,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (13 días restantes)"
+      "note": "vigente (12 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -31664,7 +31315,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (12 días restantes)"
+      "note": "vigente (11 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -31969,7 +31620,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (8 días restantes)"
+      "note": "vigente (7 días restantes)"
      },
      "cobertura": {
       "points": 6,
@@ -32111,7 +31762,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (510 días restantes)"
+      "note": "vigente (509 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -33115,7 +32766,7 @@
    "discovered_at": "2026-12-17T17:12:39-05:00",
    "updated_at": "2026-12-17T17:12:39-05:00",
    "last_verified": "2026-12-17T17:12:39-05:00",
-   "last_seen": "2026-12-17T20:35:26-05:00",
+   "last_seen": "2026-12-18T03:29:55-05:00",
    "history": [],
    "priority": {
     "score": 55,
@@ -33588,7 +33239,7 @@
    "discovered_at": "2026-11-18T16:18:36-05:00",
    "updated_at": "2026-11-28T16:49:59-05:00",
    "last_verified": "2026-12-17T20:35:29-05:00",
-   "last_seen": "2026-12-17T20:35:26-05:00",
+   "last_seen": "2026-12-18T03:29:55-05:00",
    "history": [
     {
      "at": "2026-11-28T16:49:59-05:00",
@@ -33627,7 +33278,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (14 días restantes)"
+      "note": "vigente (13 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -34076,7 +33727,7 @@
    "discovered_at": "2026-11-18T16:18:38-05:00",
    "updated_at": "2026-11-18T16:18:38-05:00",
    "last_verified": "2026-12-17T11:44:19-05:00",
-   "last_seen": "2026-12-17T20:35:26-05:00",
+   "last_seen": "2026-12-18T03:29:55-05:00",
    "history": [],
    "priority": {
     "score": 55,
@@ -34100,7 +33751,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (14 días restantes)"
+      "note": "vigente (13 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -34245,7 +33896,7 @@
    "discovered_at": "2026-12-15T07:51:23-05:00",
    "updated_at": "2026-12-15T07:51:23-05:00",
    "last_verified": "2026-12-17T17:12:46-05:00",
-   "last_seen": "2026-12-17T20:35:26-05:00",
+   "last_seen": "2026-12-18T03:29:55-05:00",
    "history": [],
    "priority": {
     "score": 54,
@@ -34269,7 +33920,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (14 días restantes)"
+      "note": "vigente (13 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -34283,6 +33934,168 @@
      },
      "claridad": {
       "points": 3,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_1174008130ce",
+   "title": "Alcaldía de Bogotá ofrece curso de conducción de motos GRATIS: fecha, horario y proceso de inscripción",
+   "summary": "Bogotá tendrá un nuevo curso gratis de conducción de motos para principiantes. Conoce los requisitos, horarios y cómo inscribirse. Ver más.",
+   "section": "estado",
+   "category": "empleo",
+   "tags": [
+    "Empleo",
+    "Motos",
+    "Transporte"
+   ],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Alcaldía de Bogotá",
+    "type": "gobierno",
+    "domain": "bogota.gov.co",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "explicito",
+    "requires_purchase": false,
+    "requires_registration": true,
+    "requires_social": true,
+    "requires_activity": true,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "La fuente lo indica: «no tiene costo».",
+     "Pide interactuar en redes sociales (seguir, comentar o etiquetar)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "regional",
+    "cities": [
+     "Bogotá",
+     "Medellín",
+     "Villavicencio",
+     "Pasto"
+    ]
+   },
+   "requirements": [
+    "Frente a este panorama, l a Secretaría Distrital de Movilidad anunció una nueva jornada de capacitación gratuita dirigida a motociclistas que llevan dos años o menos conduciendo.",
+    "Además, quienes quieran participar deberán completar un registro previo, pues la asistencia requiere inscripción y el cumplimiento de algunas condiciones para desarrollar las actividades programadas.",
+    "Estas son las vacantes que no exigen experiencia Uno de los requisitos para participar es llevar la motocicleta con la que se realizarán las actividades y presentar la licencia de conducción.",
+    "La convocatoria está especialmente dirigida a personas que tengan dos años o menos de experiencia manejando este tipo de vehículo."
+   ],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-17T09:16:41-05:00",
+    "start": null,
+    "end": null,
+    "draw": null
+   },
+   "status": "activa",
+   "gov": {
+    "program_status": "abierta",
+    "entity": "Alcaldía de Bogotá"
+   },
+   "offer": null,
+   "verification": {
+    "status": "pendiente",
+    "reasons": [
+     "Falta confirmar condiciones en la página oficial."
+    ],
+    "checked_at": "2026-12-18T03:29:55-05:00",
+    "link_ok": null,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://newsroom.rcnradio.com/colombia/alcaldia-de-bogota-ofrece-curso-de-conduccion-de-motos-gratis-fecha-horario-y-proceso-de-inscripcion",
+    "participate": "https://docs.google.com/forms/d/e/1FAIpQLSdh37R3dJ3j0FwTDLeHRhN-1D3FqtSiUa8-2eu-vI9PlZYB6w/viewform",
+    "terms": null,
+    "official": null,
+    "image": "https://assets.rcnradio.com/assets/cms/por_que_me_pueden_multar_en_la_moto_dac7be716e.webp"
+   },
+   "sources": [
+    {
+     "url": "https://newsroom.rcnradio.com/colombia/alcaldia-de-bogota-ofrece-curso-de-conduccion-de-motos-gratis-fecha-horario-y-proceso-de-inscripcion",
+     "name": "Noticias · Alcaldía de Bogotá beneficios",
+     "type": "news",
+     "seen_at": "2026-12-18T03:29:55-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2026-12-18T03:29:55-05:00",
+   "updated_at": "2026-12-18T03:29:55-05:00",
+   "last_verified": "2026-12-18T03:29:55-05:00",
+   "last_seen": "2026-12-18T03:29:55-05:00",
+   "history": [],
+   "priority": {
+    "score": 54,
+    "level": "media",
+    "breakdown": {
+     "valor": {
+      "points": 9,
+      "max": 25,
+      "note": "valor no publicado"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 6,
+      "max": 15,
+      "note": "registro, actividad, redes sociales"
+     },
+     "vigencia": {
+      "points": 5,
+      "max": 10,
+      "note": "sin fecha límite publicada"
+     },
+     "cobertura": {
+      "points": 5,
+      "max": 10,
+      "note": "regional"
+     },
+     "credibilidad": {
+      "points": 6,
+      "max": 10,
+      "note": "pendiente"
+     },
+     "claridad": {
+      "points": 1,
       "max": 5,
       "note": "sin términos enlazados"
      }
@@ -34436,7 +34249,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (6 días restantes)"
+      "note": "vigente (5 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -34780,6 +34593,178 @@
    }
   },
   {
+   "id": "op_5118b0bc3498",
+   "title": "La DIAN anunció su ÚLTIMA subasta virtual de 2026: artículos, fecha y paso a paso para participar",
+   "summary": "La DIAN invitó a todas las personas interesadas a adelantar el proceso de registro en El Martillo. Esto es lo que debe saber:",
+   "section": "ofertas",
+   "category": "of_tecnologia",
+   "tags": [],
+   "mechanics": [],
+   "kind": "Oferta",
+   "organizer": {
+    "name": "Organizador no identificado",
+    "type": "desconocido",
+    "domain": null,
+    "known": false
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "requiere_compra",
+    "label": "Requiere compra",
+    "free": false,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": true,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "Es una oferta comercial: el beneficio aplica sobre una compra."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "bogota",
+    "cities": [
+     "Bogotá"
+    ]
+   },
+   "requirements": [
+    "Beneficiarios de Colombia Mayor recibirán pago doble a partir del 23 de diciembre Paso a paso de cómo participar Para participar en la próxima subasta de joyas, relojes y más artículos, por la DIAN, las personas…",
+    "Al concluir la subasta, el sistema determinará quién tiene la mejor oferta y enviará el acta de adjudicación al ganador, quien deberá depositar el valor de la mercancía dentro de los cuatro días hábiles siguientes."
+   ],
+   "documents": [],
+   "steps": [
+    "Ingrese a https://www.elmartillo.com.co/inicio y regístrese con su información de contacto. Si ya tiene una cuenta, ingrese con su usuario y contraseña.",
+    "Verifique que cuenta con una cuenta corriente o de ahorros, de cualquier entidad bancaria del país, habilitada para efectuar pagos mediante PSE.",
+    "Revise el catálogo e identifique el lote de su interés. Consulte el precio base, la ubicación, las características, las condiciones de compra y la información de exhibición, cuando aplique.",
+    "Durante el periodo de la subasta, ingrese con su usuario y contraseña y seleccione la opción “Sala de subastas virtuales”.",
+    "Constituya el depósito virtual mediante el botón de pagos seguros en línea PSE, disponible en el menú “Mi Cuenta - Constituye tu depósito”.",
+    "Una vez aprobado por la entidad bancaria, el depósito aparecerá en la opción “Consulte sus pagos PSE” y en la Sala de subastas virtuales.",
+    "Elija el lote por el que desea ofertar, seleccione el depósito que utilizará y presente su oferta. El sistema indicará el valor vigente.",
+    "Revise el cronómetro de cada lote hasta que finalice la recepción de ofertas."
+   ],
+   "steps_source": "fuente_secundaria",
+   "dates": {
+    "published": "2026-12-17T17:15:00-05:00",
+    "start": "2026-12-18",
+    "end": "2026-12-18",
+    "draw": null
+   },
+   "status": "activa",
+   "gov": null,
+   "offer": {
+    "discount_pct": 60,
+    "original_price": null,
+    "promo_price": null,
+    "code": null,
+    "pct_verified": false
+   },
+   "verification": {
+    "status": "pendiente",
+    "reasons": [
+     "Organizador no identificado con certeza."
+    ],
+    "checked_at": "2026-12-17T20:35:29-05:00",
+    "link_ok": null,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://caracol.com.co/2026/12/17/la-dian-anuncio-su-ultima-subasta-virtual-de-2026-articulos-fecha-y-paso-a-paso-para-participar/",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://caracol.com.co/resizer/v2/KZKXHRNVGBHR7GJ2RJOUJ6VIJA.jpg?auth=1745ba1a72e0e8593247199719a04667f2a4091f9b34d48ede01f287a9b22f69&quality=70&width=1200&height=675&smart=true"
+   },
+   "sources": [
+    {
+     "url": "https://caracol.com.co/2026/12/17/la-dian-anuncio-su-ultima-subasta-virtual-de-2026-articulos-fecha-y-paso-a-paso-para-participar/",
+     "name": "Caracol Radio (feed)",
+     "type": "news",
+     "seen_at": "2026-12-17T20:35:29-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 0.89,
+    "model": null
+   },
+   "discovered_at": "2026-12-17T20:35:29-05:00",
+   "updated_at": "2026-12-17T20:35:29-05:00",
+   "last_verified": "2026-12-17T20:35:29-05:00",
+   "last_seen": "2026-12-18T03:29:55-05:00",
+   "history": [
+    {
+     "at": "2026-12-18T03:31:46-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "proxima",
+     "to": "activa"
+    }
+   ],
+   "priority": {
+    "score": 54,
+    "level": "media",
+    "breakdown": {
+     "valor": {
+      "points": 12,
+      "max": 25,
+      "note": "descuento sobre compra"
+     },
+     "gratuidad": {
+      "points": 4,
+      "max": 25,
+      "note": "requiere_compra"
+     },
+     "facilidad": {
+      "points": 10,
+      "max": 15,
+      "note": "registro"
+     },
+     "vigencia": {
+      "points": 9,
+      "max": 10,
+      "note": "vence en 0 día(s): revisar ya"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "bogota"
+     },
+     "credibilidad": {
+      "points": 6,
+      "max": 10,
+      "note": "pendiente"
+     },
+     "claridad": {
+      "points": 3,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
    "id": "op_23fbb41bd67c",
    "title": "Subastas de fin de año de la Dian: carros, motos y camiones desde $1.500.000; así puede participar en línea",
    "summary": "Los productos proceden de aprehensiones, decomisos o declaraciones de abandono a favor de la Nación, por lo que los interesados deben consultar imágenes, videos y opciones de exhibición antes de presentar una propuesta",
@@ -34925,280 +34910,12 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (25 días restantes)"
+      "note": "vigente (24 días restantes)"
      },
      "cobertura": {
       "points": 5,
       "max": 10,
       "note": "regional"
-     },
-     "credibilidad": {
-      "points": 6,
-      "max": 10,
-      "note": "pendiente"
-     },
-     "claridad": {
-      "points": 1,
-      "max": 5,
-      "note": "sin términos enlazados"
-     }
-    }
-   }
-  },
-  {
-   "id": "op_34db6b50af59",
-   "title": "¿Qué hacer este fin de semana en Bogotá? Conciertos, planes gratuitos y recorridos navideños para disfrutar la ciudad",
-   "summary": "La capital tendrá una agenda que reúne música, astronomía y actividades navideñas para disfrutar en familia o con amigos.",
-   "section": "bonos",
-   "category": "eventos_gratis",
-   "tags": [
-    "Cultura y estímulos",
-    "Entradas a eventos",
-    "Entretenimiento",
-    "Experiencias y visitas"
-   ],
-   "mechanics": [],
-   "kind": "Beneficio",
-   "organizer": {
-    "name": "Organizador no identificado",
-    "type": "desconocido",
-    "domain": null,
-    "known": false
-   },
-   "prize": {
-    "description": null,
-    "value_cop": 3000000,
-    "value_text": "$3 millones",
-    "value_source": "noticia",
-    "winners": 100,
-    "odds_text": null
-   },
-   "cost": {
-    "type": "desconocido",
-    "label": "Costo sin confirmar",
-    "free": false,
-    "certainty": "desconocido",
-    "requires_purchase": null,
-    "requires_registration": true,
-    "requires_social": true,
-    "requires_activity": true,
-    "requires_subscription": false,
-    "requires_deposit": false,
-    "purchase_threshold_text": null,
-    "notes": [
-     "Pide interactuar en redes sociales (seguir, comentar o etiquetar)."
-    ]
-   },
-   "eligibility": {
-    "who": null,
-    "min_age": null,
-    "age_text": null,
-    "coverage": "bogota",
-    "cities": [
-     "Bogotá"
-    ]
-   },
-   "requirements": [
-    "Además, los participantes deberán incorporar una clave que la organización revelará durante la maratón.",
-    "aficionado, dirigida a quienes disfrutan del cortometraje sin importar su trayectoria, y profesional, para estudiantes de programas audiovisuales y personas que trabajan en el sector.",
-    "Esta distinción está reservada para residentes en Bogotá.",
-    "Las condiciones completas, los requisitos y el procedimiento de inscripción se pueden consultar en las bases oficiales de IMAGINATÓN 2026 ."
-   ],
-   "documents": [],
-   "steps": [],
-   "steps_source": null,
-   "dates": {
-    "published": "2026-12-11T22:57:42-05:00",
-    "start": null,
-    "end": "2026-12-17",
-    "draw": null
-   },
-   "status": "activa",
-   "gov": {
-    "program_status": "cerrada",
-    "entity": "Organizador no identificado"
-   },
-   "offer": null,
-   "verification": {
-    "status": "pendiente",
-    "reasons": [
-     "Organizador no identificado con certeza."
-    ],
-    "checked_at": "2026-12-16T14:02:44-05:00",
-    "link_ok": null,
-    "official_domain": false,
-    "terms_found": false,
-    "link_failures": 0
-   },
-   "risk": {
-    "level": "bajo",
-    "flags": [],
-    "sensitive_data_warning": false
-   },
-   "urls": {
-    "source": "https://www.eltiempo.com/bogota/que-hacer-este-fin-de-semana-en-bogota-conciertos-planes-gratuitos-y-recorridos-navidenos-para-disfrutar-la-ciudad-3608861",
-    "participate": "https://www.eltiempo.com/zona-usuario/boletines",
-    "terms": null,
-    "official": null,
-    "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/11/6b1c14ac9df8b.r_d.265-222-0.png"
-   },
-   "sources": [
-    {
-     "url": "https://www.eltiempo.com/cultura/cine-y-tv/imaginaton-2026-asi-puede-participar-en-la-maraton-de-cortos-de-bogoshorts-que-entrega-camara-y-premios-en-efectivo-3594899",
-     "name": "Noticias · así puede participar sorteo",
-     "type": "news",
-     "seen_at": "2026-11-29T16:51:06-05:00"
-    },
-    {
-     "url": "https://www.eltiempo.com/colombia/barranquilla/video-robo-en-tienda-de-celulares-en-el-norte-de-barranquilla-quedo-grabado-por-gafas-y-camaras-de-seguridad-tres-jovenes-armados-participaron-3606157",
-     "name": "El Tiempo (feed)",
-     "type": "news",
-     "seen_at": "2026-12-02T00:56:35-05:00"
-    },
-    {
-     "url": "https://www.eltiempo.com/colombia/otras-ciudades/los-coches-electricos-de-cartagena-ganan-premio-internacional-de-turismo-sostenible-entre-78-ciudades-del-mundo-postuladas-3606941",
-     "name": "El Tiempo (feed)",
-     "type": "news",
-     "seen_at": "2026-12-04T12:08:42-05:00"
-    },
-    {
-     "url": "https://www.eltiempo.com/vida/educacion/estas-universidades-de-bogota-ofrecen-becas-de-hasta-el-100-conozca-los-requisitos-y-como-aplicar-3606323",
-     "name": "Noticias · becas Bogotá",
-     "type": "news",
-     "seen_at": "2026-12-04T12:08:43-05:00"
-    },
-    {
-     "url": "https://www.eltiempo.com/bogota/que-hacer-este-fin-de-semana-en-bogota-conciertos-planes-gratuitos-y-recorridos-navidenos-para-disfrutar-la-ciudad-3608861",
-     "name": "Noticias · eventos gratis Bogotá",
-     "type": "news",
-     "seen_at": "2026-12-12T09:58:05-05:00"
-    }
-   ],
-   "language": "es",
-   "translated": false,
-   "extraction": {
-    "method": "heuristica",
-    "relevance": 0.61,
-    "model": null
-   },
-   "discovered_at": "2026-11-29T16:51:06-05:00",
-   "updated_at": "2026-12-12T09:58:05-05:00",
-   "last_verified": "2026-12-16T14:02:44-05:00",
-   "last_seen": "2026-12-17T11:43:57-05:00",
-   "history": [
-    {
-     "at": "2026-12-02T00:56:35-05:00",
-     "field": "status",
-     "label": "Estado",
-     "from": "activa",
-     "to": "sin_confirmar"
-    },
-    {
-     "at": "2026-12-02T00:56:35-05:00",
-     "field": "verification.status",
-     "label": "Verificación",
-     "from": "pendiente",
-     "to": "no_verificable"
-    },
-    {
-     "at": "2026-12-03T02:42:57-05:00",
-     "field": "status",
-     "label": "Estado",
-     "from": "sin_confirmar",
-     "to": "vencida"
-    },
-    {
-     "at": "2026-12-04T12:08:42-05:00",
-     "field": "status",
-     "label": "Estado",
-     "from": "vencida",
-     "to": "sin_confirmar"
-    },
-    {
-     "at": "2026-12-04T12:08:42-05:00",
-     "field": "verification.status",
-     "label": "Verificación",
-     "from": "vencida",
-     "to": "no_verificable"
-    },
-    {
-     "at": "2026-12-04T12:08:43-05:00",
-     "field": "status",
-     "label": "Estado",
-     "from": "sin_confirmar",
-     "to": "activa"
-    },
-    {
-     "at": "2026-12-04T12:08:43-05:00",
-     "field": "cost.type",
-     "label": "Costo",
-     "from": "desconocido",
-     "to": "requiere_condiciones"
-    },
-    {
-     "at": "2026-12-04T12:09:22-05:00",
-     "field": "status",
-     "label": "Estado",
-     "from": "activa",
-     "to": "vencida"
-    },
-    {
-     "at": "2026-12-12T09:58:05-05:00",
-     "field": "dates.end",
-     "label": "Fecha de finalización",
-     "from": "2026-12-02",
-     "to": "2026-12-17"
-    },
-    {
-     "at": "2026-12-12T09:58:05-05:00",
-     "field": "status",
-     "label": "Estado",
-     "from": "vencida",
-     "to": "activa"
-    },
-    {
-     "at": "2026-12-12T09:58:05-05:00",
-     "field": "verification.status",
-     "label": "Verificación",
-     "from": "vencida",
-     "to": "pendiente"
-    },
-    {
-     "at": "2026-12-12T09:58:05-05:00",
-     "field": "cost.type",
-     "label": "Costo",
-     "from": "requiere_condiciones",
-     "to": "desconocido"
-    }
-   ],
-   "priority": {
-    "score": 54,
-    "level": "media",
-    "breakdown": {
-     "valor": {
-      "points": 13,
-      "max": 25,
-      "note": "valor publicado 3.000.000 COP"
-     },
-     "gratuidad": {
-      "points": 9,
-      "max": 25,
-      "note": "desconocido"
-     },
-     "facilidad": {
-      "points": 6,
-      "max": 15,
-      "note": "registro, actividad, redes sociales"
-     },
-     "vigencia": {
-      "points": 9,
-      "max": 10,
-      "note": "vence en 0 día(s): revisar ya"
-     },
-     "cobertura": {
-      "points": 10,
-      "max": 10,
-      "note": "bogota"
      },
      "credibilidad": {
       "points": 6,
@@ -35281,7 +34998,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-16T14:02:46-05:00",
+    "checked_at": "2026-12-18T03:31:41-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -35316,7 +35033,7 @@
    },
    "discovered_at": "2026-12-04T12:08:42-05:00",
    "updated_at": "2026-12-04T12:08:42-05:00",
-   "last_verified": "2026-12-16T14:02:46-05:00",
+   "last_verified": "2026-12-18T03:31:41-05:00",
    "last_seen": "2026-12-04T12:08:42-05:00",
    "history": [],
    "priority": {
@@ -35486,7 +35203,7 @@
    "discovered_at": "2026-12-09T16:20:57-05:00",
    "updated_at": "2026-12-15T07:51:25-05:00",
    "last_verified": "2026-12-17T17:12:48-05:00",
-   "last_seen": "2026-12-17T20:35:26-05:00",
+   "last_seen": "2026-12-18T03:29:55-05:00",
    "history": [
     {
      "at": "2026-12-15T07:51:25-05:00",
@@ -35525,7 +35242,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (7 días restantes)"
+      "note": "vigente (6 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -35666,7 +35383,7 @@
    "discovered_at": "2026-11-18T16:18:37-05:00",
    "updated_at": "2026-11-18T16:18:37-05:00",
    "last_verified": "2026-12-17T11:44:17-05:00",
-   "last_seen": "2026-12-17T20:35:26-05:00",
+   "last_seen": "2026-12-18T03:29:55-05:00",
    "history": [],
    "priority": {
     "score": 53,
@@ -35690,7 +35407,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (110 días restantes)"
+      "note": "vigente (109 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -36019,7 +35736,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (75 días restantes)"
+      "note": "vigente (74 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -36297,7 +36014,7 @@
    "discovered_at": "2026-12-16T20:30:20-05:00",
    "updated_at": "2026-12-16T20:30:20-05:00",
    "last_verified": "2026-12-16T20:30:20-05:00",
-   "last_seen": "2026-12-17T11:43:57-05:00",
+   "last_seen": "2026-12-18T03:29:55-05:00",
    "history": [],
    "priority": {
     "score": 52,
@@ -36468,7 +36185,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (74 días restantes)"
+      "note": "vigente (73 días restantes)"
      },
      "cobertura": {
       "points": 6,
@@ -36555,7 +36272,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-16T14:02:52-05:00",
+    "checked_at": "2026-12-18T03:31:46-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -36590,7 +36307,7 @@
    },
    "discovered_at": "2026-11-18T16:19:12-05:00",
    "updated_at": "2026-11-18T16:19:12-05:00",
-   "last_verified": "2026-12-16T14:02:52-05:00",
+   "last_verified": "2026-12-18T03:31:46-05:00",
    "last_seen": "2026-11-18T22:36:47-05:00",
    "history": [],
    "priority": {
@@ -36753,7 +36470,7 @@
    "discovered_at": "2026-11-18T16:19:11-05:00",
    "updated_at": "2026-12-08T23:54:37-05:00",
    "last_verified": "2026-12-17T11:44:30-05:00",
-   "last_seen": "2026-12-12T09:58:04-05:00",
+   "last_seen": "2026-12-18T03:29:55-05:00",
    "history": [
     {
      "at": "2026-12-08T23:54:37-05:00",
@@ -36905,7 +36622,7 @@
    "discovered_at": "2026-12-16T02:04:21-05:00",
    "updated_at": "2026-12-16T02:04:21-05:00",
    "last_verified": "2026-12-17T20:35:48-05:00",
-   "last_seen": "2026-12-17T17:12:37-05:00",
+   "last_seen": "2026-12-18T03:29:55-05:00",
    "history": [],
    "priority": {
     "score": 51,
@@ -36943,170 +36660,6 @@
      },
      "claridad": {
       "points": 1,
-      "max": 5,
-      "note": "sin términos enlazados"
-     }
-    }
-   }
-  },
-  {
-   "id": "op_5118b0bc3498",
-   "title": "La DIAN anunció su ÚLTIMA subasta virtual de 2026: artículos, fecha y paso a paso para participar",
-   "summary": "La DIAN invitó a todas las personas interesadas a adelantar el proceso de registro en El Martillo. Esto es lo que debe saber:",
-   "section": "ofertas",
-   "category": "of_tecnologia",
-   "tags": [],
-   "mechanics": [],
-   "kind": "Oferta",
-   "organizer": {
-    "name": "Organizador no identificado",
-    "type": "desconocido",
-    "domain": null,
-    "known": false
-   },
-   "prize": {
-    "description": null,
-    "value_cop": null,
-    "value_text": null,
-    "value_source": null,
-    "winners": null,
-    "odds_text": null
-   },
-   "cost": {
-    "type": "requiere_compra",
-    "label": "Requiere compra",
-    "free": false,
-    "certainty": "inferido",
-    "requires_purchase": null,
-    "requires_registration": true,
-    "requires_social": false,
-    "requires_activity": false,
-    "requires_subscription": false,
-    "requires_deposit": false,
-    "purchase_threshold_text": null,
-    "notes": [
-     "Es una oferta comercial: el beneficio aplica sobre una compra."
-    ]
-   },
-   "eligibility": {
-    "who": null,
-    "min_age": null,
-    "age_text": null,
-    "coverage": "bogota",
-    "cities": [
-     "Bogotá"
-    ]
-   },
-   "requirements": [
-    "Beneficiarios de Colombia Mayor recibirán pago doble a partir del 23 de diciembre Paso a paso de cómo participar Para participar en la próxima subasta de joyas, relojes y más artículos, por la DIAN, las personas…",
-    "Al concluir la subasta, el sistema determinará quién tiene la mejor oferta y enviará el acta de adjudicación al ganador, quien deberá depositar el valor de la mercancía dentro de los cuatro días hábiles siguientes."
-   ],
-   "documents": [],
-   "steps": [
-    "Ingrese a https://www.elmartillo.com.co/inicio y regístrese con su información de contacto. Si ya tiene una cuenta, ingrese con su usuario y contraseña.",
-    "Verifique que cuenta con una cuenta corriente o de ahorros, de cualquier entidad bancaria del país, habilitada para efectuar pagos mediante PSE.",
-    "Revise el catálogo e identifique el lote de su interés. Consulte el precio base, la ubicación, las características, las condiciones de compra y la información de exhibición, cuando aplique.",
-    "Durante el periodo de la subasta, ingrese con su usuario y contraseña y seleccione la opción “Sala de subastas virtuales”.",
-    "Constituya el depósito virtual mediante el botón de pagos seguros en línea PSE, disponible en el menú “Mi Cuenta - Constituye tu depósito”.",
-    "Una vez aprobado por la entidad bancaria, el depósito aparecerá en la opción “Consulte sus pagos PSE” y en la Sala de subastas virtuales.",
-    "Elija el lote por el que desea ofertar, seleccione el depósito que utilizará y presente su oferta. El sistema indicará el valor vigente.",
-    "Revise el cronómetro de cada lote hasta que finalice la recepción de ofertas."
-   ],
-   "steps_source": "fuente_secundaria",
-   "dates": {
-    "published": "2026-12-17T17:15:00-05:00",
-    "start": "2026-12-18",
-    "end": "2026-12-18",
-    "draw": null
-   },
-   "status": "proxima",
-   "gov": null,
-   "offer": {
-    "discount_pct": 60,
-    "original_price": null,
-    "promo_price": null,
-    "code": null,
-    "pct_verified": false
-   },
-   "verification": {
-    "status": "pendiente",
-    "reasons": [
-     "Organizador no identificado con certeza."
-    ],
-    "checked_at": "2026-12-17T20:35:29-05:00",
-    "link_ok": null,
-    "official_domain": false,
-    "terms_found": false,
-    "link_failures": 0
-   },
-   "risk": {
-    "level": "bajo",
-    "flags": [],
-    "sensitive_data_warning": false
-   },
-   "urls": {
-    "source": "https://caracol.com.co/2026/12/17/la-dian-anuncio-su-ultima-subasta-virtual-de-2026-articulos-fecha-y-paso-a-paso-para-participar/",
-    "participate": null,
-    "terms": null,
-    "official": null,
-    "image": "https://caracol.com.co/resizer/v2/KZKXHRNVGBHR7GJ2RJOUJ6VIJA.jpg?auth=1745ba1a72e0e8593247199719a04667f2a4091f9b34d48ede01f287a9b22f69&quality=70&width=1200&height=675&smart=true"
-   },
-   "sources": [
-    {
-     "url": "https://caracol.com.co/2026/12/17/la-dian-anuncio-su-ultima-subasta-virtual-de-2026-articulos-fecha-y-paso-a-paso-para-participar/",
-     "name": "Caracol Radio (feed)",
-     "type": "news",
-     "seen_at": "2026-12-17T20:35:29-05:00"
-    }
-   ],
-   "language": "es",
-   "translated": false,
-   "extraction": {
-    "method": "heuristica",
-    "relevance": 0.89,
-    "model": null
-   },
-   "discovered_at": "2026-12-17T20:35:29-05:00",
-   "updated_at": "2026-12-17T20:35:29-05:00",
-   "last_verified": "2026-12-17T20:35:29-05:00",
-   "last_seen": "2026-12-17T20:35:29-05:00",
-   "history": [],
-   "priority": {
-    "score": 51,
-    "level": "media",
-    "breakdown": {
-     "valor": {
-      "points": 12,
-      "max": 25,
-      "note": "descuento sobre compra"
-     },
-     "gratuidad": {
-      "points": 4,
-      "max": 25,
-      "note": "requiere_compra"
-     },
-     "facilidad": {
-      "points": 10,
-      "max": 15,
-      "note": "registro"
-     },
-     "vigencia": {
-      "points": 6,
-      "max": 10,
-      "note": "abre próximamente"
-     },
-     "cobertura": {
-      "points": 10,
-      "max": 10,
-      "note": "bogota"
-     },
-     "credibilidad": {
-      "points": 6,
-      "max": 10,
-      "note": "pendiente"
-     },
-     "claridad": {
-      "points": 3,
       "max": 5,
       "note": "sin términos enlazados"
      }
@@ -37403,7 +36956,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (104 días restantes)"
+      "note": "vigente (103 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -37699,154 +37252,6 @@
       "points": 6,
       "max": 10,
       "note": "abre próximamente"
-     },
-     "cobertura": {
-      "points": 5,
-      "max": 10,
-      "note": "regional"
-     },
-     "credibilidad": {
-      "points": 6,
-      "max": 10,
-      "note": "pendiente"
-     },
-     "claridad": {
-      "points": 1,
-      "max": 5,
-      "note": "sin términos enlazados"
-     }
-    }
-   }
-  },
-  {
-   "id": "op_9b887e8987e6",
-   "title": "Sorteo de la Copa Libertadores 2027: así quedó el camino de Atlético Nacional y América de Cali",
-   "summary": "Los dos equipos colombianos iniciarán su participación en la fase previa 2",
-   "section": "concursos",
-   "category": "entradas",
-   "tags": [],
-   "mechanics": [
-    "sorteo"
-   ],
-   "kind": "Concurso",
-   "organizer": {
-    "name": "Organizador no identificado",
-    "type": "desconocido",
-    "domain": null,
-    "known": false
-   },
-   "prize": {
-    "description": null,
-    "value_cop": null,
-    "value_text": null,
-    "value_source": null,
-    "winners": null,
-    "odds_text": null
-   },
-   "cost": {
-    "type": "desconocido",
-    "label": "Costo sin confirmar",
-    "free": false,
-    "certainty": "desconocido",
-    "requires_purchase": null,
-    "requires_registration": false,
-    "requires_social": false,
-    "requires_activity": true,
-    "requires_subscription": false,
-    "requires_deposit": false,
-    "purchase_threshold_text": null,
-    "notes": []
-   },
-   "eligibility": {
-    "who": null,
-    "min_age": null,
-    "age_text": null,
-    "coverage": "regional",
-    "cities": [
-     "Cali",
-     "Barranquilla",
-     "Girardot"
-    ]
-   },
-   "requirements": [],
-   "documents": [],
-   "steps": [],
-   "steps_source": null,
-   "dates": {
-    "published": "2026-12-17T10:58:34-05:00",
-    "start": null,
-    "end": "2026-12-17",
-    "draw": null
-   },
-   "status": "activa",
-   "gov": null,
-   "offer": null,
-   "verification": {
-    "status": "pendiente",
-    "reasons": [
-     "Organizador no identificado con certeza."
-    ],
-    "checked_at": "2026-12-17T11:43:58-05:00",
-    "link_ok": null,
-    "official_domain": false,
-    "terms_found": false,
-    "link_failures": 0
-   },
-   "risk": {
-    "level": "bajo",
-    "flags": [],
-    "sensitive_data_warning": false
-   },
-   "urls": {
-    "source": "https://caracol.com.co/2026/12/17/sorteo-de-la-copa-libertadores-2027-asi-quedo-el-camino-de-atletico-nacional-y-america-de-cali/",
-    "participate": null,
-    "terms": null,
-    "official": null,
-    "image": "https://caracol.com.co/resizer/v2/RIM574RZKVBCHCFP2Y3S5ZOQMU.jpeg?auth=9de159db09e101b0e8d84adbdb7d163bc367c279c34bbde7349f8d026cbcefe6&quality=70&width=1200&height=675&focal=757,308"
-   },
-   "sources": [
-    {
-     "url": "https://caracol.com.co/2026/12/17/sorteo-de-la-copa-libertadores-2027-asi-quedo-el-camino-de-atletico-nacional-y-america-de-cali/",
-     "name": "Caracol Radio (feed)",
-     "type": "news",
-     "seen_at": "2026-12-17T11:43:58-05:00"
-    }
-   ],
-   "language": "es",
-   "translated": false,
-   "extraction": {
-    "method": "heuristica",
-    "relevance": 0.49,
-    "model": null
-   },
-   "discovered_at": "2026-12-17T11:43:58-05:00",
-   "updated_at": "2026-12-17T11:43:58-05:00",
-   "last_verified": "2026-12-17T11:43:58-05:00",
-   "last_seen": "2026-12-17T17:12:37-05:00",
-   "history": [],
-   "priority": {
-    "score": 51,
-    "level": "media",
-    "breakdown": {
-     "valor": {
-      "points": 9,
-      "max": 25,
-      "note": "valor no publicado"
-     },
-     "gratuidad": {
-      "points": 9,
-      "max": 25,
-      "note": "desconocido"
-     },
-     "facilidad": {
-      "points": 12,
-      "max": 15,
-      "note": "actividad"
-     },
-     "vigencia": {
-      "points": 9,
-      "max": 10,
-      "note": "vence en 0 día(s): revisar ya"
      },
      "cobertura": {
       "points": 5,
@@ -39346,11 +38751,11 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-16T14:02:39-05:00",
-    "link_ok": null,
+    "checked_at": "2026-12-18T03:31:36-05:00",
+    "link_ok": false,
     "official_domain": false,
     "terms_found": false,
-    "link_failures": 0
+    "link_failures": 1
    },
    "risk": {
     "level": "bajo",
@@ -39381,7 +38786,7 @@
    },
    "discovered_at": "2026-12-16T14:02:39-05:00",
    "updated_at": "2026-12-16T14:02:39-05:00",
-   "last_verified": "2026-12-16T14:02:39-05:00",
+   "last_verified": "2026-12-18T03:31:36-05:00",
    "last_seen": "2026-12-17T20:35:26-05:00",
    "history": [],
    "priority": {
@@ -39940,7 +39345,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-16T02:04:39-05:00",
+    "checked_at": "2026-12-18T03:30:00-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -39975,7 +39380,7 @@
    },
    "discovered_at": "2026-11-19T22:29:20-05:00",
    "updated_at": "2026-11-19T22:29:20-05:00",
-   "last_verified": "2026-12-16T02:04:39-05:00",
+   "last_verified": "2026-12-18T03:30:00-05:00",
    "last_seen": "2026-11-21T07:49:31-05:00",
    "history": [],
    "priority": {
@@ -40239,7 +39644,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-16T14:02:47-05:00",
+    "checked_at": "2026-12-18T03:31:42-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -40280,7 +39685,7 @@
    },
    "discovered_at": "2026-12-04T20:06:30-05:00",
    "updated_at": "2026-12-06T08:41:59-05:00",
-   "last_verified": "2026-12-16T14:02:47-05:00",
+   "last_verified": "2026-12-18T03:31:42-05:00",
    "last_seen": "2026-12-16T02:04:18-05:00",
    "history": [
     {
@@ -40320,7 +39725,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (50 días restantes)"
+      "note": "vigente (49 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -40553,8 +39958,8 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-16T14:02:40-05:00",
-    "link_ok": null,
+    "checked_at": "2026-12-18T03:31:36-05:00",
+    "link_ok": true,
     "official_domain": false,
     "terms_found": false,
     "link_failures": 0
@@ -40588,7 +39993,7 @@
    },
    "discovered_at": "2026-12-16T14:02:40-05:00",
    "updated_at": "2026-12-16T14:02:40-05:00",
-   "last_verified": "2026-12-16T14:02:40-05:00",
+   "last_verified": "2026-12-18T03:31:36-05:00",
    "last_seen": "2026-12-16T14:02:40-05:00",
    "history": [],
    "priority": {
@@ -40913,7 +40318,7 @@
      "vigencia": {
       "points": 10,
       "max": 10,
-      "note": "vigente (14 días restantes)"
+      "note": "vigente (13 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -41290,7 +40695,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-16T02:04:43-05:00",
+    "checked_at": "2026-12-18T03:30:06-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -41325,7 +40730,7 @@
    },
    "discovered_at": "2026-11-30T10:42:58-05:00",
    "updated_at": "2026-11-30T10:42:58-05:00",
-   "last_verified": "2026-12-16T02:04:43-05:00",
+   "last_verified": "2026-12-18T03:30:06-05:00",
    "last_seen": "2026-11-30T10:42:58-05:00",
    "history": [],
    "priority": {
@@ -41434,7 +40839,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-16T02:04:49-05:00",
+    "checked_at": "2026-12-18T03:30:10-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -41469,7 +40874,7 @@
    },
    "discovered_at": "2026-11-27T14:35:39-05:00",
    "updated_at": "2026-11-27T14:35:39-05:00",
-   "last_verified": "2026-12-16T02:04:49-05:00",
+   "last_verified": "2026-12-18T03:30:10-05:00",
    "last_seen": "2026-11-27T14:35:39-05:00",
    "history": [],
    "priority": {
@@ -41750,7 +41155,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-16T14:02:50-05:00",
+    "checked_at": "2026-12-18T03:31:44-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -41791,8 +41196,8 @@
    },
    "discovered_at": "2026-12-06T08:42:00-05:00",
    "updated_at": "2026-12-06T08:42:00-05:00",
-   "last_verified": "2026-12-16T14:02:50-05:00",
-   "last_seen": "2026-12-17T11:43:57-05:00",
+   "last_verified": "2026-12-18T03:31:44-05:00",
+   "last_seen": "2026-12-18T03:29:55-05:00",
    "history": [
     {
      "at": "2026-12-06T08:42:00-05:00",
@@ -41838,7 +41243,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (195 días restantes)"
+      "note": "vigente (194 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -42460,7 +41865,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (195 días restantes)"
+      "note": "vigente (194 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -42936,7 +42341,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (83 días restantes)"
+      "note": "vigente (82 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -43199,7 +42604,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-16T02:04:47-05:00",
+    "checked_at": "2026-12-18T03:30:08-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -43234,7 +42639,7 @@
    },
    "discovered_at": "2026-11-24T19:52:51-05:00",
    "updated_at": "2026-11-24T19:52:51-05:00",
-   "last_verified": "2026-12-16T02:04:47-05:00",
+   "last_verified": "2026-12-18T03:30:08-05:00",
    "last_seen": "2026-11-24T19:52:51-05:00",
    "history": [],
    "priority": {
@@ -43827,7 +43232,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-16T02:04:45-05:00",
+    "checked_at": "2026-12-18T03:30:07-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -43862,7 +43267,7 @@
    },
    "discovered_at": "2026-11-24T19:52:51-05:00",
    "updated_at": "2026-11-24T19:52:51-05:00",
-   "last_verified": "2026-12-16T02:04:45-05:00",
+   "last_verified": "2026-12-18T03:30:07-05:00",
    "last_seen": "2026-11-26T09:00:43-05:00",
    "history": [
     {
@@ -44068,7 +43473,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (92 días restantes)"
+      "note": "vigente (91 días restantes)"
      },
      "cobertura": {
       "points": 6,
@@ -44397,164 +43802,6 @@
       "points": 2,
       "max": 10,
       "note": "no_verificable"
-     },
-     "claridad": {
-      "points": 1,
-      "max": 5,
-      "note": "sin términos enlazados"
-     }
-    }
-   }
-  },
-  {
-   "id": "op_f4b85b52c1a6",
-   "title": "Dian anuncia última subasta del año: estos son los artículos disponibles y así puede participar para comprarlos",
-   "summary": "La actividad se está llevarando a cabo desde las 8:00 de la mañana de este miércoles 16 hasta las 2:30 de la tarde del viernes 18 de diciembre.",
-   "section": "ofertas",
-   "category": "otras_ofertas",
-   "tags": [],
-   "mechanics": [],
-   "kind": "Oferta",
-   "organizer": {
-    "name": "Dian",
-    "type": "desconocido",
-    "domain": null,
-    "known": false
-   },
-   "prize": {
-    "description": null,
-    "value_cop": null,
-    "value_text": null,
-    "value_source": null,
-    "winners": null,
-    "odds_text": null
-   },
-   "cost": {
-    "type": "requiere_compra",
-    "label": "Requiere compra",
-    "free": false,
-    "certainty": "inferido",
-    "requires_purchase": null,
-    "requires_registration": false,
-    "requires_social": false,
-    "requires_activity": false,
-    "requires_subscription": false,
-    "requires_deposit": false,
-    "purchase_threshold_text": null,
-    "notes": [
-     "Es una oferta comercial: el beneficio aplica sobre una compra."
-    ]
-   },
-   "eligibility": {
-    "who": null,
-    "min_age": null,
-    "age_text": null,
-    "coverage": "regional",
-    "cities": [
-     "Sincelejo"
-    ]
-   },
-   "requirements": [
-    "Así puede participar Las personas interesadas en presentar ofertas deberán inscribirse previamente en El Martillo, plataforma virtual administrada por el Banco Popular, donde se desarrollará el proceso.",
-    "Allí se encontrará información detallada de cada mercancía, incluyendo el número de lote, ubicación, precio inicial, características y requisitos de compra.",
-    "Plenaria de la Cámara de Representantes aprueba primer bloque de 14 artículos de la Ley de Rescate Otro requisito para ofertar es disponer de una cuenta de ahorros o corriente que permita realizar transacciones a…",
-    "El dinero destinado a participar en las pujas deberá cargarse desde el apartado “Mi Cuenta”, ingresando a la opción de pagos seguros en línea.",
-    "Al presentar la primera propuesta por un lote, el usuario deberá indicar cuál de sus depósitos utilizará."
-   ],
-   "documents": [],
-   "steps": [],
-   "steps_source": null,
-   "dates": {
-    "published": "2026-12-16T20:22:02-05:00",
-    "start": "2026-12-18",
-    "end": null,
-    "draw": null
-   },
-   "status": "proxima",
-   "gov": null,
-   "offer": {
-    "discount_pct": null,
-    "original_price": null,
-    "promo_price": null,
-    "code": null,
-    "pct_verified": false
-   },
-   "verification": {
-    "status": "pendiente",
-    "reasons": [
-     "Organizador no identificado con certeza."
-    ],
-    "checked_at": "2026-12-17T03:35:45-05:00",
-    "link_ok": null,
-    "official_domain": false,
-    "terms_found": false,
-    "link_failures": 0
-   },
-   "risk": {
-    "level": "bajo",
-    "flags": [],
-    "sensitive_data_warning": false
-   },
-   "urls": {
-    "source": "https://www.elheraldo.co/colombia/2026/12/17/dian-anuncia-ultima-subasta-del-ano-estos-son-los-articulos-disponibles-y-asi-puede-participar-para-comprarlos/",
-    "participate": null,
-    "terms": null,
-    "official": null,
-    "image": "https://www.elheraldo.co/resizer/v2/EXW7S6RJJJABDDLB673OOVDPLU.png?smart=true&auth=ad2e03e648427fc1ed06344bb675aab5f0b5d4e31249b2b752618fa1bc43997e&width=1200&height=675"
-   },
-   "sources": [
-    {
-     "url": "https://www.elheraldo.co/colombia/2026/12/17/dian-anuncia-ultima-subasta-del-ano-estos-son-los-articulos-disponibles-y-asi-puede-participar-para-comprarlos/",
-     "name": "El Heraldo (feed)",
-     "type": "news",
-     "seen_at": "2026-12-17T03:35:45-05:00"
-    }
-   ],
-   "language": "es",
-   "translated": false,
-   "extraction": {
-    "method": "heuristica",
-    "relevance": 1.0,
-    "model": null
-   },
-   "discovered_at": "2026-12-17T03:35:45-05:00",
-   "updated_at": "2026-12-17T03:35:45-05:00",
-   "last_verified": "2026-12-17T03:35:45-05:00",
-   "last_seen": "2026-12-17T11:43:57-05:00",
-   "history": [],
-   "priority": {
-    "score": 40,
-    "level": "baja",
-    "breakdown": {
-     "valor": {
-      "points": 5,
-      "max": 25,
-      "note": "descuento sobre compra"
-     },
-     "gratuidad": {
-      "points": 4,
-      "max": 25,
-      "note": "requiere_compra"
-     },
-     "facilidad": {
-      "points": 13,
-      "max": 15,
-      "note": "pocos requisitos"
-     },
-     "vigencia": {
-      "points": 6,
-      "max": 10,
-      "note": "abre próximamente"
-     },
-     "cobertura": {
-      "points": 5,
-      "max": 10,
-      "note": "regional"
-     },
-     "credibilidad": {
-      "points": 6,
-      "max": 10,
-      "note": "pendiente"
      },
      "claridad": {
       "points": 1,
@@ -45028,6 +44275,172 @@
    }
   },
   {
+   "id": "op_f4b85b52c1a6",
+   "title": "Dian anuncia última subasta del año: estos son los artículos disponibles y así puede participar para comprarlos",
+   "summary": "La actividad se está llevarando a cabo desde las 8:00 de la mañana de este miércoles 16 hasta las 2:30 de la tarde del viernes 18 de diciembre.",
+   "section": "ofertas",
+   "category": "otras_ofertas",
+   "tags": [],
+   "mechanics": [],
+   "kind": "Oferta",
+   "organizer": {
+    "name": "Dian",
+    "type": "desconocido",
+    "domain": null,
+    "known": false
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "requiere_compra",
+    "label": "Requiere compra",
+    "free": false,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": false,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "Es una oferta comercial: el beneficio aplica sobre una compra."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "regional",
+    "cities": [
+     "Sincelejo"
+    ]
+   },
+   "requirements": [
+    "Así puede participar Las personas interesadas en presentar ofertas deberán inscribirse previamente en El Martillo, plataforma virtual administrada por el Banco Popular, donde se desarrollará el proceso.",
+    "Allí se encontrará información detallada de cada mercancía, incluyendo el número de lote, ubicación, precio inicial, características y requisitos de compra.",
+    "Plenaria de la Cámara de Representantes aprueba primer bloque de 14 artículos de la Ley de Rescate Otro requisito para ofertar es disponer de una cuenta de ahorros o corriente que permita realizar transacciones a…",
+    "El dinero destinado a participar en las pujas deberá cargarse desde el apartado “Mi Cuenta”, ingresando a la opción de pagos seguros en línea.",
+    "Al presentar la primera propuesta por un lote, el usuario deberá indicar cuál de sus depósitos utilizará."
+   ],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-16T20:22:02-05:00",
+    "start": "2026-12-18",
+    "end": null,
+    "draw": null
+   },
+   "status": "activa",
+   "gov": null,
+   "offer": {
+    "discount_pct": null,
+    "original_price": null,
+    "promo_price": null,
+    "code": null,
+    "pct_verified": false
+   },
+   "verification": {
+    "status": "pendiente",
+    "reasons": [
+     "Organizador no identificado con certeza."
+    ],
+    "checked_at": "2026-12-17T03:35:45-05:00",
+    "link_ok": null,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.elheraldo.co/colombia/2026/12/17/dian-anuncia-ultima-subasta-del-ano-estos-son-los-articulos-disponibles-y-asi-puede-participar-para-comprarlos/",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://www.elheraldo.co/resizer/v2/EXW7S6RJJJABDDLB673OOVDPLU.png?smart=true&auth=ad2e03e648427fc1ed06344bb675aab5f0b5d4e31249b2b752618fa1bc43997e&width=1200&height=675"
+   },
+   "sources": [
+    {
+     "url": "https://www.elheraldo.co/colombia/2026/12/17/dian-anuncia-ultima-subasta-del-ano-estos-son-los-articulos-disponibles-y-asi-puede-participar-para-comprarlos/",
+     "name": "El Heraldo (feed)",
+     "type": "news",
+     "seen_at": "2026-12-17T03:35:45-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2026-12-17T03:35:45-05:00",
+   "updated_at": "2026-12-17T03:35:45-05:00",
+   "last_verified": "2026-12-17T03:35:45-05:00",
+   "last_seen": "2026-12-17T11:43:57-05:00",
+   "history": [
+    {
+     "at": "2026-12-18T03:31:46-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "proxima",
+     "to": "activa"
+    }
+   ],
+   "priority": {
+    "score": 39,
+    "level": "baja",
+    "breakdown": {
+     "valor": {
+      "points": 5,
+      "max": 25,
+      "note": "descuento sobre compra"
+     },
+     "gratuidad": {
+      "points": 4,
+      "max": 25,
+      "note": "requiere_compra"
+     },
+     "facilidad": {
+      "points": 13,
+      "max": 15,
+      "note": "pocos requisitos"
+     },
+     "vigencia": {
+      "points": 5,
+      "max": 10,
+      "note": "sin fecha límite publicada"
+     },
+     "cobertura": {
+      "points": 5,
+      "max": 10,
+      "note": "regional"
+     },
+     "credibilidad": {
+      "points": 6,
+      "max": 10,
+      "note": "pendiente"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
    "id": "op_ffbeba602465",
    "title": "JetSMART lanza descuentos de Black Friday: consulte destinos, fechas y vuelos desde $45.942",
    "summary": "La aerolínea ofrecerá descuentos en rutas nacionales e internacionales hasta el 30 de noviembre.",
@@ -45185,7 +44598,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (195 días restantes)"
+      "note": "vigente (194 días restantes)"
      },
      "cobertura": {
       "points": 5,
@@ -45733,7 +45146,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-16T02:04:50-05:00",
+    "checked_at": "2026-12-18T03:30:11-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -45768,8 +45181,8 @@
    },
    "discovered_at": "2026-11-24T19:52:54-05:00",
    "updated_at": "2026-11-24T19:52:54-05:00",
-   "last_verified": "2026-12-16T02:04:50-05:00",
-   "last_seen": "2026-12-15T07:51:23-05:00",
+   "last_verified": "2026-12-18T03:30:11-05:00",
+   "last_seen": "2026-12-18T03:29:55-05:00",
    "history": [],
    "priority": {
     "score": 38,
@@ -46873,7 +46286,7 @@
    "discovered_at": "2026-11-18T16:19:12-05:00",
    "updated_at": "2026-11-18T16:19:12-05:00",
    "last_verified": "2026-12-16T14:02:53-05:00",
-   "last_seen": "2026-12-15T07:51:23-05:00",
+   "last_seen": "2026-12-18T03:29:55-05:00",
    "history": [],
    "priority": {
     "score": 33,
@@ -47210,7 +46623,7 @@
    "discovered_at": "2026-12-08T00:11:10-05:00",
    "updated_at": "2026-12-08T00:11:10-05:00",
    "last_verified": "2026-12-15T07:51:45-05:00",
-   "last_seen": "2026-12-17T20:35:26-05:00",
+   "last_seen": "2026-12-18T03:29:55-05:00",
    "history": [
     {
      "at": "2026-12-15T07:51:45-05:00",
@@ -47597,6 +47010,171 @@
      },
      "claridad": {
       "points": 3,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_889456bdfeda",
+   "title": "Abren convocatoria de ayudas técnicas y tecnológicas para personas con discapacidad en Santander",
+   "summary": "Hasta el 17 de diciembre podrán inscribirse las víctimas del conflicto armado y demás personas con discapacidad que pertenezcan a la población focalizada por Fondo Paz.",
+   "section": "estado",
+   "category": "convocatorias",
+   "tags": [
+    "Convocatorias públicas"
+   ],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Organizador no identificado",
+    "type": "desconocido",
+    "domain": null,
+    "known": false
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": true,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "regional",
+    "cities": [
+     "Bucaramanga"
+    ]
+   },
+   "requirements": [
+    "Víctimas del conflicto armado.",
+    "Personas en proceso de reincorporación o reintegración.",
+    "Integrantes de la fuerza pública víctimas del conflicto armado.",
+    "Comparecientes ante la Jurisdicción Especial para la Paz (JEP).",
+    "Defensores de derechos humanos."
+   ],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-14T21:03:45-05:00",
+    "start": null,
+    "end": "2026-12-17",
+    "draw": null
+   },
+   "status": "vencida",
+   "gov": {
+    "program_status": "cerrada",
+    "entity": "Organizador no identificado"
+   },
+   "offer": null,
+   "verification": {
+    "status": "vencida",
+    "reasons": [
+     "Organizador no identificado con certeza."
+    ],
+    "checked_at": "2026-12-17T17:12:49-05:00",
+    "link_ok": true,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://caracol.com.co/2026/12/15/abren-convocatoria-de-ayudas-tecnicas-y-tecnologicas-para-personas-con-discapacidad-en-santander/",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://caracol.com.co/resizer/v2/ECWOBIBPIVEKLAFNJMFGXMQN2U.jpeg?auth=ebca6efe9e72301983fa816a746d7e6c32f48149531196dda1e8c8e3dac49a9c&quality=70&width=1200&height=675&smart=true"
+   },
+   "sources": [
+    {
+     "url": "https://caracol.com.co/2026/12/15/abren-convocatoria-de-ayudas-tecnicas-y-tecnologicas-para-personas-con-discapacidad-en-santander/",
+     "name": "Caracol Radio (feed)",
+     "type": "news",
+     "seen_at": "2026-12-15T07:51:27-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 0.65,
+    "model": null
+   },
+   "discovered_at": "2026-12-15T07:51:27-05:00",
+   "updated_at": "2026-12-15T07:51:27-05:00",
+   "last_verified": "2026-12-17T17:12:49-05:00",
+   "last_seen": "2026-12-15T07:51:27-05:00",
+   "history": [
+    {
+     "at": "2026-12-18T03:31:46-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "activa",
+     "to": "vencida"
+    }
+   ],
+   "priority": {
+    "score": 10,
+    "level": "baja",
+    "breakdown": {
+     "valor": {
+      "points": 9,
+      "max": 25,
+      "note": "valor no publicado"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 11,
+      "max": 15,
+      "note": "registro"
+     },
+     "vigencia": {
+      "points": 0,
+      "max": 10,
+      "note": "terminada"
+     },
+     "cobertura": {
+      "points": 5,
+      "max": 10,
+      "note": "regional"
+     },
+     "credibilidad": {
+      "points": 0,
+      "max": 10,
+      "note": "vencida"
+     },
+     "claridad": {
+      "points": 1,
       "max": 5,
       "note": "sin términos enlazados"
      }
@@ -48550,7 +48128,7 @@
    "discovered_at": "2026-12-09T16:20:59-05:00",
    "updated_at": "2026-12-09T16:20:59-05:00",
    "last_verified": "2026-12-13T01:32:22-05:00",
-   "last_seen": "2026-12-17T20:35:26-05:00",
+   "last_seen": "2026-12-18T03:29:55-05:00",
    "history": [
     {
      "at": "2026-12-16T02:04:53-05:00",
@@ -49050,7 +48628,7 @@
    "discovered_at": "2026-11-20T08:04:54-05:00",
    "updated_at": "2026-11-20T08:04:54-05:00",
    "last_verified": "2026-12-06T16:59:44-05:00",
-   "last_seen": "2026-12-15T07:51:23-05:00",
+   "last_seen": "2026-12-18T03:29:55-05:00",
    "history": [
     {
      "at": "2026-12-07T10:39:13-05:00",
@@ -49556,7 +49134,7 @@
    "discovered_at": "2026-11-22T21:54:42-05:00",
    "updated_at": "2026-11-22T21:54:42-05:00",
    "last_verified": "2026-11-24T10:01:02-05:00",
-   "last_seen": "2026-12-17T03:35:44-05:00",
+   "last_seen": "2026-12-18T03:29:55-05:00",
    "history": [
     {
      "at": "2026-11-24T10:01:32-05:00",
@@ -49724,7 +49302,7 @@
    "discovered_at": "2026-12-12T09:58:07-05:00",
    "updated_at": "2026-12-12T09:58:07-05:00",
    "last_verified": "2026-12-12T09:58:07-05:00",
-   "last_seen": "2026-12-17T03:35:44-05:00",
+   "last_seen": "2026-12-18T03:29:55-05:00",
    "history": [
     {
      "at": "2026-12-15T07:52:04-05:00",
@@ -50264,7 +49842,7 @@
    "discovered_at": "2026-11-18T16:19:10-05:00",
    "updated_at": "2026-11-24T19:52:52-05:00",
    "last_verified": "2026-11-24T19:52:52-05:00",
-   "last_seen": "2026-12-17T03:35:44-05:00",
+   "last_seen": "2026-12-18T03:29:55-05:00",
    "history": [
     {
      "at": "2026-11-24T19:52:52-05:00",
@@ -55324,7 +54902,7 @@
    "discovered_at": "2026-12-02T00:56:36-05:00",
    "updated_at": "2026-12-02T00:56:36-05:00",
    "last_verified": "2026-12-02T00:56:36-05:00",
-   "last_seen": "2026-12-17T03:35:44-05:00",
+   "last_seen": "2026-12-18T03:29:55-05:00",
    "history": [
     {
      "at": "2026-12-03T02:42:57-05:00",
@@ -55492,7 +55070,7 @@
    "discovered_at": "2026-11-20T08:04:55-05:00",
    "updated_at": "2026-11-20T08:04:55-05:00",
    "last_verified": "2026-12-16T20:30:31-05:00",
-   "last_seen": "2026-12-17T03:35:44-05:00",
+   "last_seen": "2026-12-18T03:29:55-05:00",
    "history": [
     {
      "at": "2026-12-17T03:36:14-05:00",
@@ -56023,6 +55601,164 @@
       "points": 5,
       "max": 10,
       "note": "regional"
+     },
+     "credibilidad": {
+      "points": 0,
+      "max": 10,
+      "note": "vencida"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_fd2a98218c55",
+   "title": "La Alcaldía de Bogotá lanza el concurso ‘Navidad en palabras e imágenes’ para niñas, niños y adolescentes de Santa Fe, La Candelaria y…",
+   "summary": "Descubre el concurso ‘Navidad en palabras e imágenes’ para niñas y niños de Bogotá: premios, talleres y proceso de inscripción.",
+   "section": "estado",
+   "category": "ayudas",
+   "tags": [],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Alcaldía de Bogotá",
+    "type": "gobierno",
+    "domain": "bogota.gov.co",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": 6,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": true,
+    "requires_social": true,
+    "requires_activity": true,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "Pide interactuar en redes sociales (seguir, comentar o etiquetar).",
+     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": 11,
+    "age_text": "entre 11 y 14 años",
+    "coverage": "bogota",
+    "cities": [
+     "Bogotá"
+    ]
+   },
+   "requirements": [],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-15T07:06:16-05:00",
+    "start": null,
+    "end": "2026-12-17",
+    "draw": null
+   },
+   "status": "vencida",
+   "gov": {
+    "program_status": "cerrada",
+    "entity": "Alcaldía de Bogotá"
+   },
+   "offer": null,
+   "verification": {
+    "status": "vencida",
+    "reasons": [
+     "Falta confirmar condiciones en la página oficial."
+    ],
+    "checked_at": "2026-12-17T17:12:49-05:00",
+    "link_ok": true,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.pulzo.com/nacion/bogota/concurso-navidad-en-palabras-e-imagenes-incentiva-talento-infantil-y-juvenil-en-bogota-2026-PP5380271A",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://d2yoo3qu6vrk5d.cloudfront.net/pulzo-lite/images-resized/PP5380271A-h-o.jpg"
+   },
+   "sources": [
+    {
+     "url": "https://www.pulzo.com/nacion/bogota/concurso-navidad-en-palabras-e-imagenes-incentiva-talento-infantil-y-juvenil-en-bogota-2026-PP5380271A",
+     "name": "Noticias · Familia concursos",
+     "type": "news",
+     "seen_at": "2026-12-15T07:51:26-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2026-12-15T07:51:26-05:00",
+   "updated_at": "2026-12-15T07:51:26-05:00",
+   "last_verified": "2026-12-17T17:12:49-05:00",
+   "last_seen": "2026-12-17T11:43:57-05:00",
+   "history": [
+    {
+     "at": "2026-12-18T03:31:46-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "activa",
+     "to": "vencida"
+    }
+   ],
+   "priority": {
+    "score": 10,
+    "level": "baja",
+    "breakdown": {
+     "valor": {
+      "points": 14,
+      "max": 25,
+      "note": "valor no publicado (estimado por tipo de premio)"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 8,
+      "max": 15,
+      "note": "registro, actividad, redes sociales"
+     },
+     "vigencia": {
+      "points": 0,
+      "max": 10,
+      "note": "terminada"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "bogota"
      },
      "credibilidad": {
       "points": 0,
@@ -57012,7 +56748,7 @@
    "discovered_at": "2026-11-18T16:18:55-05:00",
    "updated_at": "2026-11-18T16:18:55-05:00",
    "last_verified": "2026-11-19T17:17:31-05:00",
-   "last_seen": "2026-12-17T17:12:37-05:00",
+   "last_seen": "2026-12-18T03:29:55-05:00",
    "history": [
     {
      "at": "2026-11-20T08:04:57-05:00",
@@ -58145,7 +57881,7 @@
    "discovered_at": "2026-12-12T09:58:04-05:00",
    "updated_at": "2026-12-12T09:58:04-05:00",
    "last_verified": "2026-12-12T09:58:04-05:00",
-   "last_seen": "2026-12-17T03:35:44-05:00",
+   "last_seen": "2026-12-18T03:29:55-05:00",
    "history": [
     {
      "at": "2026-12-13T01:32:33-05:00",
@@ -59345,6 +59081,224 @@
    }
   },
   {
+   "id": "op_80b69883a091",
+   "title": "Renta Ciudadana: beneficiarios tienen plazo hasta el 17 de diciembre para llenar requisitos",
+   "summary": "Prosperidad Social hizo un llamado a los hogares para que cumplan con el acta de compromiso y corresponsabilidad para seguir recibiendo el recurso en 2027.",
+   "section": "estado",
+   "category": "ayudas",
+   "tags": [
+    "Ayudas económicas"
+   ],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Claro Colombia",
+    "type": "telecom",
+    "domain": "claro.com.co",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": true,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "bogota",
+    "cities": [
+     "Bogotá"
+    ]
+   },
+   "requirements": [
+    "beneficiarios tienen plazo hasta el 17 de diciembre para llenar requisitos Siga a EL PAÍS en Google Discover y no se pierda las últimas noticias En 2026, Renta Ciudadana realizó 6 pagos en total, porque los ciclos se…",
+    "beneficiarios tienen plazo hasta el 17 de diciembre para llenar requisitos 5 .",
+    "Requisitos para que los hogares reciban la renta ciudadana.",
+    "https://onx.la/delta1 Colprensa / El País Colprensa Regístrate gratis al boletín de noticias El País Renta ciudadana Hogares requisitos Descarga la APP ElPaís.com.co :",
+    "beneficiarios tienen plazo hasta el 17 de diciembre para llenar requisitos 5 ."
+   ],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-15T19:59:57-05:00",
+    "start": "2026-11-28",
+    "end": "2026-12-17",
+    "draw": null
+   },
+   "status": "vencida",
+   "gov": {
+    "program_status": "cerrada",
+    "entity": "Claro Colombia"
+   },
+   "offer": null,
+   "verification": {
+    "status": "vencida",
+    "reasons": [
+     "Falta confirmar condiciones en la página oficial."
+    ],
+    "checked_at": "2026-12-17T20:35:46-05:00",
+    "link_ok": true,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.elpais.com.co/colombia/renta-ciudadana-beneficiarios-tienen-plazo-hasta-el-17-de-diciembre-para-llenar-requisitos-1557.html",
+    "participate": "https://www.elpais.com.co/economia/renta-ciudadana-y-devolucion-del-iva-prosperidad-social-confirmo-las-fechas-del-quinto-pago-de-2026-consulte-cuando-reclamarlo-0807.html",
+    "terms": null,
+    "official": null,
+    "image": "https://www.elpais.com.co/resizer/v2/CZMYBH4CQZAIXOEQLPOXF3CTPY.jpeg?auth=3c0ecff3ab44957d79199f1c6605300b4aa27bba3179b00312c8ce5bef0c4f55&smart=true&quality=75&width=1280&height=720"
+   },
+   "sources": [
+    {
+     "url": "https://www.elpais.com.co/economia/renta-ciudadana-y-devolucion-del-iva-prosperidad-social-confirmo-las-fechas-del-quinto-pago-de-2026-consulte-cuando-reclamarlo-0807.html",
+     "name": "Noticias · Prosperidad Social pagos",
+     "type": "news",
+     "seen_at": "2026-11-18T16:19:12-05:00"
+    },
+    {
+     "url": "https://www.elpais.com.co/economia/trasnochon-navideno-subastaran-cerca-de-50-vehiculos-usados-de-unico-dueno-y-sin-dano-estructural-asi-puede-participar-1720.html",
+     "name": "El País Cali (feed)",
+     "type": "news",
+     "seen_at": "2026-11-18T17:21:33-05:00"
+    },
+    {
+     "url": "https://www.elpais.com.co/colombia/renta-ciudadana-beneficiarios-tienen-plazo-hasta-el-17-de-diciembre-para-llenar-requisitos-1557.html",
+     "name": "El País Cali (feed)",
+     "type": "news",
+     "seen_at": "2026-12-16T02:04:20-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 0.4,
+    "model": null
+   },
+   "discovered_at": "2026-11-18T16:19:12-05:00",
+   "updated_at": "2026-12-16T02:04:20-05:00",
+   "last_verified": "2026-12-17T20:35:46-05:00",
+   "last_seen": "2026-12-16T20:30:19-05:00",
+   "history": [
+    {
+     "at": "2026-11-28T08:13:21-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "proxima",
+     "to": "activa"
+    },
+    {
+     "at": "2026-11-29T08:35:14-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "activa",
+     "to": "vencida"
+    },
+    {
+     "at": "2026-12-16T02:04:20-05:00",
+     "field": "dates.end",
+     "label": "Fecha de finalización",
+     "from": "2026-11-28",
+     "to": "2026-12-17"
+    },
+    {
+     "at": "2026-12-16T02:04:20-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "vencida",
+     "to": "activa"
+    },
+    {
+     "at": "2026-12-16T02:04:20-05:00",
+     "field": "verification.status",
+     "label": "Verificación",
+     "from": "vencida",
+     "to": "pendiente"
+    },
+    {
+     "at": "2026-12-16T02:04:20-05:00",
+     "field": "urls.participate",
+     "label": "Enlace de participación",
+     "from": "https://www.elpais.com.co/economia/trasnochon-navideno-subastaran-cerca-de-50-vehiculos-usados-de-unico-dueno-y-sin-dano-estructural-asi-puede-participar-1720.html",
+     "to": "https://www.elpais.com.co/economia/renta-ciudadana-y-devolucion-del-iva-prosperidad-social-confirmo-las-fechas-del-quinto-pago-de-2026-consulte-cuando-reclamarlo-0807.html"
+    },
+    {
+     "at": "2026-12-18T03:31:46-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "activa",
+     "to": "vencida"
+    }
+   ],
+   "priority": {
+    "score": 10,
+    "level": "baja",
+    "breakdown": {
+     "valor": {
+      "points": 14,
+      "max": 25,
+      "note": "valor no publicado (estimado por tipo de premio)"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 11,
+      "max": 15,
+      "note": "registro"
+     },
+     "vigencia": {
+      "points": 0,
+      "max": 10,
+      "note": "terminada"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "bogota"
+     },
+     "credibilidad": {
+      "points": 0,
+      "max": 10,
+      "note": "vencida"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
    "id": "op_3209a45b01c8",
    "title": "SENA abre más de 60.000 cupos gratuitos para estudiar en 2027: ¿cómo inscribirse?",
    "summary": "El SENA abrió más de 60.000 cupos gratuitos para 2027. Conozca los programas, cómo inscribirse y el plazo del 2 de diciembre.",
@@ -59684,7 +59638,7 @@
    "discovered_at": "2026-11-27T21:48:15-05:00",
    "updated_at": "2026-11-27T21:48:15-05:00",
    "last_verified": "2026-12-01T02:02:05-05:00",
-   "last_seen": "2026-12-17T03:35:44-05:00",
+   "last_seen": "2026-12-18T03:29:55-05:00",
    "history": [
     {
      "at": "2026-12-03T02:42:57-05:00",
@@ -59886,6 +59840,162 @@
       "points": 10,
       "max": 10,
       "note": "bogota"
+     },
+     "credibilidad": {
+      "points": 0,
+      "max": 10,
+      "note": "vencida"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_9b887e8987e6",
+   "title": "Sorteo de la Copa Libertadores 2027: así quedó el camino de Atlético Nacional y América de Cali",
+   "summary": "Los dos equipos colombianos iniciarán su participación en la fase previa 2",
+   "section": "concursos",
+   "category": "entradas",
+   "tags": [],
+   "mechanics": [
+    "sorteo"
+   ],
+   "kind": "Concurso",
+   "organizer": {
+    "name": "Organizador no identificado",
+    "type": "desconocido",
+    "domain": null,
+    "known": false
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "desconocido",
+    "label": "Costo sin confirmar",
+    "free": false,
+    "certainty": "desconocido",
+    "requires_purchase": null,
+    "requires_registration": false,
+    "requires_social": false,
+    "requires_activity": true,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": []
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "regional",
+    "cities": [
+     "Cali",
+     "Barranquilla",
+     "Girardot"
+    ]
+   },
+   "requirements": [],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-17T10:58:34-05:00",
+    "start": null,
+    "end": "2026-12-17",
+    "draw": null
+   },
+   "status": "vencida",
+   "gov": null,
+   "offer": null,
+   "verification": {
+    "status": "vencida",
+    "reasons": [
+     "Organizador no identificado con certeza."
+    ],
+    "checked_at": "2026-12-17T11:43:58-05:00",
+    "link_ok": null,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://caracol.com.co/2026/12/17/sorteo-de-la-copa-libertadores-2027-asi-quedo-el-camino-de-atletico-nacional-y-america-de-cali/",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://caracol.com.co/resizer/v2/RIM574RZKVBCHCFP2Y3S5ZOQMU.jpeg?auth=9de159db09e101b0e8d84adbdb7d163bc367c279c34bbde7349f8d026cbcefe6&quality=70&width=1200&height=675&focal=757,308"
+   },
+   "sources": [
+    {
+     "url": "https://caracol.com.co/2026/12/17/sorteo-de-la-copa-libertadores-2027-asi-quedo-el-camino-de-atletico-nacional-y-america-de-cali/",
+     "name": "Caracol Radio (feed)",
+     "type": "news",
+     "seen_at": "2026-12-17T11:43:58-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 0.49,
+    "model": null
+   },
+   "discovered_at": "2026-12-17T11:43:58-05:00",
+   "updated_at": "2026-12-17T11:43:58-05:00",
+   "last_verified": "2026-12-17T11:43:58-05:00",
+   "last_seen": "2026-12-17T17:12:37-05:00",
+   "history": [
+    {
+     "at": "2026-12-18T03:31:46-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "activa",
+     "to": "vencida"
+    }
+   ],
+   "priority": {
+    "score": 10,
+    "level": "baja",
+    "breakdown": {
+     "valor": {
+      "points": 9,
+      "max": 25,
+      "note": "valor no publicado"
+     },
+     "gratuidad": {
+      "points": 9,
+      "max": 25,
+      "note": "desconocido"
+     },
+     "facilidad": {
+      "points": 12,
+      "max": 15,
+      "note": "actividad"
+     },
+     "vigencia": {
+      "points": 0,
+      "max": 10,
+      "note": "terminada"
+     },
+     "cobertura": {
+      "points": 5,
+      "max": 10,
+      "note": "regional"
      },
      "credibilidad": {
       "points": 0,
@@ -60196,7 +60306,7 @@
    "discovered_at": "2026-11-27T21:48:13-05:00",
    "updated_at": "2026-12-10T05:32:59-05:00",
    "last_verified": "2026-12-10T05:32:59-05:00",
-   "last_seen": "2026-12-17T11:43:57-05:00",
+   "last_seen": "2026-12-18T03:29:55-05:00",
    "history": [
     {
      "at": "2026-12-05T05:55:10-05:00",
@@ -61623,6 +61733,281 @@
       "points": 5,
       "max": 10,
       "note": "regional"
+     },
+     "credibilidad": {
+      "points": 0,
+      "max": 10,
+      "note": "vencida"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_34db6b50af59",
+   "title": "¿Qué hacer este fin de semana en Bogotá? Conciertos, planes gratuitos y recorridos navideños para disfrutar la ciudad",
+   "summary": "La capital tendrá una agenda que reúne música, astronomía y actividades navideñas para disfrutar en familia o con amigos.",
+   "section": "bonos",
+   "category": "eventos_gratis",
+   "tags": [
+    "Cultura y estímulos",
+    "Entradas a eventos",
+    "Entretenimiento",
+    "Experiencias y visitas"
+   ],
+   "mechanics": [],
+   "kind": "Beneficio",
+   "organizer": {
+    "name": "Organizador no identificado",
+    "type": "desconocido",
+    "domain": null,
+    "known": false
+   },
+   "prize": {
+    "description": null,
+    "value_cop": 3000000,
+    "value_text": "$3 millones",
+    "value_source": "noticia",
+    "winners": 100,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "desconocido",
+    "label": "Costo sin confirmar",
+    "free": false,
+    "certainty": "desconocido",
+    "requires_purchase": null,
+    "requires_registration": true,
+    "requires_social": true,
+    "requires_activity": true,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "Pide interactuar en redes sociales (seguir, comentar o etiquetar)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "bogota",
+    "cities": [
+     "Bogotá"
+    ]
+   },
+   "requirements": [
+    "Además, los participantes deberán incorporar una clave que la organización revelará durante la maratón.",
+    "aficionado, dirigida a quienes disfrutan del cortometraje sin importar su trayectoria, y profesional, para estudiantes de programas audiovisuales y personas que trabajan en el sector.",
+    "Esta distinción está reservada para residentes en Bogotá.",
+    "Las condiciones completas, los requisitos y el procedimiento de inscripción se pueden consultar en las bases oficiales de IMAGINATÓN 2026 ."
+   ],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-11T22:57:42-05:00",
+    "start": null,
+    "end": "2026-12-17",
+    "draw": null
+   },
+   "status": "vencida",
+   "gov": {
+    "program_status": "cerrada",
+    "entity": "Organizador no identificado"
+   },
+   "offer": null,
+   "verification": {
+    "status": "vencida",
+    "reasons": [
+     "Organizador no identificado con certeza."
+    ],
+    "checked_at": "2026-12-18T03:31:39-05:00",
+    "link_ok": null,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.eltiempo.com/bogota/que-hacer-este-fin-de-semana-en-bogota-conciertos-planes-gratuitos-y-recorridos-navidenos-para-disfrutar-la-ciudad-3608861",
+    "participate": "https://www.eltiempo.com/zona-usuario/boletines",
+    "terms": null,
+    "official": null,
+    "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/11/6b1c14ac9df8b.r_d.265-222-0.png"
+   },
+   "sources": [
+    {
+     "url": "https://www.eltiempo.com/cultura/cine-y-tv/imaginaton-2026-asi-puede-participar-en-la-maraton-de-cortos-de-bogoshorts-que-entrega-camara-y-premios-en-efectivo-3594899",
+     "name": "Noticias · así puede participar sorteo",
+     "type": "news",
+     "seen_at": "2026-11-29T16:51:06-05:00"
+    },
+    {
+     "url": "https://www.eltiempo.com/colombia/barranquilla/video-robo-en-tienda-de-celulares-en-el-norte-de-barranquilla-quedo-grabado-por-gafas-y-camaras-de-seguridad-tres-jovenes-armados-participaron-3606157",
+     "name": "El Tiempo (feed)",
+     "type": "news",
+     "seen_at": "2026-12-02T00:56:35-05:00"
+    },
+    {
+     "url": "https://www.eltiempo.com/colombia/otras-ciudades/los-coches-electricos-de-cartagena-ganan-premio-internacional-de-turismo-sostenible-entre-78-ciudades-del-mundo-postuladas-3606941",
+     "name": "El Tiempo (feed)",
+     "type": "news",
+     "seen_at": "2026-12-04T12:08:42-05:00"
+    },
+    {
+     "url": "https://www.eltiempo.com/vida/educacion/estas-universidades-de-bogota-ofrecen-becas-de-hasta-el-100-conozca-los-requisitos-y-como-aplicar-3606323",
+     "name": "Noticias · becas Bogotá",
+     "type": "news",
+     "seen_at": "2026-12-04T12:08:43-05:00"
+    },
+    {
+     "url": "https://www.eltiempo.com/bogota/que-hacer-este-fin-de-semana-en-bogota-conciertos-planes-gratuitos-y-recorridos-navidenos-para-disfrutar-la-ciudad-3608861",
+     "name": "Noticias · eventos gratis Bogotá",
+     "type": "news",
+     "seen_at": "2026-12-12T09:58:05-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 0.61,
+    "model": null
+   },
+   "discovered_at": "2026-11-29T16:51:06-05:00",
+   "updated_at": "2026-12-12T09:58:05-05:00",
+   "last_verified": "2026-12-18T03:31:39-05:00",
+   "last_seen": "2026-12-17T11:43:57-05:00",
+   "history": [
+    {
+     "at": "2026-12-02T00:56:35-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "activa",
+     "to": "sin_confirmar"
+    },
+    {
+     "at": "2026-12-02T00:56:35-05:00",
+     "field": "verification.status",
+     "label": "Verificación",
+     "from": "pendiente",
+     "to": "no_verificable"
+    },
+    {
+     "at": "2026-12-03T02:42:57-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "sin_confirmar",
+     "to": "vencida"
+    },
+    {
+     "at": "2026-12-04T12:08:42-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "vencida",
+     "to": "sin_confirmar"
+    },
+    {
+     "at": "2026-12-04T12:08:42-05:00",
+     "field": "verification.status",
+     "label": "Verificación",
+     "from": "vencida",
+     "to": "no_verificable"
+    },
+    {
+     "at": "2026-12-04T12:08:43-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "sin_confirmar",
+     "to": "activa"
+    },
+    {
+     "at": "2026-12-04T12:08:43-05:00",
+     "field": "cost.type",
+     "label": "Costo",
+     "from": "desconocido",
+     "to": "requiere_condiciones"
+    },
+    {
+     "at": "2026-12-04T12:09:22-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "activa",
+     "to": "vencida"
+    },
+    {
+     "at": "2026-12-12T09:58:05-05:00",
+     "field": "dates.end",
+     "label": "Fecha de finalización",
+     "from": "2026-12-02",
+     "to": "2026-12-17"
+    },
+    {
+     "at": "2026-12-12T09:58:05-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "vencida",
+     "to": "activa"
+    },
+    {
+     "at": "2026-12-12T09:58:05-05:00",
+     "field": "verification.status",
+     "label": "Verificación",
+     "from": "vencida",
+     "to": "pendiente"
+    },
+    {
+     "at": "2026-12-12T09:58:05-05:00",
+     "field": "cost.type",
+     "label": "Costo",
+     "from": "requiere_condiciones",
+     "to": "desconocido"
+    },
+    {
+     "at": "2026-12-18T03:31:46-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "activa",
+     "to": "vencida"
+    }
+   ],
+   "priority": {
+    "score": 10,
+    "level": "baja",
+    "breakdown": {
+     "valor": {
+      "points": 13,
+      "max": 25,
+      "note": "valor publicado 3.000.000 COP"
+     },
+     "gratuidad": {
+      "points": 9,
+      "max": 25,
+      "note": "desconocido"
+     },
+     "facilidad": {
+      "points": 6,
+      "max": 15,
+      "note": "registro, actividad, redes sociales"
+     },
+     "vigencia": {
+      "points": 0,
+      "max": 10,
+      "note": "terminada"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "bogota"
      },
      "credibilidad": {
       "points": 0,

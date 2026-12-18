@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T20:36:00-05:00",
+ "generated_at": "2026-12-18T03:31:46-05:00",
  "changes": [
   {
    "at": "2026-11-18T17:21:56-05:00",
@@ -1944,6 +1944,78 @@
    "to": "activa",
    "id": "op_244976a8efa6",
    "title": "Shakira participará en el America Business Forum de Miami junto al músico will.i.am"
+  },
+  {
+   "at": "2026-12-18T03:31:46-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_80b69883a091",
+   "title": "Renta Ciudadana: beneficiarios tienen plazo hasta el 17 de diciembre para llenar requisitos"
+  },
+  {
+   "at": "2026-12-18T03:31:46-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "proxima",
+   "to": "activa",
+   "id": "op_48ea627b99ad",
+   "title": "Ministerio de Vivienda abre convocatoria para recibir ofertas de casas nuevas para familias afectadas por sismo en cinco departamentos de…"
+  },
+  {
+   "at": "2026-12-18T03:31:46-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_fd2a98218c55",
+   "title": "La Alcaldía de Bogotá lanza el concurso ‘Navidad en palabras e imágenes’ para niñas, niños y adolescentes de Santa Fe, La Candelaria y…"
+  },
+  {
+   "at": "2026-12-18T03:31:46-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_889456bdfeda",
+   "title": "Abren convocatoria de ayudas técnicas y tecnológicas para personas con discapacidad en Santander"
+  },
+  {
+   "at": "2026-12-18T03:31:46-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_34db6b50af59",
+   "title": "¿Qué hacer este fin de semana en Bogotá? Conciertos, planes gratuitos y recorridos navideños para disfrutar la ciudad"
+  },
+  {
+   "at": "2026-12-18T03:31:46-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "proxima",
+   "to": "activa",
+   "id": "op_5118b0bc3498",
+   "title": "La DIAN anunció su ÚLTIMA subasta virtual de 2026: artículos, fecha y paso a paso para participar"
+  },
+  {
+   "at": "2026-12-18T03:31:46-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_9b887e8987e6",
+   "title": "Sorteo de la Copa Libertadores 2027: así quedó el camino de Atlético Nacional y América de Cali"
+  },
+  {
+   "at": "2026-12-18T03:31:46-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "proxima",
+   "to": "activa",
+   "id": "op_f4b85b52c1a6",
+   "title": "Dian anuncia última subasta del año: estos son los artículos disponibles y así puede participar para comprarlos"
   }
  ]
 }
