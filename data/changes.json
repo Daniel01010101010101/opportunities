@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T03:31:46-05:00",
+ "generated_at": "2026-12-18T11:24:12-05:00",
  "changes": [
   {
    "at": "2026-11-18T17:21:56-05:00",
@@ -2016,6 +2016,51 @@
    "to": "activa",
    "id": "op_f4b85b52c1a6",
    "title": "Dian anuncia última subasta del año: estos son los artículos disponibles y así puede participar para comprarlos"
+  },
+  {
+   "at": "2026-12-18T11:22:31-05:00",
+   "field": "dates.end",
+   "label": "Fecha de finalización",
+   "from": "2026-12-17",
+   "to": "2026-12-24",
+   "id": "op_34db6b50af59",
+   "title": "Los regalos de Navidad llegan con descuentos de hasta el 70% en juguetería"
+  },
+  {
+   "at": "2026-12-18T11:22:31-05:00",
+   "field": "dates.start",
+   "label": "Fecha de inicio",
+   "from": null,
+   "to": "2026-12-24",
+   "id": "op_34db6b50af59",
+   "title": "Los regalos de Navidad llegan con descuentos de hasta el 70% en juguetería"
+  },
+  {
+   "at": "2026-12-18T11:22:31-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "vencida",
+   "to": "proxima",
+   "id": "op_34db6b50af59",
+   "title": "Los regalos de Navidad llegan con descuentos de hasta el 70% en juguetería"
+  },
+  {
+   "at": "2026-12-18T11:22:31-05:00",
+   "field": "verification.status",
+   "label": "Verificación",
+   "from": "vencida",
+   "to": "pendiente",
+   "id": "op_34db6b50af59",
+   "title": "Los regalos de Navidad llegan con descuentos de hasta el 70% en juguetería"
+  },
+  {
+   "at": "2026-12-18T11:22:31-05:00",
+   "field": "cost.type",
+   "label": "Costo",
+   "from": "desconocido",
+   "to": "requiere_compra",
+   "id": "op_34db6b50af59",
+   "title": "Los regalos de Navidad llegan con descuentos de hasta el 70% en juguetería"
   }
  ]
 }
