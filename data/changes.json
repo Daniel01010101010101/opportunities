@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T20:25:54-05:00",
+ "generated_at": "2026-12-19T03:06:31-05:00",
  "changes": [
   {
    "at": "2026-11-18T17:21:56-05:00",
@@ -2079,6 +2079,60 @@
    "to": "gratis_registro",
    "id": "op_c158ceee5521",
    "title": "Australia 2027: becas de hasta el 100 % para maestrías y doctorados en RMIT"
+  },
+  {
+   "at": "2026-12-19T03:06:31-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_72402b2d44f8",
+   "title": "Becas Mozilla 2027: hasta USD 125.000 para proyectos tecnológicos"
+  },
+  {
+   "at": "2026-12-19T03:06:31-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_45b4ee510f2d",
+   "title": "MinVivienda abre convocatoria para postular viviendas terminadas en cinco departamentos"
+  },
+  {
+   "at": "2026-12-19T03:06:31-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_fea2c7b0ca27",
+   "title": "Abren convocatoria para postular viviendas destinadas a afectados por el sismo"
+  },
+  {
+   "at": "2026-12-19T03:06:31-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_b68c83569912",
+   "title": "Cartageneros podrán participar en cabildo abierto para debatir el nuevo POT"
+  },
+  {
+   "at": "2026-12-19T03:06:31-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_7005e0fdc2a1",
+   "title": "Última subasta de la DIAN en 2026: venta de joyas, motos y tecnología, ¿cómo puede participar?"
+  },
+  {
+   "at": "2026-12-19T03:06:31-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_5118b0bc3498",
+   "title": "La DIAN anunció su ÚLTIMA subasta virtual de 2026: artículos, fecha y paso a paso para participar"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T20:25:54-05:00",
+ "generated_at": "2026-12-19T03:06:31-05:00",
  "runs": [
   {
    "id": "20261118-161736",
@@ -6418,6 +6418,149 @@
    },
    "git_sha": "48191f4",
    "run_url": "https://github.com/Daniel01010101010101/opportunities/actions/runs/50424802666"
+  },
+  {
+   "id": "20261219-025958",
+   "started_at": "2026-12-19T02:59:58-05:00",
+   "finished_at": "2026-12-19T03:06:31-05:00",
+   "duration_s": 392.6,
+   "trigger": "schedule",
+   "category": null,
+   "query": null,
+   "status": "parcial",
+   "sources_checked": 92,
+   "sources_ok": 73,
+   "sources_failed": [
+    {
+     "id": "wp-tecnogus",
+     "error": "respuesta no válida de la API de WordPress; respuesta no válida de la API de WordPress"
+    },
+    {
+     "id": "wp-techcetera",
+     "error": "HTTP 403; HTTP 403"
+    },
+    {
+     "id": "wp-folou",
+     "error": "HTTP 403; HTTP 403"
+    },
+    {
+     "id": "wp-eje21",
+     "error": "HTTP 403; HTTP 403"
+    },
+    {
+     "id": "wp-minuto30",
+     "error": "HTTP 404; HTTP 404"
+    },
+    {
+     "id": "nf-eluniversal",
+     "error": "ConnectionError: ('Connection aborted.', HTTPException('got more than 100 headers'))"
+    },
+    {
+     "id": "pg-terpel-terminos",
+     "error": "HTTP 503"
+    },
+    {
+     "id": "gd-sorteos",
+     "error": "GDELT limitó la consulta (429); se reintentará en la próxima ejecución"
+    },
+    {
+     "id": "pg-icetex-becas",
+     "error": "ConnectionError: HTTPSConnectionPool(host='web.icetex.gov.co', port=443): Max retries exceeded with url: /es/becas (Caused by NewConnectionError(\"HTTPSConnection(host='web.icete"
+    },
+    {
+     "id": "nf-impactotic",
+     "error": "ConnectionError: HTTPSConnectionPool(host='impactotic.co', port=443): Max retries exceeded with url: /feed/ (Caused by NewConnectionError(\"HTTPSConnection(host='impactotic.co', "
+    },
+    {
+     "id": "wp-demotos",
+     "error": "ConnectionError: HTTPSConnectionPool(host='demotos.com.co', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?search=concurso&per_page=20&orderby=date&order=desc&af; ConnectionError: HTTPSConnectionPool(host='demotos.com.co', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?search=sorteo&per_page=20&orderby=date&order=desc&afte"
+    },
+    {
+     "id": "wp-altotorque",
+     "error": "ConnectionError: HTTPSConnectionPool(host='revistaaltotorque.com', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?search=concurso&per_page=20&orderby=date&order=; ConnectionError: HTTPSConnectionPool(host='revistaaltotorque.com', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?search=sorteo&per_page=20&orderby=date&order=de"
+    },
+    {
+     "id": "wp-colombinews",
+     "error": "ConnectionError: HTTPSConnectionPool(host='colombinews.com.co', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?search=concurso&per_page=20&orderby=date&order=des; ConnectionError: HTTPSConnectionPool(host='colombinews.com.co', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?search=sorteo&per_page=20&orderby=date&order=desc&"
+    },
+    {
+     "id": "wp-360radio",
+     "error": "ConnectionError: HTTPSConnectionPool(host='360radio.com.co', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?search=concurso&per_page=20&orderby=date&order=desc&a; ConnectionError: HTTPSConnectionPool(host='360radio.com.co', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?search=sorteo&per_page=20&orderby=date&order=desc&aft"
+    }
+   ],
+   "sources_skipped": [
+    {
+     "id": "cse-sorteos",
+     "reason": "requiere los secretos GOOGLE_CSE_KEY y GOOGLE_CSE_CX"
+    },
+    {
+     "id": "brave-sorteos",
+     "reason": "requiere el secreto BRAVE_API_KEY"
+    },
+    {
+     "id": "cse-convocatorias",
+     "reason": "requiere los secretos GOOGLE_CSE_KEY y GOOGLE_CSE_CX"
+    },
+    {
+     "id": "cse-bonos-gasolina",
+     "reason": "requiere los secretos GOOGLE_CSE_KEY y GOOGLE_CSE_CX"
+    },
+    {
+     "id": "brave-gratis",
+     "reason": "requiere el secreto BRAVE_API_KEY"
+    }
+   ],
+   "new": 4,
+   "updated": 0,
+   "unchanged": 0,
+   "discarded": 36,
+   "discard_reasons": {
+    "búsqueda de concursos: el título no anuncia una convocatoria abierta": 8,
+    "título sin señales de oportunidad o con señales negativas": 8,
+    "noticia antigua (más de 90 días)": 4,
+    "nota sobre ganadores o resultados, no es una convocatoria abierta": 4,
+    "bloqueado por robots.txt / fuente no permitida": 4,
+    "noticia antigua (más de 30 días)": 3,
+    "no aplica en Colombia (no menciona Colombia)": 2,
+    "no describe una oportunidad aprovechable": 1
+   },
+   "expired": 6,
+   "reverified": 40,
+   "archived": 4,
+   "purged": 0,
+   "http_requests": 161,
+   "robots_blocked": 4,
+   "errors": [
+    "Fuente Tecnogus: respuesta no válida de la API de WordPress; respuesta no válida de la API de WordPress",
+    "Fuente Techcetera: HTTP 403; HTTP 403",
+    "Fuente Folou: HTTP 403; HTTP 403",
+    "Fuente Eje21: HTTP 403; HTTP 403",
+    "Fuente Minuto30: HTTP 404; HTTP 404",
+    "Fuente El Universal (feed): ConnectionError: ('Connection aborted.', HTTPException('got more than 100 headers'))",
+    "Fuente Terpel · términos de campañas (oficial): HTTP 503",
+    "Fuente GDELT · sorteos en medios colombianos: GDELT limitó la consulta (429); se reintentará en la próxima ejecución",
+    "Fuente ICETEX · becas (oficial): ConnectionError: HTTPSConnectionPool(host='web.icetex.gov.co', port=443): Max retries exceeded with url: /es/becas (Caused by NewConnectionError(\"HTTPSConnection(host='web.icete",
+    "Fuente ImpactoTIC (feed): ConnectionError: HTTPSConnectionPool(host='impactotic.co', port=443): Max retries exceeded with url: /feed/ (Caused by NewConnectionError(\"HTTPSConnection(host='impactotic.co', ",
+    "Fuente La Revista De Motos: ConnectionError: HTTPSConnectionPool(host='demotos.com.co', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?search=concurso&per_page=20&orderby=date&order=desc&af; ConnectionError: HTTPSConnectionPool(host='demotos.com.co', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?search=sorteo&per_page=20&orderby=date&order=desc&afte",
+    "Fuente Revista Alto Torque: ConnectionError: HTTPSConnectionPool(host='revistaaltotorque.com', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?search=concurso&per_page=20&orderby=date&order=; ConnectionError: HTTPSConnectionPool(host='revistaaltotorque.com', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?search=sorteo&per_page=20&orderby=date&order=de",
+    "Fuente Colombinews: ConnectionError: HTTPSConnectionPool(host='colombinews.com.co', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?search=concurso&per_page=20&orderby=date&order=des; ConnectionError: HTTPSConnectionPool(host='colombinews.com.co', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?search=sorteo&per_page=20&orderby=date&order=desc&",
+    "Fuente 360 Radio: ConnectionError: HTTPSConnectionPool(host='360radio.com.co', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?search=concurso&per_page=20&orderby=date&order=desc&a; ConnectionError: HTTPSConnectionPool(host='360radio.com.co', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?search=sorteo&per_page=20&orderby=date&order=desc&aft"
+   ],
+   "llm": {
+    "enabled": false,
+    "model": null,
+    "calls": 0,
+    "errors": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   },
+   "alerts": {
+    "telegram": "no_configurado",
+    "email": "no_configurado",
+    "sent": 0
+   },
+   "git_sha": "48191f4",
+   "run_url": "https://github.com/Daniel01010101010101/opportunities/actions/runs/50462664621"
   }
  ]
 }
