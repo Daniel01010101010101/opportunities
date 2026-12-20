@@ -1,46 +1,46 @@
 {
  "engine_version": "1.0.0",
- "generated_at": "2026-12-19T18:12:37-05:00",
+ "generated_at": "2026-12-20T00:16:36-05:00",
  "timezone": "America/Bogota",
  "schedule": {
   "cron_utc": "17 */2 * * *",
   "description": "Cada 2 horas, minuto 17 (horas impares en Bogotá)",
-  "next_run_at": "2026-12-19T19:17:00-05:00"
+  "next_run_at": "2026-12-20T01:17:00-05:00"
  },
  "last_run": {
-  "id": "20261219-180819",
-  "started_at": "2026-12-19T18:08:19-05:00",
-  "finished_at": "2026-12-19T18:12:37-05:00",
-  "duration_s": 258.1,
+  "id": "20261220-001242",
+  "started_at": "2026-12-20T00:12:42-05:00",
+  "finished_at": "2026-12-20T00:16:36-05:00",
+  "duration_s": 233.7,
   "status": "parcial",
   "trigger": "schedule",
-  "new": 0,
+  "new": 1,
   "updated": 0,
-  "discarded": 18,
-  "sources_checked": 98,
-  "sources_ok": 89,
-  "run_url": "https://github.com/Daniel01010101010101/opportunities/actions/runs/50551828351"
+  "discarded": 54,
+  "sources_checked": 86,
+  "sources_ok": 77,
+  "run_url": "https://github.com/Daniel01010101010101/opportunities/actions/runs/50584686702"
  },
- "last_success_at": "2026-12-19T18:12:37-05:00",
- "last_new_opportunity_at": "2026-12-19T03:05:08-05:00",
+ "last_success_at": "2026-12-20T00:16:36-05:00",
+ "last_new_opportunity_at": "2026-12-20T00:16:09-05:00",
  "sources": {
   "configured": 219,
-  "checked_last_run": 98,
-  "ok_last_run": 89,
+  "checked_last_run": 86,
+  "ok_last_run": 77,
   "failed_last_run": 4,
-  "discovered": 11,
+  "discovered": 12,
   "with_errors": 4
  },
  "counts": {
-  "total": 399,
+  "total": 397,
   "active": 306,
-  "new_24h": 4,
-  "verified": 98,
-  "pending": 128,
+  "new_24h": 5,
+  "verified": 99,
+  "pending": 127,
   "unverifiable": 80,
-  "expired": 91,
+  "expired": 89,
   "withdrawn": 2,
-  "archived": 4,
+  "archived": 7,
   "by_section": {
    "concursos": 33,
    "bonos": 36,
@@ -48,12 +48,12 @@
    "estado": 190
   },
   "by_priority": {
-   "alta": 112,
-   "media": 157,
+   "alta": 113,
+   "media": 156,
    "baja": 37
   },
   "free": 197,
-  "expiring_7d": 19
+  "expiring_7d": 18
  },
  "llm": {
   "enabled": false,
