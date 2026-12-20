@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20T00:16:36-05:00",
- "count": 397,
+ "generated_at": "2026-12-20T07:33:51-05:00",
+ "count": 401,
  "items": [
   {
    "id": "op_824f3d5cb76a",
@@ -554,7 +554,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-18T17:10:12-05:00",
+    "checked_at": "2026-12-20T07:33:36-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -589,8 +589,8 @@
    },
    "discovered_at": "2026-12-18T17:10:12-05:00",
    "updated_at": "2026-12-18T17:10:12-05:00",
-   "last_verified": "2026-12-18T17:10:12-05:00",
-   "last_seen": "2026-12-20T00:16:08-05:00",
+   "last_verified": "2026-12-20T07:33:36-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [],
    "priority": {
     "score": 83,
@@ -1019,7 +1019,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-18T11:24:01-05:00",
+    "checked_at": "2026-12-20T07:33:21-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -1054,7 +1054,7 @@
    },
    "discovered_at": "2026-12-16T20:30:20-05:00",
    "updated_at": "2026-12-16T20:30:20-05:00",
-   "last_verified": "2026-12-18T11:24:01-05:00",
+   "last_verified": "2026-12-20T07:33:21-05:00",
    "last_seen": "2026-12-18T11:22:31-05:00",
    "history": [],
    "priority": {
@@ -1174,7 +1174,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-18T17:10:10-05:00",
+    "checked_at": "2026-12-20T07:33:34-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -1209,8 +1209,8 @@
    },
    "discovered_at": "2026-12-18T17:10:10-05:00",
    "updated_at": "2026-12-18T17:10:10-05:00",
-   "last_verified": "2026-12-18T17:10:10-05:00",
-   "last_seen": "2026-12-20T00:16:08-05:00",
+   "last_verified": "2026-12-20T07:33:34-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [],
    "priority": {
     "score": 82,
@@ -2881,7 +2881,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-18T17:10:07-05:00",
+    "checked_at": "2026-12-20T07:33:32-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -2916,8 +2916,8 @@
    },
    "discovered_at": "2026-12-18T17:10:07-05:00",
    "updated_at": "2026-12-18T17:10:07-05:00",
-   "last_verified": "2026-12-18T17:10:07-05:00",
-   "last_seen": "2026-12-20T00:16:08-05:00",
+   "last_verified": "2026-12-20T07:33:32-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [],
    "priority": {
     "score": 79,
@@ -3378,7 +3378,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-18T17:10:19-05:00",
+    "checked_at": "2026-12-20T07:33:42-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -3413,7 +3413,7 @@
    },
    "discovered_at": "2026-12-04T20:06:28-05:00",
    "updated_at": "2026-12-04T20:06:28-05:00",
-   "last_verified": "2026-12-18T17:10:19-05:00",
+   "last_verified": "2026-12-20T07:33:42-05:00",
    "last_seen": "2026-12-08T23:54:35-05:00",
    "history": [],
    "priority": {
@@ -4188,11 +4188,11 @@
     "reasons": [
      "El enlace pertenece a un dominio oficial del organizador."
     ],
-    "checked_at": "2026-12-18T11:24:11-05:00",
+    "checked_at": "2026-12-20T07:33:30-05:00",
     "link_ok": false,
     "official_domain": true,
     "terms_found": false,
-    "link_failures": 15
+    "link_failures": 16
    },
    "risk": {
     "level": "bajo",
@@ -4229,7 +4229,7 @@
    },
    "discovered_at": "2026-11-18T17:21:54-05:00",
    "updated_at": "2026-11-18T17:21:56-05:00",
-   "last_verified": "2026-12-18T11:24:11-05:00",
+   "last_verified": "2026-12-20T07:33:30-05:00",
    "last_seen": "2026-12-19T13:37:15-05:00",
    "history": [
     {
@@ -4399,7 +4399,7 @@
    "discovered_at": "2026-11-18T17:21:44-05:00",
    "updated_at": "2026-11-18T17:21:44-05:00",
    "last_verified": "2026-12-20T00:16:21-05:00",
-   "last_seen": "2026-12-20T00:16:08-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [],
    "priority": {
     "score": 77,
@@ -5766,7 +5766,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-18T17:10:27-05:00",
+    "checked_at": "2026-12-20T07:33:49-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -5807,7 +5807,7 @@
    },
    "discovered_at": "2026-11-24T19:52:53-05:00",
    "updated_at": "2026-11-29T08:34:39-05:00",
-   "last_verified": "2026-12-18T17:10:27-05:00",
+   "last_verified": "2026-12-20T07:33:49-05:00",
    "last_seen": "2026-12-19T13:37:15-05:00",
    "history": [
     {
@@ -5989,7 +5989,7 @@
    "discovered_at": "2026-12-17T20:35:28-05:00",
    "updated_at": "2026-12-17T20:35:28-05:00",
    "last_verified": "2026-12-19T13:37:23-05:00",
-   "last_seen": "2026-12-19T13:37:15-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [],
    "priority": {
     "score": 76,
@@ -6142,7 +6142,7 @@
    "discovered_at": "2026-12-17T17:12:38-05:00",
    "updated_at": "2026-12-17T17:12:38-05:00",
    "last_verified": "2026-12-19T09:19:40-05:00",
-   "last_seen": "2026-12-20T00:16:08-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [],
    "priority": {
     "score": 75,
@@ -7181,7 +7181,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-18T17:10:17-05:00",
+    "checked_at": "2026-12-20T07:33:39-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -7216,7 +7216,7 @@
    },
    "discovered_at": "2026-12-04T20:06:27-05:00",
    "updated_at": "2026-12-04T20:06:27-05:00",
-   "last_verified": "2026-12-18T17:10:17-05:00",
+   "last_verified": "2026-12-20T07:33:39-05:00",
    "last_seen": "2026-12-08T23:54:35-05:00",
    "history": [],
    "priority": {
@@ -7520,7 +7520,7 @@
    "discovered_at": "2026-11-18T16:18:58-05:00",
    "updated_at": "2026-11-18T16:18:58-05:00",
    "last_verified": "2026-12-19T09:20:16-05:00",
-   "last_seen": "2026-12-19T18:12:02-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [],
    "priority": {
     "score": 75,
@@ -7786,7 +7786,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-18T17:10:22-05:00",
+    "checked_at": "2026-12-20T07:33:45-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -7821,7 +7821,7 @@
    },
    "discovered_at": "2026-12-04T20:06:30-05:00",
    "updated_at": "2026-12-04T20:06:30-05:00",
-   "last_verified": "2026-12-18T17:10:22-05:00",
+   "last_verified": "2026-12-20T07:33:45-05:00",
    "last_seen": "2026-12-08T23:54:35-05:00",
    "history": [],
    "priority": {
@@ -7940,7 +7940,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-18T17:10:23-05:00",
+    "checked_at": "2026-12-20T07:33:46-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -7975,7 +7975,7 @@
    },
    "discovered_at": "2026-12-04T20:06:32-05:00",
    "updated_at": "2026-12-04T20:06:32-05:00",
-   "last_verified": "2026-12-18T17:10:23-05:00",
+   "last_verified": "2026-12-20T07:33:46-05:00",
    "last_seen": "2026-12-07T10:38:47-05:00",
    "history": [],
    "priority": {
@@ -8143,7 +8143,7 @@
    "discovered_at": "2026-11-18T16:18:57-05:00",
    "updated_at": "2026-11-18T16:18:57-05:00",
    "last_verified": "2026-12-19T09:20:15-05:00",
-   "last_seen": "2026-12-19T18:12:02-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [],
    "priority": {
     "score": 75,
@@ -9227,7 +9227,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-18T11:24:11-05:00",
+    "checked_at": "2026-12-20T07:33:30-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -9268,7 +9268,7 @@
    },
    "discovered_at": "2026-11-18T16:19:04-05:00",
    "updated_at": "2026-11-18T16:19:04-05:00",
-   "last_verified": "2026-12-18T11:24:11-05:00",
+   "last_verified": "2026-12-20T07:33:30-05:00",
    "last_seen": "2026-12-01T02:02:01-05:00",
    "history": [],
    "priority": {
@@ -9387,7 +9387,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-18T11:24:12-05:00",
+    "checked_at": "2026-12-20T07:33:30-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -9422,7 +9422,7 @@
    },
    "discovered_at": "2026-12-06T16:59:41-05:00",
    "updated_at": "2026-12-06T16:59:41-05:00",
-   "last_verified": "2026-12-18T11:24:12-05:00",
+   "last_verified": "2026-12-20T07:33:30-05:00",
    "last_seen": "2026-12-06T22:35:35-05:00",
    "history": [],
    "priority": {
@@ -10196,7 +10196,7 @@
    "discovered_at": "2026-11-18T16:18:54-05:00",
    "updated_at": "2026-11-18T16:18:54-05:00",
    "last_verified": "2026-12-19T09:20:07-05:00",
-   "last_seen": "2026-12-19T18:12:02-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [],
    "priority": {
     "score": 74,
@@ -10346,7 +10346,7 @@
    "discovered_at": "2026-11-18T16:18:53-05:00",
    "updated_at": "2026-11-18T16:18:53-05:00",
    "last_verified": "2026-12-19T09:20:06-05:00",
-   "last_seen": "2026-12-19T18:12:02-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [],
    "priority": {
     "score": 74,
@@ -10932,7 +10932,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-18T17:10:27-05:00",
+    "checked_at": "2026-12-20T07:33:49-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -10967,8 +10967,8 @@
    },
    "discovered_at": "2026-12-04T20:06:32-05:00",
    "updated_at": "2026-12-04T20:06:32-05:00",
-   "last_verified": "2026-12-18T17:10:27-05:00",
-   "last_seen": "2026-12-19T13:37:15-05:00",
+   "last_verified": "2026-12-20T07:33:49-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [
     {
      "at": "2026-12-18T03:31:46-05:00",
@@ -11094,7 +11094,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-18T11:24:00-05:00",
+    "checked_at": "2026-12-20T07:33:20-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -11129,7 +11129,7 @@
    },
    "discovered_at": "2026-12-16T20:30:19-05:00",
    "updated_at": "2026-12-16T20:30:19-05:00",
-   "last_verified": "2026-12-18T11:24:00-05:00",
+   "last_verified": "2026-12-20T07:33:20-05:00",
    "last_seen": "2026-12-18T11:22:31-05:00",
    "history": [],
    "priority": {
@@ -11249,7 +11249,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-18T17:10:17-05:00",
+    "checked_at": "2026-12-20T07:33:41-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -11284,7 +11284,7 @@
    },
    "discovered_at": "2026-12-04T20:06:26-05:00",
    "updated_at": "2026-12-04T20:06:26-05:00",
-   "last_verified": "2026-12-18T17:10:17-05:00",
+   "last_verified": "2026-12-20T07:33:41-05:00",
    "last_seen": "2026-12-08T23:54:35-05:00",
    "history": [],
    "priority": {
@@ -11598,7 +11598,7 @@
    "discovered_at": "2026-12-17T03:35:44-05:00",
    "updated_at": "2026-12-17T03:35:44-05:00",
    "last_verified": "2026-12-18T17:10:38-05:00",
-   "last_seen": "2026-12-19T03:05:06-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [],
    "priority": {
     "score": 73,
@@ -11715,7 +11715,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-18T17:10:11-05:00",
+    "checked_at": "2026-12-20T07:33:35-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -11750,8 +11750,8 @@
    },
    "discovered_at": "2026-12-18T17:10:11-05:00",
    "updated_at": "2026-12-18T17:10:11-05:00",
-   "last_verified": "2026-12-18T17:10:11-05:00",
-   "last_seen": "2026-12-20T00:16:08-05:00",
+   "last_verified": "2026-12-20T07:33:35-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [],
    "priority": {
     "score": 73,
@@ -12213,7 +12213,7 @@
    "discovered_at": "2026-11-18T16:18:46-05:00",
    "updated_at": "2026-11-18T16:18:46-05:00",
    "last_verified": "2026-12-19T09:20:02-05:00",
-   "last_seen": "2026-12-19T18:12:02-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [],
    "priority": {
     "score": 73,
@@ -12751,7 +12751,7 @@
    "discovered_at": "2026-12-15T07:51:31-05:00",
    "updated_at": "2026-12-15T07:51:31-05:00",
    "last_verified": "2026-12-19T09:19:57-05:00",
-   "last_seen": "2026-12-19T13:37:15-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [
     {
      "at": "2026-12-20T00:16:36-05:00",
@@ -12915,7 +12915,7 @@
    "discovered_at": "2026-12-17T17:12:37-05:00",
    "updated_at": "2026-12-17T17:12:37-05:00",
    "last_verified": "2026-12-19T09:19:39-05:00",
-   "last_seen": "2026-12-20T00:16:08-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [],
    "priority": {
     "score": 72,
@@ -13077,7 +13077,7 @@
    "discovered_at": "2026-12-20T00:16:09-05:00",
    "updated_at": "2026-12-20T00:16:09-05:00",
    "last_verified": "2026-12-20T00:16:09-05:00",
-   "last_seen": "2026-12-20T00:16:09-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [],
    "priority": {
     "score": 72,
@@ -13362,7 +13362,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-18T17:10:13-05:00",
+    "checked_at": "2026-12-20T07:33:38-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -13397,8 +13397,8 @@
    },
    "discovered_at": "2026-12-18T17:10:13-05:00",
    "updated_at": "2026-12-18T17:10:13-05:00",
-   "last_verified": "2026-12-18T17:10:13-05:00",
-   "last_seen": "2026-12-20T00:16:08-05:00",
+   "last_verified": "2026-12-20T07:33:38-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [],
    "priority": {
     "score": 72,
@@ -13518,7 +13518,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-18T17:10:06-05:00",
+    "checked_at": "2026-12-20T07:33:30-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -13553,8 +13553,8 @@
    },
    "discovered_at": "2026-12-18T17:10:06-05:00",
    "updated_at": "2026-12-18T17:10:06-05:00",
-   "last_verified": "2026-12-18T17:10:06-05:00",
-   "last_seen": "2026-12-20T00:16:08-05:00",
+   "last_verified": "2026-12-20T07:33:30-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [],
    "priority": {
     "score": 72,
@@ -13865,7 +13865,7 @@
    "discovered_at": "2026-11-18T16:18:49-05:00",
    "updated_at": "2026-11-18T16:18:49-05:00",
    "last_verified": "2026-12-19T09:20:14-05:00",
-   "last_seen": "2026-12-19T18:12:02-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [],
    "priority": {
     "score": 72,
@@ -14023,7 +14023,7 @@
    "discovered_at": "2026-11-18T16:18:45-05:00",
    "updated_at": "2026-11-18T16:18:45-05:00",
    "last_verified": "2026-12-19T09:19:39-05:00",
-   "last_seen": "2026-12-19T18:12:02-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [],
    "priority": {
     "score": 72,
@@ -14825,7 +14825,7 @@
    "discovered_at": "2026-12-18T03:29:56-05:00",
    "updated_at": "2026-12-18T03:29:56-05:00",
    "last_verified": "2026-12-19T18:12:16-05:00",
-   "last_seen": "2026-12-19T13:37:15-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [],
    "priority": {
     "score": 71,
@@ -14946,7 +14946,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-18T17:10:08-05:00",
+    "checked_at": "2026-12-20T07:33:33-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -14999,8 +14999,8 @@
    },
    "discovered_at": "2026-12-01T02:02:04-05:00",
    "updated_at": "2026-12-18T17:10:08-05:00",
-   "last_verified": "2026-12-18T17:10:08-05:00",
-   "last_seen": "2026-12-20T00:16:08-05:00",
+   "last_verified": "2026-12-20T07:33:33-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [
     {
      "at": "2026-12-04T01:54:29-05:00",
@@ -16182,7 +16182,7 @@
    "discovered_at": "2026-12-15T07:51:30-05:00",
    "updated_at": "2026-12-15T07:51:30-05:00",
    "last_verified": "2026-12-19T09:19:57-05:00",
-   "last_seen": "2026-12-19T13:37:15-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [],
    "priority": {
     "score": 71,
@@ -17274,7 +17274,7 @@
    "discovered_at": "2026-12-09T16:21:07-05:00",
    "updated_at": "2026-12-09T16:21:07-05:00",
    "last_verified": "2026-12-18T17:10:35-05:00",
-   "last_seen": "2026-12-15T07:51:23-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [],
    "priority": {
     "score": 70,
@@ -18053,7 +18053,7 @@
    "discovered_at": "2026-11-18T16:18:47-05:00",
    "updated_at": "2026-11-18T16:18:47-05:00",
    "last_verified": "2026-12-19T09:20:13-05:00",
-   "last_seen": "2026-12-19T18:12:02-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [],
    "priority": {
     "score": 69,
@@ -18643,7 +18643,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-18T17:10:18-05:00",
+    "checked_at": "2026-12-20T07:33:41-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -18684,7 +18684,7 @@
    },
    "discovered_at": "2026-11-18T16:19:13-05:00",
    "updated_at": "2026-11-18T16:19:13-05:00",
-   "last_verified": "2026-12-18T17:10:18-05:00",
+   "last_verified": "2026-12-20T07:33:41-05:00",
    "last_seen": "2026-11-19T08:25:50-05:00",
    "history": [],
    "priority": {
@@ -18835,7 +18835,7 @@
    "discovered_at": "2026-12-16T02:04:23-05:00",
    "updated_at": "2026-12-16T02:04:23-05:00",
    "last_verified": "2026-12-19T13:37:42-05:00",
-   "last_seen": "2026-12-19T13:37:15-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [],
    "priority": {
     "score": 69,
@@ -19405,7 +19405,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-18T17:10:15-05:00",
+    "checked_at": "2026-12-20T07:33:38-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -19440,7 +19440,7 @@
    },
    "discovered_at": "2026-11-18T22:36:49-05:00",
    "updated_at": "2026-11-18T22:36:49-05:00",
-   "last_verified": "2026-12-18T17:10:15-05:00",
+   "last_verified": "2026-12-20T07:33:38-05:00",
    "last_seen": "2026-12-17T03:35:44-05:00",
    "history": [
     {
@@ -19751,7 +19751,7 @@
    "discovered_at": "2026-11-18T17:21:45-05:00",
    "updated_at": "2026-11-18T17:21:45-05:00",
    "last_verified": "2026-12-20T00:16:20-05:00",
-   "last_seen": "2026-12-20T00:16:08-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [],
    "priority": {
     "score": 68,
@@ -19901,7 +19901,7 @@
    "discovered_at": "2026-11-27T21:48:11-05:00",
    "updated_at": "2026-11-27T21:48:11-05:00",
    "last_verified": "2026-12-18T17:10:36-05:00",
-   "last_seen": "2026-12-19T13:37:15-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [],
    "priority": {
     "score": 68,
@@ -20379,7 +20379,7 @@
    "discovered_at": "2026-12-15T07:51:32-05:00",
    "updated_at": "2026-12-15T07:51:32-05:00",
    "last_verified": "2026-12-19T09:19:58-05:00",
-   "last_seen": "2026-12-19T13:37:15-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [],
    "priority": {
     "score": 68,
@@ -20857,7 +20857,7 @@
    "discovered_at": "2026-12-16T02:04:23-05:00",
    "updated_at": "2026-12-16T02:04:23-05:00",
    "last_verified": "2026-12-19T13:37:44-05:00",
-   "last_seen": "2026-12-19T03:05:06-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [],
    "priority": {
     "score": 68,
@@ -21336,7 +21336,7 @@
    "discovered_at": "2026-11-21T15:41:35-05:00",
    "updated_at": "2026-11-21T15:41:35-05:00",
    "last_verified": "2026-12-18T20:25:45-05:00",
-   "last_seen": "2026-11-29T08:34:38-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [
     {
      "at": "2026-11-24T10:01:32-05:00",
@@ -21497,7 +21497,7 @@
    "discovered_at": "2026-12-07T10:38:50-05:00",
    "updated_at": "2026-12-07T10:38:50-05:00",
    "last_verified": "2026-12-19T03:05:23-05:00",
-   "last_seen": "2026-12-19T13:37:15-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [],
    "priority": {
     "score": 67,
@@ -21961,7 +21961,7 @@
    "discovered_at": "2026-12-17T20:35:27-05:00",
    "updated_at": "2026-12-17T20:35:27-05:00",
    "last_verified": "2026-12-19T13:37:21-05:00",
-   "last_seen": "2026-12-20T00:16:08-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [],
    "priority": {
     "score": 67,
@@ -22111,7 +22111,7 @@
    "discovered_at": "2026-11-18T16:18:52-05:00",
    "updated_at": "2026-11-18T16:18:52-05:00",
    "last_verified": "2026-12-19T13:37:17-05:00",
-   "last_seen": "2026-12-19T18:12:02-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [],
    "priority": {
     "score": 67,
@@ -22575,7 +22575,7 @@
    "discovered_at": "2026-12-17T03:35:47-05:00",
    "updated_at": "2026-12-17T03:35:47-05:00",
    "last_verified": "2026-12-18T17:10:40-05:00",
-   "last_seen": "2026-12-17T03:35:47-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [],
    "priority": {
     "score": 66,
@@ -22695,7 +22695,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-18T17:10:16-05:00",
+    "checked_at": "2026-12-20T07:33:39-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -22730,7 +22730,7 @@
    },
    "discovered_at": "2026-11-18T22:36:48-05:00",
    "updated_at": "2026-11-18T22:36:48-05:00",
-   "last_verified": "2026-12-18T17:10:16-05:00",
+   "last_verified": "2026-12-20T07:33:39-05:00",
    "last_seen": "2026-11-26T09:00:43-05:00",
    "history": [],
    "priority": {
@@ -23159,7 +23159,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-18T17:10:19-05:00",
+    "checked_at": "2026-12-20T07:33:43-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -23194,7 +23194,7 @@
    },
    "discovered_at": "2026-12-04T20:06:28-05:00",
    "updated_at": "2026-12-04T20:06:28-05:00",
-   "last_verified": "2026-12-18T17:10:19-05:00",
+   "last_verified": "2026-12-20T07:33:43-05:00",
    "last_seen": "2026-12-06T08:41:59-05:00",
    "history": [],
    "priority": {
@@ -24382,6 +24382,160 @@
    }
   },
   {
+   "id": "op_9d8ca30220d3",
+   "title": "Subsidios de vivienda en 2027 cambian con el salario mínimo: así quedan los montos",
+   "summary": "Con el salario mínimo de 2027 se recalculan tanto el subsidio de vivienda de las cajas de compensación como el precio máximo de la VIS.",
+   "section": "estado",
+   "category": "vivienda",
+   "tags": [
+    "Convocatorias públicas",
+    "Vivienda"
+   ],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Organizador no identificado",
+    "type": "desconocido",
+    "domain": null,
+    "known": false
+   },
+   "prize": {
+    "description": null,
+    "value_cop": 337300000,
+    "value_text": "$337,3 millones",
+    "value_source": "noticia",
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": false,
+    "requires_social": false,
+    "requires_activity": true,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "desconocida",
+    "cities": []
+   },
+   "requirements": [
+    "En los dos casos, el requisito de base es estar afiliado a una caja.",
+    "No hay convocatoria abierta, y los requisitos, el número de cupos y los recursos siguen pendientes.",
+    "Todavía no tiene convocatoria abierta ni requisitos definidos."
+   ],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-16T13:52:24-05:00",
+    "start": null,
+    "end": null,
+    "draw": null
+   },
+   "status": "activa",
+   "gov": {
+    "program_status": "abierta",
+    "entity": "Organizador no identificado"
+   },
+   "offer": null,
+   "verification": {
+    "status": "no_verificable",
+    "reasons": [
+     "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
+    ],
+    "checked_at": "2026-12-20T07:33:12-05:00",
+    "link_ok": null,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.lafm.com.co/economia/subsidios-vivienda-aumento-salario-minimo-2027-cambios-monto-requisitos-420439",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://files.lafm.com.co/media/news-images/2026/12/16/185037/subsidiosdeviviendasalariominimo2026-1200x675.jpg?w=1280"
+   },
+   "sources": [
+    {
+     "url": "https://www.lafm.com.co/economia/subsidios-vivienda-aumento-salario-minimo-2027-cambios-monto-requisitos-420439",
+     "name": "Noticias · subsidios de vivienda",
+     "type": "news",
+     "seen_at": "2026-12-20T07:33:12-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2026-12-20T07:33:12-05:00",
+   "updated_at": "2026-12-20T07:33:12-05:00",
+   "last_verified": "2026-12-20T07:33:12-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
+   "history": [],
+   "priority": {
+    "score": 65,
+    "level": "media",
+    "breakdown": {
+     "valor": {
+      "points": 18,
+      "max": 25,
+      "note": "valor publicado 337.300.000 COP"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 11,
+      "max": 15,
+      "note": "actividad"
+     },
+     "vigencia": {
+      "points": 5,
+      "max": 10,
+      "note": "sin fecha límite publicada"
+     },
+     "cobertura": {
+      "points": 6,
+      "max": 10,
+      "note": "desconocida"
+     },
+     "credibilidad": {
+      "points": 2,
+      "max": 10,
+      "note": "no_verificable"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
    "id": "op_2ceadc63e839",
    "title": "Bogotá reabre convocatoria para incentivos económicos a quienes protejan fuentes de agua en zonas rurales",
    "summary": "Participe en la convocatoria PSAH Bogotá 2024-2027 y obtenga incentivos por proteger fuentes de agua. Consulte requisitos y zonas elegibles.",
@@ -24980,7 +25134,7 @@
    "discovered_at": "2026-12-17T11:43:57-05:00",
    "updated_at": "2026-12-17T11:43:57-05:00",
    "last_verified": "2026-12-18T20:25:53-05:00",
-   "last_seen": "2026-12-19T13:37:15-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [],
    "priority": {
     "score": 64,
@@ -25015,6 +25169,169 @@
       "points": 2,
       "max": 10,
       "note": "no_verificable"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_f296a86cf053",
+   "title": "¡A estudiar gratis! Hasta el 20 de enero están abiertas las inscripciones para las Becas Jóvenes Pa´Lante",
+   "summary": "La Gobernación de Antioquia mantiene abierta la convocatoria Becas Jóvenes Pa’ Lante, que ofrece 3 000 oportunidades de formación técnica laboral. Las personas interesadas podrán inscribirse hasta el 20 de enero de 2027.",
+   "section": "estado",
+   "category": "convocatorias",
+   "tags": [
+    "Becas y educación",
+    "Convocatorias públicas",
+    "Jóvenes"
+   ],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Organizador no identificado",
+    "type": "desconocido",
+    "domain": null,
+    "known": false
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": false,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "regional",
+    "cities": [
+     "Medellín",
+     "Envigado",
+     "Itagüí",
+     "Bello"
+    ]
+   },
+   "requirements": [
+    "Las postulaciones estarán abiertas hasta el 20 de enero de 2027, a través de https://t.co/xSImJRPrgu y… pic.twitter.com/d5cllYrnVy — MiOriente (@MiOriente) December 8, 2026 Requisitos para participar:",
+    "-Estar registrado en el Sisbén.",
+    "– No contar con título técnico, técnico profesional, tecnológico o profesional.",
+    "Las personas interesadas pueden consultar los requisitos, las condiciones de participación y el reglamento de la convocatoria en www.antioquia.gov.co y www.corpogem.gov.co."
+   ],
+   "documents": [
+    "Certificado SISBÉN"
+   ],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-08T15:46:14-05:00",
+    "start": null,
+    "end": "2027-01-20",
+    "draw": null
+   },
+   "status": "activa",
+   "gov": {
+    "program_status": "abierta",
+    "entity": "Organizador no identificado"
+   },
+   "offer": null,
+   "verification": {
+    "status": "pendiente",
+    "reasons": [
+     "Organizador no identificado con certeza."
+    ],
+    "checked_at": "2026-12-20T07:33:20-05:00",
+    "link_ok": null,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://mioriente.com/antioquia/a-estudiar-gratis-hasta-el-20-de-enero-estan-abiertas-las-inscripciones-para-las-becas-jovenes-palante/",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://mioriente.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-08-at-3.42.52-PM.jpeg"
+   },
+   "sources": [
+    {
+     "url": "https://mioriente.com/antioquia/a-estudiar-gratis-hasta-el-20-de-enero-estan-abiertas-las-inscripciones-para-las-becas-jovenes-palante/",
+     "name": "Noticias · becas Bogotá",
+     "type": "news",
+     "seen_at": "2026-12-20T07:33:20-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2026-12-20T07:33:20-05:00",
+   "updated_at": "2026-12-20T07:33:20-05:00",
+   "last_verified": "2026-12-20T07:33:20-05:00",
+   "last_seen": "2026-12-20T07:33:20-05:00",
+   "history": [],
+   "priority": {
+    "score": 64,
+    "level": "media",
+    "breakdown": {
+     "valor": {
+      "points": 9,
+      "max": 25,
+      "note": "valor no publicado"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 13,
+      "max": 15,
+      "note": "pocos requisitos"
+     },
+     "vigencia": {
+      "points": 8,
+      "max": 10,
+      "note": "vigente (31 días restantes)"
+     },
+     "cobertura": {
+      "points": 5,
+      "max": 10,
+      "note": "regional"
+     },
+     "credibilidad": {
+      "points": 6,
+      "max": 10,
+      "note": "pendiente"
      },
      "claridad": {
       "points": 1,
@@ -25406,8 +25723,8 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-18T17:10:09-05:00",
-    "link_ok": null,
+    "checked_at": "2026-12-20T07:33:33-05:00",
+    "link_ok": true,
     "official_domain": false,
     "terms_found": false,
     "link_failures": 0
@@ -25441,7 +25758,7 @@
    },
    "discovered_at": "2026-12-18T17:10:09-05:00",
    "updated_at": "2026-12-18T17:10:09-05:00",
-   "last_verified": "2026-12-18T17:10:09-05:00",
+   "last_verified": "2026-12-20T07:33:33-05:00",
    "last_seen": "2026-12-19T03:05:06-05:00",
    "history": [],
    "priority": {
@@ -26417,6 +26734,161 @@
    }
   },
   {
+   "id": "op_2b3d98e9ea76",
+   "title": "Estos serán los montos de los subsidios de vivienda que tendrá Colombia en 2027",
+   "summary": "Estos serán los montos de los subsidios de vivienda que tendrá Colombia en 2027 y lo que se debe tener en cuenta.",
+   "section": "estado",
+   "category": "vivienda",
+   "tags": [
+    "Vivienda"
+   ],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Organizador no identificado",
+    "type": "desconocido",
+    "domain": null,
+    "known": false
+   },
+   "prize": {
+    "description": null,
+    "value_cop": 192700000,
+    "value_text": "$192,7 millones",
+    "value_source": "noticia",
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": false,
+    "requires_social": true,
+    "requires_activity": true,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "Pide interactuar en redes sociales (seguir, comentar o etiquetar).",
+     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "desconocida",
+    "cities": []
+   },
+   "requirements": [
+    "El programa estaría dirigido a facilitar el acceso a vivienda nueva, aunque todavía están pendientes por definirse los requisitos, el número de beneficiarios y la disponibilidad presupuestal.",
+    "La asignación efectiva dependerá de la reglamentación, los requisitos y la disponibilidad de recursos de cada programa."
+   ],
+   "documents": [
+    "Certificado SISBÉN"
+   ],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-17T12:02:21-05:00",
+    "start": null,
+    "end": null,
+    "draw": null
+   },
+   "status": "activa",
+   "gov": {
+    "program_status": "abierta",
+    "entity": "Organizador no identificado"
+   },
+   "offer": null,
+   "verification": {
+    "status": "no_verificable",
+    "reasons": [
+     "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
+    ],
+    "checked_at": "2026-12-20T07:33:13-05:00",
+    "link_ok": null,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.pulzo.com/economia/estos-seran-montos-subsidios-vivienda-que-tendra-colombia-2027-PP5381588A",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://d2yoo3qu6vrk5d.cloudfront.net/pulzo-lite/images-resized/PP5381588A-h-o.jpg"
+   },
+   "sources": [
+    {
+     "url": "https://www.pulzo.com/economia/estos-seran-montos-subsidios-vivienda-que-tendra-colombia-2027-PP5381588A",
+     "name": "Noticias · subsidios de vivienda",
+     "type": "news",
+     "seen_at": "2026-12-20T07:33:13-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2026-12-20T07:33:13-05:00",
+   "updated_at": "2026-12-20T07:33:13-05:00",
+   "last_verified": "2026-12-20T07:33:13-05:00",
+   "last_seen": "2026-12-20T07:33:13-05:00",
+   "history": [],
+   "priority": {
+    "score": 62,
+    "level": "media",
+    "breakdown": {
+     "valor": {
+      "points": 17,
+      "max": 25,
+      "note": "valor publicado 192.700.000 COP"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 9,
+      "max": 15,
+      "note": "actividad, redes sociales"
+     },
+     "vigencia": {
+      "points": 5,
+      "max": 10,
+      "note": "sin fecha límite publicada"
+     },
+     "cobertura": {
+      "points": 6,
+      "max": 10,
+      "note": "desconocida"
+     },
+     "credibilidad": {
+      "points": 2,
+      "max": 10,
+      "note": "no_verificable"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
    "id": "op_a09443ada8a6",
    "title": "Gobierno de De la Espriella lanza convocatoria para que 12.000 emprendedores vendan sus productos por internet",
    "summary": "La alianza busca ampliar la presencia de pequeños negocios colombianos en los canales de venta digitales.",
@@ -26726,6 +27198,176 @@
       "points": 1,
       "max": 5,
       "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_a26a6332e228",
+   "title": "Misión gta: conquista el mejor puntaje",
+   "summary": "Combustibles líquidos, aceites lubricantes, gas natural vehicular, etc. Ofrecemos variadas opciones para el consumo de combustible.",
+   "section": "concursos",
+   "category": "gasolina",
+   "tags": [
+    "Bonos de gasolina",
+    "Entradas a eventos",
+    "Entretenimiento",
+    "Programas de puntos",
+    "Transporte y gasolina"
+   ],
+   "mechanics": [
+    "redes"
+   ],
+   "kind": "Concurso",
+   "organizer": {
+    "name": "Terpel",
+    "type": "combustible",
+    "domain": "terpel.com",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_actividad",
+    "label": "Gratis con actividad",
+    "free": true,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": true,
+    "requires_social": true,
+    "requires_activity": true,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "Pide interactuar en redes sociales (seguir, comentar o etiquetar).",
+     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "bogota",
+    "cities": [
+     "Bogotá",
+     "Cali"
+    ]
+   },
+   "requirements": [
+    "Los T&C tienen como objetivo, de manera previa, expresa e informada, poner en conocimiento de los participantes los términos y condiciones de uso que deberán cumplir en caso de que de manera libre y voluntaria decidan…",
+    "Para efectos de la relación que surja entre los participantes y TERPEL en virtud de estos T&C , su lectura e interpretación se deberán tener en cuenta los siguientes términos y definiciones:",
+    "Persona natural mayor de dieciocho (18) años que se encuentre inscrita o se inscriba en el programa de fidelización ViveTerpel durante la vigencia de la Actividad Promocional y cumpla con los requisitos establecidos en…",
+    "Para participar en LA ACTIVIDAD, los participantes deberán cumplir con los siguientes pasos:",
+    "Estar inscrito en ViveTerpel o inscribirse a través de la App Terpel o de la página web www.viveterpel.com durante la vigencia de LA ACTIVIDAD.",
+    "Para efectos de verificar el cumplimiento de este requisito, el participante deberá mantener pública la cuenta de Instagram desde la cual sigue las cuentas indicadas."
+   ],
+   "documents": [
+    "Documento de identidad (cédula)"
+   ],
+   "steps": [
+    "Estar inscrito en ViveTerpel o inscribirse a través de la App Terpel o de la página web www.viveterpel.com durante la vigencia de LA ACTIVIDAD."
+   ],
+   "steps_source": "pagina_oficial",
+   "dates": {
+    "published": null,
+    "start": null,
+    "end": null,
+    "draw": null
+   },
+   "status": "activa",
+   "gov": null,
+   "offer": null,
+   "verification": {
+    "status": "verificada",
+    "reasons": [
+     "El enlace pertenece a un dominio oficial del organizador.",
+     "Proviene de una fuente oficial configurada.",
+     "Tiene términos y condiciones consultables.",
+     "El enlace respondió correctamente en la última verificación."
+    ],
+    "checked_at": "2026-12-20T07:33:14-05:00",
+    "link_ok": true,
+    "official_domain": true,
+    "terms_found": true,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.terpel.com/terminos-legales-folder/terminos-y-condiciones-para-la-actividad-mision-gta-conquista-el-mejor-puntaje",
+    "participate": "https://www.terpel.com/terminos-legales-folder/terminos-y-condiciones-para-la-actividad-mision-gta-conquista-el-mejor-puntaje",
+    "terms": "https://www.terpel.com/terminos-legales-folder/terminos-y-condiciones-para-la-actividad-mision-gta-conquista-el-mejor-puntaje",
+    "official": null,
+    "image": "https://portalcolombia.terpel.com/static/images/terpel_logo_og.png"
+   },
+   "sources": [
+    {
+     "url": "https://www.terpel.com/terminos-legales-folder/terminos-y-condiciones-para-la-actividad-mision-gta-conquista-el-mejor-puntaje",
+     "name": "Terpel · términos de campañas (oficial)",
+     "type": "official",
+     "seen_at": "2026-12-20T07:33:14-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2026-12-20T07:33:14-05:00",
+   "updated_at": "2026-12-20T07:33:14-05:00",
+   "last_verified": "2026-12-20T07:33:14-05:00",
+   "last_seen": "2026-12-20T07:33:14-05:00",
+   "history": [],
+   "priority": {
+    "score": 62,
+    "level": "media",
+    "breakdown": {
+     "valor": {
+      "points": 9,
+      "max": 25,
+      "note": "valor no publicado"
+     },
+     "gratuidad": {
+      "points": 18,
+      "max": 25,
+      "note": "gratis_actividad"
+     },
+     "facilidad": {
+      "points": 5,
+      "max": 15,
+      "note": "registro, actividad, redes sociales"
+     },
+     "vigencia": {
+      "points": 5,
+      "max": 10,
+      "note": "sin fecha límite publicada"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "bogota"
+     },
+     "credibilidad": {
+      "points": 10,
+      "max": 10,
+      "note": "verificada"
+     },
+     "claridad": {
+      "points": 5,
+      "max": 5,
+      "note": "términos publicados"
      }
     }
    }
@@ -27114,7 +27756,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-18T17:10:27-05:00",
+    "checked_at": "2026-12-20T07:33:50-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -27149,7 +27791,7 @@
    },
    "discovered_at": "2026-12-04T20:06:32-05:00",
    "updated_at": "2026-12-04T20:06:32-05:00",
-   "last_verified": "2026-12-18T17:10:27-05:00",
+   "last_verified": "2026-12-20T07:33:50-05:00",
    "last_seen": "2026-12-17T11:43:57-05:00",
    "history": [],
    "priority": {
@@ -27305,7 +27947,7 @@
    "discovered_at": "2026-12-17T11:43:58-05:00",
    "updated_at": "2026-12-17T11:43:58-05:00",
    "last_verified": "2026-12-19T03:05:11-05:00",
-   "last_seen": "2026-12-19T13:37:15-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [],
    "priority": {
     "score": 61,
@@ -28030,7 +28672,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-18T11:24:03-05:00",
+    "checked_at": "2026-12-20T07:33:22-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -28065,7 +28707,7 @@
    },
    "discovered_at": "2026-12-16T20:30:20-05:00",
    "updated_at": "2026-12-16T20:30:20-05:00",
-   "last_verified": "2026-12-18T11:24:03-05:00",
+   "last_verified": "2026-12-20T07:33:22-05:00",
    "last_seen": "2026-12-18T20:24:26-05:00",
    "history": [],
    "priority": {
@@ -28664,7 +29306,7 @@
      "Tiene términos y condiciones consultables.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-18T17:10:21-05:00",
+    "checked_at": "2026-12-20T07:33:44-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": true,
@@ -28705,8 +29347,8 @@
    },
    "discovered_at": "2026-11-18T16:18:58-05:00",
    "updated_at": "2026-12-04T20:06:29-05:00",
-   "last_verified": "2026-12-18T17:10:21-05:00",
-   "last_seen": "2026-12-20T00:16:08-05:00",
+   "last_verified": "2026-12-20T07:33:44-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [
     {
      "at": "2026-12-04T20:06:29-05:00",
@@ -29148,7 +29790,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-18T17:10:22-05:00",
+    "checked_at": "2026-12-20T07:33:45-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -29183,7 +29825,7 @@
    },
    "discovered_at": "2026-12-04T20:06:29-05:00",
    "updated_at": "2026-12-04T20:06:29-05:00",
-   "last_verified": "2026-12-18T17:10:22-05:00",
+   "last_verified": "2026-12-20T07:33:45-05:00",
    "last_seen": "2026-12-05T05:54:44-05:00",
    "history": [],
    "priority": {
@@ -29461,7 +30103,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-18T17:10:25-05:00",
+    "checked_at": "2026-12-20T07:33:47-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -29496,7 +30138,7 @@
    },
    "discovered_at": "2026-12-04T20:06:29-05:00",
    "updated_at": "2026-12-04T20:06:29-05:00",
-   "last_verified": "2026-12-18T17:10:25-05:00",
+   "last_verified": "2026-12-20T07:33:47-05:00",
    "last_seen": "2026-12-05T05:54:44-05:00",
    "history": [],
    "priority": {
@@ -29813,7 +30455,7 @@
    "discovered_at": "2026-12-15T07:51:27-05:00",
    "updated_at": "2026-12-15T07:51:27-05:00",
    "last_verified": "2026-12-19T09:19:53-05:00",
-   "last_seen": "2026-12-19T13:37:15-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [],
    "priority": {
     "score": 58,
@@ -30087,7 +30729,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-18T11:24:05-05:00",
+    "checked_at": "2026-12-20T07:33:24-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -30122,7 +30764,7 @@
    },
    "discovered_at": "2026-12-16T20:30:21-05:00",
    "updated_at": "2026-12-16T20:30:21-05:00",
-   "last_verified": "2026-12-18T11:24:05-05:00",
+   "last_verified": "2026-12-20T07:33:24-05:00",
    "last_seen": "2026-12-17T11:43:57-05:00",
    "history": [],
    "priority": {
@@ -30393,7 +31035,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-18T17:10:23-05:00",
+    "checked_at": "2026-12-20T07:33:46-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -30428,7 +31070,7 @@
    },
    "discovered_at": "2026-12-04T20:06:29-05:00",
    "updated_at": "2026-12-04T20:06:29-05:00",
-   "last_verified": "2026-12-18T17:10:23-05:00",
+   "last_verified": "2026-12-20T07:33:46-05:00",
    "last_seen": "2026-12-05T05:54:44-05:00",
    "history": [],
    "priority": {
@@ -30897,7 +31539,7 @@
    "discovered_at": "2026-11-18T16:18:40-05:00",
    "updated_at": "2026-11-18T16:18:40-05:00",
    "last_verified": "2026-12-19T03:06:13-05:00",
-   "last_seen": "2026-12-20T00:16:08-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [],
    "priority": {
     "score": 57,
@@ -31156,7 +31798,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-18T17:10:28-05:00",
+    "checked_at": "2026-12-20T07:33:51-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -31191,7 +31833,7 @@
    },
    "discovered_at": "2026-12-04T20:06:33-05:00",
    "updated_at": "2026-12-04T20:06:33-05:00",
-   "last_verified": "2026-12-18T17:10:28-05:00",
+   "last_verified": "2026-12-20T07:33:51-05:00",
    "last_seen": "2026-12-13T01:31:55-05:00",
    "history": [
     {
@@ -31517,7 +32159,7 @@
    "discovered_at": "2026-12-17T11:43:57-05:00",
    "updated_at": "2026-12-17T11:43:57-05:00",
    "last_verified": "2026-12-18T20:25:53-05:00",
-   "last_seen": "2026-12-20T00:16:08-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [],
    "priority": {
     "score": 57,
@@ -31688,7 +32330,7 @@
    "discovered_at": "2026-12-17T11:44:00-05:00",
    "updated_at": "2026-12-17T11:44:00-05:00",
    "last_verified": "2026-12-19T03:05:11-05:00",
-   "last_seen": "2026-12-20T00:16:08-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [],
    "priority": {
     "score": 57,
@@ -31859,7 +32501,7 @@
    "discovered_at": "2026-11-18T16:18:39-05:00",
    "updated_at": "2026-11-18T16:18:39-05:00",
    "last_verified": "2026-12-19T03:05:31-05:00",
-   "last_seen": "2026-12-20T00:16:08-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [],
    "priority": {
     "score": 57,
@@ -33368,7 +34010,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-18T11:24:07-05:00",
+    "checked_at": "2026-12-20T07:33:25-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -33421,7 +34063,7 @@
    },
    "discovered_at": "2026-11-24T19:52:52-05:00",
    "updated_at": "2026-11-26T09:00:44-05:00",
-   "last_verified": "2026-12-18T11:24:07-05:00",
+   "last_verified": "2026-12-20T07:33:25-05:00",
    "last_seen": "2026-11-26T09:00:46-05:00",
    "history": [
     {
@@ -33739,7 +34381,7 @@
    "discovered_at": "2026-12-15T07:51:30-05:00",
    "updated_at": "2026-12-15T07:51:30-05:00",
    "last_verified": "2026-12-19T09:19:58-05:00",
-   "last_seen": "2026-12-19T13:37:15-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [
     {
      "at": "2026-12-16T02:04:53-05:00",
@@ -34159,7 +34801,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-18T11:24:12-05:00",
+    "checked_at": "2026-12-20T07:33:30-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -34194,7 +34836,7 @@
    },
    "discovered_at": "2026-12-13T01:31:55-05:00",
    "updated_at": "2026-12-13T01:31:55-05:00",
-   "last_verified": "2026-12-18T11:24:12-05:00",
+   "last_verified": "2026-12-20T07:33:30-05:00",
    "last_seen": "2026-12-14T09:25:12-05:00",
    "history": [],
    "priority": {
@@ -34372,7 +35014,7 @@
    "discovered_at": "2026-11-18T16:18:36-05:00",
    "updated_at": "2026-11-28T16:49:59-05:00",
    "last_verified": "2026-12-19T13:37:23-05:00",
-   "last_seen": "2026-12-20T00:16:08-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [
     {
      "at": "2026-11-28T16:49:59-05:00",
@@ -34503,7 +35145,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-18T11:24:08-05:00",
+    "checked_at": "2026-12-20T07:33:26-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -34538,8 +35180,8 @@
    },
    "discovered_at": "2026-11-18T17:21:48-05:00",
    "updated_at": "2026-11-18T17:21:48-05:00",
-   "last_verified": "2026-12-18T11:24:08-05:00",
-   "last_seen": "2026-12-20T00:16:08-05:00",
+   "last_verified": "2026-12-20T07:33:26-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [],
    "priority": {
     "score": 55,
@@ -34860,7 +35502,7 @@
    "discovered_at": "2026-11-18T16:18:38-05:00",
    "updated_at": "2026-11-18T16:18:38-05:00",
    "last_verified": "2026-12-19T03:05:30-05:00",
-   "last_seen": "2026-12-20T00:16:08-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [],
    "priority": {
     "score": 55,
@@ -35029,7 +35671,7 @@
    "discovered_at": "2026-12-15T07:51:23-05:00",
    "updated_at": "2026-12-15T07:51:23-05:00",
    "last_verified": "2026-12-19T09:19:50-05:00",
-   "last_seen": "2026-12-20T00:16:08-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [],
    "priority": {
     "score": 54,
@@ -35359,7 +36001,7 @@
    "discovered_at": "2026-11-18T16:18:44-05:00",
    "updated_at": "2026-11-18T16:18:44-05:00",
    "last_verified": "2026-12-19T09:20:06-05:00",
-   "last_seen": "2026-12-19T18:12:02-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [],
    "priority": {
     "score": 54,
@@ -35997,7 +36639,7 @@
    "discovered_at": "2026-12-09T16:20:57-05:00",
    "updated_at": "2026-12-15T07:51:25-05:00",
    "last_verified": "2026-12-19T09:19:52-05:00",
-   "last_seen": "2026-12-20T00:16:08-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [
     {
      "at": "2026-12-15T07:51:25-05:00",
@@ -36344,7 +36986,7 @@
    "discovered_at": "2026-11-18T16:18:37-05:00",
    "updated_at": "2026-11-18T16:18:37-05:00",
    "last_verified": "2026-12-19T03:05:28-05:00",
-   "last_seen": "2026-12-20T00:16:08-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [],
    "priority": {
     "score": 53,
@@ -36939,7 +37581,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-18T11:24:04-05:00",
+    "checked_at": "2026-12-20T07:33:22-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -36974,7 +37616,7 @@
    },
    "discovered_at": "2026-12-16T20:30:20-05:00",
    "updated_at": "2026-12-16T20:30:20-05:00",
-   "last_verified": "2026-12-18T11:24:04-05:00",
+   "last_verified": "2026-12-20T07:33:22-05:00",
    "last_seen": "2026-12-19T09:19:32-05:00",
    "history": [],
    "priority": {
@@ -37122,7 +37764,7 @@
    "discovered_at": "2026-12-15T07:51:28-05:00",
    "updated_at": "2026-12-15T07:51:28-05:00",
    "last_verified": "2026-12-19T09:19:55-05:00",
-   "last_seen": "2026-12-20T00:16:08-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [],
    "priority": {
     "score": 51,
@@ -37583,7 +38225,7 @@
    "discovered_at": "2026-12-16T02:04:21-05:00",
    "updated_at": "2026-12-16T02:04:21-05:00",
    "last_verified": "2026-12-19T13:37:41-05:00",
-   "last_seen": "2026-12-20T00:16:08-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [],
    "priority": {
     "score": 51,
@@ -37870,7 +38512,7 @@
    "discovered_at": "2026-12-19T03:05:08-05:00",
    "updated_at": "2026-12-19T03:05:08-05:00",
    "last_verified": "2026-12-19T03:05:08-05:00",
-   "last_seen": "2026-12-19T13:37:15-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [],
    "priority": {
     "score": 51,
@@ -38147,7 +38789,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-18T17:10:26-05:00",
+    "checked_at": "2026-12-20T07:33:48-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -38182,7 +38824,7 @@
    },
    "discovered_at": "2026-12-04T20:06:30-05:00",
    "updated_at": "2026-12-04T20:06:30-05:00",
-   "last_verified": "2026-12-18T17:10:26-05:00",
+   "last_verified": "2026-12-20T07:33:48-05:00",
    "last_seen": "2026-12-05T15:41:38-05:00",
    "history": [],
    "priority": {
@@ -39438,7 +40080,7 @@
    "discovered_at": "2026-11-28T08:12:55-05:00",
    "updated_at": "2026-11-28T08:12:55-05:00",
    "last_verified": "2026-12-19T03:05:26-05:00",
-   "last_seen": "2026-12-19T13:37:15-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [],
    "priority": {
     "score": 49,
@@ -39714,7 +40356,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-18T11:24:04-05:00",
+    "checked_at": "2026-12-20T07:33:22-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -39749,7 +40391,7 @@
    },
    "discovered_at": "2026-12-16T20:30:20-05:00",
    "updated_at": "2026-12-16T20:30:20-05:00",
-   "last_verified": "2026-12-18T11:24:04-05:00",
+   "last_verified": "2026-12-20T07:33:22-05:00",
    "last_seen": "2026-12-17T17:12:37-05:00",
    "history": [],
    "priority": {
@@ -39892,7 +40534,7 @@
    "discovered_at": "2026-12-16T14:02:39-05:00",
    "updated_at": "2026-12-16T14:02:39-05:00",
    "last_verified": "2026-12-19T18:12:33-05:00",
-   "last_seen": "2026-12-20T00:16:08-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [],
    "priority": {
     "score": 47,
@@ -42455,7 +43097,7 @@
    "discovered_at": "2026-12-06T08:42:00-05:00",
    "updated_at": "2026-12-06T08:42:00-05:00",
    "last_verified": "2026-12-20T00:16:13-05:00",
-   "last_seen": "2026-12-19T13:37:15-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [
     {
      "at": "2026-12-06T08:42:00-05:00",
@@ -42934,7 +43576,7 @@
    "discovered_at": "2026-12-16T02:04:22-05:00",
    "updated_at": "2026-12-16T02:04:22-05:00",
    "last_verified": "2026-12-19T13:37:42-05:00",
-   "last_seen": "2026-12-19T13:37:15-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [],
    "priority": {
     "score": 44,
@@ -43224,7 +43866,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-18T11:24:00-05:00",
+    "checked_at": "2026-12-20T07:33:20-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -43259,7 +43901,7 @@
    },
    "discovered_at": "2026-12-16T20:30:19-05:00",
    "updated_at": "2026-12-16T20:30:19-05:00",
-   "last_verified": "2026-12-18T11:24:00-05:00",
+   "last_verified": "2026-12-20T07:33:20-05:00",
    "last_seen": "2026-12-17T03:35:44-05:00",
    "history": [],
    "priority": {
@@ -44214,7 +44856,7 @@
    "discovered_at": "2026-12-19T03:05:08-05:00",
    "updated_at": "2026-12-19T03:05:08-05:00",
    "last_verified": "2026-12-19T03:05:08-05:00",
-   "last_seen": "2026-12-19T13:37:15-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [],
    "priority": {
     "score": 42,
@@ -44408,7 +45050,7 @@
    "discovered_at": "2026-11-29T16:51:06-05:00",
    "updated_at": "2026-12-18T11:22:31-05:00",
    "last_verified": "2026-12-20T00:16:15-05:00",
-   "last_seen": "2026-12-19T13:37:15-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [
     {
      "at": "2026-12-02T00:56:35-05:00",
@@ -45005,7 +45647,7 @@
    "discovered_at": "2026-11-28T16:50:00-05:00",
    "updated_at": "2026-11-28T16:50:00-05:00",
    "last_verified": "2026-12-19T13:37:26-05:00",
-   "last_seen": "2026-12-19T18:12:02-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [],
    "priority": {
     "score": 42,
@@ -47193,7 +47835,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-18T11:24:00-05:00",
+    "checked_at": "2026-12-20T07:33:21-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -47228,7 +47870,7 @@
    },
    "discovered_at": "2026-11-26T09:00:43-05:00",
    "updated_at": "2026-11-26T09:00:43-05:00",
-   "last_verified": "2026-12-18T11:24:00-05:00",
+   "last_verified": "2026-12-20T07:33:21-05:00",
    "last_seen": "2026-11-26T09:00:43-05:00",
    "history": [],
    "priority": {
@@ -48518,7 +49160,7 @@
    "discovered_at": "2026-12-08T00:11:10-05:00",
    "updated_at": "2026-12-08T00:11:10-05:00",
    "last_verified": "2026-12-15T07:51:45-05:00",
-   "last_seen": "2026-12-20T00:16:08-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [
     {
      "at": "2026-12-15T07:51:45-05:00",
@@ -49676,7 +50318,7 @@
    "discovered_at": "2026-11-27T21:48:13-05:00",
    "updated_at": "2026-11-27T21:48:13-05:00",
    "last_verified": "2026-12-13T01:32:33-05:00",
-   "last_seen": "2026-12-09T16:20:57-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [
     {
      "at": "2026-12-16T02:04:53-05:00",
@@ -50186,7 +50828,7 @@
    "discovered_at": "2026-12-09T16:20:59-05:00",
    "updated_at": "2026-12-09T16:20:59-05:00",
    "last_verified": "2026-12-13T01:32:22-05:00",
-   "last_seen": "2026-12-20T00:16:08-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [
     {
      "at": "2026-12-16T02:04:53-05:00",
@@ -50850,7 +51492,7 @@
    "discovered_at": "2026-11-20T08:04:54-05:00",
    "updated_at": "2026-11-20T08:04:54-05:00",
    "last_verified": "2026-12-06T16:59:44-05:00",
-   "last_seen": "2026-12-19T13:37:15-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [
     {
      "at": "2026-12-07T10:39:13-05:00",
@@ -51524,7 +52166,7 @@
    "discovered_at": "2026-12-12T09:58:07-05:00",
    "updated_at": "2026-12-12T09:58:07-05:00",
    "last_verified": "2026-12-12T09:58:07-05:00",
-   "last_seen": "2026-12-19T03:05:06-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [
     {
      "at": "2026-12-15T07:52:04-05:00",
@@ -54156,7 +54798,7 @@
    "discovered_at": "2026-11-18T16:19:10-05:00",
    "updated_at": "2026-11-18T16:19:10-05:00",
    "last_verified": "2026-11-26T09:01:15-05:00",
-   "last_seen": "2026-12-19T03:05:06-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [
     {
      "at": "2026-11-26T09:01:27-05:00",
@@ -56644,7 +57286,7 @@
    "discovered_at": "2026-12-02T00:56:36-05:00",
    "updated_at": "2026-12-02T00:56:36-05:00",
    "last_verified": "2026-12-02T00:56:36-05:00",
-   "last_seen": "2026-12-19T13:37:15-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [
     {
      "at": "2026-12-03T02:42:57-05:00",
@@ -56812,7 +57454,7 @@
    "discovered_at": "2026-11-20T08:04:55-05:00",
    "updated_at": "2026-11-20T08:04:55-05:00",
    "last_verified": "2026-12-16T20:30:31-05:00",
-   "last_seen": "2026-12-19T13:37:15-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [
     {
      "at": "2026-12-17T03:36:14-05:00",
@@ -59136,7 +59778,7 @@
    "discovered_at": "2026-12-12T09:58:08-05:00",
    "updated_at": "2026-12-12T09:58:08-05:00",
    "last_verified": "2026-12-12T09:58:08-05:00",
-   "last_seen": "2026-12-12T09:58:08-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [
     {
      "at": "2026-12-13T01:32:33-05:00",
@@ -59616,7 +60258,7 @@
    "discovered_at": "2026-12-12T09:58:04-05:00",
    "updated_at": "2026-12-12T09:58:04-05:00",
    "last_verified": "2026-12-12T09:58:04-05:00",
-   "last_seen": "2026-12-18T03:29:55-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [
     {
      "at": "2026-12-13T01:32:33-05:00",
@@ -61175,7 +61817,7 @@
    "discovered_at": "2026-11-26T09:00:45-05:00",
    "updated_at": "2026-11-29T08:34:39-05:00",
    "last_verified": "2026-12-01T02:02:21-05:00",
-   "last_seen": "2026-12-12T09:58:04-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [
     {
      "at": "2026-11-27T21:48:11-05:00",
@@ -61373,7 +62015,7 @@
    "discovered_at": "2026-11-27T21:48:15-05:00",
    "updated_at": "2026-11-27T21:48:15-05:00",
    "last_verified": "2026-12-01T02:02:05-05:00",
-   "last_seen": "2026-12-19T13:37:15-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [
     {
      "at": "2026-12-03T02:42:57-05:00",
@@ -62041,7 +62683,7 @@
    "discovered_at": "2026-11-27T21:48:13-05:00",
    "updated_at": "2026-12-10T05:32:59-05:00",
    "last_verified": "2026-12-10T05:32:59-05:00",
-   "last_seen": "2026-12-19T13:37:15-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [
     {
      "at": "2026-12-05T05:55:10-05:00",
@@ -62914,7 +63556,7 @@
    "discovered_at": "2026-11-18T17:21:34-05:00",
    "updated_at": "2026-11-18T17:21:34-05:00",
    "last_verified": "2026-11-25T23:15:42-05:00",
-   "last_seen": "2026-12-20T00:16:08-05:00",
+   "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [
     {
      "at": "2026-11-26T09:01:27-05:00",
