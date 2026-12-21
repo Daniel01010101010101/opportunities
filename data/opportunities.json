@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-21T00:54:30-05:00",
- "count": 397,
+ "generated_at": "2026-12-21T10:41:45-05:00",
+ "count": 400,
  "items": [
   {
    "id": "op_128b71fff282",
@@ -426,7 +426,7 @@
    "discovered_at": "2026-12-18T17:10:12-05:00",
    "updated_at": "2026-12-18T17:10:12-05:00",
    "last_verified": "2026-12-20T07:33:36-05:00",
-   "last_seen": "2026-12-21T00:53:54-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [],
    "priority": {
     "score": 83,
@@ -1046,7 +1046,7 @@
    "discovered_at": "2026-12-18T17:10:10-05:00",
    "updated_at": "2026-12-18T17:10:10-05:00",
    "last_verified": "2026-12-20T07:33:34-05:00",
-   "last_seen": "2026-12-21T00:53:54-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [],
    "priority": {
     "score": 82,
@@ -1479,7 +1479,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-19T13:37:15-05:00",
+    "checked_at": "2026-12-21T10:41:36-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -1514,7 +1514,7 @@
    },
    "discovered_at": "2026-11-18T16:19:00-05:00",
    "updated_at": "2026-11-18T16:19:00-05:00",
-   "last_verified": "2026-12-19T13:37:15-05:00",
+   "last_verified": "2026-12-21T10:41:36-05:00",
    "last_seen": "2026-11-19T08:25:49-05:00",
    "history": [],
    "priority": {
@@ -2949,7 +2949,7 @@
    "discovered_at": "2026-12-18T17:10:07-05:00",
    "updated_at": "2026-12-18T17:10:07-05:00",
    "last_verified": "2026-12-20T07:33:32-05:00",
-   "last_seen": "2026-12-21T00:53:54-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [],
    "priority": {
     "score": 79,
@@ -3719,7 +3719,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-19T13:37:17-05:00",
+    "checked_at": "2026-12-21T10:41:39-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -3754,7 +3754,7 @@
    },
    "discovered_at": "2026-12-08T00:11:13-05:00",
    "updated_at": "2026-12-08T00:11:13-05:00",
-   "last_verified": "2026-12-19T13:37:17-05:00",
+   "last_verified": "2026-12-21T10:41:39-05:00",
    "last_seen": "2026-12-08T23:54:35-05:00",
    "history": [],
    "priority": {
@@ -4242,7 +4242,7 @@
    "discovered_at": "2026-11-18T17:21:44-05:00",
    "updated_at": "2026-11-18T17:21:44-05:00",
    "last_verified": "2026-12-20T00:16:21-05:00",
-   "last_seen": "2026-12-21T00:53:54-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [],
    "priority": {
     "score": 77,
@@ -4976,7 +4976,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-19T13:37:20-05:00",
+    "checked_at": "2026-12-21T10:41:41-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -5011,7 +5011,7 @@
    },
    "discovered_at": "2026-11-18T16:19:02-05:00",
    "updated_at": "2026-11-18T16:19:02-05:00",
-   "last_verified": "2026-12-19T13:37:20-05:00",
+   "last_verified": "2026-12-21T10:41:41-05:00",
    "last_seen": "2026-11-19T08:25:49-05:00",
    "history": [],
    "priority": {
@@ -5442,7 +5442,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-19T09:19:52-05:00",
+    "checked_at": "2026-12-21T10:41:20-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -5477,7 +5477,7 @@
    },
    "discovered_at": "2026-12-15T07:51:27-05:00",
    "updated_at": "2026-12-15T07:51:27-05:00",
-   "last_verified": "2026-12-19T09:19:52-05:00",
+   "last_verified": "2026-12-21T10:41:20-05:00",
    "last_seen": "2026-12-16T14:02:39-05:00",
    "history": [],
    "priority": {
@@ -5601,7 +5601,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-19T13:37:23-05:00",
+    "checked_at": "2026-12-21T10:41:44-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -5636,8 +5636,8 @@
    },
    "discovered_at": "2026-12-17T20:35:28-05:00",
    "updated_at": "2026-12-17T20:35:28-05:00",
-   "last_verified": "2026-12-19T13:37:23-05:00",
-   "last_seen": "2026-12-20T07:33:12-05:00",
+   "last_verified": "2026-12-21T10:41:44-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [],
    "priority": {
     "score": 76,
@@ -5790,7 +5790,7 @@
    "discovered_at": "2026-12-17T17:12:38-05:00",
    "updated_at": "2026-12-17T17:12:38-05:00",
    "last_verified": "2026-12-21T00:54:22-05:00",
-   "last_seen": "2026-12-21T00:53:54-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [],
    "priority": {
     "score": 75,
@@ -6367,7 +6367,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-19T09:19:56-05:00",
+    "checked_at": "2026-12-21T10:41:23-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -6402,7 +6402,7 @@
    },
    "discovered_at": "2026-12-15T07:51:30-05:00",
    "updated_at": "2026-12-15T07:51:30-05:00",
-   "last_verified": "2026-12-19T09:19:56-05:00",
+   "last_verified": "2026-12-21T10:41:23-05:00",
    "last_seen": "2026-12-15T07:51:30-05:00",
    "history": [],
    "priority": {
@@ -6673,7 +6673,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-19T09:19:54-05:00",
+    "checked_at": "2026-12-21T10:41:21-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -6708,7 +6708,7 @@
    },
    "discovered_at": "2026-12-15T07:51:29-05:00",
    "updated_at": "2026-12-15T07:51:29-05:00",
-   "last_verified": "2026-12-19T09:19:54-05:00",
+   "last_verified": "2026-12-21T10:41:21-05:00",
    "last_seen": "2026-12-15T07:51:29-05:00",
    "history": [],
    "priority": {
@@ -7132,7 +7132,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-19T09:20:16-05:00",
+    "checked_at": "2026-12-21T10:41:35-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -7167,7 +7167,7 @@
    },
    "discovered_at": "2026-11-18T16:18:58-05:00",
    "updated_at": "2026-11-18T16:18:58-05:00",
-   "last_verified": "2026-12-19T09:20:16-05:00",
+   "last_verified": "2026-12-21T10:41:35-05:00",
    "last_seen": "2026-12-21T00:53:54-05:00",
    "history": [],
    "priority": {
@@ -7755,7 +7755,7 @@
      "Tiene términos y condiciones consultables.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-19T09:20:15-05:00",
+    "checked_at": "2026-12-21T10:41:34-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": true,
@@ -7790,7 +7790,7 @@
    },
    "discovered_at": "2026-11-18T16:18:57-05:00",
    "updated_at": "2026-11-18T16:18:57-05:00",
-   "last_verified": "2026-12-19T09:20:15-05:00",
+   "last_verified": "2026-12-21T10:41:34-05:00",
    "last_seen": "2026-12-21T00:53:54-05:00",
    "history": [],
    "priority": {
@@ -8523,7 +8523,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-19T13:37:18-05:00",
+    "checked_at": "2026-12-21T10:41:40-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -8558,7 +8558,7 @@
    },
    "discovered_at": "2026-12-08T00:11:14-05:00",
    "updated_at": "2026-12-08T00:11:14-05:00",
-   "last_verified": "2026-12-19T13:37:18-05:00",
+   "last_verified": "2026-12-21T10:41:40-05:00",
    "last_seen": "2026-12-08T23:54:35-05:00",
    "history": [],
    "priority": {
@@ -9808,7 +9808,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-19T09:20:07-05:00",
+    "checked_at": "2026-12-21T10:41:31-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -9843,7 +9843,7 @@
    },
    "discovered_at": "2026-11-18T16:18:54-05:00",
    "updated_at": "2026-11-18T16:18:54-05:00",
-   "last_verified": "2026-12-19T09:20:07-05:00",
+   "last_verified": "2026-12-21T10:41:31-05:00",
    "last_seen": "2026-12-21T00:53:54-05:00",
    "history": [],
    "priority": {
@@ -9958,7 +9958,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-19T09:20:06-05:00",
+    "checked_at": "2026-12-21T10:41:30-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -9993,7 +9993,7 @@
    },
    "discovered_at": "2026-11-18T16:18:53-05:00",
    "updated_at": "2026-11-18T16:18:53-05:00",
-   "last_verified": "2026-12-19T09:20:06-05:00",
+   "last_verified": "2026-12-21T10:41:30-05:00",
    "last_seen": "2026-12-21T00:53:54-05:00",
    "history": [],
    "priority": {
@@ -10109,7 +10109,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-19T13:37:16-05:00",
+    "checked_at": "2026-12-21T10:41:38-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -10144,7 +10144,7 @@
    },
    "discovered_at": "2026-12-08T00:11:10-05:00",
    "updated_at": "2026-12-08T00:11:10-05:00",
-   "last_verified": "2026-12-19T13:37:16-05:00",
+   "last_verified": "2026-12-21T10:41:38-05:00",
    "last_seen": "2026-12-08T23:54:35-05:00",
    "history": [],
    "priority": {
@@ -10616,7 +10616,7 @@
    "discovered_at": "2026-12-04T20:06:32-05:00",
    "updated_at": "2026-12-04T20:06:32-05:00",
    "last_verified": "2026-12-20T07:33:49-05:00",
-   "last_seen": "2026-12-20T07:33:12-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [
     {
      "at": "2026-12-18T03:31:46-05:00",
@@ -11054,7 +11054,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-19T13:37:20-05:00",
+    "checked_at": "2026-12-21T10:41:41-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -11089,8 +11089,8 @@
    },
    "discovered_at": "2026-12-08T00:11:15-05:00",
    "updated_at": "2026-12-08T00:11:15-05:00",
-   "last_verified": "2026-12-19T13:37:20-05:00",
-   "last_seen": "2026-12-19T13:37:15-05:00",
+   "last_verified": "2026-12-21T10:41:41-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [],
    "priority": {
     "score": 74,
@@ -11125,6 +11125,163 @@
       "points": 6,
       "max": 10,
       "note": "pendiente"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_f2dd927a20b9",
+   "title": "¡Estudia en 2027! Alcaldía abre convocatoria de las Becas Cartagena 500 Años",
+   "summary": "El programa financia el 100 % de la matrícula en universidades aliadas.",
+   "section": "estado",
+   "category": "becas",
+   "tags": [
+    "Becas y educación",
+    "Convocatorias públicas",
+    "Viajes"
+   ],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "www.eluniversal.com.co",
+    "type": "gobierno",
+    "domain": null,
+    "known": false
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "explicito",
+    "requires_purchase": false,
+    "requires_registration": true,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "La fuente lo indica: «totalmente gratis»."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "regional",
+    "cities": [
+     "Cartagena"
+    ]
+   },
+   "requirements": [
+    "Durante este periodo, los aspirantes deberán completar su registro y cargar los documentos requeridos.",
+    "De acuerdo con el cronograma, la verificación de requisitos y calificación de los aspirantes se realizará el 5 de febrero de 2027.",
+    "Los interesados podrán realizar su inscripción y consultar los requisitos, condiciones y detalles del proceso a través del portal oficial del ICETEX:"
+   ],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-21T09:03:32-05:00",
+    "start": "2026-12-21",
+    "end": "2027-03-15",
+    "draw": null
+   },
+   "status": "activa",
+   "gov": {
+    "program_status": "abierta",
+    "entity": "www.eluniversal.com.co"
+   },
+   "offer": null,
+   "verification": {
+    "status": "verificada",
+    "reasons": [
+     "El enlace pertenece a un dominio oficial del organizador."
+    ],
+    "checked_at": "2026-12-21T10:41:17-05:00",
+    "link_ok": null,
+    "official_domain": true,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.eluniversal.com.co/cartagena/2026/12/21/estudia-en-2027-alcaldia-abre-convocatoria-de-las-becas-cartagena-500-anos/",
+    "participate": "https://web.icetex.gov.co/es/-/bicentenario-distrito-de-cartagena",
+    "terms": null,
+    "official": "https://web.icetex.gov.co/es/-/bicentenario-distrito-de-cartagena",
+    "image": "https://www.eluniversal.com.co/resizer/v2/4JTJPI66CNEKXLM7XBDYGJLDQA.jpeg?auth=6f04ce006e90ee16e5887f69605072e2c57cc37f132086dd270360c3a0585a36&smart=true&width=1200&height=630&quality=70"
+   },
+   "sources": [
+    {
+     "url": "https://www.eluniversal.com.co/cartagena/2026/12/21/estudia-en-2027-alcaldia-abre-convocatoria-de-las-becas-cartagena-500-anos/",
+     "name": "Noticias · becas Bogotá",
+     "type": "news",
+     "seen_at": "2026-12-21T10:41:17-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2026-12-21T10:41:17-05:00",
+   "updated_at": "2026-12-21T10:41:17-05:00",
+   "last_verified": "2026-12-21T10:41:17-05:00",
+   "last_seen": "2026-12-21T10:41:17-05:00",
+   "history": [],
+   "priority": {
+    "score": 74,
+    "level": "alta",
+    "breakdown": {
+     "valor": {
+      "points": 16,
+      "max": 25,
+      "note": "valor no publicado (estimado por tipo de premio)"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 12,
+      "max": 15,
+      "note": "registro"
+     },
+     "vigencia": {
+      "points": 8,
+      "max": 10,
+      "note": "vigente (84 días restantes)"
+     },
+     "cobertura": {
+      "points": 5,
+      "max": 10,
+      "note": "regional"
+     },
+     "credibilidad": {
+      "points": 10,
+      "max": 10,
+      "note": "verificada"
      },
      "claridad": {
       "points": 1,
@@ -11246,7 +11403,7 @@
    "discovered_at": "2026-12-17T03:35:44-05:00",
    "updated_at": "2026-12-17T03:35:44-05:00",
    "last_verified": "2026-12-20T13:36:27-05:00",
-   "last_seen": "2026-12-20T07:33:12-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [],
    "priority": {
     "score": 73,
@@ -11399,7 +11556,7 @@
    "discovered_at": "2026-12-18T17:10:11-05:00",
    "updated_at": "2026-12-18T17:10:11-05:00",
    "last_verified": "2026-12-20T07:33:35-05:00",
-   "last_seen": "2026-12-21T00:53:54-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [],
    "priority": {
     "score": 73,
@@ -11819,7 +11976,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-19T09:20:02-05:00",
+    "checked_at": "2026-12-21T10:41:28-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -11860,7 +12017,7 @@
    },
    "discovered_at": "2026-11-18T16:18:46-05:00",
    "updated_at": "2026-11-18T16:18:46-05:00",
-   "last_verified": "2026-12-19T09:20:02-05:00",
+   "last_verified": "2026-12-21T10:41:28-05:00",
    "last_seen": "2026-12-21T00:53:54-05:00",
    "history": [],
    "priority": {
@@ -12363,7 +12520,7 @@
      "El enlace pertenece a un dominio oficial del organizador.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-19T09:19:57-05:00",
+    "checked_at": "2026-12-21T10:41:25-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -12398,8 +12555,8 @@
    },
    "discovered_at": "2026-12-15T07:51:31-05:00",
    "updated_at": "2026-12-15T07:51:31-05:00",
-   "last_verified": "2026-12-19T09:19:57-05:00",
-   "last_seen": "2026-12-20T07:33:12-05:00",
+   "last_verified": "2026-12-21T10:41:25-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [
     {
      "at": "2026-12-20T00:16:36-05:00",
@@ -12563,7 +12720,7 @@
    "discovered_at": "2026-12-17T17:12:37-05:00",
    "updated_at": "2026-12-17T17:12:37-05:00",
    "last_verified": "2026-12-21T00:54:21-05:00",
-   "last_seen": "2026-12-21T00:53:54-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [],
    "priority": {
     "score": 72,
@@ -13046,7 +13203,7 @@
    "discovered_at": "2026-12-18T17:10:13-05:00",
    "updated_at": "2026-12-18T17:10:13-05:00",
    "last_verified": "2026-12-20T07:33:38-05:00",
-   "last_seen": "2026-12-21T00:53:54-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [],
    "priority": {
     "score": 72,
@@ -13202,7 +13359,7 @@
    "discovered_at": "2026-12-18T17:10:06-05:00",
    "updated_at": "2026-12-18T17:10:06-05:00",
    "last_verified": "2026-12-20T07:33:30-05:00",
-   "last_seen": "2026-12-21T00:53:54-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [],
    "priority": {
     "score": 72,
@@ -13471,7 +13628,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-19T09:20:14-05:00",
+    "checked_at": "2026-12-21T10:41:33-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -13512,7 +13669,7 @@
    },
    "discovered_at": "2026-11-18T16:18:49-05:00",
    "updated_at": "2026-11-18T16:18:49-05:00",
-   "last_verified": "2026-12-19T09:20:14-05:00",
+   "last_verified": "2026-12-21T10:41:33-05:00",
    "last_seen": "2026-12-21T00:53:54-05:00",
    "history": [],
    "priority": {
@@ -13826,7 +13983,7 @@
    "discovered_at": "2026-11-26T18:06:33-05:00",
    "updated_at": "2026-11-26T18:06:33-05:00",
    "last_verified": "2026-12-20T18:44:59-05:00",
-   "last_seen": "2026-12-19T13:37:15-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [],
    "priority": {
     "score": 72,
@@ -14473,7 +14630,7 @@
    "discovered_at": "2026-12-18T03:29:56-05:00",
    "updated_at": "2026-12-18T03:29:56-05:00",
    "last_verified": "2026-12-19T18:12:16-05:00",
-   "last_seen": "2026-12-20T07:33:12-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [],
    "priority": {
     "score": 71,
@@ -14648,7 +14805,7 @@
    "discovered_at": "2026-12-01T02:02:04-05:00",
    "updated_at": "2026-12-18T17:10:08-05:00",
    "last_verified": "2026-12-20T07:33:33-05:00",
-   "last_seen": "2026-12-21T00:53:54-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [
     {
      "at": "2026-12-04T01:54:29-05:00",
@@ -15212,7 +15369,7 @@
    "discovered_at": "2026-12-04T12:08:43-05:00",
    "updated_at": "2026-12-04T12:08:43-05:00",
    "last_verified": "2026-12-20T00:16:12-05:00",
-   "last_seen": "2026-12-04T12:08:43-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [],
    "priority": {
     "score": 71,
@@ -15794,7 +15951,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-19T09:19:57-05:00",
+    "checked_at": "2026-12-21T10:41:26-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -15829,8 +15986,8 @@
    },
    "discovered_at": "2026-12-15T07:51:30-05:00",
    "updated_at": "2026-12-15T07:51:30-05:00",
-   "last_verified": "2026-12-19T09:19:57-05:00",
-   "last_seen": "2026-12-20T07:33:12-05:00",
+   "last_verified": "2026-12-21T10:41:26-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [],
    "priority": {
     "score": 71,
@@ -16404,7 +16561,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-19T09:20:17-05:00",
+    "checked_at": "2026-12-21T10:41:35-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -16439,7 +16596,7 @@
    },
    "discovered_at": "2026-11-18T16:18:58-05:00",
    "updated_at": "2026-11-18T16:18:58-05:00",
-   "last_verified": "2026-12-19T09:20:17-05:00",
+   "last_verified": "2026-12-21T10:41:35-05:00",
    "last_seen": "2026-11-19T08:25:49-05:00",
    "history": [],
    "priority": {
@@ -16922,7 +17079,7 @@
    "discovered_at": "2026-12-09T16:21:07-05:00",
    "updated_at": "2026-12-09T16:21:07-05:00",
    "last_verified": "2026-12-20T13:36:25-05:00",
-   "last_seen": "2026-12-20T07:33:12-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [],
    "priority": {
     "score": 70,
@@ -17044,7 +17201,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-19T13:37:16-05:00",
+    "checked_at": "2026-12-21T10:41:38-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -17079,7 +17236,7 @@
    },
    "discovered_at": "2026-11-27T03:47:03-05:00",
    "updated_at": "2026-11-27T03:47:03-05:00",
-   "last_verified": "2026-12-19T13:37:16-05:00",
+   "last_verified": "2026-12-21T10:41:38-05:00",
    "last_seen": "2026-12-01T02:02:01-05:00",
    "history": [],
    "priority": {
@@ -17659,7 +17816,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-19T09:20:13-05:00",
+    "checked_at": "2026-12-21T10:41:31-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -17700,7 +17857,7 @@
    },
    "discovered_at": "2026-11-18T16:18:47-05:00",
    "updated_at": "2026-11-18T16:18:47-05:00",
-   "last_verified": "2026-12-19T09:20:13-05:00",
+   "last_verified": "2026-12-21T10:41:31-05:00",
    "last_seen": "2026-12-21T00:53:54-05:00",
    "history": [],
    "priority": {
@@ -19399,7 +19556,7 @@
    "discovered_at": "2026-11-18T17:21:45-05:00",
    "updated_at": "2026-11-18T17:21:45-05:00",
    "last_verified": "2026-12-20T00:16:20-05:00",
-   "last_seen": "2026-12-21T00:53:54-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [],
    "priority": {
     "score": 68,
@@ -19549,7 +19706,7 @@
    "discovered_at": "2026-11-27T21:48:11-05:00",
    "updated_at": "2026-11-27T21:48:11-05:00",
    "last_verified": "2026-12-20T13:36:26-05:00",
-   "last_seen": "2026-12-20T07:33:12-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [],
    "priority": {
     "score": 68,
@@ -19671,7 +19828,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-19T13:37:23-05:00",
+    "checked_at": "2026-12-21T10:41:45-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -19706,7 +19863,7 @@
    },
    "discovered_at": "2026-11-18T16:19:03-05:00",
    "updated_at": "2026-11-18T16:19:03-05:00",
-   "last_verified": "2026-12-19T13:37:23-05:00",
+   "last_verified": "2026-12-21T10:41:45-05:00",
    "last_seen": "2026-11-19T08:25:49-05:00",
    "history": [],
    "priority": {
@@ -19991,7 +20148,7 @@
      "El enlace pertenece a un dominio oficial del organizador.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-19T09:19:58-05:00",
+    "checked_at": "2026-12-21T10:41:26-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -20026,8 +20183,8 @@
    },
    "discovered_at": "2026-12-15T07:51:32-05:00",
    "updated_at": "2026-12-15T07:51:32-05:00",
-   "last_verified": "2026-12-19T09:19:58-05:00",
-   "last_seen": "2026-12-20T07:33:12-05:00",
+   "last_verified": "2026-12-21T10:41:26-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [],
    "priority": {
     "score": 68,
@@ -20346,7 +20503,7 @@
    "discovered_at": "2026-12-16T02:04:23-05:00",
    "updated_at": "2026-12-16T02:04:23-05:00",
    "last_verified": "2026-12-19T13:37:44-05:00",
-   "last_seen": "2026-12-20T07:33:12-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [],
    "priority": {
     "score": 68,
@@ -20825,7 +20982,7 @@
    "discovered_at": "2026-11-21T15:41:35-05:00",
    "updated_at": "2026-11-21T15:41:35-05:00",
    "last_verified": "2026-12-20T18:44:45-05:00",
-   "last_seen": "2026-12-20T07:33:12-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [
     {
      "at": "2026-11-24T10:01:32-05:00",
@@ -21414,7 +21571,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-19T13:37:21-05:00",
+    "checked_at": "2026-12-21T10:41:42-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -21449,8 +21606,8 @@
    },
    "discovered_at": "2026-12-17T20:35:27-05:00",
    "updated_at": "2026-12-17T20:35:27-05:00",
-   "last_verified": "2026-12-19T13:37:21-05:00",
-   "last_seen": "2026-12-21T00:53:54-05:00",
+   "last_verified": "2026-12-21T10:41:42-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [],
    "priority": {
     "score": 67,
@@ -21564,7 +21721,7 @@
      "El enlace respondió correctamente en la última verificación.",
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-19T13:37:17-05:00",
+    "checked_at": "2026-12-21T10:41:39-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -21599,7 +21756,7 @@
    },
    "discovered_at": "2026-11-18T16:18:52-05:00",
    "updated_at": "2026-11-18T16:18:52-05:00",
-   "last_verified": "2026-12-19T13:37:17-05:00",
+   "last_verified": "2026-12-21T10:41:39-05:00",
    "last_seen": "2026-12-21T00:53:54-05:00",
    "history": [],
    "priority": {
@@ -22690,7 +22847,7 @@
    "discovered_at": "2026-12-20T18:44:41-05:00",
    "updated_at": "2026-12-20T18:44:41-05:00",
    "last_verified": "2026-12-20T18:44:41-05:00",
-   "last_seen": "2026-12-21T00:53:54-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [],
    "priority": {
     "score": 66,
@@ -23005,7 +23162,7 @@
    "discovered_at": "2026-12-20T07:33:20-05:00",
    "updated_at": "2026-12-20T07:33:20-05:00",
    "last_verified": "2026-12-20T07:33:20-05:00",
-   "last_seen": "2026-12-20T07:33:20-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [],
    "priority": {
     "score": 66,
@@ -23665,7 +23822,7 @@
    "discovered_at": "2026-12-21T00:53:58-05:00",
    "updated_at": "2026-12-21T00:53:58-05:00",
    "last_verified": "2026-12-21T00:53:58-05:00",
-   "last_seen": "2026-12-21T00:53:58-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [],
    "priority": {
     "score": 65,
@@ -24789,7 +24946,7 @@
    "discovered_at": "2026-12-17T11:43:57-05:00",
    "updated_at": "2026-12-17T11:43:57-05:00",
    "last_verified": "2026-12-20T18:44:52-05:00",
-   "last_seen": "2026-12-20T07:33:12-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [],
    "priority": {
     "score": 64,
@@ -25411,7 +25568,7 @@
    "discovered_at": "2026-12-20T13:36:15-05:00",
    "updated_at": "2026-12-20T13:36:15-05:00",
    "last_verified": "2026-12-20T13:36:15-05:00",
-   "last_seen": "2026-12-21T00:53:54-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [],
    "priority": {
     "score": 63,
@@ -25688,7 +25845,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-19T13:37:18-05:00",
+    "checked_at": "2026-12-21T10:41:40-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -25723,7 +25880,7 @@
    },
    "discovered_at": "2026-12-08T00:11:12-05:00",
    "updated_at": "2026-12-08T00:11:12-05:00",
-   "last_verified": "2026-12-19T13:37:18-05:00",
+   "last_verified": "2026-12-21T10:41:40-05:00",
    "last_seen": "2026-12-08T00:11:12-05:00",
    "history": [],
    "priority": {
@@ -27138,7 +27295,7 @@
    "discovered_at": "2026-12-20T07:33:14-05:00",
    "updated_at": "2026-12-20T07:33:14-05:00",
    "last_verified": "2026-12-20T07:33:14-05:00",
-   "last_seen": "2026-12-21T00:53:54-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [],
    "priority": {
     "score": 62,
@@ -27403,7 +27560,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-19T09:19:50-05:00",
+    "checked_at": "2026-12-21T10:41:18-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -27438,7 +27595,7 @@
    },
    "discovered_at": "2026-11-25T16:50:26-05:00",
    "updated_at": "2026-11-25T16:50:26-05:00",
-   "last_verified": "2026-12-19T09:19:50-05:00",
+   "last_verified": "2026-12-21T10:41:18-05:00",
    "last_seen": "2026-11-25T16:50:26-05:00",
    "history": [
     {
@@ -27757,7 +27914,7 @@
    "discovered_at": "2026-12-17T11:43:58-05:00",
    "updated_at": "2026-12-17T11:43:58-05:00",
    "last_verified": "2026-12-20T18:44:55-05:00",
-   "last_seen": "2026-12-20T13:36:15-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [],
    "priority": {
     "score": 61,
@@ -29158,7 +29315,7 @@
    "discovered_at": "2026-11-18T16:18:58-05:00",
    "updated_at": "2026-12-04T20:06:29-05:00",
    "last_verified": "2026-12-20T07:33:44-05:00",
-   "last_seen": "2026-12-21T00:53:54-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [
     {
      "at": "2026-12-04T20:06:29-05:00",
@@ -30229,7 +30386,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-19T09:19:53-05:00",
+    "checked_at": "2026-12-21T10:41:21-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -30264,8 +30421,8 @@
    },
    "discovered_at": "2026-12-15T07:51:27-05:00",
    "updated_at": "2026-12-15T07:51:27-05:00",
-   "last_verified": "2026-12-19T09:19:53-05:00",
-   "last_seen": "2026-12-20T13:36:15-05:00",
+   "last_verified": "2026-12-21T10:41:21-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [],
    "priority": {
     "score": 58,
@@ -30992,7 +31149,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-19T13:37:21-05:00",
+    "checked_at": "2026-12-21T10:41:42-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -31027,7 +31184,7 @@
    },
    "discovered_at": "2026-12-17T20:35:26-05:00",
    "updated_at": "2026-12-17T20:35:26-05:00",
-   "last_verified": "2026-12-19T13:37:21-05:00",
+   "last_verified": "2026-12-21T10:41:42-05:00",
    "last_seen": "2026-12-18T03:29:55-05:00",
    "history": [],
    "priority": {
@@ -31349,7 +31506,7 @@
    "discovered_at": "2026-11-18T16:18:40-05:00",
    "updated_at": "2026-11-18T16:18:40-05:00",
    "last_verified": "2026-12-21T00:54:09-05:00",
-   "last_seen": "2026-12-21T00:53:54-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [],
    "priority": {
     "score": 57,
@@ -31387,6 +31544,161 @@
      },
      "claridad": {
       "points": 3,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_a229766dc3de",
+   "title": "Celebra los 28 años de Maloka Bogotá con el concierto gratuito de Tu Rockcito. ¡Asiste el 15 de diciembre!",
+   "summary": "Disfruta en vivo de Tiburocksito, el espectáculo científico musical de Tu Rockcito, agrupación ganadora y recientemente nominada al Latin Grammy.",
+   "section": "bonos",
+   "category": "eventos_gratis",
+   "tags": [
+    "Ciencia e innovación",
+    "Cultura y estímulos",
+    "Entradas a eventos",
+    "Entretenimiento",
+    "Eventos y entradas gratis"
+   ],
+   "mechanics": [],
+   "kind": "Beneficio",
+   "organizer": {
+    "name": "Alcaldía de Bogotá",
+    "type": "gobierno",
+    "domain": "bogota.gov.co",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_actividad",
+    "label": "Gratis con actividad",
+    "free": true,
+    "certainty": "explicito",
+    "requires_purchase": false,
+    "requires_registration": true,
+    "requires_social": true,
+    "requires_activity": true,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "La fuente lo indica: «entrada gratuita».",
+     "Pide interactuar en redes sociales (seguir, comentar o etiquetar)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "bogota",
+    "cities": [
+     "Bogotá"
+    ]
+   },
+   "requirements": [],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "Dom, 13/12/2026 - 12:37",
+    "start": "2026-12-15",
+    "end": null,
+    "draw": null
+   },
+   "status": "sin_confirmar",
+   "gov": null,
+   "offer": null,
+   "verification": {
+    "status": "pendiente",
+    "reasons": [
+     "El enlace pertenece a un dominio oficial del organizador.",
+     "El enlace respondió correctamente en la última verificación.",
+     "Falta confirmar condiciones en la página oficial."
+    ],
+    "checked_at": "2026-12-21T10:41:11-05:00",
+    "link_ok": true,
+    "official_domain": true,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-gratis-cumpleanos-maloka-bogota-concierto-de-tiburocksito",
+    "participate": "https://docs.google.com/forms/d/e/1FAIpQLSfS6UCDgH9K_KJ7oMar_aa1YG9zrRaKS6KeTa-Lw_qgIju4Nw/closedform",
+    "terms": null,
+    "official": null,
+    "image": "https://bogota.gov.co/sites/default/files/eventos/2026-12/planes-gratis-cumpleanos-maloka-bogota-concierto-de-tiburocksito.png"
+   },
+   "sources": [
+    {
+     "url": "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-gratis-cumpleanos-maloka-bogota-concierto-de-tiburocksito",
+     "name": "Noticias · eventos gratis Bogotá",
+     "type": "news",
+     "seen_at": "2026-12-21T10:41:11-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 0.61,
+    "model": null
+   },
+   "discovered_at": "2026-12-21T10:41:11-05:00",
+   "updated_at": "2026-12-21T10:41:11-05:00",
+   "last_verified": "2026-12-21T10:41:11-05:00",
+   "last_seen": "2026-12-21T10:41:11-05:00",
+   "history": [],
+   "priority": {
+    "score": 57,
+    "level": "media",
+    "breakdown": {
+     "valor": {
+      "points": 9,
+      "max": 25,
+      "note": "valor no publicado"
+     },
+     "gratuidad": {
+      "points": 18,
+      "max": 25,
+      "note": "gratis_actividad"
+     },
+     "facilidad": {
+      "points": 8,
+      "max": 15,
+      "note": "registro, actividad, redes sociales"
+     },
+     "vigencia": {
+      "points": 5,
+      "max": 10,
+      "note": "sin fecha límite publicada"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "bogota"
+     },
+     "credibilidad": {
+      "points": 6,
+      "max": 10,
+      "note": "pendiente"
+     },
+     "claridad": {
+      "points": 1,
       "max": 5,
       "note": "sin términos enlazados"
      }
@@ -31969,7 +32281,7 @@
    "discovered_at": "2026-12-17T11:43:57-05:00",
    "updated_at": "2026-12-17T11:43:57-05:00",
    "last_verified": "2026-12-20T18:44:52-05:00",
-   "last_seen": "2026-12-21T00:53:54-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [],
    "priority": {
     "score": 57,
@@ -32140,7 +32452,7 @@
    "discovered_at": "2026-12-17T11:44:00-05:00",
    "updated_at": "2026-12-17T11:44:00-05:00",
    "last_verified": "2026-12-20T18:44:56-05:00",
-   "last_seen": "2026-12-21T00:53:54-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [],
    "priority": {
     "score": 57,
@@ -32311,7 +32623,7 @@
    "discovered_at": "2026-11-18T16:18:39-05:00",
    "updated_at": "2026-11-18T16:18:39-05:00",
    "last_verified": "2026-12-21T00:54:07-05:00",
-   "last_seen": "2026-12-21T00:53:54-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [],
    "priority": {
     "score": 57,
@@ -34155,7 +34467,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-19T09:19:58-05:00",
+    "checked_at": "2026-12-21T10:41:27-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -34190,8 +34502,8 @@
    },
    "discovered_at": "2026-12-15T07:51:30-05:00",
    "updated_at": "2026-12-15T07:51:30-05:00",
-   "last_verified": "2026-12-19T09:19:58-05:00",
-   "last_seen": "2026-12-20T07:33:12-05:00",
+   "last_verified": "2026-12-21T10:41:27-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [
     {
      "at": "2026-12-16T02:04:53-05:00",
@@ -34782,7 +35094,7 @@
      "El enlace respondió correctamente en la última verificación.",
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-19T13:37:23-05:00",
+    "checked_at": "2026-12-21T10:41:45-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -34823,8 +35135,8 @@
    },
    "discovered_at": "2026-11-18T16:18:36-05:00",
    "updated_at": "2026-11-28T16:49:59-05:00",
-   "last_verified": "2026-12-19T13:37:23-05:00",
-   "last_seen": "2026-12-21T00:53:54-05:00",
+   "last_verified": "2026-12-21T10:41:45-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [
     {
      "at": "2026-11-28T16:49:59-05:00",
@@ -34991,7 +35303,7 @@
    "discovered_at": "2026-11-18T17:21:48-05:00",
    "updated_at": "2026-11-18T17:21:48-05:00",
    "last_verified": "2026-12-20T07:33:26-05:00",
-   "last_seen": "2026-12-21T00:53:54-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [],
    "priority": {
     "score": 55,
@@ -35312,7 +35624,7 @@
    "discovered_at": "2026-11-18T16:18:38-05:00",
    "updated_at": "2026-11-18T16:18:38-05:00",
    "last_verified": "2026-12-21T00:54:05-05:00",
-   "last_seen": "2026-12-21T00:53:54-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [],
    "priority": {
     "score": 55,
@@ -35445,7 +35757,7 @@
      "El enlace respondió correctamente en la última verificación.",
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-19T09:19:50-05:00",
+    "checked_at": "2026-12-21T10:41:18-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -35480,8 +35792,8 @@
    },
    "discovered_at": "2026-12-15T07:51:23-05:00",
    "updated_at": "2026-12-15T07:51:23-05:00",
-   "last_verified": "2026-12-19T09:19:50-05:00",
-   "last_seen": "2026-12-21T00:53:54-05:00",
+   "last_verified": "2026-12-21T10:41:18-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [],
    "priority": {
     "score": 54,
@@ -35769,7 +36081,7 @@
      "El enlace respondió correctamente en la última verificación.",
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-19T09:20:06-05:00",
+    "checked_at": "2026-12-21T10:41:30-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -35810,8 +36122,8 @@
    },
    "discovered_at": "2026-11-18T16:18:44-05:00",
    "updated_at": "2026-11-18T16:18:44-05:00",
-   "last_verified": "2026-12-19T09:20:06-05:00",
-   "last_seen": "2026-12-20T18:44:41-05:00",
+   "last_verified": "2026-12-21T10:41:30-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [],
    "priority": {
     "score": 54,
@@ -36411,7 +36723,7 @@
      "El enlace respondió correctamente en la última verificación.",
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-19T09:19:51-05:00",
+    "checked_at": "2026-12-21T10:41:20-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -36446,7 +36758,7 @@
    },
    "discovered_at": "2026-12-15T07:51:24-05:00",
    "updated_at": "2026-12-15T07:51:24-05:00",
-   "last_verified": "2026-12-19T09:19:51-05:00",
+   "last_verified": "2026-12-21T10:41:20-05:00",
    "last_seen": "2026-12-17T03:35:44-05:00",
    "history": [],
    "priority": {
@@ -36612,7 +36924,7 @@
    "discovered_at": "2026-11-18T16:18:37-05:00",
    "updated_at": "2026-11-18T16:18:37-05:00",
    "last_verified": "2026-12-21T00:54:04-05:00",
-   "last_seen": "2026-12-21T00:53:54-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [],
    "priority": {
     "score": 53,
@@ -36739,7 +37051,7 @@
      "El enlace respondió correctamente en la última verificación.",
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-19T09:19:52-05:00",
+    "checked_at": "2026-12-21T10:41:21-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -36780,7 +37092,7 @@
    },
    "discovered_at": "2026-12-09T16:20:57-05:00",
    "updated_at": "2026-12-15T07:51:25-05:00",
-   "last_verified": "2026-12-19T09:19:52-05:00",
+   "last_verified": "2026-12-21T10:41:21-05:00",
    "last_seen": "2026-12-21T00:53:54-05:00",
    "history": [
     {
@@ -37538,7 +37850,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-19T09:19:55-05:00",
+    "checked_at": "2026-12-21T10:41:23-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -37573,8 +37885,8 @@
    },
    "discovered_at": "2026-12-15T07:51:28-05:00",
    "updated_at": "2026-12-15T07:51:28-05:00",
-   "last_verified": "2026-12-19T09:19:55-05:00",
-   "last_seen": "2026-12-21T00:53:54-05:00",
+   "last_verified": "2026-12-21T10:41:23-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [],
    "priority": {
     "score": 51,
@@ -37883,7 +38195,7 @@
    "discovered_at": "2026-11-18T16:19:11-05:00",
    "updated_at": "2026-12-08T23:54:37-05:00",
    "last_verified": "2026-12-21T00:54:17-05:00",
-   "last_seen": "2026-12-20T13:36:15-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [
     {
      "at": "2026-12-08T23:54:37-05:00",
@@ -38035,7 +38347,7 @@
    "discovered_at": "2026-12-16T02:04:21-05:00",
    "updated_at": "2026-12-16T02:04:21-05:00",
    "last_verified": "2026-12-19T13:37:41-05:00",
-   "last_seen": "2026-12-21T00:53:54-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [],
    "priority": {
     "score": 51,
@@ -38322,7 +38634,7 @@
    "discovered_at": "2026-12-19T03:05:08-05:00",
    "updated_at": "2026-12-19T03:05:08-05:00",
    "last_verified": "2026-12-20T18:44:54-05:00",
-   "last_seen": "2026-12-20T07:33:12-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [],
    "priority": {
     "score": 51,
@@ -38673,6 +38985,170 @@
      },
      "claridad": {
       "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_6faa53a0980e",
+   "title": "Se me AWOO el ojo",
+   "summary": "¡Cuéntanos cuál fue el AWOO que más te marcó este año y gana un kit Richy x Nequi! Comenta en nuestra publicación de Instagram.",
+   "section": "concursos",
+   "category": "dinero",
+   "tags": [],
+   "mechanics": [
+    "creativo",
+    "redes"
+   ],
+   "kind": "Concurso",
+   "organizer": {
+    "name": "Nequi",
+    "type": "billetera",
+    "domain": "nequi.com.co",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": 1000000,
+    "value_text": "$1.000.000",
+    "value_source": "pagina_oficial",
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "requiere_compra",
+    "label": "Requiere compra",
+    "free": false,
+    "certainty": "explicito",
+    "requires_purchase": true,
+    "requires_registration": false,
+    "requires_social": true,
+    "requires_activity": true,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": "$200.000",
+    "notes": [
+     "La fuente indica condición de compra: «por cada $».",
+     "Monto mínimo mencionado: $200.000."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": 18,
+    "age_text": "mayores de 18 años",
+    "coverage": "nacional",
+    "cities": [
+     "Medellín"
+    ]
+   },
+   "requirements": [
+    "¿Cómo participar? Debes ser mayor de 18 años y tener tu cuenta de ahorros o depósito de bajo monto en Nequi activa.",
+    "Podrán participar en la Campaña las personas que cumplan con los siguientes requisitos, además de cualquier otro(s) establecido(s) en estos TyC (en adelante, los “Participantes”).",
+    "Ser mayores de 18 años y contar con capacidad legal para participar en la Campaña.",
+    "Tener una cuenta de ahorros o depósito de bajo monto en Nequi activo durante la Vigencia de la Campaña.",
+    "El Organizador verificará este requisito al momento de seleccionar a los Finalistas;",
+    "(Este es exclusivo para el primer puesto) Kit Tipo 2 – Segundo puesto (quince [15] ganadores):"
+   ],
+   "documents": [],
+   "steps": [
+    "Debes ser mayor de 18 años y tener tu cuenta de ahorros o depósito de bajo monto en Nequi activa.",
+    "Seguir la cuenta de Nequi en Instagram (@nequi_).",
+    "Responder en los comentarios con el gasto, compra o inversión que más te marcó en 2026."
+   ],
+   "steps_source": "pagina_oficial",
+   "dates": {
+    "published": null,
+    "start": "2026-01-01",
+    "end": "2026-12-24",
+    "draw": null
+   },
+   "status": "activa",
+   "gov": null,
+   "offer": null,
+   "verification": {
+    "status": "pendiente",
+    "reasons": [
+     "El enlace pertenece a un dominio oficial del organizador.",
+     "Proviene de una fuente oficial configurada.",
+     "El enlace respondió correctamente en la última verificación.",
+     "Falta confirmar condiciones en la página oficial."
+    ],
+    "checked_at": "2026-12-21T10:41:10-05:00",
+    "link_ok": true,
+    "official_domain": true,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.nequi.com.co/promociones/se-me-awoo-el-ojo",
+    "participate": "https://www.nequi.com.co/promociones/se-me-awoo-el-ojo",
+    "terms": null,
+    "official": null,
+    "image": "https://cdn.prod.website-files.com/632b322905e108a14151cbdc/6b293acd42e6fe0d78837a9e_1176-Banner-merch-promo-AWOO%20(2).jpg"
+   },
+   "sources": [
+    {
+     "url": "https://www.nequi.com.co/promociones/se-me-awoo-el-ojo",
+     "name": "Nequi · promociones (oficial)",
+     "type": "official",
+     "seen_at": "2026-12-21T10:41:10-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2026-12-21T10:41:10-05:00",
+   "updated_at": "2026-12-21T10:41:10-05:00",
+   "last_verified": "2026-12-21T10:41:10-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
+   "history": [],
+   "priority": {
+    "score": 51,
+    "level": "media",
+    "breakdown": {
+     "valor": {
+      "points": 12,
+      "max": 25,
+      "note": "valor publicado 1.000.000 COP"
+     },
+     "gratuidad": {
+      "points": 4,
+      "max": 25,
+      "note": "requiere_compra"
+     },
+     "facilidad": {
+      "points": 7,
+      "max": 15,
+      "note": "actividad, redes sociales"
+     },
+     "vigencia": {
+      "points": 9,
+      "max": 10,
+      "note": "vence en 3 día(s): revisar ya"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "nacional"
+     },
+     "credibilidad": {
+      "points": 6,
+      "max": 10,
+      "note": "pendiente"
+     },
+     "claridad": {
+      "points": 3,
       "max": 5,
       "note": "sin términos enlazados"
      }
@@ -39188,7 +39664,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-19T09:19:54-05:00",
+    "checked_at": "2026-12-21T10:41:23-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -39223,7 +39699,7 @@
    },
    "discovered_at": "2026-12-15T07:51:27-05:00",
    "updated_at": "2026-12-15T07:51:27-05:00",
-   "last_verified": "2026-12-19T09:19:54-05:00",
+   "last_verified": "2026-12-21T10:41:23-05:00",
    "last_seen": "2026-12-15T07:51:27-05:00",
    "history": [],
    "priority": {
@@ -40097,6 +40573,355 @@
    }
   },
   {
+   "id": "op_34db6b50af59",
+   "title": "Black Friday 2026 ya mueve el turismo en Colombia con descuentos de hasta el 75 por ciento en viajes: ¿cómo aprovechar las promociones?",
+   "summary": "Las promociones de vuelos, paquetes turísticos, hoteles y asistencia al viajero comenzaron antes del 27 de noviembre.",
+   "section": "ofertas",
+   "category": "of_eventos_comerciales",
+   "tags": [
+    "Hogar",
+    "Temporadas (Black Friday, Día sin IVA…)",
+    "Viajes"
+   ],
+   "mechanics": [],
+   "kind": "Oferta",
+   "organizer": {
+    "name": "Organizador no identificado",
+    "type": "desconocido",
+    "domain": null,
+    "known": false
+   },
+   "prize": {
+    "description": null,
+    "value_cop": 3000000,
+    "value_text": "$3 millones",
+    "value_source": "noticia",
+    "winners": 100,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "requiere_compra",
+    "label": "Requiere compra",
+    "free": false,
+    "certainty": "explicito",
+    "requires_purchase": true,
+    "requires_registration": true,
+    "requires_social": true,
+    "requires_activity": true,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "La fuente indica condición de compra: «2x1»."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "bogota",
+    "cities": [
+     "Bogotá",
+     "Cartagena"
+    ]
+   },
+   "requirements": [
+    "Además, los participantes deberán incorporar una clave que la organización revelará durante la maratón.",
+    "aficionado, dirigida a quienes disfrutan del cortometraje sin importar su trayectoria, y profesional, para estudiantes de programas audiovisuales y personas que trabajan en el sector.",
+    "Esta distinción está reservada para residentes en Bogotá.",
+    "Las condiciones completas, los requisitos y el procedimiento de inscripción se pueden consultar en las bases oficiales de IMAGINATÓN 2026 ."
+   ],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-11-23T09:16:47-05:00",
+    "start": "2026-10-11",
+    "end": "2027-12-31",
+    "draw": null
+   },
+   "status": "activa",
+   "gov": {
+    "program_status": "cerrada",
+    "entity": "Organizador no identificado"
+   },
+   "offer": {
+    "discount_pct": null,
+    "original_price": null,
+    "promo_price": null,
+    "code": null,
+    "pct_verified": false
+   },
+   "verification": {
+    "status": "pendiente",
+    "reasons": [
+     "Organizador no identificado con certeza."
+    ],
+    "checked_at": "2026-12-21T10:41:12-05:00",
+    "link_ok": null,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.eltiempo.com/vida/tendencias/black-friday-2026-ya-mueve-el-turismo-en-colombia-con-descuentos-de-hasta-el-75-por-ciento-en-viajes-como-aprovechar-las-promociones-3603335",
+    "participate": "https://www.eltiempo.com/zona-usuario/boletines",
+    "terms": null,
+    "official": null,
+    "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/11/20/6b009926578ce.r_d.281-323-0.jpeg"
+   },
+   "sources": [
+    {
+     "url": "https://www.eltiempo.com/cultura/cine-y-tv/imaginaton-2026-asi-puede-participar-en-la-maraton-de-cortos-de-bogoshorts-que-entrega-camara-y-premios-en-efectivo-3594899",
+     "name": "Noticias · así puede participar sorteo",
+     "type": "news",
+     "seen_at": "2026-11-29T16:51:06-05:00"
+    },
+    {
+     "url": "https://www.eltiempo.com/colombia/barranquilla/video-robo-en-tienda-de-celulares-en-el-norte-de-barranquilla-quedo-grabado-por-gafas-y-camaras-de-seguridad-tres-jovenes-armados-participaron-3606157",
+     "name": "El Tiempo (feed)",
+     "type": "news",
+     "seen_at": "2026-12-02T00:56:35-05:00"
+    },
+    {
+     "url": "https://www.eltiempo.com/colombia/otras-ciudades/los-coches-electricos-de-cartagena-ganan-premio-internacional-de-turismo-sostenible-entre-78-ciudades-del-mundo-postuladas-3606941",
+     "name": "El Tiempo (feed)",
+     "type": "news",
+     "seen_at": "2026-12-04T12:08:42-05:00"
+    },
+    {
+     "url": "https://www.eltiempo.com/vida/educacion/estas-universidades-de-bogota-ofrecen-becas-de-hasta-el-100-conozca-los-requisitos-y-como-aplicar-3606323",
+     "name": "Noticias · becas Bogotá",
+     "type": "news",
+     "seen_at": "2026-12-04T12:08:43-05:00"
+    },
+    {
+     "url": "https://www.eltiempo.com/bogota/que-hacer-este-fin-de-semana-en-bogota-conciertos-planes-gratuitos-y-recorridos-navidenos-para-disfrutar-la-ciudad-3608861",
+     "name": "Noticias · eventos gratis Bogotá",
+     "type": "news",
+     "seen_at": "2026-12-12T09:58:05-05:00"
+    },
+    {
+     "url": "https://www.eltiempo.com/cultura/gente/los-regalos-de-navidad-llegan-con-descuentos-de-hasta-el-70-en-jugueteria-3610360",
+     "name": "Noticias · grandes descuentos",
+     "type": "news",
+     "seen_at": "2026-12-18T11:22:31-05:00"
+    },
+    {
+     "url": "https://www.eltiempo.com/vida/tendencias/black-friday-2026-ya-mueve-el-turismo-en-colombia-con-descuentos-de-hasta-el-75-por-ciento-en-viajes-como-aprovechar-las-promociones-3603335",
+     "name": "Noticias · Black Friday Colombia",
+     "type": "news",
+     "seen_at": "2026-12-21T10:41:12-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2026-11-29T16:51:06-05:00",
+   "updated_at": "2026-12-21T10:41:12-05:00",
+   "last_verified": "2026-12-21T10:41:12-05:00",
+   "last_seen": "2026-12-21T10:41:12-05:00",
+   "history": [
+    {
+     "at": "2026-12-02T00:56:35-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "activa",
+     "to": "sin_confirmar"
+    },
+    {
+     "at": "2026-12-02T00:56:35-05:00",
+     "field": "verification.status",
+     "label": "Verificación",
+     "from": "pendiente",
+     "to": "no_verificable"
+    },
+    {
+     "at": "2026-12-03T02:42:57-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "sin_confirmar",
+     "to": "vencida"
+    },
+    {
+     "at": "2026-12-04T12:08:42-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "vencida",
+     "to": "sin_confirmar"
+    },
+    {
+     "at": "2026-12-04T12:08:42-05:00",
+     "field": "verification.status",
+     "label": "Verificación",
+     "from": "vencida",
+     "to": "no_verificable"
+    },
+    {
+     "at": "2026-12-04T12:08:43-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "sin_confirmar",
+     "to": "activa"
+    },
+    {
+     "at": "2026-12-04T12:08:43-05:00",
+     "field": "cost.type",
+     "label": "Costo",
+     "from": "desconocido",
+     "to": "requiere_condiciones"
+    },
+    {
+     "at": "2026-12-04T12:09:22-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "activa",
+     "to": "vencida"
+    },
+    {
+     "at": "2026-12-12T09:58:05-05:00",
+     "field": "dates.end",
+     "label": "Fecha de finalización",
+     "from": "2026-12-02",
+     "to": "2026-12-17"
+    },
+    {
+     "at": "2026-12-12T09:58:05-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "vencida",
+     "to": "activa"
+    },
+    {
+     "at": "2026-12-12T09:58:05-05:00",
+     "field": "verification.status",
+     "label": "Verificación",
+     "from": "vencida",
+     "to": "pendiente"
+    },
+    {
+     "at": "2026-12-12T09:58:05-05:00",
+     "field": "cost.type",
+     "label": "Costo",
+     "from": "requiere_condiciones",
+     "to": "desconocido"
+    },
+    {
+     "at": "2026-12-18T03:31:46-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "activa",
+     "to": "vencida"
+    },
+    {
+     "at": "2026-12-18T11:22:31-05:00",
+     "field": "dates.end",
+     "label": "Fecha de finalización",
+     "from": "2026-12-17",
+     "to": "2026-12-24"
+    },
+    {
+     "at": "2026-12-18T11:22:31-05:00",
+     "field": "dates.start",
+     "label": "Fecha de inicio",
+     "from": null,
+     "to": "2026-12-24"
+    },
+    {
+     "at": "2026-12-18T11:22:31-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "vencida",
+     "to": "proxima"
+    },
+    {
+     "at": "2026-12-18T11:22:31-05:00",
+     "field": "verification.status",
+     "label": "Verificación",
+     "from": "vencida",
+     "to": "pendiente"
+    },
+    {
+     "at": "2026-12-18T11:22:31-05:00",
+     "field": "cost.type",
+     "label": "Costo",
+     "from": "desconocido",
+     "to": "requiere_compra"
+    },
+    {
+     "at": "2026-12-21T10:41:12-05:00",
+     "field": "dates.end",
+     "label": "Fecha de finalización",
+     "from": "2026-12-24",
+     "to": "2027-12-31"
+    },
+    {
+     "at": "2026-12-21T10:41:12-05:00",
+     "field": "dates.start",
+     "label": "Fecha de inicio",
+     "from": "2026-12-24",
+     "to": "2026-10-11"
+    },
+    {
+     "at": "2026-12-21T10:41:12-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "proxima",
+     "to": "activa"
+    }
+   ],
+   "priority": {
+    "score": 48,
+    "level": "media",
+    "breakdown": {
+     "valor": {
+      "points": 13,
+      "max": 25,
+      "note": "valor publicado 3.000.000 COP"
+     },
+     "gratuidad": {
+      "points": 4,
+      "max": 25,
+      "note": "requiere_compra"
+     },
+     "facilidad": {
+      "points": 6,
+      "max": 15,
+      "note": "registro, actividad, redes sociales"
+     },
+     "vigencia": {
+      "points": 8,
+      "max": 10,
+      "note": "vigente (375 días restantes)"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "bogota"
+     },
+     "credibilidad": {
+      "points": 6,
+      "max": 10,
+      "note": "pendiente"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
    "id": "op_05a80977bd2f",
    "title": "Cartagena tiene una pista de patinaje gratis hasta el 10 de enero: dónde queda y el turno que debe pedir antes",
    "summary": "En Cartagena llega una pista de patinaje sobre hielo con horarios y requisitos para entrar gratis; además ya hay planes para la fiesta de San Silvestre.",
@@ -40344,7 +41169,7 @@
    "discovered_at": "2026-12-16T14:02:39-05:00",
    "updated_at": "2026-12-16T14:02:39-05:00",
    "last_verified": "2026-12-19T18:12:33-05:00",
-   "last_seen": "2026-12-21T00:53:54-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [],
    "priority": {
     "score": 47,
@@ -41815,7 +42640,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-19T09:19:56-05:00",
+    "checked_at": "2026-12-21T10:41:25-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -41850,7 +42675,7 @@
    },
    "discovered_at": "2026-12-15T07:51:28-05:00",
    "updated_at": "2026-12-15T07:51:28-05:00",
-   "last_verified": "2026-12-19T09:19:56-05:00",
+   "last_verified": "2026-12-21T10:41:25-05:00",
    "last_seen": "2026-12-15T07:51:28-05:00",
    "history": [],
    "priority": {
@@ -42907,7 +43732,7 @@
    "discovered_at": "2026-12-06T08:42:00-05:00",
    "updated_at": "2026-12-06T08:42:00-05:00",
    "last_verified": "2026-12-20T00:16:13-05:00",
-   "last_seen": "2026-12-20T07:33:12-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [
     {
      "at": "2026-12-06T08:42:00-05:00",
@@ -43048,7 +43873,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-19T09:20:05-05:00",
+    "checked_at": "2026-12-21T10:41:29-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -43083,7 +43908,7 @@
    },
    "discovered_at": "2026-11-25T16:50:26-05:00",
    "updated_at": "2026-11-25T16:50:26-05:00",
-   "last_verified": "2026-12-19T09:20:05-05:00",
+   "last_verified": "2026-12-21T10:41:29-05:00",
    "last_seen": "2026-11-25T23:15:19-05:00",
    "history": [],
    "priority": {
@@ -43196,7 +44021,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-19T13:37:21-05:00",
+    "checked_at": "2026-12-21T10:41:43-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -43231,7 +44056,7 @@
    },
    "discovered_at": "2026-12-08T00:11:12-05:00",
    "updated_at": "2026-12-08T00:11:12-05:00",
-   "last_verified": "2026-12-19T13:37:21-05:00",
+   "last_verified": "2026-12-21T10:41:43-05:00",
    "last_seen": "2026-12-13T01:31:55-05:00",
    "history": [],
    "priority": {
@@ -43386,7 +44211,7 @@
    "discovered_at": "2026-12-16T02:04:22-05:00",
    "updated_at": "2026-12-16T02:04:22-05:00",
    "last_verified": "2026-12-19T13:37:42-05:00",
-   "last_seen": "2026-12-20T07:33:12-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [],
    "priority": {
     "score": 44,
@@ -44666,7 +45491,7 @@
    "discovered_at": "2026-12-19T03:05:08-05:00",
    "updated_at": "2026-12-19T03:05:08-05:00",
    "last_verified": "2026-12-20T18:44:55-05:00",
-   "last_seen": "2026-12-20T07:33:12-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [],
    "priority": {
     "score": 42,
@@ -44696,327 +45521,6 @@
       "points": 10,
       "max": 10,
       "note": "nacional"
-     },
-     "credibilidad": {
-      "points": 6,
-      "max": 10,
-      "note": "pendiente"
-     },
-     "claridad": {
-      "points": 1,
-      "max": 5,
-      "note": "sin términos enlazados"
-     }
-    }
-   }
-  },
-  {
-   "id": "op_34db6b50af59",
-   "title": "Los regalos de Navidad llegan con descuentos de hasta el 70% en juguetería",
-   "summary": "Juguetes, juegos de mesa y artículos de diferentes categorías tendrán descuentos.",
-   "section": "ofertas",
-   "category": "of_supermercados",
-   "tags": [
-    "Cultura y estímulos",
-    "Entradas a eventos",
-    "Entretenimiento",
-    "Experiencias y visitas"
-   ],
-   "mechanics": [],
-   "kind": "Oferta",
-   "organizer": {
-    "name": "Organizador no identificado",
-    "type": "desconocido",
-    "domain": null,
-    "known": false
-   },
-   "prize": {
-    "description": null,
-    "value_cop": 3000000,
-    "value_text": "$3 millones",
-    "value_source": "noticia",
-    "winners": 100,
-    "odds_text": null
-   },
-   "cost": {
-    "type": "requiere_compra",
-    "label": "Requiere compra",
-    "free": false,
-    "certainty": "explicito",
-    "requires_purchase": true,
-    "requires_registration": true,
-    "requires_social": true,
-    "requires_activity": true,
-    "requires_subscription": false,
-    "requires_deposit": false,
-    "purchase_threshold_text": "$29.900",
-    "notes": [
-     "La fuente indica condición de compra: «descuentos de hasta el 70%».",
-     "Monto mínimo mencionado: $29.900."
-    ]
-   },
-   "eligibility": {
-    "who": null,
-    "min_age": null,
-    "age_text": null,
-    "coverage": "desconocida",
-    "cities": []
-   },
-   "requirements": [
-    "Además, los participantes deberán incorporar una clave que la organización revelará durante la maratón.",
-    "aficionado, dirigida a quienes disfrutan del cortometraje sin importar su trayectoria, y profesional, para estudiantes de programas audiovisuales y personas que trabajan en el sector.",
-    "Esta distinción está reservada para residentes en Bogotá.",
-    "Las condiciones completas, los requisitos y el procedimiento de inscripción se pueden consultar en las bases oficiales de IMAGINATÓN 2026 ."
-   ],
-   "documents": [],
-   "steps": [],
-   "steps_source": null,
-   "dates": {
-    "published": "2026-12-18T10:36:14-05:00",
-    "start": "2026-12-24",
-    "end": "2026-12-24",
-    "draw": null
-   },
-   "status": "proxima",
-   "gov": {
-    "program_status": "cerrada",
-    "entity": "Organizador no identificado"
-   },
-   "offer": {
-    "discount_pct": null,
-    "original_price": null,
-    "promo_price": null,
-    "code": null,
-    "pct_verified": false
-   },
-   "verification": {
-    "status": "pendiente",
-    "reasons": [
-     "Organizador no identificado con certeza."
-    ],
-    "checked_at": "2026-12-20T00:16:15-05:00",
-    "link_ok": null,
-    "official_domain": false,
-    "terms_found": false,
-    "link_failures": 0
-   },
-   "risk": {
-    "level": "bajo",
-    "flags": [],
-    "sensitive_data_warning": false
-   },
-   "urls": {
-    "source": "https://www.eltiempo.com/cultura/gente/los-regalos-de-navidad-llegan-con-descuentos-de-hasta-el-70-en-jugueteria-3610360",
-    "participate": "https://www.eltiempo.com/zona-usuario/boletines",
-    "terms": null,
-    "official": null,
-    "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2025/12/10/6939c32b84e69.png"
-   },
-   "sources": [
-    {
-     "url": "https://www.eltiempo.com/cultura/cine-y-tv/imaginaton-2026-asi-puede-participar-en-la-maraton-de-cortos-de-bogoshorts-que-entrega-camara-y-premios-en-efectivo-3594899",
-     "name": "Noticias · así puede participar sorteo",
-     "type": "news",
-     "seen_at": "2026-11-29T16:51:06-05:00"
-    },
-    {
-     "url": "https://www.eltiempo.com/colombia/barranquilla/video-robo-en-tienda-de-celulares-en-el-norte-de-barranquilla-quedo-grabado-por-gafas-y-camaras-de-seguridad-tres-jovenes-armados-participaron-3606157",
-     "name": "El Tiempo (feed)",
-     "type": "news",
-     "seen_at": "2026-12-02T00:56:35-05:00"
-    },
-    {
-     "url": "https://www.eltiempo.com/colombia/otras-ciudades/los-coches-electricos-de-cartagena-ganan-premio-internacional-de-turismo-sostenible-entre-78-ciudades-del-mundo-postuladas-3606941",
-     "name": "El Tiempo (feed)",
-     "type": "news",
-     "seen_at": "2026-12-04T12:08:42-05:00"
-    },
-    {
-     "url": "https://www.eltiempo.com/vida/educacion/estas-universidades-de-bogota-ofrecen-becas-de-hasta-el-100-conozca-los-requisitos-y-como-aplicar-3606323",
-     "name": "Noticias · becas Bogotá",
-     "type": "news",
-     "seen_at": "2026-12-04T12:08:43-05:00"
-    },
-    {
-     "url": "https://www.eltiempo.com/bogota/que-hacer-este-fin-de-semana-en-bogota-conciertos-planes-gratuitos-y-recorridos-navidenos-para-disfrutar-la-ciudad-3608861",
-     "name": "Noticias · eventos gratis Bogotá",
-     "type": "news",
-     "seen_at": "2026-12-12T09:58:05-05:00"
-    },
-    {
-     "url": "https://www.eltiempo.com/cultura/gente/los-regalos-de-navidad-llegan-con-descuentos-de-hasta-el-70-en-jugueteria-3610360",
-     "name": "Noticias · grandes descuentos",
-     "type": "news",
-     "seen_at": "2026-12-18T11:22:31-05:00"
-    }
-   ],
-   "language": "es",
-   "translated": false,
-   "extraction": {
-    "method": "heuristica",
-    "relevance": 1.0,
-    "model": null
-   },
-   "discovered_at": "2026-11-29T16:51:06-05:00",
-   "updated_at": "2026-12-18T11:22:31-05:00",
-   "last_verified": "2026-12-20T00:16:15-05:00",
-   "last_seen": "2026-12-20T07:33:12-05:00",
-   "history": [
-    {
-     "at": "2026-12-02T00:56:35-05:00",
-     "field": "status",
-     "label": "Estado",
-     "from": "activa",
-     "to": "sin_confirmar"
-    },
-    {
-     "at": "2026-12-02T00:56:35-05:00",
-     "field": "verification.status",
-     "label": "Verificación",
-     "from": "pendiente",
-     "to": "no_verificable"
-    },
-    {
-     "at": "2026-12-03T02:42:57-05:00",
-     "field": "status",
-     "label": "Estado",
-     "from": "sin_confirmar",
-     "to": "vencida"
-    },
-    {
-     "at": "2026-12-04T12:08:42-05:00",
-     "field": "status",
-     "label": "Estado",
-     "from": "vencida",
-     "to": "sin_confirmar"
-    },
-    {
-     "at": "2026-12-04T12:08:42-05:00",
-     "field": "verification.status",
-     "label": "Verificación",
-     "from": "vencida",
-     "to": "no_verificable"
-    },
-    {
-     "at": "2026-12-04T12:08:43-05:00",
-     "field": "status",
-     "label": "Estado",
-     "from": "sin_confirmar",
-     "to": "activa"
-    },
-    {
-     "at": "2026-12-04T12:08:43-05:00",
-     "field": "cost.type",
-     "label": "Costo",
-     "from": "desconocido",
-     "to": "requiere_condiciones"
-    },
-    {
-     "at": "2026-12-04T12:09:22-05:00",
-     "field": "status",
-     "label": "Estado",
-     "from": "activa",
-     "to": "vencida"
-    },
-    {
-     "at": "2026-12-12T09:58:05-05:00",
-     "field": "dates.end",
-     "label": "Fecha de finalización",
-     "from": "2026-12-02",
-     "to": "2026-12-17"
-    },
-    {
-     "at": "2026-12-12T09:58:05-05:00",
-     "field": "status",
-     "label": "Estado",
-     "from": "vencida",
-     "to": "activa"
-    },
-    {
-     "at": "2026-12-12T09:58:05-05:00",
-     "field": "verification.status",
-     "label": "Verificación",
-     "from": "vencida",
-     "to": "pendiente"
-    },
-    {
-     "at": "2026-12-12T09:58:05-05:00",
-     "field": "cost.type",
-     "label": "Costo",
-     "from": "requiere_condiciones",
-     "to": "desconocido"
-    },
-    {
-     "at": "2026-12-18T03:31:46-05:00",
-     "field": "status",
-     "label": "Estado",
-     "from": "activa",
-     "to": "vencida"
-    },
-    {
-     "at": "2026-12-18T11:22:31-05:00",
-     "field": "dates.end",
-     "label": "Fecha de finalización",
-     "from": "2026-12-17",
-     "to": "2026-12-24"
-    },
-    {
-     "at": "2026-12-18T11:22:31-05:00",
-     "field": "dates.start",
-     "label": "Fecha de inicio",
-     "from": null,
-     "to": "2026-12-24"
-    },
-    {
-     "at": "2026-12-18T11:22:31-05:00",
-     "field": "status",
-     "label": "Estado",
-     "from": "vencida",
-     "to": "proxima"
-    },
-    {
-     "at": "2026-12-18T11:22:31-05:00",
-     "field": "verification.status",
-     "label": "Verificación",
-     "from": "vencida",
-     "to": "pendiente"
-    },
-    {
-     "at": "2026-12-18T11:22:31-05:00",
-     "field": "cost.type",
-     "label": "Costo",
-     "from": "desconocido",
-     "to": "requiere_compra"
-    }
-   ],
-   "priority": {
-    "score": 42,
-    "level": "baja",
-    "breakdown": {
-     "valor": {
-      "points": 13,
-      "max": 25,
-      "note": "valor publicado 3.000.000 COP"
-     },
-     "gratuidad": {
-      "points": 4,
-      "max": 25,
-      "note": "requiere_compra"
-     },
-     "facilidad": {
-      "points": 6,
-      "max": 15,
-      "note": "registro, actividad, redes sociales"
-     },
-     "vigencia": {
-      "points": 6,
-      "max": 10,
-      "note": "abre próximamente"
-     },
-     "cobertura": {
-      "points": 6,
-      "max": 10,
-      "note": "desconocida"
      },
      "credibilidad": {
       "points": 6,
@@ -45457,7 +45961,7 @@
    "discovered_at": "2026-11-28T16:50:00-05:00",
    "updated_at": "2026-11-28T16:50:00-05:00",
    "last_verified": "2026-12-19T13:37:26-05:00",
-   "last_seen": "2026-12-20T18:44:41-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [],
    "priority": {
     "score": 42,
@@ -48633,7 +49137,7 @@
    "discovered_at": "2026-11-18T16:19:12-05:00",
    "updated_at": "2026-11-18T16:19:12-05:00",
    "last_verified": "2026-12-20T00:16:18-05:00",
-   "last_seen": "2026-12-19T13:37:15-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [],
    "priority": {
     "score": 33,
@@ -48970,7 +49474,7 @@
    "discovered_at": "2026-12-08T00:11:10-05:00",
    "updated_at": "2026-12-08T00:11:10-05:00",
    "last_verified": "2026-12-15T07:51:45-05:00",
-   "last_seen": "2026-12-21T00:53:54-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [
     {
      "at": "2026-12-15T07:51:45-05:00",
@@ -50800,7 +51304,7 @@
    "discovered_at": "2026-12-09T16:20:59-05:00",
    "updated_at": "2026-12-09T16:20:59-05:00",
    "last_verified": "2026-12-13T01:32:22-05:00",
-   "last_seen": "2026-12-21T00:53:54-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [
     {
      "at": "2026-12-16T02:04:53-05:00",
@@ -51135,7 +51639,7 @@
    "discovered_at": "2026-11-20T08:04:54-05:00",
    "updated_at": "2026-11-20T08:04:54-05:00",
    "last_verified": "2026-12-06T16:59:44-05:00",
-   "last_seen": "2026-12-20T07:33:12-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [
     {
      "at": "2026-12-07T10:39:13-05:00",
@@ -51979,7 +52483,7 @@
    "discovered_at": "2026-12-12T09:58:07-05:00",
    "updated_at": "2026-12-12T09:58:07-05:00",
    "last_verified": "2026-12-12T09:58:07-05:00",
-   "last_seen": "2026-12-20T07:33:12-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [
     {
      "at": "2026-12-15T07:52:04-05:00",
@@ -54126,7 +54630,7 @@
    "discovered_at": "2026-11-18T16:19:10-05:00",
    "updated_at": "2026-11-18T16:19:10-05:00",
    "last_verified": "2026-11-26T09:01:15-05:00",
-   "last_seen": "2026-12-20T07:33:12-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [
     {
      "at": "2026-11-26T09:01:27-05:00",
@@ -56451,7 +56955,7 @@
    "discovered_at": "2026-12-02T00:56:36-05:00",
    "updated_at": "2026-12-02T00:56:36-05:00",
    "last_verified": "2026-12-02T00:56:36-05:00",
-   "last_seen": "2026-12-20T07:33:12-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [
     {
      "at": "2026-12-03T02:42:57-05:00",
@@ -56619,7 +57123,7 @@
    "discovered_at": "2026-11-20T08:04:55-05:00",
    "updated_at": "2026-11-20T08:04:55-05:00",
    "last_verified": "2026-12-16T20:30:31-05:00",
-   "last_seen": "2026-12-20T07:33:12-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [
     {
      "at": "2026-12-17T03:36:14-05:00",
@@ -59145,7 +59649,7 @@
    "discovered_at": "2026-12-12T09:58:08-05:00",
    "updated_at": "2026-12-12T09:58:08-05:00",
    "last_verified": "2026-12-12T09:58:08-05:00",
-   "last_seen": "2026-12-20T07:33:12-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [
     {
      "at": "2026-12-13T01:32:33-05:00",
@@ -59625,7 +60129,7 @@
    "discovered_at": "2026-12-12T09:58:04-05:00",
    "updated_at": "2026-12-12T09:58:04-05:00",
    "last_verified": "2026-12-12T09:58:04-05:00",
-   "last_seen": "2026-12-20T07:33:12-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [
     {
      "at": "2026-12-13T01:32:33-05:00",
@@ -61396,7 +61900,7 @@
    "discovered_at": "2026-11-27T21:48:15-05:00",
    "updated_at": "2026-11-27T21:48:15-05:00",
    "last_verified": "2026-12-01T02:02:05-05:00",
-   "last_seen": "2026-12-20T07:33:12-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [
     {
      "at": "2026-12-03T02:42:57-05:00",
@@ -61935,230 +62439,6 @@
    }
   },
   {
-   "id": "op_fb7170b0805d",
-   "title": "Subsidio familiar de cajas de compensación cambiaría en 2027 con nuevo límite salarial",
-   "summary": "La Ley de Rescate Económico propone nuevos requisitos para recibir la cuota monetaria que entregan cajas de compensación.",
-   "section": "estado",
-   "category": "cajas",
-   "tags": [
-    "Cajas de compensación"
-   ],
-   "mechanics": [],
-   "kind": "Programa público",
-   "organizer": {
-    "name": "Organizador no identificado",
-    "type": "desconocido",
-    "domain": null,
-    "known": false
-   },
-   "prize": {
-    "description": null,
-    "value_cop": 73100,
-    "value_text": "$ 73.100",
-    "value_source": "noticia",
-    "winners": null,
-    "odds_text": null
-   },
-   "cost": {
-    "type": "gratis_registro",
-    "label": "Gratis con registro",
-    "free": true,
-    "certainty": "inferido",
-    "requires_purchase": null,
-    "requires_registration": false,
-    "requires_social": false,
-    "requires_activity": false,
-    "requires_subscription": false,
-    "requires_deposit": false,
-    "purchase_threshold_text": null,
-    "notes": [
-     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
-    ]
-   },
-   "eligibility": {
-    "who": null,
-    "min_age": 60,
-    "age_text": "mayores de 60 años",
-    "coverage": "nacional",
-    "cities": []
-   },
-   "requirements": [
-    "Inicio / Economía Subsidio familiar de cajas de compensación cambiaría en 2027 con nuevo límite salarial La Ley de Rescate Económico propone nuevos requisitos para recibir la cuota monetaria que entregan cajas de…",
-    "La iniciativa plantea modificar el artículo 3 de la Ley 789 de 2002, que actualmente establece los requisitos para acceder a este beneficio.",
-    "Actualmente, los trabajadores pueden recibir la cuota monetaria cuando su remuneración mensual no supera cuatro salarios mínimos legales vigentes, siempre que cumplan los demás requisitos establecidos en la legislación.",
-    "Por ejemplo, una persona que gane 1,8 salarios mínimos cumpliría el requisito individual.",
-    "no cumpliría el nuevo requisito individual, aunque su pareja no tenga ingresos.",
-    "¿Cuántas horas deben trabajar para recibir el subsidio familiar? El artículo 33 de la ponencia establece que los trabajadores deberán laborar al menos 96 horas al mes para tener derecho al subsidio familiar en dinero."
-   ],
-   "documents": [],
-   "steps": [
-    "Trabajador que gana 2,5 salarios mínimos: no cumpliría el nuevo requisito individual, aunque su pareja no tenga ingresos.",
-    "Trabajador que gana 1,8 salarios mínimos y su pareja 1,5: superaría el límite conjunto de tres salarios mínimos.",
-    "Trabajador que gana 1,8 salarios mínimos y su pareja no recibe ingresos: cumpliría los dos límites salariales.",
-    "Trabajador que gana dos salarios mínimos y su pareja gana uno: cumpliría exactamente el límite conjunto establecido en la propuesta."
-   ],
-   "steps_source": "fuente_secundaria",
-   "dates": {
-    "published": "2026-12-09T13:18:49-05:00",
-    "start": "2027-01-01",
-    "end": "2026-12-04",
-    "draw": null
-   },
-   "status": "vencida",
-   "gov": {
-    "program_status": "cerrada",
-    "entity": "Organizador no identificado"
-   },
-   "offer": {
-    "discount_pct": null,
-    "original_price": null,
-    "promo_price": null,
-    "code": null,
-    "pct_verified": false
-   },
-   "verification": {
-    "status": "vencida",
-    "reasons": [
-     "Tiene términos y condiciones consultables.",
-     "Organizador no identificado con certeza."
-    ],
-    "checked_at": "2026-12-10T05:32:59-05:00",
-    "link_ok": null,
-    "official_domain": false,
-    "terms_found": true,
-    "link_failures": 0
-   },
-   "risk": {
-    "level": "bajo",
-    "flags": [],
-    "sensitive_data_warning": false
-   },
-   "urls": {
-    "source": "https://www.minuto60.com/economia/nuevo-limite-salarial-para-recibir-subsidio-familiar-2027-cajas-compensacion/20545",
-    "participate": null,
-    "terms": "https://www.minuto60.com/terminos-y-condiciones",
-    "official": null,
-    "image": "https://d33tk5b80rpokn.cloudfront.net/images/subsidio-familiar-cajas-de-compensacion-2027-20261209-131814_20261209_131814_twitter.jpg"
-   },
-   "sources": [
-    {
-     "url": "https://www.minuto60.com/economia/los-mejores-descuentos-black-friday-colombia-tiendas-descuentos/19660",
-     "name": "Noticias · Black Friday Colombia",
-     "type": "news",
-     "seen_at": "2026-11-27T21:48:13-05:00"
-    },
-    {
-     "url": "https://www.minuto60.com/economia/nuevo-limite-salarial-para-recibir-subsidio-familiar-2027-cajas-compensacion/20545",
-     "name": "Noticias · cajas de compensación",
-     "type": "news",
-     "seen_at": "2026-12-10T05:32:59-05:00"
-    }
-   ],
-   "language": "es",
-   "translated": false,
-   "extraction": {
-    "method": "heuristica",
-    "relevance": 1.0,
-    "model": null
-   },
-   "discovered_at": "2026-11-27T21:48:13-05:00",
-   "updated_at": "2026-12-10T05:32:59-05:00",
-   "last_verified": "2026-12-10T05:32:59-05:00",
-   "last_seen": "2026-12-20T07:33:12-05:00",
-   "history": [
-    {
-     "at": "2026-12-05T05:55:10-05:00",
-     "field": "status",
-     "label": "Estado",
-     "from": "activa",
-     "to": "vencida"
-    },
-    {
-     "at": "2026-12-10T05:32:59-05:00",
-     "field": "dates.start",
-     "label": "Fecha de inicio",
-     "from": "2026-11-13",
-     "to": "2027-01-01"
-    },
-    {
-     "at": "2026-12-10T05:32:59-05:00",
-     "field": "status",
-     "label": "Estado",
-     "from": "vencida",
-     "to": "proxima"
-    },
-    {
-     "at": "2026-12-10T05:32:59-05:00",
-     "field": "verification.status",
-     "label": "Verificación",
-     "from": "vencida",
-     "to": "pendiente"
-    },
-    {
-     "at": "2026-12-10T05:32:59-05:00",
-     "field": "prize.value_cop",
-     "label": "Valor",
-     "from": null,
-     "to": 73100
-    },
-    {
-     "at": "2026-12-10T05:32:59-05:00",
-     "field": "cost.type",
-     "label": "Costo",
-     "from": "requiere_compra",
-     "to": "gratis_registro"
-    },
-    {
-     "at": "2026-12-10T05:33:27-05:00",
-     "field": "status",
-     "label": "Estado",
-     "from": "proxima",
-     "to": "vencida"
-    }
-   ],
-   "priority": {
-    "score": 10,
-    "level": "baja",
-    "breakdown": {
-     "valor": {
-      "points": 10,
-      "max": 25,
-      "note": "valor publicado 73.100 COP"
-     },
-     "gratuidad": {
-      "points": 22,
-      "max": 25,
-      "note": "gratis_registro"
-     },
-     "facilidad": {
-      "points": 12,
-      "max": 15,
-      "note": "pocos requisitos"
-     },
-     "vigencia": {
-      "points": 0,
-      "max": 10,
-      "note": "terminada"
-     },
-     "cobertura": {
-      "points": 10,
-      "max": 10,
-      "note": "nacional"
-     },
-     "credibilidad": {
-      "points": 0,
-      "max": 10,
-      "note": "vencida"
-     },
-     "claridad": {
-      "points": 5,
-      "max": 5,
-      "note": "términos publicados"
-     }
-    }
-   }
-  },
-  {
    "id": "op_86242b037027",
    "title": "Talento Capital Formación 10.1: inscripciones hasta el 20 de diciembre, requisitos y cursos",
    "summary": "Inscríbase a Talento Capital Formación 10.1 hasta el 20 de diciembre: 500 cupos gratis en Bogotá, requisitos, cursos, resultados y fecha de clases.",
@@ -62321,6 +62601,289 @@
       "points": 3,
       "max": 5,
       "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_fb7170b0805d",
+   "title": "Vivienda VIS y VIP en 2027: estos serán los precios máximos y así serán los subsidios",
+   "summary": "El aumento del salario mínimo modificará los topes de vivienda VIS y VIP y elevará los subsidios disponibles para las familias colombianas.",
+   "section": "estado",
+   "category": "vivienda",
+   "tags": [
+    "Cajas de compensación",
+    "Experiencias y visitas",
+    "Vivienda"
+   ],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Organizador no identificado",
+    "type": "desconocido",
+    "domain": null,
+    "known": false
+   },
+   "prize": {
+    "description": null,
+    "value_cop": 289200000,
+    "value_text": "$ 289,2 millones",
+    "value_source": "noticia",
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "requiere_compra",
+    "label": "Requiere compra",
+    "free": false,
+    "certainty": "explicito",
+    "requires_purchase": true,
+    "requires_registration": false,
+    "requires_social": true,
+    "requires_activity": true,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "La fuente indica condición de compra: «con la compra»."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "bogota",
+    "cities": [
+     "Bogotá"
+    ]
+   },
+   "requirements": [
+    "podrá tener un precio máximo de $ 173.497.140, correspondiente a 90 salarios mínimos.",
+    "¿Qué diferencia hay entre una vivienda VIS y una VIP? La vivienda de interés social está dirigida a facilitar el acceso a casa propia para hogares con ingresos limitados.",
+    "Este beneficio está dirigido a hogares cuyos ingresos no superen los cuatro salarios mínimos mensuales y que cumplan las condiciones exigidas para la compra de vivienda nueva.",
+    "Para acceder a estos recursos, el hogar debe estar afiliado a una caja de compensación familiar y cumplir las condiciones del subsidio.",
+    "Entre los requisitos generales se encuentran no ser propietario de vivienda, no haber recibido previamente un subsidio familiar de vivienda incompatible con la nueva solicitud y contar con las condiciones necesarias…",
+    "No obstante, todavía están pendientes aspectos fundamentales como los requisitos definitivos, el número de beneficiarios, los criterios de priorización y la disponibilidad presupuestal."
+   ],
+   "documents": [],
+   "steps": [
+    "Trabajador que gana 2,5 salarios mínimos: no cumpliría el nuevo requisito individual, aunque su pareja no tenga ingresos.",
+    "Trabajador que gana 1,8 salarios mínimos y su pareja 1,5: superaría el límite conjunto de tres salarios mínimos.",
+    "Trabajador que gana 1,8 salarios mínimos y su pareja no recibe ingresos: cumpliría los dos límites salariales.",
+    "Trabajador que gana dos salarios mínimos y su pareja gana uno: cumpliría exactamente el límite conjunto establecido en la propuesta."
+   ],
+   "steps_source": "fuente_secundaria",
+   "dates": {
+    "published": "2026-12-21T08:49:03-05:00",
+    "start": "2026-12-21",
+    "end": "2026-12-04",
+    "draw": null
+   },
+   "status": "vencida",
+   "gov": {
+    "program_status": "cerrada",
+    "entity": "Organizador no identificado"
+   },
+   "offer": {
+    "discount_pct": null,
+    "original_price": null,
+    "promo_price": null,
+    "code": null,
+    "pct_verified": false
+   },
+   "verification": {
+    "status": "vencida",
+    "reasons": [
+     "Tiene términos y condiciones consultables.",
+     "Organizador no identificado con certeza."
+    ],
+    "checked_at": "2026-12-21T10:41:11-05:00",
+    "link_ok": null,
+    "official_domain": false,
+    "terms_found": true,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.minuto60.com/economia/precio-subsidio-vivienda-vis-vip-colombia-para-2027/21361",
+    "participate": "https://x.com/Minvivienda",
+    "terms": "https://www.minuto60.com/terminos-y-condiciones",
+    "official": null,
+    "image": "https://d33tk5b80rpokn.cloudfront.net/images/cuanto-cuesta-una-vivienda-vis-o-vip-en-2027-20261221-084846_20261221_084846_twitter.jpg"
+   },
+   "sources": [
+    {
+     "url": "https://www.minuto60.com/economia/los-mejores-descuentos-black-friday-colombia-tiendas-descuentos/19660",
+     "name": "Noticias · Black Friday Colombia",
+     "type": "news",
+     "seen_at": "2026-11-27T21:48:13-05:00"
+    },
+    {
+     "url": "https://www.minuto60.com/economia/nuevo-limite-salarial-para-recibir-subsidio-familiar-2027-cajas-compensacion/20545",
+     "name": "Noticias · cajas de compensación",
+     "type": "news",
+     "seen_at": "2026-12-10T05:32:59-05:00"
+    },
+    {
+     "url": "https://www.minuto60.com/economia/precio-subsidio-vivienda-vis-vip-colombia-para-2027/21361",
+     "name": "Noticias · subsidios de vivienda",
+     "type": "news",
+     "seen_at": "2026-12-21T10:41:11-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 0.57,
+    "model": null
+   },
+   "discovered_at": "2026-11-27T21:48:13-05:00",
+   "updated_at": "2026-12-21T10:41:11-05:00",
+   "last_verified": "2026-12-21T10:41:11-05:00",
+   "last_seen": "2026-12-21T10:41:11-05:00",
+   "history": [
+    {
+     "at": "2026-12-05T05:55:10-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "activa",
+     "to": "vencida"
+    },
+    {
+     "at": "2026-12-10T05:32:59-05:00",
+     "field": "dates.start",
+     "label": "Fecha de inicio",
+     "from": "2026-11-13",
+     "to": "2027-01-01"
+    },
+    {
+     "at": "2026-12-10T05:32:59-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "vencida",
+     "to": "proxima"
+    },
+    {
+     "at": "2026-12-10T05:32:59-05:00",
+     "field": "verification.status",
+     "label": "Verificación",
+     "from": "vencida",
+     "to": "pendiente"
+    },
+    {
+     "at": "2026-12-10T05:32:59-05:00",
+     "field": "prize.value_cop",
+     "label": "Valor",
+     "from": null,
+     "to": 73100
+    },
+    {
+     "at": "2026-12-10T05:32:59-05:00",
+     "field": "cost.type",
+     "label": "Costo",
+     "from": "requiere_compra",
+     "to": "gratis_registro"
+    },
+    {
+     "at": "2026-12-10T05:33:27-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "proxima",
+     "to": "vencida"
+    },
+    {
+     "at": "2026-12-21T10:41:11-05:00",
+     "field": "dates.start",
+     "label": "Fecha de inicio",
+     "from": "2027-01-01",
+     "to": "2026-12-21"
+    },
+    {
+     "at": "2026-12-21T10:41:11-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "vencida",
+     "to": "sin_confirmar"
+    },
+    {
+     "at": "2026-12-21T10:41:11-05:00",
+     "field": "verification.status",
+     "label": "Verificación",
+     "from": "vencida",
+     "to": "pendiente"
+    },
+    {
+     "at": "2026-12-21T10:41:11-05:00",
+     "field": "prize.value_cop",
+     "label": "Valor",
+     "from": 73100,
+     "to": 289200000
+    },
+    {
+     "at": "2026-12-21T10:41:11-05:00",
+     "field": "urls.participate",
+     "label": "Enlace de participación",
+     "from": null,
+     "to": "https://x.com/Minvivienda"
+    },
+    {
+     "at": "2026-12-21T10:41:11-05:00",
+     "field": "cost.type",
+     "label": "Costo",
+     "from": "gratis_registro",
+     "to": "requiere_compra"
+    },
+    {
+     "at": "2026-12-21T10:41:45-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "sin_confirmar",
+     "to": "vencida"
+    }
+   ],
+   "priority": {
+    "score": 10,
+    "level": "baja",
+    "breakdown": {
+     "valor": {
+      "points": 18,
+      "max": 25,
+      "note": "valor publicado 289.200.000 COP"
+     },
+     "gratuidad": {
+      "points": 4,
+      "max": 25,
+      "note": "requiere_compra"
+     },
+     "facilidad": {
+      "points": 7,
+      "max": 15,
+      "note": "actividad, redes sociales"
+     },
+     "vigencia": {
+      "points": 0,
+      "max": 10,
+      "note": "terminada"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "bogota"
+     },
+     "credibilidad": {
+      "points": 0,
+      "max": 10,
+      "note": "vencida"
+     },
+     "claridad": {
+      "points": 5,
+      "max": 5,
+      "note": "términos publicados"
      }
     }
    }
@@ -62941,7 +63504,7 @@
    "discovered_at": "2026-11-18T17:21:34-05:00",
    "updated_at": "2026-11-18T17:21:34-05:00",
    "last_verified": "2026-11-25T23:15:42-05:00",
-   "last_seen": "2026-12-21T00:53:54-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [
     {
      "at": "2026-11-26T09:01:27-05:00",
@@ -63111,7 +63674,7 @@
    "discovered_at": "2026-12-04T20:06:31-05:00",
    "updated_at": "2026-12-04T20:06:31-05:00",
    "last_verified": "2026-12-08T23:55:11-05:00",
-   "last_seen": "2026-12-13T01:31:55-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [
     {
      "at": "2026-12-11T01:01:44-05:00",
@@ -63429,7 +63992,7 @@
    "discovered_at": "2026-12-20T18:44:41-05:00",
    "updated_at": "2026-12-20T18:44:41-05:00",
    "last_verified": "2026-12-20T18:44:41-05:00",
-   "last_seen": "2026-12-21T00:53:54-05:00",
+   "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [
     {
      "at": "2026-12-21T00:54:30-05:00",

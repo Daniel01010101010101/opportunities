@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T00:54:30-05:00",
+ "generated_at": "2026-12-21T10:41:45-05:00",
  "changes": [
   {
    "at": "2026-11-18T17:21:56-05:00",
@@ -2223,6 +2223,96 @@
    "to": "vencida",
    "id": "op_56aecbfd8166",
    "title": "¿Quiere ganar la lotería antes de Navidad? Estos son los números de la suerte según Mhoni Vidente"
+  },
+  {
+   "at": "2026-12-21T10:41:11-05:00",
+   "field": "dates.start",
+   "label": "Fecha de inicio",
+   "from": "2027-01-01",
+   "to": "2026-12-21",
+   "id": "op_fb7170b0805d",
+   "title": "Vivienda VIS y VIP en 2027: estos serán los precios máximos y así serán los subsidios"
+  },
+  {
+   "at": "2026-12-21T10:41:11-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "vencida",
+   "to": "sin_confirmar",
+   "id": "op_fb7170b0805d",
+   "title": "Vivienda VIS y VIP en 2027: estos serán los precios máximos y así serán los subsidios"
+  },
+  {
+   "at": "2026-12-21T10:41:11-05:00",
+   "field": "verification.status",
+   "label": "Verificación",
+   "from": "vencida",
+   "to": "pendiente",
+   "id": "op_fb7170b0805d",
+   "title": "Vivienda VIS y VIP en 2027: estos serán los precios máximos y así serán los subsidios"
+  },
+  {
+   "at": "2026-12-21T10:41:11-05:00",
+   "field": "prize.value_cop",
+   "label": "Valor",
+   "from": 73100,
+   "to": 289200000,
+   "id": "op_fb7170b0805d",
+   "title": "Vivienda VIS y VIP en 2027: estos serán los precios máximos y así serán los subsidios"
+  },
+  {
+   "at": "2026-12-21T10:41:11-05:00",
+   "field": "urls.participate",
+   "label": "Enlace de participación",
+   "from": null,
+   "to": "https://x.com/Minvivienda",
+   "id": "op_fb7170b0805d",
+   "title": "Vivienda VIS y VIP en 2027: estos serán los precios máximos y así serán los subsidios"
+  },
+  {
+   "at": "2026-12-21T10:41:11-05:00",
+   "field": "cost.type",
+   "label": "Costo",
+   "from": "gratis_registro",
+   "to": "requiere_compra",
+   "id": "op_fb7170b0805d",
+   "title": "Vivienda VIS y VIP en 2027: estos serán los precios máximos y así serán los subsidios"
+  },
+  {
+   "at": "2026-12-21T10:41:12-05:00",
+   "field": "dates.end",
+   "label": "Fecha de finalización",
+   "from": "2026-12-24",
+   "to": "2027-12-31",
+   "id": "op_34db6b50af59",
+   "title": "Black Friday 2026 ya mueve el turismo en Colombia con descuentos de hasta el 75 por ciento en viajes: ¿cómo aprovechar las promociones?"
+  },
+  {
+   "at": "2026-12-21T10:41:12-05:00",
+   "field": "dates.start",
+   "label": "Fecha de inicio",
+   "from": "2026-12-24",
+   "to": "2026-10-11",
+   "id": "op_34db6b50af59",
+   "title": "Black Friday 2026 ya mueve el turismo en Colombia con descuentos de hasta el 75 por ciento en viajes: ¿cómo aprovechar las promociones?"
+  },
+  {
+   "at": "2026-12-21T10:41:12-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "proxima",
+   "to": "activa",
+   "id": "op_34db6b50af59",
+   "title": "Black Friday 2026 ya mueve el turismo en Colombia con descuentos de hasta el 75 por ciento en viajes: ¿cómo aprovechar las promociones?"
+  },
+  {
+   "at": "2026-12-21T10:41:45-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "sin_confirmar",
+   "to": "vencida",
+   "id": "op_fb7170b0805d",
+   "title": "Vivienda VIS y VIP en 2027: estos serán los precios máximos y así serán los subsidios"
   }
  ]
 }
