@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T18:45:05-05:00",
+ "generated_at": "2026-12-21T00:54:30-05:00",
  "changes": [
   {
    "at": "2026-11-18T17:21:56-05:00",
@@ -2151,6 +2151,78 @@
    "to": "vencida",
    "id": "op_fcef7a67dc58",
    "title": "Idartes anuncia conciertos corales gratuitos en barrios de Bogotá para la agenda “Navidad es Cultura 2026"
+  },
+  {
+   "at": "2026-12-21T00:54:30-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_824f3d5cb76a",
+   "title": "SENA abrió convocatoria para el Banco de Instructores 2027: Hay más de 20.000 vacantes"
+  },
+  {
+   "at": "2026-12-21T00:54:30-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_60901d4b97f9",
+   "title": "Prosperidad Social y Artesanías de Colombia fortalecen 850 unidades productivas artesanales y promueven su participación en Expoartesanías…"
+  },
+  {
+   "at": "2026-12-21T00:54:30-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "proxima",
+   "to": "activa",
+   "id": "op_2a09eaa2aa8f",
+   "title": "Alcaldía de Bogotá lanzó cursos cortos de IA para 2027: Fecha límite para inscribirse en diciembre"
+  },
+  {
+   "at": "2026-12-21T00:54:30-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_a0a7580fb5db",
+   "title": "La Alcaldía de Bogotá habilitó más de 450 cupos para un nuevo curso gratuito sobre IA"
+  },
+  {
+   "at": "2026-12-21T00:54:30-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_86242b037027",
+   "title": "Talento Capital Formación 10.1: inscripciones hasta el 20 de diciembre, requisitos y cursos"
+  },
+  {
+   "at": "2026-12-21T00:54:30-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_275d8d7869fd",
+   "title": "Alcaldía de Bogotá abre convocatoria para 500 cupos en formación digital e inteligencia artificial a través de la Agencia Atenea"
+  },
+  {
+   "at": "2026-12-21T00:54:30-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_d09245104172",
+   "title": "Bogotá abre 500 cupos gratuitos para estudiar inteligencia artificial aplicada al trabajo"
+  },
+  {
+   "at": "2026-12-21T00:54:30-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_56aecbfd8166",
+   "title": "¿Quiere ganar la lotería antes de Navidad? Estos son los números de la suerte según Mhoni Vidente"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T18:45:05-05:00",
+ "generated_at": "2026-12-21T00:54:30-05:00",
  "runs": [
   {
    "id": "20261118-161736",
@@ -7262,6 +7262,100 @@
    },
    "git_sha": "48191f4",
    "run_url": "https://github.com/Daniel01010101010101/opportunities/actions/runs/50695902260"
+  },
+  {
+   "id": "20261221-004948",
+   "started_at": "2026-12-21T00:49:48-05:00",
+   "finished_at": "2026-12-21T00:54:30-05:00",
+   "duration_s": 281.4,
+   "trigger": "schedule",
+   "category": null,
+   "query": null,
+   "status": "parcial",
+   "sources_checked": 94,
+   "sources_ok": 84,
+   "sources_failed": [
+    {
+     "id": "wp-eje21",
+     "error": "HTTP 403; HTTP 403"
+    },
+    {
+     "id": "wp-minuto30",
+     "error": "HTTP 410; HTTP 410"
+    },
+    {
+     "id": "nf-eluniversal",
+     "error": "ConnectionError: ('Connection aborted.', HTTPException('got more than 100 headers'))"
+    },
+    {
+     "id": "pg-icetex-becas",
+     "error": "SSLError: HTTPSConnectionPool(host='web.icetex.gov.co', port=443): Max retries exceeded with url: /es/becas (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFI"
+    },
+    {
+     "id": "gd-sorteos",
+     "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+    }
+   ],
+   "sources_skipped": [
+    {
+     "id": "cse-sorteos",
+     "reason": "requiere los secretos GOOGLE_CSE_KEY y GOOGLE_CSE_CX"
+    },
+    {
+     "id": "cse-convocatorias",
+     "reason": "requiere los secretos GOOGLE_CSE_KEY y GOOGLE_CSE_CX"
+    },
+    {
+     "id": "brave-sorteos",
+     "reason": "requiere el secreto BRAVE_API_KEY"
+    },
+    {
+     "id": "cse-bonos-gasolina",
+     "reason": "requiere los secretos GOOGLE_CSE_KEY y GOOGLE_CSE_CX"
+    },
+    {
+     "id": "brave-gratis",
+     "reason": "requiere el secreto BRAVE_API_KEY"
+    }
+   ],
+   "new": 1,
+   "updated": 0,
+   "unchanged": 0,
+   "discarded": 15,
+   "discard_reasons": {
+    "búsqueda de concursos: el título no anuncia una convocatoria abierta": 12,
+    "nota sobre ganadores o resultados, no es una convocatoria abierta": 1,
+    "no describe una oportunidad aprovechable (señales negativas: capturad, homicidio)": 1,
+    "no describe una oportunidad aprovechable (señales negativas: Número ganador, chance, número ganador, números ganador, resultados del sorteo)": 1
+   },
+   "expired": 7,
+   "reverified": 40,
+   "archived": 10,
+   "purged": 0,
+   "http_requests": 155,
+   "robots_blocked": 0,
+   "errors": [
+    "Fuente Eje21: HTTP 403; HTTP 403",
+    "Fuente Minuto30: HTTP 410; HTTP 410",
+    "Fuente El Universal (feed): ConnectionError: ('Connection aborted.', HTTPException('got more than 100 headers'))",
+    "Fuente ICETEX · becas (oficial): SSLError: HTTPSConnectionPool(host='web.icetex.gov.co', port=443): Max retries exceeded with url: /es/becas (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFI",
+    "Fuente GDELT · sorteos en medios colombianos: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+   ],
+   "llm": {
+    "enabled": false,
+    "model": null,
+    "calls": 0,
+    "errors": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   },
+   "alerts": {
+    "telegram": "no_configurado",
+    "email": "no_configurado",
+    "sent": 0
+   },
+   "git_sha": "48191f4",
+   "run_url": "https://github.com/Daniel01010101010101/opportunities/actions/runs/50738143955"
   }
  ]
 }
