@@ -1,7 +1,161 @@
 {
- "generated_at": "2026-12-21T10:41:45-05:00",
- "count": 400,
+ "generated_at": "2026-12-21T18:11:18-05:00",
+ "count": 410,
  "items": [
+  {
+   "id": "op_5d704a8b7a70",
+   "title": "WRI 2027: premios de hasta USD 250.000 para transformar las ciudades",
+   "summary": "¿Tu organización desarrolla proyectos que transforman positivamente la ciudad y mejoran la calidad de vida de sus habitantes? Desde #BogotáInternacional te invitamos a conocer este reconocimiento internacional a las iniciativas que construyen ciudades más sostenibles…",
+   "section": "estado",
+   "category": "vivienda",
+   "tags": [],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Alcaldía de Bogotá",
+    "type": "gobierno",
+    "domain": "bogota.gov.co",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "explicito",
+    "requires_purchase": false,
+    "requires_registration": false,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "La fuente lo indica: «postulación es gratuita»."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "bogota",
+    "cities": [
+     "Bogotá"
+    ]
+   },
+   "requirements": [
+    "No podrán participar proyectos anteriormente reconocidos como finalistas ni aquellos que hayan recibido financiación o asistencia técnica de WRI.",
+    "Los premios económicos deberán entregarse a organizaciones, no a personas naturales."
+   ],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-21T16:42:15-05:00",
+    "start": null,
+    "end": "2027-01-13",
+    "draw": null
+   },
+   "status": "activa",
+   "gov": {
+    "program_status": "abierta",
+    "entity": "Alcaldía de Bogotá"
+   },
+   "offer": null,
+   "verification": {
+    "status": "verificada",
+    "reasons": [
+     "El enlace pertenece a un dominio oficial del organizador.",
+     "Proviene de una fuente oficial configurada.",
+     "El enlace respondió correctamente en la última verificación."
+    ],
+    "checked_at": "2026-12-21T18:10:41-05:00",
+    "link_ok": true,
+    "official_domain": true,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://bogota.gov.co/boletin-oferta-internacional/wri-2027-premios-de-hasta-usd-250000-para-proyectos-urbanos",
+    "participate": "https://bogota.gov.co/boletin-oferta-internacional/wri-2027-premios-de-hasta-usd-250000-para-proyectos-urbanos",
+    "terms": null,
+    "official": null,
+    "image": "https://bogota.gov.co/sites/default/files/2026-12/BOI_2026_203_0.png"
+   },
+   "sources": [
+    {
+     "url": "https://bogota.gov.co/boletin-oferta-internacional/wri-2027-premios-de-hasta-usd-250000-para-proyectos-urbanos",
+     "name": "Bogotá.gov.co (oficial)",
+     "type": "official",
+     "seen_at": "2026-12-21T18:10:41-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 0.97,
+    "model": null
+   },
+   "discovered_at": "2026-12-21T18:10:41-05:00",
+   "updated_at": "2026-12-21T18:10:41-05:00",
+   "last_verified": "2026-12-21T18:10:41-05:00",
+   "last_seen": "2026-12-21T18:10:41-05:00",
+   "history": [],
+   "priority": {
+    "score": 85,
+    "level": "alta",
+    "breakdown": {
+     "valor": {
+      "points": 18,
+      "max": 25,
+      "note": "valor no publicado (estimado por tipo de premio)"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 14,
+      "max": 15,
+      "note": "pocos requisitos"
+     },
+     "vigencia": {
+      "points": 10,
+      "max": 10,
+      "note": "vigente (23 días restantes)"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "bogota"
+     },
+     "credibilidad": {
+      "points": 10,
+      "max": 10,
+      "note": "verificada"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
   {
    "id": "op_128b71fff282",
    "title": "Reagan-Fascell 2027: becas de cinco meses para líderes de Bogotá",
@@ -77,7 +231,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-19T13:37:27-05:00",
+    "checked_at": "2026-12-21T18:10:50-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -112,7 +266,7 @@
    },
    "discovered_at": "2026-12-04T01:54:30-05:00",
    "updated_at": "2026-12-04T01:54:30-05:00",
-   "last_verified": "2026-12-19T13:37:27-05:00",
+   "last_verified": "2026-12-21T18:10:50-05:00",
    "last_seen": "2026-12-04T12:08:42-05:00",
    "history": [],
    "priority": {
@@ -234,7 +388,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-19T18:12:13-05:00",
+    "checked_at": "2026-12-21T18:11:12-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -269,7 +423,7 @@
    },
    "discovered_at": "2026-11-25T23:15:19-05:00",
    "updated_at": "2026-11-25T23:15:19-05:00",
-   "last_verified": "2026-12-19T18:12:13-05:00",
+   "last_verified": "2026-12-21T18:11:12-05:00",
    "last_seen": "2026-12-01T02:02:01-05:00",
    "history": [],
    "priority": {
@@ -546,7 +700,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-19T13:37:33-05:00",
+    "checked_at": "2026-12-21T18:10:56-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -581,7 +735,7 @@
    },
    "discovered_at": "2026-12-11T18:44:30-05:00",
    "updated_at": "2026-12-11T18:44:30-05:00",
-   "last_verified": "2026-12-19T13:37:33-05:00",
+   "last_verified": "2026-12-21T18:10:56-05:00",
    "last_seen": "2026-12-15T07:51:23-05:00",
    "history": [],
    "priority": {
@@ -1046,7 +1200,7 @@
    "discovered_at": "2026-12-18T17:10:10-05:00",
    "updated_at": "2026-12-18T17:10:10-05:00",
    "last_verified": "2026-12-20T07:33:34-05:00",
-   "last_seen": "2026-12-21T10:41:10-05:00",
+   "last_seen": "2026-12-21T18:10:41-05:00",
    "history": [],
    "priority": {
     "score": 82,
@@ -1166,7 +1320,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-19T13:37:32-05:00",
+    "checked_at": "2026-12-21T18:10:54-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -1201,7 +1355,7 @@
    },
    "discovered_at": "2026-12-11T18:44:29-05:00",
    "updated_at": "2026-12-11T18:44:29-05:00",
-   "last_verified": "2026-12-19T13:37:32-05:00",
+   "last_verified": "2026-12-21T18:10:54-05:00",
    "last_seen": "2026-12-15T07:51:23-05:00",
    "history": [],
    "priority": {
@@ -1789,7 +1943,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-19T13:37:38-05:00",
+    "checked_at": "2026-12-21T18:11:00-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -1824,7 +1978,7 @@
    },
    "discovered_at": "2026-12-16T02:04:19-05:00",
    "updated_at": "2026-12-16T02:04:19-05:00",
-   "last_verified": "2026-12-19T13:37:38-05:00",
+   "last_verified": "2026-12-21T18:11:00-05:00",
    "last_seen": "2026-12-17T11:43:57-05:00",
    "history": [],
    "priority": {
@@ -2410,7 +2564,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-19T13:37:34-05:00",
+    "checked_at": "2026-12-21T18:10:57-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -2445,7 +2599,7 @@
    },
    "discovered_at": "2026-12-11T18:44:31-05:00",
    "updated_at": "2026-12-11T18:44:31-05:00",
-   "last_verified": "2026-12-19T13:37:34-05:00",
+   "last_verified": "2026-12-21T18:10:57-05:00",
    "last_seen": "2026-12-14T09:25:12-05:00",
    "history": [],
    "priority": {
@@ -2949,7 +3103,7 @@
    "discovered_at": "2026-12-18T17:10:07-05:00",
    "updated_at": "2026-12-18T17:10:07-05:00",
    "last_verified": "2026-12-20T07:33:32-05:00",
-   "last_seen": "2026-12-21T10:41:10-05:00",
+   "last_seen": "2026-12-21T18:10:41-05:00",
    "history": [],
    "priority": {
     "score": 79,
@@ -3080,7 +3234,7 @@
      "El enlace pertenece a un dominio oficial del organizador.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-19T18:12:09-05:00",
+    "checked_at": "2026-12-21T18:11:09-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -3121,7 +3275,7 @@
    },
    "discovered_at": "2026-11-20T16:55:46-05:00",
    "updated_at": "2026-11-24T19:52:50-05:00",
-   "last_verified": "2026-12-19T18:12:09-05:00",
+   "last_verified": "2026-12-21T18:11:09-05:00",
    "last_seen": "2026-11-27T03:47:03-05:00",
    "history": [
     {
@@ -3257,7 +3411,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-19T13:37:41-05:00",
+    "checked_at": "2026-12-21T18:11:04-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -3292,7 +3446,7 @@
    },
    "discovered_at": "2026-12-16T02:04:22-05:00",
    "updated_at": "2026-12-16T02:04:22-05:00",
-   "last_verified": "2026-12-19T13:37:41-05:00",
+   "last_verified": "2026-12-21T18:11:04-05:00",
    "last_seen": "2026-12-17T11:43:57-05:00",
    "history": [],
    "priority": {
@@ -4242,7 +4396,7 @@
    "discovered_at": "2026-11-18T17:21:44-05:00",
    "updated_at": "2026-11-18T17:21:44-05:00",
    "last_verified": "2026-12-20T00:16:21-05:00",
-   "last_seen": "2026-12-21T10:41:10-05:00",
+   "last_seen": "2026-12-21T18:10:41-05:00",
    "history": [],
    "priority": {
     "score": 77,
@@ -4821,7 +4975,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-19T13:37:29-05:00",
+    "checked_at": "2026-12-21T18:10:52-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -4856,7 +5010,7 @@
    },
    "discovered_at": "2026-11-18T16:19:05-05:00",
    "updated_at": "2026-11-18T16:19:05-05:00",
-   "last_verified": "2026-12-19T13:37:29-05:00",
+   "last_verified": "2026-12-21T18:10:52-05:00",
    "last_seen": "2026-11-18T16:19:05-05:00",
    "history": [],
    "priority": {
@@ -5288,7 +5442,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-19T13:37:35-05:00",
+    "checked_at": "2026-12-21T18:10:58-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -5323,7 +5477,7 @@
    },
    "discovered_at": "2026-12-11T18:44:32-05:00",
    "updated_at": "2026-12-11T18:44:32-05:00",
-   "last_verified": "2026-12-19T13:37:35-05:00",
+   "last_verified": "2026-12-21T18:10:58-05:00",
    "last_seen": "2026-12-14T09:25:12-05:00",
    "history": [],
    "priority": {
@@ -6214,7 +6368,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-19T13:37:26-05:00",
+    "checked_at": "2026-12-21T18:10:49-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -6249,7 +6403,7 @@
    },
    "discovered_at": "2026-12-04T01:54:28-05:00",
    "updated_at": "2026-12-04T01:54:28-05:00",
-   "last_verified": "2026-12-19T13:37:26-05:00",
+   "last_verified": "2026-12-21T18:10:49-05:00",
    "last_seen": "2026-12-07T10:38:47-05:00",
    "history": [],
    "priority": {
@@ -7168,7 +7322,7 @@
    "discovered_at": "2026-11-18T16:18:58-05:00",
    "updated_at": "2026-11-18T16:18:58-05:00",
    "last_verified": "2026-12-21T10:41:35-05:00",
-   "last_seen": "2026-12-21T00:53:54-05:00",
+   "last_seen": "2026-12-21T18:10:41-05:00",
    "history": [],
    "priority": {
     "score": 75,
@@ -7283,7 +7437,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-19T13:37:39-05:00",
+    "checked_at": "2026-12-21T18:11:02-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -7318,7 +7472,7 @@
    },
    "discovered_at": "2026-12-16T02:04:19-05:00",
    "updated_at": "2026-12-16T02:04:19-05:00",
-   "last_verified": "2026-12-19T13:37:39-05:00",
+   "last_verified": "2026-12-21T18:11:02-05:00",
    "last_seen": "2026-12-17T11:43:57-05:00",
    "history": [],
    "priority": {
@@ -7669,6 +7823,159 @@
    }
   },
   {
+   "id": "op_9232ebc4130a",
+   "title": "OMS: accede a cursos y recursos gratuitos sobre salud pública y emergencias",
+   "summary": "¿Quieres fortalecer tus conocimientos en salud pública, primeros auxilios y atención de emergencias sanitarias? Desde #BogotáInternacional te invitamos a explorar los contenidos educativos gratuitos de la Organización Mundial de la Salud (OMS).",
+   "section": "estado",
+   "category": "jovenes",
+   "tags": [],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Alcaldía de Bogotá",
+    "type": "gobierno",
+    "domain": "bogota.gov.co",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "explicito",
+    "requires_purchase": false,
+    "requires_registration": false,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "La fuente lo indica: «acceso gratuito»."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "bogota",
+    "cities": [
+     "Bogotá"
+    ]
+   },
+   "requirements": [
+    "Contar con un dispositivo con conexión a internet."
+   ],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-21T16:20:02-05:00",
+    "start": null,
+    "end": null,
+    "draw": null
+   },
+   "status": "permanente",
+   "gov": {
+    "program_status": "permanente",
+    "entity": "Alcaldía de Bogotá"
+   },
+   "offer": null,
+   "verification": {
+    "status": "verificada",
+    "reasons": [
+     "El enlace pertenece a un dominio oficial del organizador.",
+     "Proviene de una fuente oficial configurada.",
+     "El enlace respondió correctamente en la última verificación."
+    ],
+    "checked_at": "2026-12-21T18:10:43-05:00",
+    "link_ok": true,
+    "official_domain": true,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://bogota.gov.co/boletin-oferta-internacional/oms-cursos-y-recursos-gratuitos-sobre-emergencias-sanitarias",
+    "participate": "https://bogota.gov.co/boletin-oferta-internacional/oms-cursos-y-recursos-gratuitos-sobre-emergencias-sanitarias",
+    "terms": null,
+    "official": null,
+    "image": "https://bogota.gov.co/sites/default/files/2026-12/BOI_2026_202_0.png"
+   },
+   "sources": [
+    {
+     "url": "https://bogota.gov.co/boletin-oferta-internacional/oms-cursos-y-recursos-gratuitos-sobre-emergencias-sanitarias",
+     "name": "Bogotá.gov.co (oficial)",
+     "type": "official",
+     "seen_at": "2026-12-21T18:10:43-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2026-12-21T18:10:43-05:00",
+   "updated_at": "2026-12-21T18:10:43-05:00",
+   "last_verified": "2026-12-21T18:10:43-05:00",
+   "last_seen": "2026-12-21T18:10:43-05:00",
+   "history": [],
+   "priority": {
+    "score": 75,
+    "level": "alta",
+    "breakdown": {
+     "valor": {
+      "points": 9,
+      "max": 25,
+      "note": "valor no publicado"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 15,
+      "max": 15,
+      "note": "pocos requisitos"
+     },
+     "vigencia": {
+      "points": 8,
+      "max": 10,
+      "note": "programa permanente"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "bogota"
+     },
+     "credibilidad": {
+      "points": 10,
+      "max": 10,
+      "note": "verificada"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
    "id": "op_675c1015a7cf",
    "title": "Portafolio 2026",
    "summary": "En 2026, el Programa Distrital de Estímulos (PDE) del Instituto Distrital de las Artes – Idartes continuará impulsando el talento artístico y cultural en Bogotá, a través de estímulos dirigidos a artistas, organizaciones y colectivos que presenten propuestas en diversas…",
@@ -7791,7 +8098,7 @@
    "discovered_at": "2026-11-18T16:18:57-05:00",
    "updated_at": "2026-11-18T16:18:57-05:00",
    "last_verified": "2026-12-21T10:41:34-05:00",
-   "last_seen": "2026-12-21T00:53:54-05:00",
+   "last_seen": "2026-12-21T18:10:41-05:00",
    "history": [],
    "priority": {
     "score": 75,
@@ -9189,7 +9496,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-19T13:37:28-05:00",
+    "checked_at": "2026-12-21T18:10:51-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -9224,7 +9531,7 @@
    },
    "discovered_at": "2026-12-04T01:54:33-05:00",
    "updated_at": "2026-12-04T01:54:33-05:00",
-   "last_verified": "2026-12-19T13:37:28-05:00",
+   "last_verified": "2026-12-21T18:10:51-05:00",
    "last_seen": "2026-12-04T12:08:42-05:00",
    "history": [],
    "priority": {
@@ -9502,7 +9809,7 @@
      "El enlace pertenece a un dominio oficial del organizador.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-19T18:12:08-05:00",
+    "checked_at": "2026-12-21T18:11:08-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -9537,7 +9844,7 @@
    },
    "discovered_at": "2026-11-18T16:19:06-05:00",
    "updated_at": "2026-11-18T16:19:06-05:00",
-   "last_verified": "2026-12-19T18:12:08-05:00",
+   "last_verified": "2026-12-21T18:11:08-05:00",
    "last_seen": "2026-11-18T16:19:06-05:00",
    "history": [],
    "priority": {
@@ -9576,6 +9883,162 @@
      },
      "claridad": {
       "points": 3,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_32854ae570c0",
+   "title": "Emprendé ConCiencia 2027: impulsa tu proyecto científico desde Bogotá",
+   "summary": "Las grandes soluciones pueden comenzar con una idea que necesita el acompañamiento adecuado para crecer. Si desarrollas un proyecto científico o tecnológico en Bogotá, esta oportunidad internacional puede ayudarte a fortalecerlo y convertir tus conocimientos en soluciones con…",
+   "section": "estado",
+   "category": "ciencia",
+   "tags": [
+    "Ciencia e innovación"
+   ],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Alcaldía de Bogotá",
+    "type": "gobierno",
+    "domain": "bogota.gov.co",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": false,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": 18,
+    "age_text": "mayores de 18 años",
+    "coverage": "nacional",
+    "cities": [
+     "Bogotá"
+    ]
+   },
+   "requirements": [
+    "Pueden participar personas mayores de 18 años residentes en Colombia y otros países latinoamericanos habilitados, con dominio del español.",
+    "Las personas participantes deben ser mayores de edad, residir en alguno de los países habilitados, dominar el español y presentar un proyecto con base científico-tecnológica que responda a una necesidad concreta."
+   ],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-21T15:19:27-05:00",
+    "start": null,
+    "end": "2027-03-29",
+    "draw": null
+   },
+   "status": "activa",
+   "gov": {
+    "program_status": "abierta",
+    "entity": "Alcaldía de Bogotá"
+   },
+   "offer": null,
+   "verification": {
+    "status": "verificada",
+    "reasons": [
+     "El enlace pertenece a un dominio oficial del organizador.",
+     "Proviene de una fuente oficial configurada.",
+     "El enlace respondió correctamente en la última verificación."
+    ],
+    "checked_at": "2026-12-21T18:10:46-05:00",
+    "link_ok": true,
+    "official_domain": true,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://bogota.gov.co/boletin-oferta-internacional/emprende-conciencia-2027-apoyo-emprendimientos-tecnologicos",
+    "participate": "https://bogota.gov.co/boletin-oferta-internacional/emprende-conciencia-2027-apoyo-emprendimientos-tecnologicos",
+    "terms": null,
+    "official": null,
+    "image": "https://bogota.gov.co/sites/default/files/2026-12/BOI_2026_199_0.png"
+   },
+   "sources": [
+    {
+     "url": "https://bogota.gov.co/boletin-oferta-internacional/emprende-conciencia-2027-apoyo-emprendimientos-tecnologicos",
+     "name": "Bogotá.gov.co (oficial)",
+     "type": "official",
+     "seen_at": "2026-12-21T18:10:46-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 0.64,
+    "model": null
+   },
+   "discovered_at": "2026-12-21T18:10:46-05:00",
+   "updated_at": "2026-12-21T18:10:46-05:00",
+   "last_verified": "2026-12-21T18:10:46-05:00",
+   "last_seen": "2026-12-21T18:10:46-05:00",
+   "history": [],
+   "priority": {
+    "score": 74,
+    "level": "alta",
+    "breakdown": {
+     "valor": {
+      "points": 9,
+      "max": 25,
+      "note": "valor no publicado"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 14,
+      "max": 15,
+      "note": "pocos requisitos"
+     },
+     "vigencia": {
+      "points": 8,
+      "max": 10,
+      "note": "vigente (98 días restantes)"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "nacional"
+     },
+     "credibilidad": {
+      "points": 10,
+      "max": 10,
+      "note": "verificada"
+     },
+     "claridad": {
+      "points": 1,
       "max": 5,
       "note": "sin términos enlazados"
      }
@@ -9844,7 +10307,7 @@
    "discovered_at": "2026-11-18T16:18:54-05:00",
    "updated_at": "2026-11-18T16:18:54-05:00",
    "last_verified": "2026-12-21T10:41:31-05:00",
-   "last_seen": "2026-12-21T00:53:54-05:00",
+   "last_seen": "2026-12-21T18:10:41-05:00",
    "history": [],
    "priority": {
     "score": 74,
@@ -9994,7 +10457,7 @@
    "discovered_at": "2026-11-18T16:18:53-05:00",
    "updated_at": "2026-11-18T16:18:53-05:00",
    "last_verified": "2026-12-21T10:41:30-05:00",
-   "last_seen": "2026-12-21T00:53:54-05:00",
+   "last_seen": "2026-12-21T18:10:41-05:00",
    "history": [],
    "priority": {
     "score": 74,
@@ -10420,7 +10883,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-19T13:37:36-05:00",
+    "checked_at": "2026-12-21T18:10:59-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -10455,7 +10918,7 @@
    },
    "discovered_at": "2026-12-11T18:44:34-05:00",
    "updated_at": "2026-12-11T18:44:34-05:00",
-   "last_verified": "2026-12-19T13:37:36-05:00",
+   "last_verified": "2026-12-21T18:10:59-05:00",
    "last_seen": "2026-12-14T09:25:12-05:00",
    "history": [],
    "priority": {
@@ -11247,7 +11710,7 @@
    "discovered_at": "2026-12-21T10:41:17-05:00",
    "updated_at": "2026-12-21T10:41:17-05:00",
    "last_verified": "2026-12-21T10:41:17-05:00",
-   "last_seen": "2026-12-21T10:41:17-05:00",
+   "last_seen": "2026-12-21T18:10:41-05:00",
    "history": [],
    "priority": {
     "score": 74,
@@ -11556,7 +12019,7 @@
    "discovered_at": "2026-12-18T17:10:11-05:00",
    "updated_at": "2026-12-18T17:10:11-05:00",
    "last_verified": "2026-12-20T07:33:35-05:00",
-   "last_seen": "2026-12-21T10:41:10-05:00",
+   "last_seen": "2026-12-21T18:10:41-05:00",
    "history": [],
    "priority": {
     "score": 73,
@@ -11828,7 +12291,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-19T13:37:30-05:00",
+    "checked_at": "2026-12-21T18:10:53-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -11863,7 +12326,7 @@
    },
    "discovered_at": "2026-12-04T01:54:34-05:00",
    "updated_at": "2026-12-04T01:54:34-05:00",
-   "last_verified": "2026-12-19T13:37:30-05:00",
+   "last_verified": "2026-12-21T18:10:53-05:00",
    "last_seen": "2026-12-04T12:08:42-05:00",
    "history": [],
    "priority": {
@@ -11889,6 +12352,159 @@
       "points": 6,
       "max": 10,
       "note": "abre próximamente"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "bogota"
+     },
+     "credibilidad": {
+      "points": 10,
+      "max": 10,
+      "note": "verificada"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_58860ff172e2",
+   "title": "Ibermemoria ofrece USD 7.000 para preservar archivos culturales",
+   "summary": "Las fotografías, grabaciones y archivos audiovisuales guardan historias que merecen permanecer vivas. Preservar estos registros permite proteger la memoria de nuestras comunidades y acercar su patrimonio cultural a las nuevas generaciones.",
+   "section": "estado",
+   "category": "ciencia",
+   "tags": [],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Alcaldía de Bogotá",
+    "type": "gobierno",
+    "domain": "bogota.gov.co",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": true,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "bogota",
+    "cities": [
+     "Bogotá"
+    ]
+   },
+   "requirements": [
+    "También deberán acreditar su capacidad técnica, financiera y humana, adjuntar la documentación institucional y completar el formulario de postulación establecido por el programa."
+   ],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-21T15:53:39-05:00",
+    "start": null,
+    "end": "2027-01-27",
+    "draw": null
+   },
+   "status": "activa",
+   "gov": {
+    "program_status": "abierta",
+    "entity": "Alcaldía de Bogotá"
+   },
+   "offer": null,
+   "verification": {
+    "status": "verificada",
+    "reasons": [
+     "El enlace pertenece a un dominio oficial del organizador.",
+     "Proviene de una fuente oficial configurada.",
+     "El enlace respondió correctamente en la última verificación."
+    ],
+    "checked_at": "2026-12-21T18:10:45-05:00",
+    "link_ok": true,
+    "official_domain": true,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://bogota.gov.co/boletin-oferta-internacional/ibermemoria-subvenciones-de-usd-7000-para-patrimonio-cultural",
+    "participate": "https://bogota.gov.co/boletin-oferta-internacional/ibermemoria-subvenciones-de-usd-7000-para-patrimonio-cultural",
+    "terms": null,
+    "official": null,
+    "image": "https://bogota.gov.co/sites/default/files/2026-12/BOI_2026_200_0.png"
+   },
+   "sources": [
+    {
+     "url": "https://bogota.gov.co/boletin-oferta-internacional/ibermemoria-subvenciones-de-usd-7000-para-patrimonio-cultural",
+     "name": "Bogotá.gov.co (oficial)",
+     "type": "official",
+     "seen_at": "2026-12-21T18:10:45-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 0.76,
+    "model": null
+   },
+   "discovered_at": "2026-12-21T18:10:45-05:00",
+   "updated_at": "2026-12-21T18:10:45-05:00",
+   "last_verified": "2026-12-21T18:10:45-05:00",
+   "last_seen": "2026-12-21T18:10:45-05:00",
+   "history": [],
+   "priority": {
+    "score": 73,
+    "level": "alta",
+    "breakdown": {
+     "valor": {
+      "points": 9,
+      "max": 25,
+      "note": "valor no publicado"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 13,
+      "max": 15,
+      "note": "registro"
+     },
+     "vigencia": {
+      "points": 8,
+      "max": 10,
+      "note": "vigente (37 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -12018,7 +12634,7 @@
    "discovered_at": "2026-11-18T16:18:46-05:00",
    "updated_at": "2026-11-18T16:18:46-05:00",
    "last_verified": "2026-12-21T10:41:28-05:00",
-   "last_seen": "2026-12-21T00:53:54-05:00",
+   "last_seen": "2026-12-21T18:10:41-05:00",
    "history": [],
    "priority": {
     "score": 73,
@@ -13359,7 +13975,7 @@
    "discovered_at": "2026-12-18T17:10:06-05:00",
    "updated_at": "2026-12-18T17:10:06-05:00",
    "last_verified": "2026-12-20T07:33:30-05:00",
-   "last_seen": "2026-12-21T10:41:10-05:00",
+   "last_seen": "2026-12-21T18:10:41-05:00",
    "history": [],
    "priority": {
     "score": 72,
@@ -13476,7 +14092,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-19T13:37:40-05:00",
+    "checked_at": "2026-12-21T18:11:04-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -13511,7 +14127,7 @@
    },
    "discovered_at": "2026-12-16T02:04:21-05:00",
    "updated_at": "2026-12-16T02:04:21-05:00",
-   "last_verified": "2026-12-19T13:37:40-05:00",
+   "last_verified": "2026-12-21T18:11:04-05:00",
    "last_seen": "2026-12-17T11:43:57-05:00",
    "history": [],
    "priority": {
@@ -13670,7 +14286,7 @@
    "discovered_at": "2026-11-18T16:18:49-05:00",
    "updated_at": "2026-11-18T16:18:49-05:00",
    "last_verified": "2026-12-21T10:41:33-05:00",
-   "last_seen": "2026-12-21T00:53:54-05:00",
+   "last_seen": "2026-12-21T18:10:41-05:00",
    "history": [],
    "priority": {
     "score": 72,
@@ -13828,7 +14444,7 @@
    "discovered_at": "2026-11-18T16:18:45-05:00",
    "updated_at": "2026-11-18T16:18:45-05:00",
    "last_verified": "2026-12-21T00:54:22-05:00",
-   "last_seen": "2026-12-21T00:53:54-05:00",
+   "last_seen": "2026-12-21T18:10:41-05:00",
    "history": [],
    "priority": {
     "score": 72,
@@ -14263,7 +14879,7 @@
      "El enlace pertenece a un dominio oficial del organizador.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-19T18:12:18-05:00",
+    "checked_at": "2026-12-21T18:11:17-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -14298,7 +14914,7 @@
    },
    "discovered_at": "2026-11-18T16:19:09-05:00",
    "updated_at": "2026-11-18T16:19:09-05:00",
-   "last_verified": "2026-12-19T18:12:18-05:00",
+   "last_verified": "2026-12-21T18:11:17-05:00",
    "last_seen": "2026-11-25T06:28:59-05:00",
    "history": [
     {
@@ -14594,7 +15210,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-19T18:12:16-05:00",
+    "checked_at": "2026-12-21T18:11:15-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -14629,7 +15245,7 @@
    },
    "discovered_at": "2026-12-18T03:29:56-05:00",
    "updated_at": "2026-12-18T03:29:56-05:00",
-   "last_verified": "2026-12-19T18:12:16-05:00",
+   "last_verified": "2026-12-21T18:11:15-05:00",
    "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [],
    "priority": {
@@ -14805,7 +15421,7 @@
    "discovered_at": "2026-12-01T02:02:04-05:00",
    "updated_at": "2026-12-18T17:10:08-05:00",
    "last_verified": "2026-12-20T07:33:33-05:00",
-   "last_seen": "2026-12-21T10:41:10-05:00",
+   "last_seen": "2026-12-21T18:10:41-05:00",
    "history": [
     {
      "at": "2026-12-04T01:54:29-05:00",
@@ -15404,6 +16020,160 @@
       "points": 6,
       "max": 10,
       "note": "pendiente"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_69bbc99ae904",
+   "title": "Estudia gratis con la OPS: curso virtual de logística en salud",
+   "summary": "¿Te interesa fortalecer tus conocimientos en logística y contribuir a que los medicamentos y productos de salud lleguen oportunamente a quienes los necesitan? Esta oportunidad internacional te permite desarrollar nuevas habilidades mediante una formación gratuita, virtual y…",
+   "section": "estado",
+   "category": "formacion",
+   "tags": [],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Alcaldía de Bogotá",
+    "type": "gobierno",
+    "domain": "bogota.gov.co",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": true,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "bogota",
+    "cities": [
+     "Bogotá"
+    ]
+   },
+   "requirements": [
+    "Está especialmente dirigido a equipos de compras, almacenamiento, distribución y abastecimiento de productos sanitarios.",
+    "Al completar los contenidos obligatorios, aprobar la evaluación final con una calificación mínima del 70 % y diligenciar la encuesta de calidad, podrán obtener un certificado de finalización emitido por la OPS."
+   ],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-21T16:07:00-05:00",
+    "start": null,
+    "end": null,
+    "draw": null
+   },
+   "status": "sin_confirmar",
+   "gov": {
+    "program_status": "sin_confirmar",
+    "entity": "Alcaldía de Bogotá"
+   },
+   "offer": null,
+   "verification": {
+    "status": "verificada",
+    "reasons": [
+     "El enlace pertenece a un dominio oficial del organizador.",
+     "Proviene de una fuente oficial configurada.",
+     "El enlace respondió correctamente en la última verificación."
+    ],
+    "checked_at": "2026-12-21T18:10:44-05:00",
+    "link_ok": true,
+    "official_domain": true,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://bogota.gov.co/boletin-oferta-internacional/curso-gratis-de-la-ops-sobre-cadenas-de-suministro-en-salud",
+    "participate": "https://bogota.gov.co/boletin-oferta-internacional/curso-gratis-de-la-ops-sobre-cadenas-de-suministro-en-salud",
+    "terms": null,
+    "official": null,
+    "image": "https://bogota.gov.co/sites/default/files/2026-12/BOI_2026_201_0.png"
+   },
+   "sources": [
+    {
+     "url": "https://bogota.gov.co/boletin-oferta-internacional/curso-gratis-de-la-ops-sobre-cadenas-de-suministro-en-salud",
+     "name": "Bogotá.gov.co (oficial)",
+     "type": "official",
+     "seen_at": "2026-12-21T18:10:44-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2026-12-21T18:10:44-05:00",
+   "updated_at": "2026-12-21T18:10:44-05:00",
+   "last_verified": "2026-12-21T18:10:44-05:00",
+   "last_seen": "2026-12-21T18:10:44-05:00",
+   "history": [],
+   "priority": {
+    "score": 71,
+    "level": "alta",
+    "breakdown": {
+     "valor": {
+      "points": 11,
+      "max": 25,
+      "note": "valor no publicado (estimado por tipo de premio)"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 12,
+      "max": 15,
+      "note": "registro"
+     },
+     "vigencia": {
+      "points": 5,
+      "max": 10,
+      "note": "sin fecha límite publicada"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "bogota"
+     },
+     "credibilidad": {
+      "points": 10,
+      "max": 10,
+      "note": "verificada"
      },
      "claridad": {
       "points": 1,
@@ -16715,7 +17485,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-19T13:37:24-05:00",
+    "checked_at": "2026-12-21T18:10:47-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -16750,7 +17520,7 @@
    },
    "discovered_at": "2026-11-18T16:19:04-05:00",
    "updated_at": "2026-11-18T16:19:04-05:00",
-   "last_verified": "2026-12-19T13:37:24-05:00",
+   "last_verified": "2026-12-21T18:10:47-05:00",
    "last_seen": "2026-11-19T08:25:49-05:00",
    "history": [],
    "priority": {
@@ -16867,7 +17637,7 @@
      "El enlace pertenece a un dominio oficial del organizador.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-19T13:37:42-05:00",
+    "checked_at": "2026-12-21T18:11:05-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -16902,7 +17672,7 @@
    },
    "discovered_at": "2026-12-05T22:21:09-05:00",
    "updated_at": "2026-12-05T22:21:09-05:00",
-   "last_verified": "2026-12-19T13:37:42-05:00",
+   "last_verified": "2026-12-21T18:11:05-05:00",
    "last_seen": "2026-12-05T22:21:09-05:00",
    "history": [
     {
@@ -17858,7 +18628,7 @@
    "discovered_at": "2026-11-18T16:18:47-05:00",
    "updated_at": "2026-11-18T16:18:47-05:00",
    "last_verified": "2026-12-21T10:41:31-05:00",
-   "last_seen": "2026-12-21T00:53:54-05:00",
+   "last_seen": "2026-12-21T18:10:41-05:00",
    "history": [],
    "priority": {
     "score": 69,
@@ -18604,7 +19374,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-19T13:37:42-05:00",
+    "checked_at": "2026-12-21T18:11:05-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -18639,7 +19409,7 @@
    },
    "discovered_at": "2026-12-16T02:04:23-05:00",
    "updated_at": "2026-12-16T02:04:23-05:00",
-   "last_verified": "2026-12-19T13:37:42-05:00",
+   "last_verified": "2026-12-21T18:11:05-05:00",
    "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [],
    "priority": {
@@ -19371,7 +20141,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-19T18:12:08-05:00",
+    "checked_at": "2026-12-21T18:11:09-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -19406,7 +20176,7 @@
    },
    "discovered_at": "2026-11-18T16:19:06-05:00",
    "updated_at": "2026-11-18T16:19:06-05:00",
-   "last_verified": "2026-12-19T18:12:08-05:00",
+   "last_verified": "2026-12-21T18:11:09-05:00",
    "last_seen": "2026-11-18T22:36:47-05:00",
    "history": [],
    "priority": {
@@ -19556,7 +20326,7 @@
    "discovered_at": "2026-11-18T17:21:45-05:00",
    "updated_at": "2026-11-18T17:21:45-05:00",
    "last_verified": "2026-12-20T00:16:20-05:00",
-   "last_seen": "2026-12-21T10:41:10-05:00",
+   "last_seen": "2026-12-21T18:10:41-05:00",
    "history": [],
    "priority": {
     "score": 68,
@@ -20467,7 +21237,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-19T13:37:44-05:00",
+    "checked_at": "2026-12-21T18:11:07-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -20502,7 +21272,7 @@
    },
    "discovered_at": "2026-12-16T02:04:23-05:00",
    "updated_at": "2026-12-16T02:04:23-05:00",
-   "last_verified": "2026-12-19T13:37:44-05:00",
+   "last_verified": "2026-12-21T18:11:07-05:00",
    "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [],
    "priority": {
@@ -20787,7 +21557,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-19T18:12:19-05:00",
+    "checked_at": "2026-12-21T18:11:18-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -20822,7 +21592,7 @@
    },
    "discovered_at": "2026-11-18T16:19:09-05:00",
    "updated_at": "2026-11-18T16:19:09-05:00",
-   "last_verified": "2026-12-19T18:12:19-05:00",
+   "last_verified": "2026-12-21T18:11:18-05:00",
    "last_seen": "2026-12-15T07:51:23-05:00",
    "history": [],
    "priority": {
@@ -21607,7 +22377,7 @@
    "discovered_at": "2026-12-17T20:35:27-05:00",
    "updated_at": "2026-12-17T20:35:27-05:00",
    "last_verified": "2026-12-21T10:41:42-05:00",
-   "last_seen": "2026-12-21T10:41:10-05:00",
+   "last_seen": "2026-12-21T18:10:41-05:00",
    "history": [],
    "priority": {
     "score": 67,
@@ -21757,7 +22527,7 @@
    "discovered_at": "2026-11-18T16:18:52-05:00",
    "updated_at": "2026-11-18T16:18:52-05:00",
    "last_verified": "2026-12-21T10:41:39-05:00",
-   "last_seen": "2026-12-21T00:53:54-05:00",
+   "last_seen": "2026-12-21T18:10:41-05:00",
    "history": [],
    "priority": {
     "score": 67,
@@ -23940,7 +24710,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-19T18:12:19-05:00",
+    "checked_at": "2026-12-21T18:11:18-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -23975,7 +24745,7 @@
    },
    "discovered_at": "2026-11-18T16:19:09-05:00",
    "updated_at": "2026-11-18T16:19:09-05:00",
-   "last_verified": "2026-12-19T18:12:19-05:00",
+   "last_verified": "2026-12-21T18:11:18-05:00",
    "last_seen": "2026-11-20T08:04:54-05:00",
    "history": [
     {
@@ -24588,7 +25358,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-19T13:37:40-05:00",
+    "checked_at": "2026-12-21T18:11:04-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -24623,7 +25393,7 @@
    },
    "discovered_at": "2026-12-16T02:04:21-05:00",
    "updated_at": "2026-12-16T02:04:21-05:00",
-   "last_verified": "2026-12-19T13:37:40-05:00",
+   "last_verified": "2026-12-21T18:11:04-05:00",
    "last_seen": "2026-12-16T02:04:21-05:00",
    "history": [],
    "priority": {
@@ -26145,7 +26915,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-19T18:12:09-05:00",
+    "checked_at": "2026-12-21T18:11:09-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -26180,7 +26950,7 @@
    },
    "discovered_at": "2026-11-18T16:19:08-05:00",
    "updated_at": "2026-11-18T16:19:08-05:00",
-   "last_verified": "2026-12-19T18:12:09-05:00",
+   "last_verified": "2026-12-21T18:11:09-05:00",
    "last_seen": "2026-11-28T08:12:55-05:00",
    "history": [],
    "priority": {
@@ -27340,6 +28110,176 @@
    }
   },
   {
+   "id": "op_31c3e75e9d42",
+   "title": "Pases dobles para el super concierto de la feria de cali 2026 en estaciones de servicio”.",
+   "summary": "Combustibles líquidos, aceites lubricantes, gas natural vehicular, etc. Ofrecemos variadas opciones para el consumo de combustible.",
+   "section": "concursos",
+   "category": "entradas",
+   "tags": [
+    "Bonos de gasolina",
+    "Entradas a eventos",
+    "Entretenimiento",
+    "Programas de puntos",
+    "Transporte y gasolina"
+   ],
+   "mechanics": [
+    "redes"
+   ],
+   "kind": "Concurso",
+   "organizer": {
+    "name": "Terpel",
+    "type": "combustible",
+    "domain": "terpel.com",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_actividad",
+    "label": "Gratis con actividad",
+    "free": true,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": true,
+    "requires_social": true,
+    "requires_activity": true,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "Pide interactuar en redes sociales (seguir, comentar o etiquetar).",
+     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "bogota",
+    "cities": [
+     "Bogotá",
+     "Cali"
+    ]
+   },
+   "requirements": [
+    "Los T&C tienen como objetivo, de manera previa, expresa e informada, poner en conocimiento de los participantes los términos y condiciones de uso que deberán cumplir en caso de que de manera libre y voluntaria decidan…",
+    "Para efectos de la relación que surja entre los participantes y TERPEL en virtud de estos T&C , su lectura e interpretación se deberán tener en cuenta los siguientes términos y definiciones:",
+    "Persona natural mayor de dieciocho (18) años que se encuentre inscrita o se inscriba en el programa de fidelización ViveTerpel durante la vigencia de la Actividad Promocional y cumpla con los requisitos establecidos en…",
+    "Para participar en LA ACTIVIDAD, los participantes deberán cumplir con los siguientes pasos:",
+    "Estar inscrito en ViveTerpel o inscribirse a través de la App Terpel o de la página web www.viveterpel.com durante la vigencia de LA ACTIVIDAD.",
+    "Para efectos de verificar el cumplimiento de este requisito, el participante deberá mantener pública la cuenta de Instagram desde la cual sigue las cuentas indicadas."
+   ],
+   "documents": [
+    "Documento de identidad (cédula)"
+   ],
+   "steps": [
+    "Estar inscrito en ViveTerpel o inscribirse a través de la App Terpel o de la página web www.viveterpel.com durante la vigencia de LA ACTIVIDAD."
+   ],
+   "steps_source": "pagina_oficial",
+   "dates": {
+    "published": null,
+    "start": null,
+    "end": null,
+    "draw": null
+   },
+   "status": "activa",
+   "gov": null,
+   "offer": null,
+   "verification": {
+    "status": "verificada",
+    "reasons": [
+     "El enlace pertenece a un dominio oficial del organizador.",
+     "Proviene de una fuente oficial configurada.",
+     "Tiene términos y condiciones consultables.",
+     "El enlace respondió correctamente en la última verificación."
+    ],
+    "checked_at": "2026-12-21T18:10:43-05:00",
+    "link_ok": true,
+    "official_domain": true,
+    "terms_found": true,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.terpel.com/terminos-legales-folder/terminos-y-condiciones-actividad-pases-dobles-para-el-super-concierto-de-la-feria-de-cali-2026-en-estaciones-de-servicio",
+    "participate": "https://www.terpel.com/terminos-legales-folder/terminos-y-condiciones-actividad-pases-dobles-para-el-super-concierto-de-la-feria-de-cali-2026-en-estaciones-de-servicio",
+    "terms": "https://www.terpel.com/terminos-legales-folder/terminos-y-condiciones-actividad-pases-dobles-para-el-super-concierto-de-la-feria-de-cali-2026-en-estaciones-de-servicio",
+    "official": null,
+    "image": "https://portalcolombia.terpel.com/static/images/terpel_logo_og.png"
+   },
+   "sources": [
+    {
+     "url": "https://www.terpel.com/terminos-legales-folder/terminos-y-condiciones-actividad-pases-dobles-para-el-super-concierto-de-la-feria-de-cali-2026-en-estaciones-de-servicio",
+     "name": "Terpel · términos de campañas (oficial)",
+     "type": "official",
+     "seen_at": "2026-12-21T18:10:43-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2026-12-21T18:10:43-05:00",
+   "updated_at": "2026-12-21T18:10:43-05:00",
+   "last_verified": "2026-12-21T18:10:43-05:00",
+   "last_seen": "2026-12-21T18:10:43-05:00",
+   "history": [],
+   "priority": {
+    "score": 62,
+    "level": "media",
+    "breakdown": {
+     "valor": {
+      "points": 9,
+      "max": 25,
+      "note": "valor no publicado"
+     },
+     "gratuidad": {
+      "points": 18,
+      "max": 25,
+      "note": "gratis_actividad"
+     },
+     "facilidad": {
+      "points": 5,
+      "max": 15,
+      "note": "registro, actividad, redes sociales"
+     },
+     "vigencia": {
+      "points": 5,
+      "max": 10,
+      "note": "sin fecha límite publicada"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "bogota"
+     },
+     "credibilidad": {
+      "points": 10,
+      "max": 10,
+      "note": "verificada"
+     },
+     "claridad": {
+      "points": 5,
+      "max": 5,
+      "note": "términos publicados"
+     }
+    }
+   }
+  },
+  {
    "id": "op_917377fcf6c7",
    "title": "En el III Congreso de Turismo de Experiencias y Expo-Experiencias de Córdoba participarán 30 conferencistas nacionales e internacionales",
    "summary": "El encuentro reunirá en el departamento a destinos, instituciones, empresarios y expertos para compartir conocimientos y fortalecer iniciativas de turismo sostenible e inclusivo.",
@@ -27914,7 +28854,7 @@
    "discovered_at": "2026-12-17T11:43:58-05:00",
    "updated_at": "2026-12-17T11:43:58-05:00",
    "last_verified": "2026-12-20T18:44:55-05:00",
-   "last_seen": "2026-12-21T10:41:10-05:00",
+   "last_seen": "2026-12-21T18:10:41-05:00",
    "history": [],
    "priority": {
     "score": 61,
@@ -29315,7 +30255,7 @@
    "discovered_at": "2026-11-18T16:18:58-05:00",
    "updated_at": "2026-12-04T20:06:29-05:00",
    "last_verified": "2026-12-20T07:33:44-05:00",
-   "last_seen": "2026-12-21T10:41:10-05:00",
+   "last_seen": "2026-12-21T18:10:41-05:00",
    "history": [
     {
      "at": "2026-12-04T20:06:29-05:00",
@@ -30422,7 +31362,7 @@
    "discovered_at": "2026-12-15T07:51:27-05:00",
    "updated_at": "2026-12-15T07:51:27-05:00",
    "last_verified": "2026-12-21T10:41:21-05:00",
-   "last_seen": "2026-12-21T10:41:10-05:00",
+   "last_seen": "2026-12-21T18:10:41-05:00",
    "history": [],
    "priority": {
     "score": 58,
@@ -30579,7 +31519,7 @@
    "discovered_at": "2026-12-17T03:35:44-05:00",
    "updated_at": "2026-12-17T03:35:44-05:00",
    "last_verified": "2026-12-20T13:36:27-05:00",
-   "last_seen": "2026-12-19T09:19:32-05:00",
+   "last_seen": "2026-12-21T18:10:41-05:00",
    "history": [],
    "priority": {
     "score": 58,
@@ -31506,7 +32446,7 @@
    "discovered_at": "2026-11-18T16:18:40-05:00",
    "updated_at": "2026-11-18T16:18:40-05:00",
    "last_verified": "2026-12-21T00:54:09-05:00",
-   "last_seen": "2026-12-21T10:41:10-05:00",
+   "last_seen": "2026-12-21T18:10:41-05:00",
    "history": [],
    "priority": {
     "score": 57,
@@ -32281,7 +33221,7 @@
    "discovered_at": "2026-12-17T11:43:57-05:00",
    "updated_at": "2026-12-17T11:43:57-05:00",
    "last_verified": "2026-12-20T18:44:52-05:00",
-   "last_seen": "2026-12-21T10:41:10-05:00",
+   "last_seen": "2026-12-21T18:10:41-05:00",
    "history": [],
    "priority": {
     "score": 57,
@@ -32452,7 +33392,7 @@
    "discovered_at": "2026-12-17T11:44:00-05:00",
    "updated_at": "2026-12-17T11:44:00-05:00",
    "last_verified": "2026-12-20T18:44:56-05:00",
-   "last_seen": "2026-12-21T10:41:10-05:00",
+   "last_seen": "2026-12-21T18:10:41-05:00",
    "history": [],
    "priority": {
     "score": 57,
@@ -32623,7 +33563,7 @@
    "discovered_at": "2026-11-18T16:18:39-05:00",
    "updated_at": "2026-11-18T16:18:39-05:00",
    "last_verified": "2026-12-21T00:54:07-05:00",
-   "last_seen": "2026-12-21T10:41:10-05:00",
+   "last_seen": "2026-12-21T18:10:41-05:00",
    "history": [],
    "priority": {
     "score": 57,
@@ -32753,7 +33693,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-19T18:12:13-05:00",
+    "checked_at": "2026-12-21T18:11:13-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -32788,7 +33728,7 @@
    },
    "discovered_at": "2026-11-18T16:19:08-05:00",
    "updated_at": "2026-11-18T16:19:08-05:00",
-   "last_verified": "2026-12-19T18:12:13-05:00",
+   "last_verified": "2026-12-21T18:11:13-05:00",
    "last_seen": "2026-12-19T13:37:15-05:00",
    "history": [],
    "priority": {
@@ -33605,6 +34545,150 @@
    }
   },
   {
+   "id": "op_771b1880a9c3",
+   "title": "Cómo EverValue propone participar en la minería de Bitcoin sin comprar máquinas propias",
+   "summary": "La firma suma un equipo local en Argentina con el token EVA, respaldado por 3.000 equipos operativos en seis instalaciones de Paraguay.",
+   "section": "concursos",
+   "category": "tecnologia",
+   "tags": [],
+   "mechanics": [],
+   "kind": "Concurso",
+   "organizer": {
+    "name": "Organizador no identificado",
+    "type": "desconocido",
+    "domain": null,
+    "known": false
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_actividad",
+    "label": "Gratis con actividad",
+    "free": true,
+    "certainty": "explicito",
+    "requires_purchase": false,
+    "requires_registration": false,
+    "requires_social": false,
+    "requires_activity": true,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "La fuente lo indica: «sin compra»."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "desconocida",
+    "cities": []
+   },
+   "requirements": [],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-21T10:58:02-05:00",
+    "start": null,
+    "end": null,
+    "draw": null
+   },
+   "status": "permanente",
+   "gov": null,
+   "offer": null,
+   "verification": {
+    "status": "no_verificable",
+    "reasons": [
+     "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
+    ],
+    "checked_at": "2026-12-21T18:10:44-05:00",
+    "link_ok": null,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.tecnogus.com.co/evervalue-mineria-bitcoin-token-eva-argentina/",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://www.tecnogus.com.co/wp-content/uploads/2026/12/EverValue-y-la-mineria-de-Bitcoin-sin-equipos-propios.webp"
+   },
+   "sources": [
+    {
+     "url": "https://www.tecnogus.com.co/evervalue-mineria-bitcoin-token-eva-argentina/",
+     "name": "Tecnogus",
+     "type": "news",
+     "seen_at": "2026-12-21T18:10:44-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 0.45,
+    "model": null
+   },
+   "discovered_at": "2026-12-21T18:10:44-05:00",
+   "updated_at": "2026-12-21T18:10:44-05:00",
+   "last_verified": "2026-12-21T18:10:44-05:00",
+   "last_seen": "2026-12-21T18:10:44-05:00",
+   "history": [],
+   "priority": {
+    "score": 56,
+    "level": "media",
+    "breakdown": {
+     "valor": {
+      "points": 9,
+      "max": 25,
+      "note": "valor no publicado"
+     },
+     "gratuidad": {
+      "points": 18,
+      "max": 25,
+      "note": "gratis_actividad"
+     },
+     "facilidad": {
+      "points": 12,
+      "max": 15,
+      "note": "actividad"
+     },
+     "vigencia": {
+      "points": 8,
+      "max": 10,
+      "note": "programa permanente"
+     },
+     "cobertura": {
+      "points": 6,
+      "max": 10,
+      "note": "desconocida"
+     },
+     "credibilidad": {
+      "points": 2,
+      "max": 10,
+      "note": "no_verificable"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
    "id": "op_5434911c41a3",
    "title": "Escándalo por actuación de tenista colombiano: Daniel Salazar fue suspendido 18 meses por participar en “apuestas y amaño de partidos",
    "summary": "La Agencia Internacional para la Integridad en el Tenis sancionó al jugador de 25 años tras comprobar apuestas en encuentros de tenis y una pérdida deliberada de servicio durante un torneo de dobles en 2024",
@@ -33826,7 +34910,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-19T13:37:30-05:00",
+    "checked_at": "2026-12-21T18:10:54-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -33861,7 +34945,7 @@
    },
    "discovered_at": "2026-12-04T01:54:32-05:00",
    "updated_at": "2026-12-04T01:54:32-05:00",
-   "last_verified": "2026-12-19T13:37:30-05:00",
+   "last_verified": "2026-12-21T18:10:54-05:00",
    "last_seen": "2026-12-04T01:54:32-05:00",
    "history": [],
    "priority": {
@@ -35136,7 +36220,7 @@
    "discovered_at": "2026-11-18T16:18:36-05:00",
    "updated_at": "2026-11-28T16:49:59-05:00",
    "last_verified": "2026-12-21T10:41:45-05:00",
-   "last_seen": "2026-12-21T10:41:10-05:00",
+   "last_seen": "2026-12-21T18:10:41-05:00",
    "history": [
     {
      "at": "2026-11-28T16:49:59-05:00",
@@ -35303,7 +36387,7 @@
    "discovered_at": "2026-11-18T17:21:48-05:00",
    "updated_at": "2026-11-18T17:21:48-05:00",
    "last_verified": "2026-12-20T07:33:26-05:00",
-   "last_seen": "2026-12-21T10:41:10-05:00",
+   "last_seen": "2026-12-21T18:10:41-05:00",
    "history": [],
    "priority": {
     "score": 55,
@@ -35624,7 +36708,7 @@
    "discovered_at": "2026-11-18T16:18:38-05:00",
    "updated_at": "2026-11-18T16:18:38-05:00",
    "last_verified": "2026-12-21T00:54:05-05:00",
-   "last_seen": "2026-12-21T10:41:10-05:00",
+   "last_seen": "2026-12-21T18:10:41-05:00",
    "history": [],
    "priority": {
     "score": 55,
@@ -35793,7 +36877,7 @@
    "discovered_at": "2026-12-15T07:51:23-05:00",
    "updated_at": "2026-12-15T07:51:23-05:00",
    "last_verified": "2026-12-21T10:41:18-05:00",
-   "last_seen": "2026-12-21T10:41:10-05:00",
+   "last_seen": "2026-12-21T18:10:41-05:00",
    "history": [],
    "priority": {
     "score": 54,
@@ -35919,11 +37003,11 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-19T18:12:16-05:00",
+    "checked_at": "2026-12-21T18:11:16-05:00",
     "link_ok": false,
     "official_domain": false,
     "terms_found": false,
-    "link_failures": 1
+    "link_failures": 2
    },
    "risk": {
     "level": "bajo",
@@ -35954,8 +37038,8 @@
    },
    "discovered_at": "2026-12-18T03:29:55-05:00",
    "updated_at": "2026-12-18T03:29:55-05:00",
-   "last_verified": "2026-12-19T18:12:16-05:00",
-   "last_seen": "2026-12-19T03:05:06-05:00",
+   "last_verified": "2026-12-21T18:11:16-05:00",
+   "last_seen": "2026-12-21T18:10:41-05:00",
    "history": [],
    "priority": {
     "score": 54,
@@ -36924,7 +38008,7 @@
    "discovered_at": "2026-11-18T16:18:37-05:00",
    "updated_at": "2026-11-18T16:18:37-05:00",
    "last_verified": "2026-12-21T00:54:04-05:00",
-   "last_seen": "2026-12-21T10:41:10-05:00",
+   "last_seen": "2026-12-21T18:10:41-05:00",
    "history": [],
    "priority": {
     "score": 53,
@@ -37739,7 +38823,7 @@
    "discovered_at": "2026-12-16T20:30:20-05:00",
    "updated_at": "2026-12-16T20:30:20-05:00",
    "last_verified": "2026-12-20T07:33:22-05:00",
-   "last_seen": "2026-12-20T13:36:15-05:00",
+   "last_seen": "2026-12-21T18:10:41-05:00",
    "history": [],
    "priority": {
     "score": 52,
@@ -37886,7 +38970,7 @@
    "discovered_at": "2026-12-15T07:51:28-05:00",
    "updated_at": "2026-12-15T07:51:28-05:00",
    "last_verified": "2026-12-21T10:41:23-05:00",
-   "last_seen": "2026-12-21T10:41:10-05:00",
+   "last_seen": "2026-12-21T18:10:41-05:00",
    "history": [],
    "priority": {
     "score": 51,
@@ -38068,6 +39152,156 @@
       "points": 2,
       "max": 10,
       "note": "no_verificable"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_b421aa3a190e",
+   "title": "Este será el descuento por salud en Colombia 2027 si gana hasta 3 SMLMV: Cálculo explicado",
+   "summary": "El Congreso aprobó el texto final de la conciliación de la Ley de Rescate Fiscal. Le explicamos los efectos de esta en salud para los trabajadores.",
+   "section": "ofertas",
+   "category": "otras_ofertas",
+   "tags": [],
+   "mechanics": [],
+   "kind": "Oferta",
+   "organizer": {
+    "name": "Organizador no identificado",
+    "type": "desconocido",
+    "domain": null,
+    "known": false
+   },
+   "prize": {
+    "description": null,
+    "value_cop": 6747111,
+    "value_text": "$6.747.111",
+    "value_source": "noticia",
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "requiere_compra",
+    "label": "Requiere compra",
+    "free": false,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": false,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": "$1.927,746",
+    "notes": [
+     "Es una oferta comercial: el beneficio aplica sobre una compra."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "desconocida",
+    "cities": []
+   },
+   "requirements": [],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-21T14:56:20-05:00",
+    "start": "2026-12-21",
+    "end": null,
+    "draw": null
+   },
+   "status": "sin_confirmar",
+   "gov": null,
+   "offer": {
+    "discount_pct": null,
+    "original_price": null,
+    "promo_price": null,
+    "code": null,
+    "pct_verified": false
+   },
+   "verification": {
+    "status": "pendiente",
+    "reasons": [
+     "Organizador no identificado con certeza."
+    ],
+    "checked_at": "2026-12-21T18:10:43-05:00",
+    "link_ok": null,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://caracol.com.co/2026/12/21/este-sera-el-descuento-por-salud-en-colombia-2027-si-gana-hasta-3-smlmv-calculo-explicado/",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://caracol.com.co/resizer/v2/7QCZ6BSWUBGUFMW4XL6B6P5SJU.png?auth=cdbde681bd433c319b890545087373f14f4a14edb767aad9573c0199e88c12d5&quality=70&width=1200&height=675&smart=true"
+   },
+   "sources": [
+    {
+     "url": "https://caracol.com.co/2026/12/21/este-sera-el-descuento-por-salud-en-colombia-2027-si-gana-hasta-3-smlmv-calculo-explicado/",
+     "name": "Caracol Radio (feed)",
+     "type": "news",
+     "seen_at": "2026-12-21T18:10:43-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 0.51,
+    "model": null
+   },
+   "discovered_at": "2026-12-21T18:10:43-05:00",
+   "updated_at": "2026-12-21T18:10:43-05:00",
+   "last_verified": "2026-12-21T18:10:43-05:00",
+   "last_seen": "2026-12-21T18:10:43-05:00",
+   "history": [],
+   "priority": {
+    "score": 51,
+    "level": "media",
+    "breakdown": {
+     "valor": {
+      "points": 14,
+      "max": 25,
+      "note": "valor publicado 6.747.111 COP"
+     },
+     "gratuidad": {
+      "points": 4,
+      "max": 25,
+      "note": "requiere_compra"
+     },
+     "facilidad": {
+      "points": 15,
+      "max": 15,
+      "note": "pocos requisitos"
+     },
+     "vigencia": {
+      "points": 5,
+      "max": 10,
+      "note": "sin fecha límite publicada"
+     },
+     "cobertura": {
+      "points": 6,
+      "max": 10,
+      "note": "desconocida"
+     },
+     "credibilidad": {
+      "points": 6,
+      "max": 10,
+      "note": "pendiente"
      },
      "claridad": {
       "points": 1,
@@ -38311,7 +39545,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-19T13:37:41-05:00",
+    "checked_at": "2026-12-21T18:11:05-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -38346,8 +39580,8 @@
    },
    "discovered_at": "2026-12-16T02:04:21-05:00",
    "updated_at": "2026-12-16T02:04:21-05:00",
-   "last_verified": "2026-12-19T13:37:41-05:00",
-   "last_seen": "2026-12-21T10:41:10-05:00",
+   "last_verified": "2026-12-21T18:11:05-05:00",
+   "last_seen": "2026-12-21T18:10:41-05:00",
    "history": [],
    "priority": {
     "score": 51,
@@ -38530,6 +39764,155 @@
       "points": 5,
       "max": 5,
       "note": "términos publicados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_e8a886b53585",
+   "title": "Navidad en Bogotá: tres espectáculos gratuitos para disfrutar en familia, que irán hasta el 23 de diciembre",
+   "summary": "Diferentes plazas públicas y parques metropolitanos reciben montajes teatrales de gran formato con música en vivo, acrobacias circenses y tecnología interactiva diseñados para disfrutar en familia sin costo antes del veintitrés de diciembre",
+   "section": "bonos",
+   "category": "otros_beneficios",
+   "tags": [
+    "Cultura y estímulos"
+   ],
+   "mechanics": [],
+   "kind": "Beneficio",
+   "organizer": {
+    "name": "Organizador no identificado",
+    "type": "desconocido",
+    "domain": null,
+    "known": false
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "desconocido",
+    "label": "Costo sin confirmar",
+    "free": false,
+    "certainty": "desconocido",
+    "requires_purchase": null,
+    "requires_registration": false,
+    "requires_social": true,
+    "requires_activity": true,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "Pide interactuar en redes sociales (seguir, comentar o etiquetar)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "bogota",
+    "cities": [
+     "Bogotá",
+     "Cartagena"
+    ]
+   },
+   "requirements": [],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-21T15:59:26-05:00",
+    "start": "2026-12-24",
+    "end": "2027-01-07",
+    "draw": null
+   },
+   "status": "proxima",
+   "gov": null,
+   "offer": null,
+   "verification": {
+    "status": "pendiente",
+    "reasons": [
+     "Organizador no identificado con certeza."
+    ],
+    "checked_at": "2026-12-21T18:10:42-05:00",
+    "link_ok": null,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.infobae.com/colombia/2026/12/21/navidad-en-bogota-tres-espectaculos-gratuitos-para-disfrutar-en-familia-que-iran-hasta-el-23-de-diciembre/",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://www.infobae.com/resizer/v2/LXPZ5KRMMFEQVA54ARZBQRJRIM.jpg?auth=d320749e8ab06d0613e42956a6f99bbec2455f341317b6adf2b8b73ee6f2f33f&smart=true&width=1200&height=630&quality=85"
+   },
+   "sources": [
+    {
+     "url": "https://www.infobae.com/colombia/2026/12/21/navidad-en-bogota-tres-espectaculos-gratuitos-para-disfrutar-en-familia-que-iran-hasta-el-23-de-diciembre/",
+     "name": "Infobae Colombia (feed)",
+     "type": "news",
+     "seen_at": "2026-12-21T18:10:42-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 0.45,
+    "model": null
+   },
+   "discovered_at": "2026-12-21T18:10:42-05:00",
+   "updated_at": "2026-12-21T18:10:42-05:00",
+   "last_verified": "2026-12-21T18:10:42-05:00",
+   "last_seen": "2026-12-21T18:10:42-05:00",
+   "history": [],
+   "priority": {
+    "score": 51,
+    "level": "media",
+    "breakdown": {
+     "valor": {
+      "points": 9,
+      "max": 25,
+      "note": "valor no publicado"
+     },
+     "gratuidad": {
+      "points": 9,
+      "max": 25,
+      "note": "desconocido"
+     },
+     "facilidad": {
+      "points": 10,
+      "max": 15,
+      "note": "actividad, redes sociales"
+     },
+     "vigencia": {
+      "points": 6,
+      "max": 10,
+      "note": "abre próximamente"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "bogota"
+     },
+     "credibilidad": {
+      "points": 6,
+      "max": 10,
+      "note": "pendiente"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
      }
     }
    }
@@ -39111,7 +40494,7 @@
    "discovered_at": "2026-12-21T10:41:10-05:00",
    "updated_at": "2026-12-21T10:41:10-05:00",
    "last_verified": "2026-12-21T10:41:10-05:00",
-   "last_seen": "2026-12-21T10:41:10-05:00",
+   "last_seen": "2026-12-21T18:10:41-05:00",
    "history": [],
    "priority": {
     "score": 51,
@@ -40484,7 +41867,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-19T18:12:12-05:00",
+    "checked_at": "2026-12-21T18:11:12-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -40519,7 +41902,7 @@
    },
    "discovered_at": "2026-11-18T16:19:07-05:00",
    "updated_at": "2026-11-18T16:19:07-05:00",
-   "last_verified": "2026-12-19T18:12:12-05:00",
+   "last_verified": "2026-12-21T18:11:12-05:00",
    "last_seen": "2026-11-18T16:19:07-05:00",
    "history": [
     {
@@ -41169,7 +42552,7 @@
    "discovered_at": "2026-12-16T14:02:39-05:00",
    "updated_at": "2026-12-16T14:02:39-05:00",
    "last_verified": "2026-12-19T18:12:33-05:00",
-   "last_seen": "2026-12-21T10:41:10-05:00",
+   "last_seen": "2026-12-21T18:10:41-05:00",
    "history": [],
    "priority": {
     "score": 47,
@@ -42196,7 +43579,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-19T13:37:25-05:00",
+    "checked_at": "2026-12-21T18:10:47-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -42231,7 +43614,7 @@
    },
    "discovered_at": "2026-11-27T03:47:03-05:00",
    "updated_at": "2026-11-27T03:47:03-05:00",
-   "last_verified": "2026-12-19T13:37:25-05:00",
+   "last_verified": "2026-12-21T18:10:47-05:00",
    "last_seen": "2026-11-27T14:35:38-05:00",
    "history": [],
    "priority": {
@@ -44175,7 +45558,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-19T13:37:42-05:00",
+    "checked_at": "2026-12-21T18:11:06-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -44210,7 +45593,7 @@
    },
    "discovered_at": "2026-12-16T02:04:22-05:00",
    "updated_at": "2026-12-16T02:04:22-05:00",
-   "last_verified": "2026-12-19T13:37:42-05:00",
+   "last_verified": "2026-12-21T18:11:06-05:00",
    "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [],
    "priority": {
@@ -45122,7 +46505,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-19T18:12:12-05:00",
+    "checked_at": "2026-12-21T18:11:12-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -45157,7 +46540,7 @@
    },
    "discovered_at": "2026-11-18T16:19:07-05:00",
    "updated_at": "2026-11-18T16:19:07-05:00",
-   "last_verified": "2026-12-19T18:12:12-05:00",
+   "last_verified": "2026-12-21T18:11:12-05:00",
    "last_seen": "2026-11-18T21:46:59-05:00",
    "history": [
     {
@@ -45609,7 +46992,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-19T18:12:15-05:00",
+    "checked_at": "2026-12-21T18:11:15-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -45644,7 +47027,7 @@
    },
    "discovered_at": "2026-11-20T22:17:33-05:00",
    "updated_at": "2026-11-20T22:17:33-05:00",
-   "last_verified": "2026-12-19T18:12:15-05:00",
+   "last_verified": "2026-12-21T18:11:15-05:00",
    "last_seen": "2026-11-20T22:17:33-05:00",
    "history": [],
    "priority": {
@@ -45675,6 +47058,155 @@
       "points": 10,
       "max": 10,
       "note": "bogota"
+     },
+     "credibilidad": {
+      "points": 2,
+      "max": 10,
+      "note": "no_verificable"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_818d3aa35c09",
+   "title": "Multimillonaria creó una página web para regalar dinero en Navidad: así puede participar y solicitar ayuda",
+   "summary": "La Navidad llegó con una iniciativa que busca cumplir los deseos de personas desconocidas a través de donaciones económicas.",
+   "section": "bonos",
+   "category": "otros_beneficios",
+   "tags": [
+    "Dinero en efectivo",
+    "Ropa y calzado"
+   ],
+   "mechanics": [],
+   "kind": "Beneficio",
+   "organizer": {
+    "name": "Organizador no identificado",
+    "type": "desconocido",
+    "domain": null,
+    "known": false
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "desconocido",
+    "label": "Costo sin confirmar",
+    "free": false,
+    "certainty": "desconocido",
+    "requires_purchase": null,
+    "requires_registration": false,
+    "requires_social": true,
+    "requires_activity": true,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "Pide interactuar en redes sociales (seguir, comentar o etiquetar)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "desconocida",
+    "cities": []
+   },
+   "requirements": [
+    "Entre los casos conocidos se encuentra el de una mujer residente en Dallas, Texas, quien recibió 10.000 dólares."
+   ],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-21T15:54:55-05:00",
+    "start": null,
+    "end": null,
+    "draw": null
+   },
+   "status": "sin_confirmar",
+   "gov": null,
+   "offer": null,
+   "verification": {
+    "status": "no_verificable",
+    "reasons": [
+     "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
+    ],
+    "checked_at": "2026-12-21T18:10:42-05:00",
+    "link_ok": null,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.publimetro.co/noticias/2026/12/21/multimillonaria-creo-una-pagina-web-para-regalar-dinero-en-navidad-asi-puede-participar-y-solicitar-ayuda/",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://www.publimetro.co/resizer/v2/NRMML5UPDRBIDDHAZSKUTLGLX4.png?smart=true&auth=6e19995f4d707428239ac964b8a401c7f1a78b46438af3459bfebec7c0592860&width=1200&height=630"
+   },
+   "sources": [
+    {
+     "url": "https://www.publimetro.co/noticias/2026/12/21/multimillonaria-creo-una-pagina-web-para-regalar-dinero-en-navidad-asi-puede-participar-y-solicitar-ayuda/",
+     "name": "Publimetro (feed)",
+     "type": "news",
+     "seen_at": "2026-12-21T18:10:42-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 0.45,
+    "model": null
+   },
+   "discovered_at": "2026-12-21T18:10:42-05:00",
+   "updated_at": "2026-12-21T18:10:42-05:00",
+   "last_verified": "2026-12-21T18:10:42-05:00",
+   "last_seen": "2026-12-21T18:10:42-05:00",
+   "history": [],
+   "priority": {
+    "score": 42,
+    "level": "baja",
+    "breakdown": {
+     "valor": {
+      "points": 9,
+      "max": 25,
+      "note": "valor no publicado"
+     },
+     "gratuidad": {
+      "points": 9,
+      "max": 25,
+      "note": "desconocido"
+     },
+     "facilidad": {
+      "points": 10,
+      "max": 15,
+      "note": "actividad, redes sociales"
+     },
+     "vigencia": {
+      "points": 5,
+      "max": 10,
+      "note": "sin fecha límite publicada"
+     },
+     "cobertura": {
+      "points": 6,
+      "max": 10,
+      "note": "desconocida"
      },
      "credibilidad": {
       "points": 2,
@@ -45919,7 +47451,7 @@
      "El enlace respondió correctamente en la última verificación.",
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-19T13:37:26-05:00",
+    "checked_at": "2026-12-21T18:10:49-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -45960,7 +47492,7 @@
    },
    "discovered_at": "2026-11-28T16:50:00-05:00",
    "updated_at": "2026-11-28T16:50:00-05:00",
-   "last_verified": "2026-12-19T13:37:26-05:00",
+   "last_verified": "2026-12-21T18:10:49-05:00",
    "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [],
    "priority": {
@@ -47045,7 +48577,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-19T18:12:10-05:00",
+    "checked_at": "2026-12-21T18:11:10-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -47080,7 +48612,7 @@
    },
    "discovered_at": "2026-12-05T22:21:09-05:00",
    "updated_at": "2026-12-05T22:21:09-05:00",
-   "last_verified": "2026-12-19T18:12:10-05:00",
+   "last_verified": "2026-12-21T18:11:10-05:00",
    "last_seen": "2026-12-05T22:21:09-05:00",
    "history": [],
    "priority": {
@@ -48618,7 +50150,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-19T13:37:36-05:00",
+    "checked_at": "2026-12-21T18:11:00-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -48653,7 +50185,7 @@
    },
    "discovered_at": "2026-12-11T18:44:34-05:00",
    "updated_at": "2026-12-11T18:44:34-05:00",
-   "last_verified": "2026-12-19T13:37:36-05:00",
+   "last_verified": "2026-12-21T18:11:00-05:00",
    "last_seen": "2026-12-11T18:44:34-05:00",
    "history": [],
    "priority": {
@@ -49474,7 +51006,7 @@
    "discovered_at": "2026-12-08T00:11:10-05:00",
    "updated_at": "2026-12-08T00:11:10-05:00",
    "last_verified": "2026-12-15T07:51:45-05:00",
-   "last_seen": "2026-12-21T10:41:10-05:00",
+   "last_seen": "2026-12-21T18:10:41-05:00",
    "history": [
     {
      "at": "2026-12-15T07:51:45-05:00",
@@ -50626,7 +52158,7 @@
    "discovered_at": "2026-12-15T07:51:28-05:00",
    "updated_at": "2026-12-15T07:51:28-05:00",
    "last_verified": "2026-12-19T09:19:53-05:00",
-   "last_seen": "2026-12-20T13:36:15-05:00",
+   "last_seen": "2026-12-21T18:10:41-05:00",
    "history": [
     {
      "at": "2026-12-21T00:54:30-05:00",
@@ -51304,7 +52836,7 @@
    "discovered_at": "2026-12-09T16:20:59-05:00",
    "updated_at": "2026-12-09T16:20:59-05:00",
    "last_verified": "2026-12-13T01:32:22-05:00",
-   "last_seen": "2026-12-21T10:41:10-05:00",
+   "last_seen": "2026-12-21T18:10:41-05:00",
    "history": [
     {
      "at": "2026-12-16T02:04:53-05:00",
@@ -54077,7 +55609,7 @@
    "discovered_at": "2026-12-03T02:42:35-05:00",
    "updated_at": "2026-12-03T02:42:35-05:00",
    "last_verified": "2026-12-07T10:38:54-05:00",
-   "last_seen": "2026-12-20T13:36:15-05:00",
+   "last_seen": "2026-12-21T18:10:41-05:00",
    "history": [
     {
      "at": "2026-12-08T00:11:41-05:00",
@@ -57959,7 +59491,7 @@
    "discovered_at": "2026-11-24T19:52:53-05:00",
    "updated_at": "2026-11-29T08:34:39-05:00",
    "last_verified": "2026-12-20T07:33:49-05:00",
-   "last_seen": "2026-12-20T13:36:15-05:00",
+   "last_seen": "2026-12-21T18:10:41-05:00",
    "history": [
     {
      "at": "2026-11-29T08:34:39-05:00",
@@ -63504,7 +65036,7 @@
    "discovered_at": "2026-11-18T17:21:34-05:00",
    "updated_at": "2026-11-18T17:21:34-05:00",
    "last_verified": "2026-11-25T23:15:42-05:00",
-   "last_seen": "2026-12-21T10:41:10-05:00",
+   "last_seen": "2026-12-21T18:10:41-05:00",
    "history": [
     {
      "at": "2026-11-26T09:01:27-05:00",
@@ -63992,7 +65524,7 @@
    "discovered_at": "2026-12-20T18:44:41-05:00",
    "updated_at": "2026-12-20T18:44:41-05:00",
    "last_verified": "2026-12-20T18:44:41-05:00",
-   "last_seen": "2026-12-21T10:41:10-05:00",
+   "last_seen": "2026-12-21T18:10:41-05:00",
    "history": [
     {
      "at": "2026-12-21T00:54:30-05:00",

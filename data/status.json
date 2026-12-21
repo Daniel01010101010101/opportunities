@@ -1,28 +1,28 @@
 {
  "engine_version": "1.0.0",
- "generated_at": "2026-12-21T10:41:45-05:00",
+ "generated_at": "2026-12-21T18:11:18-05:00",
  "timezone": "America/Bogota",
  "schedule": {
   "cron_utc": "17 */2 * * *",
   "description": "Cada 2 horas, minuto 17 (horas impares en Bogotá)",
-  "next_run_at": "2026-12-21T11:17:00-05:00"
+  "next_run_at": "2026-12-21T19:17:00-05:00"
  },
  "last_run": {
-  "id": "20261221-103843",
-  "started_at": "2026-12-21T10:38:43-05:00",
-  "finished_at": "2026-12-21T10:41:45-05:00",
-  "duration_s": 181.7,
+  "id": "20261221-180456",
+  "started_at": "2026-12-21T18:04:56-05:00",
+  "finished_at": "2026-12-21T18:11:18-05:00",
+  "duration_s": 381.6,
   "status": "parcial",
   "trigger": "schedule",
-  "new": 3,
-  "updated": 2,
-  "discarded": 32,
+  "new": 10,
+  "updated": 0,
+  "discarded": 45,
   "sources_checked": 92,
   "sources_ok": 83,
-  "run_url": "https://github.com/Daniel01010101010101/opportunities/actions/runs/50836232730"
+  "run_url": "https://github.com/Daniel01010101010101/opportunities/actions/runs/50921082998"
  },
- "last_success_at": "2026-12-21T10:41:45-05:00",
- "last_new_opportunity_at": "2026-12-21T10:41:17-05:00",
+ "last_success_at": "2026-12-21T18:11:18-05:00",
+ "last_new_opportunity_at": "2026-12-21T18:10:46-05:00",
  "sources": {
   "configured": 219,
   "checked_last_run": 92,
@@ -32,27 +32,27 @@
   "with_errors": 4
  },
  "counts": {
-  "total": 400,
-  "active": 312,
-  "new_24h": 7,
-  "verified": 100,
-  "pending": 130,
-  "unverifiable": 82,
+  "total": 410,
+  "active": 322,
+  "new_24h": 15,
+  "verified": 106,
+  "pending": 132,
+  "unverifiable": 84,
   "expired": 86,
   "withdrawn": 2,
   "archived": 17,
   "by_section": {
-   "concursos": 35,
-   "bonos": 37,
-   "ofertas": 47,
-   "estado": 193
+   "concursos": 37,
+   "bonos": 39,
+   "ofertas": 48,
+   "estado": 198
   },
   "by_priority": {
-   "alta": 112,
-   "media": 164,
-   "baja": 36
+   "alta": 117,
+   "media": 168,
+   "baja": 37
   },
-  "free": 202,
+  "free": 209,
   "expiring_7d": 14
  },
  "llm": {
