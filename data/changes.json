@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T21:35:07-05:00",
+ "generated_at": "2026-12-23T06:38:35-05:00",
  "changes": [
   {
    "at": "2026-11-18T17:21:56-05:00",
@@ -2331,6 +2331,51 @@
    "to": 50000000,
    "id": "op_1e1d902de039",
    "title": "Santa Marta abre convocatoria para entregar subsidios de $50 millones a familias que buscan vivienda propia"
+  },
+  {
+   "at": "2026-12-23T06:38:35-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_3c2cd662831c",
+   "title": "Giving Women 2027: apoyo gratuito para organizaciones sociales de Bogotá"
+  },
+  {
+   "at": "2026-12-23T06:38:35-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_48ea627b99ad",
+   "title": "Ministerio de Vivienda abre convocatoria para recibir ofertas de casas nuevas para familias afectadas por sismo en cinco departamentos de…"
+  },
+  {
+   "at": "2026-12-23T06:38:35-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "proxima",
+   "to": "activa",
+   "id": "op_ba1c7c105892",
+   "title": "Puerto Candelaria cerrará 'La Vuelta 2026' con concierto gratis ¡Asiste el domingo 13 de diciembre!"
+  },
+  {
+   "at": "2026-12-23T06:38:35-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_16064b8baf39",
+   "title": "Ejército Nacional abre inscripciones para el Curso 85 de Soldados Profesionales en Colombia hasta diciembre de 2026"
+  },
+  {
+   "at": "2026-12-23T06:38:35-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_ef37f2206d07",
+   "title": "Ejército nacional abrió convocatoria para soldados profesionales con formación 100% gratuita"
   }
  ]
 }

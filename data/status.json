@@ -1,59 +1,59 @@
 {
  "engine_version": "1.0.0",
- "generated_at": "2026-12-22T21:35:07-05:00",
+ "generated_at": "2026-12-23T06:38:35-05:00",
  "timezone": "America/Bogota",
  "schedule": {
   "cron_utc": "17 */2 * * *",
   "description": "Cada 2 horas, minuto 17 (horas impares en Bogotá)",
-  "next_run_at": "2026-12-22T23:17:00-05:00"
+  "next_run_at": "2026-12-23T07:17:00-05:00"
  },
  "last_run": {
-  "id": "20261222-213028",
-  "started_at": "2026-12-22T21:30:28-05:00",
-  "finished_at": "2026-12-22T21:35:07-05:00",
-  "duration_s": 279.4,
+  "id": "20261223-063430",
+  "started_at": "2026-12-23T06:34:30-05:00",
+  "finished_at": "2026-12-23T06:38:35-05:00",
+  "duration_s": 244.8,
   "status": "parcial",
   "trigger": "schedule",
-  "new": 4,
+  "new": 0,
   "updated": 0,
-  "discarded": 41,
-  "sources_checked": 93,
-  "sources_ok": 82,
-  "run_url": "https://github.com/Daniel01010101010101/opportunities/actions/runs/51228628960"
+  "discarded": 35,
+  "sources_checked": 98,
+  "sources_ok": 86,
+  "run_url": "https://github.com/Daniel01010101010101/opportunities/actions/runs/51322067066"
  },
- "last_success_at": "2026-12-22T21:35:07-05:00",
+ "last_success_at": "2026-12-23T06:38:35-05:00",
  "last_new_opportunity_at": "2026-12-22T21:34:38-05:00",
  "sources": {
   "configured": 219,
-  "checked_last_run": 93,
-  "ok_last_run": 82,
-  "failed_last_run": 6,
+  "checked_last_run": 98,
+  "ok_last_run": 86,
+  "failed_last_run": 7,
   "discovered": 12,
-  "with_errors": 7
+  "with_errors": 9
  },
  "counts": {
-  "total": 425,
-  "active": 340,
-  "new_24h": 18,
-  "verified": 114,
-  "pending": 139,
+  "total": 418,
+  "active": 336,
+  "new_24h": 16,
+  "verified": 113,
+  "pending": 136,
   "unverifiable": 87,
-  "expired": 83,
-  "withdrawn": 2,
-  "archived": 20,
+  "expired": 81,
+  "withdrawn": 1,
+  "archived": 27,
   "by_section": {
    "concursos": 38,
    "bonos": 40,
    "ofertas": 50,
-   "estado": 212
+   "estado": 208
   },
   "by_priority": {
-   "alta": 126,
-   "media": 176,
+   "alta": 125,
+   "media": 173,
    "baja": 38
   },
-  "free": 222,
-  "expiring_7d": 18
+  "free": 218,
+  "expiring_7d": 16
  },
  "llm": {
   "enabled": false,
@@ -67,5 +67,5 @@
   "telegram": false,
   "email": false
  },
- "message": "Búsqueda completada con 6 fuente(s) con error; el resto se procesó normalmente."
+ "message": "Búsqueda completada con 7 fuente(s) con error; el resto se procesó normalmente."
 }
