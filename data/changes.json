@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T19:29:41-05:00",
+ "generated_at": "2026-12-24T04:01:48-05:00",
  "changes": [
   {
    "at": "2026-11-18T17:21:56-05:00",
@@ -2376,6 +2376,96 @@
    "to": "vencida",
    "id": "op_ef37f2206d07",
    "title": "Ejército nacional abrió convocatoria para soldados profesionales con formación 100% gratuita"
+  },
+  {
+   "at": "2026-12-24T04:01:48-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_ec9e1faffa9b",
+   "title": "📷En fotos: Así se viven 'Imaginaria' y 'Quelec' los shows gratuitos de 'Navidad es Cultura' en Bogotá"
+  },
+  {
+   "at": "2026-12-24T04:01:48-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "proxima",
+   "to": "activa",
+   "id": "op_0342f3b0dcc7",
+   "title": "Gobierno de De la Espriella abre convocatorias para elegir embajadores y cónsules: buscan cubrir las sedes diplomáticas de Irlanda…"
+  },
+  {
+   "at": "2026-12-24T04:01:48-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "proxima",
+   "to": "activa",
+   "id": "op_b94e83b3ab4a",
+   "title": "De la Espriella abre convocatoria para elegir embajadores y cónsules generales de carrera diplomática"
+  },
+  {
+   "at": "2026-12-24T04:01:48-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_c060827d3124",
+   "title": "Noche de Orquestas 2027 en Barranquilla: categorías, premios y cómo inscribirse"
+  },
+  {
+   "at": "2026-12-24T04:01:48-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_a734637030c4",
+   "title": "España no participará en el Festival de Eurovisión 2027 por la participación de Israel"
+  },
+  {
+   "at": "2026-12-24T04:01:48-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_b97e5b9600a1",
+   "title": "Estrena tu Tarjeta Nequi en AppleWallet"
+  },
+  {
+   "at": "2026-12-24T04:01:48-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "proxima",
+   "to": "activa",
+   "id": "op_e8a886b53585",
+   "title": "Navidad en Bogotá: tres espectáculos gratuitos para disfrutar en familia, que irán hasta el 23 de diciembre"
+  },
+  {
+   "at": "2026-12-24T04:01:48-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_2cea9fc81037",
+   "title": "Bogotá amplía hasta el 23 de diciembre el plazo para pagar deudas con el 60 % de descuento"
+  },
+  {
+   "at": "2026-12-24T04:01:48-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "proxima",
+   "to": "activa",
+   "id": "op_da96c26672a3",
+   "title": "¿Aún no compra los regalos de Navidad? Estas son las ofertas disponibles hasta el 24 de diciembre"
+  },
+  {
+   "at": "2026-12-24T04:01:48-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "proxima",
+   "to": "activa",
+   "id": "op_929c5bab0848",
+   "title": "Descuentos del 70 % en reconocido supermercado en Colombia para regalos de Navidad: ojo al plazo"
   }
  ]
 }
