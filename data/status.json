@@ -1,55 +1,55 @@
 {
  "engine_version": "1.0.0",
- "generated_at": "2026-12-23T14:08:31-05:00",
+ "generated_at": "2026-12-23T19:29:41-05:00",
  "timezone": "America/Bogota",
  "schedule": {
   "cron_utc": "17 */2 * * *",
   "description": "Cada 2 horas, minuto 17 (horas impares en Bogotá)",
-  "next_run_at": "2026-12-23T15:17:00-05:00"
+  "next_run_at": "2026-12-23T21:17:00-05:00"
  },
  "last_run": {
-  "id": "20261223-140454",
-  "started_at": "2026-12-23T14:04:54-05:00",
-  "finished_at": "2026-12-23T14:08:31-05:00",
-  "duration_s": 217.6,
+  "id": "20261223-192759",
+  "started_at": "2026-12-23T19:27:59-05:00",
+  "finished_at": "2026-12-23T19:29:41-05:00",
+  "duration_s": 102.0,
   "status": "parcial",
   "trigger": "schedule",
-  "new": 6,
+  "new": 1,
   "updated": 0,
-  "discarded": 9,
+  "discarded": 40,
   "sources_checked": 88,
   "sources_ok": 79,
-  "run_url": "https://github.com/Daniel01010101010101/opportunities/actions/runs/51414215375"
+  "run_url": "https://github.com/Daniel01010101010101/opportunities/actions/runs/51473129578"
  },
- "last_success_at": "2026-12-23T14:08:31-05:00",
- "last_new_opportunity_at": "2026-12-23T14:08:02-05:00",
+ "last_success_at": "2026-12-23T19:29:41-05:00",
+ "last_new_opportunity_at": "2026-12-23T19:29:10-05:00",
  "sources": {
   "configured": 219,
   "checked_last_run": 88,
   "ok_last_run": 79,
   "failed_last_run": 4,
   "discovered": 12,
-  "with_errors": 5
+  "with_errors": 4
  },
  "counts": {
-  "total": 424,
-  "active": 342,
-  "new_24h": 21,
+  "total": 425,
+  "active": 343,
+  "new_24h": 11,
   "verified": 118,
-  "pending": 137,
+  "pending": 138,
   "unverifiable": 87,
   "expired": 81,
   "withdrawn": 1,
   "archived": 27,
   "by_section": {
-   "concursos": 39,
+   "concursos": 40,
    "bonos": 40,
    "ofertas": 50,
    "estado": 213
   },
   "by_priority": {
    "alta": 130,
-   "media": 174,
+   "media": 175,
    "baja": 38
   },
   "free": 223,
