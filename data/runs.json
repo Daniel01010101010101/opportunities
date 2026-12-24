@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T04:01:48-05:00",
+ "generated_at": "2026-12-24T12:23:51-05:00",
  "runs": [
   {
    "id": "20261118-161736",
@@ -8315,6 +8315,96 @@
    },
    "git_sha": "48191f4",
    "run_url": "https://github.com/Daniel01010101010101/opportunities/actions/runs/51550322165"
+  },
+  {
+   "id": "20261224-121859",
+   "started_at": "2026-12-24T12:18:59-05:00",
+   "finished_at": "2026-12-24T12:23:51-05:00",
+   "duration_s": 291.4,
+   "trigger": "schedule",
+   "category": null,
+   "query": null,
+   "status": "parcial",
+   "sources_checked": 98,
+   "sources_ok": 89,
+   "sources_failed": [
+    {
+     "id": "nf-eluniversal",
+     "error": "ConnectionError: ('Connection aborted.', HTTPException('got more than 100 headers'))"
+    },
+    {
+     "id": "wp-eje21",
+     "error": "HTTP 403; HTTP 403"
+    },
+    {
+     "id": "wp-minuto30",
+     "error": "HTTP 410; HTTP 410"
+    },
+    {
+     "id": "pg-icetex-becas",
+     "error": "SSLError: HTTPSConnectionPool(host='web.icetex.gov.co', port=443): Max retries exceeded with url: /es/becas (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFI"
+    }
+   ],
+   "sources_skipped": [
+    {
+     "id": "cse-bonos-gasolina",
+     "reason": "requiere los secretos GOOGLE_CSE_KEY y GOOGLE_CSE_CX"
+    },
+    {
+     "id": "brave-sorteos",
+     "reason": "requiere el secreto BRAVE_API_KEY"
+    },
+    {
+     "id": "cse-convocatorias",
+     "reason": "requiere los secretos GOOGLE_CSE_KEY y GOOGLE_CSE_CX"
+    },
+    {
+     "id": "cse-sorteos",
+     "reason": "requiere los secretos GOOGLE_CSE_KEY y GOOGLE_CSE_CX"
+    },
+    {
+     "id": "brave-gratis",
+     "reason": "requiere el secreto BRAVE_API_KEY"
+    }
+   ],
+   "new": 1,
+   "updated": 0,
+   "unchanged": 0,
+   "discarded": 29,
+   "discard_reasons": {
+    "búsqueda de concursos: el título no anuncia una convocatoria abierta": 22,
+    "nota sobre ganadores o resultados, no es una convocatoria abierta": 4,
+    "noticia antigua (más de 30 días)": 1,
+    "no describe una oportunidad aprovechable (señales negativas: engaño, estafa, fraude, suplantación)": 1,
+    "ya está vencida": 1
+   },
+   "expired": 0,
+   "reverified": 40,
+   "archived": 0,
+   "purged": 0,
+   "http_requests": 161,
+   "robots_blocked": 0,
+   "errors": [
+    "Fuente El Universal (feed): ConnectionError: ('Connection aborted.', HTTPException('got more than 100 headers'))",
+    "Fuente Eje21: HTTP 403; HTTP 403",
+    "Fuente Minuto30: HTTP 410; HTTP 410",
+    "Fuente ICETEX · becas (oficial): SSLError: HTTPSConnectionPool(host='web.icetex.gov.co', port=443): Max retries exceeded with url: /es/becas (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFI"
+   ],
+   "llm": {
+    "enabled": false,
+    "model": null,
+    "calls": 0,
+    "errors": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   },
+   "alerts": {
+    "telegram": "no_configurado",
+    "email": "no_configurado",
+    "sent": 0
+   },
+   "git_sha": "48191f4",
+   "run_url": "https://github.com/Daniel01010101010101/opportunities/actions/runs/51632992434"
   }
  ]
 }
