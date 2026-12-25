@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T18:03:26-05:00",
+ "generated_at": "2026-12-25T01:20:35-05:00",
  "changes": [
   {
    "at": "2026-11-18T17:21:56-05:00",
@@ -2464,6 +2464,60 @@
    "label": "Estado",
    "from": "proxima",
    "to": "activa",
+   "id": "op_929c5bab0848",
+   "title": "Descuentos del 70 % en reconocido supermercado en Colombia para regalos de Navidad: ojo al plazo"
+  },
+  {
+   "at": "2026-12-25T01:20:14-05:00",
+   "field": "dates.end",
+   "label": "Fecha de finalización",
+   "from": "2027-07-20",
+   "to": "2027-01-22",
+   "id": "op_eb2acfb7477d",
+   "title": "Conoce seis oportunidades con becas y financiación: revisa el Boletín de Oferta Internacional de Bogotá"
+  },
+  {
+   "at": "2026-12-25T01:20:35-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_0342f3b0dcc7",
+   "title": "Gobierno de De la Espriella abre convocatorias para elegir embajadores y cónsules: buscan cubrir las sedes diplomáticas de Irlanda…"
+  },
+  {
+   "at": "2026-12-25T01:20:35-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_f4973c75b93a",
+   "title": "Estrena Nevecón pagando en Alkosto, Ktronix o Alkomprar con Nequi"
+  },
+  {
+   "at": "2026-12-25T01:20:35-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_6faa53a0980e",
+   "title": "Se me AWOO el ojo"
+  },
+  {
+   "at": "2026-12-25T01:20:35-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_da96c26672a3",
+   "title": "¿Aún no compra los regalos de Navidad? Estas son las ofertas disponibles hasta el 24 de diciembre"
+  },
+  {
+   "at": "2026-12-25T01:20:35-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
    "id": "op_929c5bab0848",
    "title": "Descuentos del 70 % en reconocido supermercado en Colombia para regalos de Navidad: ojo al plazo"
   }
