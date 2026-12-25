@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T01:20:35-05:00",
+ "generated_at": "2026-12-25T09:08:53-05:00",
  "changes": [
   {
    "at": "2026-11-18T17:21:56-05:00",
@@ -2520,6 +2520,24 @@
    "to": "vencida",
    "id": "op_929c5bab0848",
    "title": "Descuentos del 70 % en reconocido supermercado en Colombia para regalos de Navidad: ojo al plazo"
+  },
+  {
+   "at": "2026-12-25T09:08:18-05:00",
+   "field": "dates.end",
+   "label": "Fecha de finalización",
+   "from": "2027-12-31",
+   "to": "2027-01-29",
+   "id": "op_34db6b50af59",
+   "title": "Jóvenes con Oportunidades 2026 en Bogotá: convocatoria ofrece cursos de inglés y tecnología; conozca cómo y hasta cuándo puede inscribirse"
+  },
+  {
+   "at": "2026-12-25T09:08:18-05:00",
+   "field": "cost.type",
+   "label": "Costo",
+   "from": "requiere_compra",
+   "to": "gratis_registro",
+   "id": "op_34db6b50af59",
+   "title": "Jóvenes con Oportunidades 2026 en Bogotá: convocatoria ofrece cursos de inglés y tecnología; conozca cómo y hasta cuándo puede inscribirse"
   }
  ]
 }
