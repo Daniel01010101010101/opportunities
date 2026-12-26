@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T19:11:49-05:00",
+ "generated_at": "2026-12-26T01:09:05-05:00",
  "changes": [
   {
    "at": "2026-11-18T17:21:56-05:00",
@@ -2538,6 +2538,24 @@
    "to": "gratis_registro",
    "id": "op_34db6b50af59",
    "title": "Jóvenes con Oportunidades 2026 en Bogotá: convocatoria ofrece cursos de inglés y tecnología; conozca cómo y hasta cuándo puede inscribirse"
+  },
+  {
+   "at": "2026-12-26T01:09:05-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_a7eaa9664fb8",
+   "title": "Factura y Gana Mercados Navideños Viva"
+  },
+  {
+   "at": "2026-12-26T01:09:05-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_a5c6056cdd0f",
+   "title": "Cuánto le pagarán a los empleados que trabajen el 8 de diciembre, Día de las Velitas: hay beneficios y deben sacar cuentas si gana un…"
   }
  ]
 }
