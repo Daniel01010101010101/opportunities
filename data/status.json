@@ -1,32 +1,32 @@
 {
  "engine_version": "1.0.0",
- "generated_at": "2026-12-25T14:59:21-05:00",
+ "generated_at": "2026-12-25T19:11:49-05:00",
  "timezone": "America/Bogota",
  "schedule": {
   "cron_utc": "17 */2 * * *",
   "description": "Cada 2 horas, minuto 17 (horas impares en Bogotá)",
-  "next_run_at": "2026-12-25T15:17:00-05:00"
+  "next_run_at": "2026-12-25T19:17:00-05:00"
  },
  "last_run": {
-  "id": "20261225-145541",
-  "started_at": "2026-12-25T14:55:41-05:00",
-  "finished_at": "2026-12-25T14:59:21-05:00",
-  "duration_s": 220.2,
+  "id": "20261225-191011",
+  "started_at": "2026-12-25T19:10:11-05:00",
+  "finished_at": "2026-12-25T19:11:49-05:00",
+  "duration_s": 98.0,
   "status": "parcial",
   "trigger": "schedule",
-  "new": 1,
+  "new": 0,
   "updated": 0,
-  "discarded": 26,
-  "sources_checked": 92,
-  "sources_ok": 81,
-  "run_url": "https://github.com/Daniel01010101010101/opportunities/actions/runs/51839672964"
+  "discarded": 27,
+  "sources_checked": 84,
+  "sources_ok": 73,
+  "run_url": "https://github.com/Daniel01010101010101/opportunities/actions/runs/51868857755"
  },
- "last_success_at": "2026-12-25T14:59:21-05:00",
+ "last_success_at": "2026-12-25T19:11:49-05:00",
  "last_new_opportunity_at": "2026-12-25T14:59:00-05:00",
  "sources": {
   "configured": 219,
-  "checked_last_run": 92,
-  "ok_last_run": 81,
+  "checked_last_run": 84,
+  "ok_last_run": 73,
   "failed_last_run": 6,
   "discovered": 13,
   "with_errors": 6
@@ -34,7 +34,7 @@
  "counts": {
   "total": 428,
   "active": 346,
-  "new_24h": 10,
+  "new_24h": 3,
   "verified": 124,
   "pending": 135,
   "unverifiable": 87,
