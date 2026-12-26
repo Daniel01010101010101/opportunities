@@ -1,41 +1,41 @@
 {
  "engine_version": "1.0.0",
- "generated_at": "2026-12-26T08:23:19-05:00",
+ "generated_at": "2026-12-26T13:57:00-05:00",
  "timezone": "America/Bogota",
  "schedule": {
   "cron_utc": "17 */2 * * *",
   "description": "Cada 2 horas, minuto 17 (horas impares en Bogotá)",
-  "next_run_at": "2026-12-26T09:17:00-05:00"
+  "next_run_at": "2026-12-26T15:17:00-05:00"
  },
  "last_run": {
-  "id": "20261226-081914",
-  "started_at": "2026-12-26T08:19:14-05:00",
-  "finished_at": "2026-12-26T08:23:19-05:00",
-  "duration_s": 244.9,
+  "id": "20261226-135536",
+  "started_at": "2026-12-26T13:55:36-05:00",
+  "finished_at": "2026-12-26T13:57:00-05:00",
+  "duration_s": 84.4,
   "status": "parcial",
   "trigger": "schedule",
-  "new": 0,
+  "new": 6,
   "updated": 0,
-  "discarded": 27,
-  "sources_checked": 98,
-  "sources_ok": 86,
-  "run_url": "https://github.com/Daniel01010101010101/opportunities/actions/runs/51953359689"
+  "discarded": 24,
+  "sources_checked": 79,
+  "sources_ok": 67,
+  "run_url": "https://github.com/Daniel01010101010101/opportunities/actions/runs/51993126395"
  },
- "last_success_at": "2026-12-26T08:23:19-05:00",
- "last_new_opportunity_at": "2026-12-26T01:08:36-05:00",
+ "last_success_at": "2026-12-26T13:57:00-05:00",
+ "last_new_opportunity_at": "2026-12-26T13:56:35-05:00",
  "sources": {
   "configured": 219,
-  "checked_last_run": 98,
-  "ok_last_run": 86,
+  "checked_last_run": 79,
+  "ok_last_run": 67,
   "failed_last_run": 7,
-  "discovered": 13,
-  "with_errors": 9
+  "discovered": 14,
+  "with_errors": 8
  },
  "counts": {
-  "total": 423,
-  "active": 346,
-  "new_24h": 3,
-  "verified": 124,
+  "total": 429,
+  "active": 352,
+  "new_24h": 9,
+  "verified": 130,
   "pending": 134,
   "unverifiable": 88,
   "expired": 76,
@@ -45,14 +45,14 @@
    "concursos": 35,
    "bonos": 40,
    "ofertas": 46,
-   "estado": 225
+   "estado": 231
   },
   "by_priority": {
-   "alta": 138,
+   "alta": 144,
    "media": 170,
    "baja": 38
   },
-  "free": 234,
+  "free": 240,
   "expiring_7d": 16
  },
  "llm": {
