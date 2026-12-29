@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T14:14:29-05:00",
+ "generated_at": "2026-12-28T22:07:36-05:00",
  "runs": [
   {
    "id": "20261118-161736",
@@ -9945,6 +9945,153 @@
    },
    "git_sha": "48191f4",
    "run_url": "https://github.com/Daniel01010101010101/opportunities/actions/runs/52365520434"
+  },
+  {
+   "id": "20261228-220146",
+   "started_at": "2026-12-28T22:01:46-05:00",
+   "finished_at": "2026-12-28T22:07:36-05:00",
+   "duration_s": 349.2,
+   "trigger": "schedule",
+   "category": null,
+   "query": null,
+   "status": "parcial",
+   "sources_checked": 93,
+   "sources_ok": 73,
+   "sources_failed": [
+    {
+     "id": "wp-tecnogus",
+     "error": "respuesta no válida de la API de WordPress; respuesta no válida de la API de WordPress"
+    },
+    {
+     "id": "wp-eje21",
+     "error": "HTTP 403; HTTP 403"
+    },
+    {
+     "id": "wp-minuto30",
+     "error": "HTTP 410; HTTP 410"
+    },
+    {
+     "id": "wp-bcnoticias",
+     "error": "respuesta no válida de la API de WordPress; respuesta no válida de la API de WordPress"
+    },
+    {
+     "id": "wp-folou",
+     "error": "HTTP 403; HTTP 403"
+    },
+    {
+     "id": "wp-techcetera",
+     "error": "HTTP 403; HTTP 403"
+    },
+    {
+     "id": "gd-gana",
+     "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+    },
+    {
+     "id": "pg-icetex-becas",
+     "error": "SSLError: HTTPSConnectionPool(host='web.icetex.gov.co', port=443): Max retries exceeded with url: /es/becas (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFI"
+    },
+    {
+     "id": "pg-terpel-terminos",
+     "error": "HTTP 503"
+    },
+    {
+     "id": "wp-periodicodelmeta",
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='www.periodicodelmeta.com', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?search=concurso&per_page=20&orderby=date&ord; ConnectTimeout: HTTPSConnectionPool(host='www.periodicodelmeta.com', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?search=sorteo&per_page=20&orderby=date&order"
+    },
+    {
+     "id": "nf-impactotic",
+     "error": "ConnectionError: HTTPSConnectionPool(host='impactotic.co', port=443): Max retries exceeded with url: /feed/ (Caused by NewConnectionError(\"HTTPSConnection(host='impactotic.co', "
+    },
+    {
+     "id": "wp-demotos",
+     "error": "ConnectionError: HTTPSConnectionPool(host='demotos.com.co', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?search=concurso&per_page=20&orderby=date&order=desc&af; ConnectionError: HTTPSConnectionPool(host='demotos.com.co', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?search=sorteo&per_page=20&orderby=date&order=desc&afte"
+    },
+    {
+     "id": "wp-altotorque",
+     "error": "ConnectionError: HTTPSConnectionPool(host='revistaaltotorque.com', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?search=concurso&per_page=20&orderby=date&order=; ConnectionError: HTTPSConnectionPool(host='revistaaltotorque.com', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?search=sorteo&per_page=20&orderby=date&order=de"
+    },
+    {
+     "id": "wp-colombinews",
+     "error": "ConnectionError: HTTPSConnectionPool(host='colombinews.com.co', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?search=concurso&per_page=20&orderby=date&order=des; ConnectionError: HTTPSConnectionPool(host='colombinews.com.co', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?search=sorteo&per_page=20&orderby=date&order=desc&"
+    },
+    {
+     "id": "wp-360radio",
+     "error": "ConnectionError: HTTPSConnectionPool(host='360radio.com.co', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?search=concurso&per_page=20&orderby=date&order=desc&a; ConnectionError: HTTPSConnectionPool(host='360radio.com.co', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?search=sorteo&per_page=20&orderby=date&order=desc&aft"
+    }
+   ],
+   "sources_skipped": [
+    {
+     "id": "cse-sorteos",
+     "reason": "requiere los secretos GOOGLE_CSE_KEY y GOOGLE_CSE_CX"
+    },
+    {
+     "id": "brave-gratis",
+     "reason": "requiere el secreto BRAVE_API_KEY"
+    },
+    {
+     "id": "cse-bonos-gasolina",
+     "reason": "requiere los secretos GOOGLE_CSE_KEY y GOOGLE_CSE_CX"
+    },
+    {
+     "id": "brave-sorteos",
+     "reason": "requiere el secreto BRAVE_API_KEY"
+    },
+    {
+     "id": "cse-convocatorias",
+     "reason": "requiere los secretos GOOGLE_CSE_KEY y GOOGLE_CSE_CX"
+    }
+   ],
+   "new": 4,
+   "updated": 0,
+   "unchanged": 0,
+   "discarded": 16,
+   "discard_reasons": {
+    "búsqueda de concursos: el título no anuncia una convocatoria abierta": 9,
+    "nota sobre ganadores o resultados, no es una convocatoria abierta": 2,
+    "noticia antigua (más de 30 días)": 1,
+    "noticia antigua (más de 90 días)": 1,
+    "título sin señales de oportunidad o con señales negativas": 1,
+    "no aplica en Colombia (no menciona Colombia)": 1,
+    "no describe una oportunidad aprovechable (señales negativas: declaración de renta)": 1
+   },
+   "expired": 0,
+   "reverified": 40,
+   "archived": 0,
+   "purged": 0,
+   "http_requests": 159,
+   "robots_blocked": 0,
+   "errors": [
+    "Fuente Tecnogus: respuesta no válida de la API de WordPress; respuesta no válida de la API de WordPress",
+    "Fuente Eje21: HTTP 403; HTTP 403",
+    "Fuente Minuto30: HTTP 410; HTTP 410",
+    "Fuente BC Noticias: respuesta no válida de la API de WordPress; respuesta no válida de la API de WordPress",
+    "Fuente Folou: HTTP 403; HTTP 403",
+    "Fuente Techcetera: HTTP 403; HTTP 403",
+    "Fuente GDELT · «gana» en medios colombianos: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+    "Fuente ICETEX · becas (oficial): SSLError: HTTPSConnectionPool(host='web.icetex.gov.co', port=443): Max retries exceeded with url: /es/becas (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFI",
+    "Fuente Terpel · términos de campañas (oficial): HTTP 503",
+    "Fuente Periódico del Meta: ConnectTimeout: HTTPSConnectionPool(host='www.periodicodelmeta.com', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?search=concurso&per_page=20&orderby=date&ord; ConnectTimeout: HTTPSConnectionPool(host='www.periodicodelmeta.com', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?search=sorteo&per_page=20&orderby=date&order",
+    "Fuente ImpactoTIC (feed): ConnectionError: HTTPSConnectionPool(host='impactotic.co', port=443): Max retries exceeded with url: /feed/ (Caused by NewConnectionError(\"HTTPSConnection(host='impactotic.co', ",
+    "Fuente La Revista De Motos: ConnectionError: HTTPSConnectionPool(host='demotos.com.co', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?search=concurso&per_page=20&orderby=date&order=desc&af; ConnectionError: HTTPSConnectionPool(host='demotos.com.co', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?search=sorteo&per_page=20&orderby=date&order=desc&afte",
+    "Fuente Revista Alto Torque: ConnectionError: HTTPSConnectionPool(host='revistaaltotorque.com', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?search=concurso&per_page=20&orderby=date&order=; ConnectionError: HTTPSConnectionPool(host='revistaaltotorque.com', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?search=sorteo&per_page=20&orderby=date&order=de",
+    "Fuente Colombinews: ConnectionError: HTTPSConnectionPool(host='colombinews.com.co', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?search=concurso&per_page=20&orderby=date&order=des; ConnectionError: HTTPSConnectionPool(host='colombinews.com.co', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?search=sorteo&per_page=20&orderby=date&order=desc&",
+    "Fuente 360 Radio: ConnectionError: HTTPSConnectionPool(host='360radio.com.co', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?search=concurso&per_page=20&orderby=date&order=desc&a; ConnectionError: HTTPSConnectionPool(host='360radio.com.co', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?search=sorteo&per_page=20&orderby=date&order=desc&aft"
+   ],
+   "llm": {
+    "enabled": false,
+    "model": null,
+    "calls": 0,
+    "errors": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   },
+   "alerts": {
+    "telegram": "no_configurado",
+    "email": "no_configurado",
+    "sent": 0
+   },
+   "git_sha": "48191f4",
+   "run_url": "https://github.com/Daniel01010101010101/opportunities/actions/runs/52437643847"
   }
  ]
 }
