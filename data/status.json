@@ -1,46 +1,46 @@
 {
  "engine_version": "1.0.0",
- "generated_at": "2026-12-28T22:07:36-05:00",
+ "generated_at": "2026-12-29T07:48:05-05:00",
  "timezone": "America/Bogota",
  "schedule": {
   "cron_utc": "17 */2 * * *",
   "description": "Cada 2 horas, minuto 17 (horas impares en Bogotá)",
-  "next_run_at": "2026-12-28T23:17:00-05:00"
+  "next_run_at": "2026-12-29T09:17:00-05:00"
  },
  "last_run": {
-  "id": "20261228-220146",
-  "started_at": "2026-12-28T22:01:46-05:00",
-  "finished_at": "2026-12-28T22:07:36-05:00",
-  "duration_s": 349.2,
+  "id": "20261229-074217",
+  "started_at": "2026-12-29T07:42:17-05:00",
+  "finished_at": "2026-12-29T07:48:05-05:00",
+  "duration_s": 348.0,
   "status": "parcial",
   "trigger": "schedule",
-  "new": 4,
+  "new": 0,
   "updated": 0,
-  "discarded": 16,
-  "sources_checked": 93,
-  "sources_ok": 73,
-  "run_url": "https://github.com/Daniel01010101010101/opportunities/actions/runs/52437643847"
+  "discarded": 36,
+  "sources_checked": 98,
+  "sources_ok": 88,
+  "run_url": "https://github.com/Daniel01010101010101/opportunities/actions/runs/52522871201"
  },
- "last_success_at": "2026-12-28T22:07:36-05:00",
+ "last_success_at": "2026-12-29T07:48:05-05:00",
  "last_new_opportunity_at": "2026-12-28T22:07:01-05:00",
  "sources": {
   "configured": 219,
-  "checked_last_run": 93,
-  "ok_last_run": 73,
-  "failed_last_run": 15,
+  "checked_last_run": 98,
+  "ok_last_run": 88,
+  "failed_last_run": 5,
   "discovered": 14,
-  "with_errors": 17
+  "with_errors": 6
  },
  "counts": {
-  "total": 435,
+  "total": 432,
   "active": 364,
   "new_24h": 11,
   "verified": 136,
   "pending": 137,
   "unverifiable": 91,
-  "expired": 70,
+  "expired": 67,
   "withdrawn": 1,
-  "archived": 50,
+  "archived": 53,
   "by_section": {
    "concursos": 36,
    "bonos": 41,
@@ -48,8 +48,8 @@
    "estado": 240
   },
   "by_priority": {
-   "alta": 152,
-   "media": 172,
+   "alta": 153,
+   "media": 171,
    "baja": 40
   },
   "free": 249,
@@ -67,5 +67,5 @@
   "telegram": false,
   "email": false
  },
- "message": "Búsqueda completada con 15 fuente(s) con error; el resto se procesó normalmente."
+ "message": "Búsqueda completada con 5 fuente(s) con error; el resto se procesó normalmente."
 }

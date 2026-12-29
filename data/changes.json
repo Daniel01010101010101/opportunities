@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:07:36-05:00",
+ "generated_at": "2026-12-29T07:48:05-05:00",
  "changes": [
   {
    "at": "2026-11-18T17:21:56-05:00",
@@ -2565,6 +2565,51 @@
    "to": "activa",
    "id": "op_eb2acfb7477d",
    "title": "Conoce seis oportunidades con becas y financiación: revisa el Boletín de Oferta Internacional de Bogotá"
+  },
+  {
+   "at": "2026-12-29T07:48:05-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "proxima",
+   "to": "activa",
+   "id": "op_b866c946cec4",
+   "title": "Inscripciones Jóvenes a la E - Formación para el Trabajo 5: Requisitos para aplicar y fechas clave"
+  },
+  {
+   "at": "2026-12-29T07:48:05-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "proxima",
+   "to": "activa",
+   "id": "op_1835ce40caf1",
+   "title": "Jóvenes a la E: Atenea fija el 29 de diciembre para abrir inscripciones"
+  },
+  {
+   "at": "2026-12-29T07:48:05-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "proxima",
+   "to": "activa",
+   "id": "op_9776b41a92c4",
+   "title": "Jóvenes a la E: 1.000 cupos para formación técnica en Bogotá desde el 29 de diciembre"
+  },
+  {
+   "at": "2026-12-29T07:48:05-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "proxima",
+   "to": "activa",
+   "id": "op_249e940e87ab",
+   "title": "Abierta convocatoria para Jóvenes a la E 5: Fechas clave, beneficios y requisitos para postularse"
+  },
+  {
+   "at": "2026-12-29T07:48:05-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "proxima",
+   "to": "activa",
+   "id": "op_5f5a9f0f07d4",
+   "title": "Bogotá abrió convocatorias de fin de año para más de 1.500 cupos en formación técnica, tecnológica y cursos con inteligencia artificial"
   }
  ]
 }
