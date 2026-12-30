@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T21:49:13-05:00",
+ "generated_at": "2026-12-30T07:03:23-05:00",
  "changes": [
   {
    "at": "2026-11-18T17:21:56-05:00",
@@ -2610,6 +2610,33 @@
    "to": "activa",
    "id": "op_5f5a9f0f07d4",
    "title": "Bogotá abrió convocatorias de fin de año para más de 1.500 cupos en formación técnica, tecnológica y cursos con inteligencia artificial"
+  },
+  {
+   "at": "2026-12-30T07:03:23-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_c4e02529d43e",
+   "title": "Alcalde Carlos Pinedo abre convocatoria para entregar subsidios de $50 millones a familias que sueñan con casa propia"
+  },
+  {
+   "at": "2026-12-30T07:03:23-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_25ed0e374667",
+   "title": "Nequi pone la diferencia"
+  },
+  {
+   "at": "2026-12-30T07:03:23-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_49fecfc105c3",
+   "title": "Becas del 45 % para maestrías virtuales en diferentes áreas en la Universitat Oberta de Catalunya"
   }
  ]
 }
