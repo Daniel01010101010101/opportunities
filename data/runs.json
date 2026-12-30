@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T16:20:36-05:00",
+ "generated_at": "2026-12-29T21:49:13-05:00",
  "runs": [
   {
    "id": "20261118-161736",
@@ -10282,6 +10282,109 @@
    },
    "git_sha": "48191f4",
    "run_url": "https://github.com/Daniel01010101010101/opportunities/actions/runs/52615458993"
+  },
+  {
+   "id": "20261229-214540",
+   "started_at": "2026-12-29T21:45:40-05:00",
+   "finished_at": "2026-12-29T21:49:13-05:00",
+   "duration_s": 212.8,
+   "trigger": "schedule",
+   "category": null,
+   "query": null,
+   "status": "parcial",
+   "sources_checked": 83,
+   "sources_ok": 72,
+   "sources_failed": [
+    {
+     "id": "wp-eje21",
+     "error": "HTTP 403; HTTP 403"
+    },
+    {
+     "id": "wp-tecnogus",
+     "error": "respuesta no válida de la API de WordPress; respuesta no válida de la API de WordPress"
+    },
+    {
+     "id": "wp-minuto30",
+     "error": "HTTP 410; HTTP 410"
+    },
+    {
+     "id": "pg-icetex-becas",
+     "error": "SSLError: HTTPSConnectionPool(host='web.icetex.gov.co', port=443): Max retries exceeded with url: /es/becas (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFI"
+    },
+    {
+     "id": "gd-sorteos",
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Max retries exceeded with url: /api/v2/doc/doc?query=sorteo+sourcecountry%3Acolombia&mode=artlist&fo"
+    },
+    {
+     "id": "gd-convocatorias",
+     "error": "ConnectTimeout: HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Max retries exceeded with url: /api/v2/doc/doc?query=convocatoria+inscripciones+sourcecountry%3Acolo"
+    }
+   ],
+   "sources_skipped": [
+    {
+     "id": "brave-gratis",
+     "reason": "requiere el secreto BRAVE_API_KEY"
+    },
+    {
+     "id": "cse-convocatorias",
+     "reason": "requiere los secretos GOOGLE_CSE_KEY y GOOGLE_CSE_CX"
+    },
+    {
+     "id": "cse-bonos-gasolina",
+     "reason": "requiere los secretos GOOGLE_CSE_KEY y GOOGLE_CSE_CX"
+    },
+    {
+     "id": "brave-sorteos",
+     "reason": "requiere el secreto BRAVE_API_KEY"
+    },
+    {
+     "id": "cse-sorteos",
+     "reason": "requiere los secretos GOOGLE_CSE_KEY y GOOGLE_CSE_CX"
+    }
+   ],
+   "new": 9,
+   "updated": 0,
+   "unchanged": 0,
+   "discarded": 41,
+   "discard_reasons": {
+    "búsqueda de concursos: el título no anuncia una convocatoria abierta": 19,
+    "nota sobre ganadores o resultados, no es una convocatoria abierta": 5,
+    "noticia antigua (más de 30 días)": 3,
+    "noticia antigua (más de 90 días)": 3,
+    "no describe una oportunidad aprovechable (el título no describe una oportunidad (posible comunicado de prensa))": 3,
+    "título sin señales de oportunidad o con señales negativas": 2,
+    "ya está vencida": 2,
+    "no aplica en Colombia (medio de otro país (.mx))": 1
+   },
+   "expired": 0,
+   "reverified": 40,
+   "archived": 0,
+   "purged": 0,
+   "http_requests": 146,
+   "robots_blocked": 0,
+   "errors": [
+    "Fuente Eje21: HTTP 403; HTTP 403",
+    "Fuente Tecnogus: respuesta no válida de la API de WordPress; respuesta no válida de la API de WordPress",
+    "Fuente Minuto30: HTTP 410; HTTP 410",
+    "Fuente ICETEX · becas (oficial): SSLError: HTTPSConnectionPool(host='web.icetex.gov.co', port=443): Max retries exceeded with url: /es/becas (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFI",
+    "Fuente GDELT · sorteos en medios colombianos: ConnectTimeout: HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Max retries exceeded with url: /api/v2/doc/doc?query=sorteo+sourcecountry%3Acolombia&mode=artlist&fo",
+    "Fuente GDELT · convocatorias en medios colombianos: ConnectTimeout: HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Max retries exceeded with url: /api/v2/doc/doc?query=convocatoria+inscripciones+sourcecountry%3Acolo"
+   ],
+   "llm": {
+    "enabled": false,
+    "model": null,
+    "calls": 0,
+    "errors": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   },
+   "alerts": {
+    "telegram": "no_configurado",
+    "email": "no_configurado",
+    "sent": 0
+   },
+   "git_sha": "48191f4",
+   "run_url": "https://github.com/Daniel01010101010101/opportunities/actions/runs/52665348585"
   }
  ]
 }
