@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T20:09:55-05:00",
+ "generated_at": "2026-12-31T04:37:01-05:00",
  "changes": [
   {
    "at": "2026-11-18T17:21:56-05:00",
@@ -2637,6 +2637,87 @@
    "to": "vencida",
    "id": "op_49fecfc105c3",
    "title": "Becas del 45 % para maestrías virtuales en diferentes áreas en la Universitat Oberta de Catalunya"
+  },
+  {
+   "at": "2026-12-31T04:36:14-05:00",
+   "field": "dates.end",
+   "label": "Fecha de finalización",
+   "from": null,
+   "to": "2027-01-19",
+   "id": "op_2b12957c81d2",
+   "title": "ICETEX abre convocatoria de becas para estudiar pregrado, maestría y doctorado en Hungría"
+  },
+  {
+   "at": "2026-12-31T04:36:14-05:00",
+   "field": "dates.start",
+   "label": "Fecha de inicio",
+   "from": null,
+   "to": "2026-12-29",
+   "id": "op_2b12957c81d2",
+   "title": "ICETEX abre convocatoria de becas para estudiar pregrado, maestría y doctorado en Hungría"
+  },
+  {
+   "at": "2026-12-31T04:36:14-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "sin_confirmar",
+   "to": "activa",
+   "id": "op_2b12957c81d2",
+   "title": "ICETEX abre convocatoria de becas para estudiar pregrado, maestría y doctorado en Hungría"
+  },
+  {
+   "at": "2026-12-31T04:36:16-05:00",
+   "field": "cost.type",
+   "label": "Costo",
+   "from": "gratis_registro",
+   "to": "requiere_compra",
+   "id": "op_3df01194dd11",
+   "title": "Beca ICETEX maestría en España para colombianos: Fecha límite, requisitos y paso a paso"
+  },
+  {
+   "at": "2026-12-31T04:37:01-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_d048d4676579",
+   "title": "Inscripciones abiertas al Fondo Emprender: ¡Postúlate ya!"
+  },
+  {
+   "at": "2026-12-31T04:37:01-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "proxima",
+   "to": "activa",
+   "id": "op_d6a23ae3fb71",
+   "title": "Fondo Milagro anunció el inicio de las postulaciones a subsidios de vivienda para los afectados por el terremoto en el Valle"
+  },
+  {
+   "at": "2026-12-31T04:37:01-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "proxima",
+   "to": "activa",
+   "id": "op_3f2f7ada41d1",
+   "title": "Policía abrió convocatoria para recibir patrulleros en el 2027: estos son los requisitos"
+  },
+  {
+   "at": "2026-12-31T04:37:01-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_baa33e1b9fe3",
+   "title": "Abren convocatoria de hasta $750 millones para campesinos de Sucre afectados por el verano"
+  },
+  {
+   "at": "2026-12-31T04:37:01-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "proxima",
+   "to": "activa",
+   "id": "op_05a80977bd2f",
+   "title": "Cartagena tiene una pista de patinaje gratis hasta el 10 de enero: dónde queda y el turno que debe pedir antes"
   }
  ]
 }
