@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T11:49:05-05:00",
+ "generated_at": "2027-01-01T18:51:57-05:00",
  "changes": [
   {
    "at": "2026-11-18T17:21:56-05:00",
@@ -2826,6 +2826,24 @@
    "to": "vencida",
    "id": "op_9f3fcffa7270",
    "title": "Hasta el 31 de diciembre, Alcaldía ofrece 60 % de descuento en intereses de impuestos"
+  },
+  {
+   "at": "2027-01-01T18:51:32-05:00",
+   "field": "dates.end",
+   "label": "Fecha de finalización",
+   "from": "2027-06-07",
+   "to": "2027-12-29",
+   "id": "op_9cbee9778715",
+   "title": "Conoce las becas y premios para niñas, niños y jóvenes en el Boletín de Oferta Internacional"
+  },
+  {
+   "at": "2027-01-01T18:51:56-05:00",
+   "field": "dates.end",
+   "label": "Fecha de finalización",
+   "from": "2027-01-22",
+   "to": "2027-12-23",
+   "id": "op_eb2acfb7477d",
+   "title": "Conoce seis oportunidades con becas y financiación: revisa el Boletín de Oferta Internacional de Bogotá"
   }
  ]
 }

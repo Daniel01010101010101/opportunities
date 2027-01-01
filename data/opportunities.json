@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-01T11:49:05-05:00",
- "count": 458,
+ "generated_at": "2027-01-01T18:51:57-05:00",
+ "count": 463,
  "items": [
   {
    "id": "op_5d704a8b7a70",
@@ -688,7 +688,7 @@
    "dates": {
     "published": "2026-12-29T09:47:34-05:00",
     "start": "2026-12-29",
-    "end": "2027-06-07",
+    "end": "2027-12-29",
     "draw": null
    },
    "status": "activa",
@@ -703,7 +703,7 @@
      "El enlace pertenece a un dominio oficial del organizador.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-29T21:47:32-05:00",
+    "checked_at": "2027-01-01T18:51:32-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -738,9 +738,17 @@
    },
    "discovered_at": "2026-12-29T21:47:32-05:00",
    "updated_at": "2026-12-29T21:47:32-05:00",
-   "last_verified": "2026-12-29T21:47:32-05:00",
+   "last_verified": "2027-01-01T18:51:32-05:00",
    "last_seen": "2027-01-01T11:48:34-05:00",
-   "history": [],
+   "history": [
+    {
+     "at": "2027-01-01T18:51:32-05:00",
+     "field": "dates.end",
+     "label": "Fecha de finalización",
+     "from": "2027-06-07",
+     "to": "2027-12-29"
+    }
+   ],
    "priority": {
     "score": 83,
     "level": "alta",
@@ -763,7 +771,7 @@
      "vigencia": {
       "points": 8,
       "max": 10,
-      "note": "vigente (157 días restantes)"
+      "note": "vigente (362 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -1797,7 +1805,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-29T21:48:43-05:00",
+    "checked_at": "2027-01-01T18:51:41-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -1832,7 +1840,7 @@
    },
    "discovered_at": "2026-12-16T20:30:20-05:00",
    "updated_at": "2026-12-16T20:30:20-05:00",
-   "last_verified": "2026-12-29T21:48:43-05:00",
+   "last_verified": "2027-01-01T18:51:41-05:00",
    "last_seen": "2026-12-18T11:22:31-05:00",
    "history": [],
    "priority": {
@@ -2618,7 +2626,7 @@
    "discovered_at": "2026-12-30T20:09:26-05:00",
    "updated_at": "2026-12-30T20:09:26-05:00",
    "last_verified": "2026-12-30T20:09:26-05:00",
-   "last_seen": "2027-01-01T11:48:34-05:00",
+   "last_seen": "2027-01-01T18:51:23-05:00",
    "history": [],
    "priority": {
     "score": 81,
@@ -2929,7 +2937,7 @@
    "discovered_at": "2026-12-30T20:09:25-05:00",
    "updated_at": "2026-12-30T20:09:25-05:00",
    "last_verified": "2026-12-30T20:09:25-05:00",
-   "last_seen": "2027-01-01T11:48:34-05:00",
+   "last_seen": "2027-01-01T18:51:23-05:00",
    "history": [],
    "priority": {
     "score": 81,
@@ -3400,7 +3408,7 @@
    "discovered_at": "2026-12-30T14:43:49-05:00",
    "updated_at": "2026-12-30T14:43:49-05:00",
    "last_verified": "2026-12-30T14:43:49-05:00",
-   "last_seen": "2027-01-01T11:48:34-05:00",
+   "last_seen": "2027-01-01T18:51:23-05:00",
    "history": [],
    "priority": {
     "score": 80,
@@ -3554,7 +3562,7 @@
    "discovered_at": "2026-12-30T14:43:48-05:00",
    "updated_at": "2026-12-30T14:43:48-05:00",
    "last_verified": "2026-12-30T14:43:48-05:00",
-   "last_seen": "2027-01-01T11:48:34-05:00",
+   "last_seen": "2027-01-01T18:51:23-05:00",
    "history": [],
    "priority": {
     "score": 80,
@@ -3673,7 +3681,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-29T21:48:59-05:00",
+    "checked_at": "2027-01-01T18:51:53-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -3708,7 +3716,7 @@
    },
    "discovered_at": "2026-12-22T16:32:28-05:00",
    "updated_at": "2026-12-22T16:32:28-05:00",
-   "last_verified": "2026-12-29T21:48:59-05:00",
+   "last_verified": "2027-01-01T18:51:53-05:00",
    "last_seen": "2026-12-23T06:38:11-05:00",
    "history": [],
    "priority": {
@@ -3828,7 +3836,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-29T21:49:01-05:00",
+    "checked_at": "2027-01-01T18:51:55-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -3863,7 +3871,7 @@
    },
    "discovered_at": "2026-12-22T16:32:32-05:00",
    "updated_at": "2026-12-22T16:32:32-05:00",
-   "last_verified": "2026-12-29T21:49:01-05:00",
+   "last_verified": "2027-01-01T18:51:55-05:00",
    "last_seen": "2026-12-23T06:38:11-05:00",
    "history": [],
    "priority": {
@@ -4181,7 +4189,7 @@
    "discovered_at": "2026-12-30T20:09:27-05:00",
    "updated_at": "2026-12-30T20:09:27-05:00",
    "last_verified": "2026-12-30T20:09:27-05:00",
-   "last_seen": "2027-01-01T11:48:34-05:00",
+   "last_seen": "2027-01-01T18:51:23-05:00",
    "history": [],
    "priority": {
     "score": 80,
@@ -5743,7 +5751,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-29T21:48:57-05:00",
+    "checked_at": "2027-01-01T18:51:51-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -5778,7 +5786,7 @@
    },
    "discovered_at": "2026-12-22T16:32:27-05:00",
    "updated_at": "2026-12-22T16:32:27-05:00",
-   "last_verified": "2026-12-29T21:48:57-05:00",
+   "last_verified": "2027-01-01T18:51:51-05:00",
    "last_seen": "2026-12-24T12:23:23-05:00",
    "history": [],
    "priority": {
@@ -7363,7 +7371,7 @@
    "discovered_at": "2026-11-18T17:21:44-05:00",
    "updated_at": "2026-11-18T17:21:44-05:00",
    "last_verified": "2027-01-01T11:48:56-05:00",
-   "last_seen": "2027-01-01T11:48:34-05:00",
+   "last_seen": "2027-01-01T18:51:23-05:00",
    "history": [],
    "priority": {
     "score": 77,
@@ -7518,7 +7526,7 @@
    "discovered_at": "2026-12-30T07:02:51-05:00",
    "updated_at": "2026-12-30T07:02:51-05:00",
    "last_verified": "2026-12-30T07:02:51-05:00",
-   "last_seen": "2026-12-31T12:59:52-05:00",
+   "last_seen": "2027-01-01T18:51:23-05:00",
    "history": [],
    "priority": {
     "score": 77,
@@ -8136,7 +8144,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-29T21:48:55-05:00",
+    "checked_at": "2027-01-01T18:51:49-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -8171,7 +8179,7 @@
    },
    "discovered_at": "2026-12-22T16:32:25-05:00",
    "updated_at": "2026-12-22T16:32:25-05:00",
-   "last_verified": "2026-12-29T21:48:55-05:00",
+   "last_verified": "2027-01-01T18:51:49-05:00",
    "last_seen": "2026-12-24T12:23:23-05:00",
    "history": [],
    "priority": {
@@ -8905,7 +8913,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-29T21:48:56-05:00",
+    "checked_at": "2027-01-01T18:51:50-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -8940,7 +8948,7 @@
    },
    "discovered_at": "2026-12-22T16:32:26-05:00",
    "updated_at": "2026-12-22T16:32:26-05:00",
-   "last_verified": "2026-12-29T21:48:56-05:00",
+   "last_verified": "2027-01-01T18:51:50-05:00",
    "last_seen": "2026-12-24T12:23:23-05:00",
    "history": [],
    "priority": {
@@ -9099,7 +9107,7 @@
    "discovered_at": "2026-12-26T01:08:36-05:00",
    "updated_at": "2026-12-26T01:08:36-05:00",
    "last_verified": "2026-12-31T04:36:43-05:00",
-   "last_seen": "2026-12-31T12:59:52-05:00",
+   "last_seen": "2027-01-01T18:51:23-05:00",
    "history": [],
    "priority": {
     "score": 77,
@@ -9222,11 +9230,11 @@
     "reasons": [
      "El enlace pertenece a un dominio oficial del organizador."
     ],
-    "checked_at": "2026-12-29T21:47:36-05:00",
-    "link_ok": null,
+    "checked_at": "2027-01-01T18:51:35-05:00",
+    "link_ok": false,
     "official_domain": true,
     "terms_found": false,
-    "link_failures": 0
+    "link_failures": 1
    },
    "risk": {
     "level": "bajo",
@@ -9257,7 +9265,7 @@
    },
    "discovered_at": "2026-12-29T21:47:36-05:00",
    "updated_at": "2026-12-29T21:47:36-05:00",
-   "last_verified": "2026-12-29T21:47:36-05:00",
+   "last_verified": "2027-01-01T18:51:35-05:00",
    "last_seen": "2026-12-29T21:47:36-05:00",
    "history": [],
    "priority": {
@@ -9418,7 +9426,7 @@
    "discovered_at": "2026-12-30T20:09:23-05:00",
    "updated_at": "2026-12-30T20:09:23-05:00",
    "last_verified": "2026-12-30T20:09:23-05:00",
-   "last_seen": "2027-01-01T11:48:34-05:00",
+   "last_seen": "2027-01-01T18:51:23-05:00",
    "history": [],
    "priority": {
     "score": 76,
@@ -12187,7 +12195,7 @@
    "discovered_at": "2026-12-30T20:09:28-05:00",
    "updated_at": "2026-12-30T20:09:28-05:00",
    "last_verified": "2026-12-30T20:09:28-05:00",
-   "last_seen": "2027-01-01T11:48:34-05:00",
+   "last_seen": "2027-01-01T18:51:23-05:00",
    "history": [],
    "priority": {
     "score": 75,
@@ -14367,7 +14375,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-29T21:48:54-05:00",
+    "checked_at": "2027-01-01T18:51:48-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -14402,7 +14410,7 @@
    },
    "discovered_at": "2026-12-06T16:59:41-05:00",
    "updated_at": "2026-12-06T16:59:41-05:00",
-   "last_verified": "2026-12-29T21:48:54-05:00",
+   "last_verified": "2027-01-01T18:51:48-05:00",
    "last_seen": "2026-12-06T22:35:35-05:00",
    "history": [],
    "priority": {
@@ -14520,7 +14528,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-29T21:47:28-05:00",
+    "checked_at": "2027-01-01T18:51:28-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -14555,7 +14563,7 @@
    },
    "discovered_at": "2026-12-29T21:47:28-05:00",
    "updated_at": "2026-12-29T21:47:28-05:00",
-   "last_verified": "2026-12-29T21:47:28-05:00",
+   "last_verified": "2027-01-01T18:51:28-05:00",
    "last_seen": "2026-12-30T14:43:47-05:00",
    "history": [],
    "priority": {
@@ -14886,184 +14894,6 @@
       "points": 5,
       "max": 10,
       "note": "sin fecha límite publicada"
-     },
-     "cobertura": {
-      "points": 10,
-      "max": 10,
-      "note": "bogota"
-     },
-     "credibilidad": {
-      "points": 10,
-      "max": 10,
-      "note": "verificada"
-     },
-     "claridad": {
-      "points": 1,
-      "max": 5,
-      "note": "sin términos enlazados"
-     }
-    }
-   }
-  },
-  {
-   "id": "op_eb2acfb7477d",
-   "title": "Conoce seis oportunidades con becas y financiación: revisa el Boletín de Oferta Internacional de Bogotá",
-   "summary": "Revisa las alternativas que incluyen becas para estudiar en el exterior, patrocinios y apoyos económicos a proyectos en Bogotá.",
-   "section": "estado",
-   "category": "becas",
-   "tags": [
-    "Becas y educación",
-    "Ciencia e innovación",
-    "Convocatorias públicas",
-    "Empleo"
-   ],
-   "mechanics": [],
-   "kind": "Programa público",
-   "organizer": {
-    "name": "Alcaldía de Bogotá",
-    "type": "gobierno",
-    "domain": "bogota.gov.co",
-    "known": true
-   },
-   "prize": {
-    "description": null,
-    "value_cop": null,
-    "value_text": null,
-    "value_source": null,
-    "winners": 200,
-    "odds_text": null
-   },
-   "cost": {
-    "type": "gratis_registro",
-    "label": "Gratis con registro",
-    "free": true,
-    "certainty": "inferido",
-    "requires_purchase": null,
-    "requires_registration": true,
-    "requires_social": true,
-    "requires_activity": true,
-    "requires_subscription": false,
-    "requires_deposit": false,
-    "purchase_threshold_text": null,
-    "notes": [
-     "Pide interactuar en redes sociales (seguir, comentar o etiquetar).",
-     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
-    ]
-   },
-   "eligibility": {
-    "who": null,
-    "min_age": 15,
-    "age_text": "entre 15 y 20 años",
-    "coverage": "bogota",
-    "cities": [
-     "Bogotá"
-    ]
-   },
-   "requirements": [
-    "Universidades, fundaciones y organizaciones sin ánimo de lucro de Bogotá pueden participar mediante alianzas con entidades elegibles establecidas en Alemania, fortaleciendo la cooperación internacional para el…",
-    "La convocatoria está dirigida a universidades, incubadoras, aceleradoras, centros de investigación y organizaciones especializadas en innovación sanitaria.",
-    "Conoce los requisitos, accediendo lo ingresando aqu í.",
-    "Las personas seleccionadas deberán regresar a Colombia y cumplir las condiciones de amortización del patrocinio mediante servicios.",
-    "Las personas interesadas deberán contar con una organización patrocinadora para desarrollar una pasantía y aplicar los conocimientos adquiridos.",
-    "Conoce los requisitos y postúlate ingresando o haciendo clic, aquí."
-   ],
-   "documents": [],
-   "steps": [],
-   "steps_source": null,
-   "dates": {
-    "published": "2026-12-21T18:21:00-05:00",
-    "start": "2026-12-27",
-    "end": "2027-01-22",
-    "draw": null
-   },
-   "status": "activa",
-   "gov": {
-    "program_status": "proxima",
-    "entity": "Alcaldía de Bogotá"
-   },
-   "offer": null,
-   "verification": {
-    "status": "verificada",
-    "reasons": [
-     "El enlace pertenece a un dominio oficial del organizador.",
-     "El enlace respondió correctamente en la última verificación."
-    ],
-    "checked_at": "2026-12-29T21:49:04-05:00",
-    "link_ok": true,
-    "official_domain": true,
-    "terms_found": false,
-    "link_failures": 0
-   },
-   "risk": {
-    "level": "bajo",
-    "flags": [],
-    "sensitive_data_warning": false
-   },
-   "urls": {
-    "source": "https://bogota.gov.co/internacional/2026-12/becas-y-apoyos-boletin-oferta-internacional-de-bogota-diciembre-2026-0",
-    "participate": "https://bogota.gov.co/mi-ciudad/educacion/2026-12/hasta-el-23-de-diciembre-solicita-cupo-en-colegios-distritales-bogota",
-    "terms": null,
-    "official": null,
-    "image": "https://bogota.gov.co/sites/default/files/styles/redes1200x630/public/2026-12/Becas%20y%20apoyos%20Boleti%CC%81n%20Oferta%20Internacional%20de%20Bogota%CC%81%20diciembre%202026.png.webp"
-   },
-   "sources": [
-    {
-     "url": "https://bogota.gov.co/internacional/2026-12/becas-y-apoyos-boletin-oferta-internacional-de-bogota-diciembre-2026-0",
-     "name": "Noticias · becas Bogotá",
-     "type": "news",
-     "seen_at": "2026-12-22T16:32:33-05:00"
-    }
-   ],
-   "language": "es",
-   "translated": false,
-   "extraction": {
-    "method": "heuristica",
-    "relevance": 1.0,
-    "model": null
-   },
-   "discovered_at": "2026-12-22T16:32:33-05:00",
-   "updated_at": "2026-12-22T16:32:33-05:00",
-   "last_verified": "2026-12-29T21:49:04-05:00",
-   "last_seen": "2026-12-28T14:13:49-05:00",
-   "history": [
-    {
-     "at": "2026-12-25T01:20:14-05:00",
-     "field": "dates.end",
-     "label": "Fecha de finalización",
-     "from": "2027-07-20",
-     "to": "2027-01-22"
-    },
-    {
-     "at": "2026-12-27T00:58:18-05:00",
-     "field": "status",
-     "label": "Estado",
-     "from": "proxima",
-     "to": "activa"
-    }
-   ],
-   "priority": {
-    "score": 74,
-    "level": "alta",
-    "breakdown": {
-     "valor": {
-      "points": 16,
-      "max": 25,
-      "note": "valor no publicado (estimado por tipo de premio)"
-     },
-     "gratuidad": {
-      "points": 22,
-      "max": 25,
-      "note": "gratis_registro"
-     },
-     "facilidad": {
-      "points": 5,
-      "max": 15,
-      "note": "registro, actividad, redes sociales"
-     },
-     "vigencia": {
-      "points": 10,
-      "max": 10,
-      "note": "vigente (21 días restantes)"
      },
      "cobertura": {
       "points": 10,
@@ -15770,7 +15600,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-29T21:47:31-05:00",
+    "checked_at": "2027-01-01T18:51:31-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -15805,7 +15635,7 @@
    },
    "discovered_at": "2026-12-29T21:47:31-05:00",
    "updated_at": "2026-12-29T21:47:31-05:00",
-   "last_verified": "2026-12-29T21:47:31-05:00",
+   "last_verified": "2027-01-01T18:51:31-05:00",
    "last_seen": "2026-12-30T14:43:47-05:00",
    "history": [],
    "priority": {
@@ -16560,7 +16390,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-29T21:49:00-05:00",
+    "checked_at": "2027-01-01T18:51:54-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -16595,7 +16425,7 @@
    },
    "discovered_at": "2026-12-22T16:32:30-05:00",
    "updated_at": "2026-12-22T16:32:30-05:00",
-   "last_verified": "2026-12-29T21:49:00-05:00",
+   "last_verified": "2027-01-01T18:51:54-05:00",
    "last_seen": "2026-12-23T06:38:11-05:00",
    "history": [],
    "priority": {
@@ -17730,6 +17560,162 @@
    }
   },
   {
+   "id": "op_ebdda587149f",
+   "title": "Concurso Docente 2026-2027: ¿Quiénes son las únicas personas que tendrán inscripción gratuita?",
+   "summary": "La CNSC anunció el comienzo de la fase de inscripciones en el concurso Directivos Docentes y Docentes y estas son las fechas programadas.",
+   "section": "concursos",
+   "category": "experiencias",
+   "tags": [
+    "Convocatorias públicas"
+   ],
+   "mechanics": [],
+   "kind": "Concurso",
+   "organizer": {
+    "name": "Organizador no identificado",
+    "type": "desconocido",
+    "domain": null,
+    "known": false
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "explicito",
+    "requires_purchase": false,
+    "requires_registration": true,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "La fuente lo indica: «inscripción gratuita»."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "bogota",
+    "cities": [
+     "Bogotá"
+    ]
+   },
+   "requirements": [
+    "Verificar que los requisitos, títulos, experiencia y certificados de formación continua deben haberse causado a más tardar el último día del término de inscripciones."
+   ],
+   "documents": [],
+   "steps": [
+    "Registrarse en la plataforma SIMO y cargar con tiempo los documentos de formación y experiencia, en archivo PDF legible e independiente por cada documento.",
+    "Consultar la OPEC (Oferta Pública de Empleos de Carrera) y verificando los requerimientos de título y experiencia.",
+    "Cargar el certificado de discapacidad vigente dentro del período de inscripción.",
+    "Verificar que los requisitos, títulos, experiencia y certificados de formación continua deben haberse causado a más tardar el último día del término de inscripciones.",
+    "Realizar la inscripción a través de la opción que aparece en SIMO y conservar la Constancia de Inscripción que genera el aplicativo."
+   ],
+   "steps_source": "fuente_secundaria",
+   "dates": {
+    "published": "2026-11-09T12:47:06-05:00",
+    "start": "2026-11-23",
+    "end": "2027-01-15",
+    "draw": null
+   },
+   "status": "activa",
+   "gov": null,
+   "offer": null,
+   "verification": {
+    "status": "pendiente",
+    "reasons": [
+     "Organizador no identificado con certeza."
+    ],
+    "checked_at": "2027-01-01T18:51:26-05:00",
+    "link_ok": null,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://caracol.com.co/2026/11/09/concurso-docente-2026-2027-quienes-son-las-unicas-personas-que-tendran-inscripcion-gratuita/",
+    "participate": "https://caracol.com.co/2026/09/22/concurso-docente-2026-cnsc-cambia-las-fechas-de-inscripcion-asi-quedo-el-cronograma/",
+    "terms": null,
+    "official": null,
+    "image": "https://caracol.com.co/resizer/v2/XXOV3WJMPVBAFEF2HYD4PQ46JE.png?auth=29ea39ba93877aa7ea26a0a7de6de1338d4f39aa970e43e0262d10374b110cbb&quality=70&width=1200&height=675&smart=true"
+   },
+   "sources": [
+    {
+     "url": "https://caracol.com.co/2026/11/09/concurso-docente-2026-2027-quienes-son-las-unicas-personas-que-tendran-inscripcion-gratuita/",
+     "name": "Noticias · La Mega concursos",
+     "type": "news",
+     "seen_at": "2027-01-01T18:51:26-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2027-01-01T18:51:26-05:00",
+   "updated_at": "2027-01-01T18:51:26-05:00",
+   "last_verified": "2027-01-01T18:51:26-05:00",
+   "last_seen": "2027-01-01T18:51:26-05:00",
+   "history": [],
+   "priority": {
+    "score": 73,
+    "level": "alta",
+    "breakdown": {
+     "valor": {
+      "points": 9,
+      "max": 25,
+      "note": "valor no publicado"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 13,
+      "max": 15,
+      "note": "registro"
+     },
+     "vigencia": {
+      "points": 10,
+      "max": 10,
+      "note": "vigente (14 días restantes)"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "bogota"
+     },
+     "credibilidad": {
+      "points": 6,
+      "max": 10,
+      "note": "pendiente"
+     },
+     "claridad": {
+      "points": 3,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
    "id": "op_003b2438711b",
    "title": "Concurso Internacional de Artes Plásticas 2027: lleva tu talento al mundo",
    "summary": "¿Te gusta dibujar, pintar o expresar tus emociones a través del arte? Tu creatividad puede cruzar fronteras y llegar hasta Francia. Esta convocatoria internacional invita a niñas, niños y jóvenes de Bogotá a compartir su talento con el mundo.",
@@ -18596,8 +18582,8 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-29T21:47:29-05:00",
-    "link_ok": null,
+    "checked_at": "2027-01-01T18:51:30-05:00",
+    "link_ok": true,
     "official_domain": false,
     "terms_found": false,
     "link_failures": 0
@@ -18631,7 +18617,7 @@
    },
    "discovered_at": "2026-12-29T21:47:29-05:00",
    "updated_at": "2026-12-29T21:47:29-05:00",
-   "last_verified": "2026-12-29T21:47:29-05:00",
+   "last_verified": "2027-01-01T18:51:30-05:00",
    "last_seen": "2027-01-01T11:48:34-05:00",
    "history": [],
    "priority": {
@@ -20007,6 +19993,191 @@
    }
   },
   {
+   "id": "op_eb2acfb7477d",
+   "title": "Conoce seis oportunidades con becas y financiación: revisa el Boletín de Oferta Internacional de Bogotá",
+   "summary": "Revisa las alternativas que incluyen becas para estudiar en el exterior, patrocinios y apoyos económicos a proyectos en Bogotá.",
+   "section": "estado",
+   "category": "becas",
+   "tags": [
+    "Becas y educación",
+    "Ciencia e innovación",
+    "Convocatorias públicas",
+    "Empleo"
+   ],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Alcaldía de Bogotá",
+    "type": "gobierno",
+    "domain": "bogota.gov.co",
+    "known": true
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": 200,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": true,
+    "requires_social": true,
+    "requires_activity": true,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "Pide interactuar en redes sociales (seguir, comentar o etiquetar).",
+     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": 15,
+    "age_text": "entre 15 y 20 años",
+    "coverage": "bogota",
+    "cities": [
+     "Bogotá"
+    ]
+   },
+   "requirements": [
+    "Universidades, fundaciones y organizaciones sin ánimo de lucro de Bogotá pueden participar mediante alianzas con entidades elegibles establecidas en Alemania, fortaleciendo la cooperación internacional para el…",
+    "La convocatoria está dirigida a universidades, incubadoras, aceleradoras, centros de investigación y organizaciones especializadas en innovación sanitaria.",
+    "Conoce los requisitos, accediendo lo ingresando aqu í.",
+    "Las personas seleccionadas deberán regresar a Colombia y cumplir las condiciones de amortización del patrocinio mediante servicios.",
+    "Las personas interesadas deberán contar con una organización patrocinadora para desarrollar una pasantía y aplicar los conocimientos adquiridos.",
+    "Conoce los requisitos y postúlate ingresando o haciendo clic, aquí."
+   ],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-21T18:21:00-05:00",
+    "start": "2026-12-27",
+    "end": "2027-12-23",
+    "draw": null
+   },
+   "status": "activa",
+   "gov": {
+    "program_status": "proxima",
+    "entity": "Alcaldía de Bogotá"
+   },
+   "offer": null,
+   "verification": {
+    "status": "verificada",
+    "reasons": [
+     "El enlace pertenece a un dominio oficial del organizador.",
+     "El enlace respondió correctamente en la última verificación."
+    ],
+    "checked_at": "2027-01-01T18:51:56-05:00",
+    "link_ok": true,
+    "official_domain": true,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://bogota.gov.co/internacional/2026-12/becas-y-apoyos-boletin-oferta-internacional-de-bogota-diciembre-2026-0",
+    "participate": "https://bogota.gov.co/mi-ciudad/educacion/2026-12/hasta-el-23-de-diciembre-solicita-cupo-en-colegios-distritales-bogota",
+    "terms": null,
+    "official": null,
+    "image": "https://bogota.gov.co/sites/default/files/styles/redes1200x630/public/2026-12/Becas%20y%20apoyos%20Boleti%CC%81n%20Oferta%20Internacional%20de%20Bogota%CC%81%20diciembre%202026.png.webp"
+   },
+   "sources": [
+    {
+     "url": "https://bogota.gov.co/internacional/2026-12/becas-y-apoyos-boletin-oferta-internacional-de-bogota-diciembre-2026-0",
+     "name": "Noticias · becas Bogotá",
+     "type": "news",
+     "seen_at": "2026-12-22T16:32:33-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2026-12-22T16:32:33-05:00",
+   "updated_at": "2026-12-22T16:32:33-05:00",
+   "last_verified": "2027-01-01T18:51:56-05:00",
+   "last_seen": "2026-12-28T14:13:49-05:00",
+   "history": [
+    {
+     "at": "2026-12-25T01:20:14-05:00",
+     "field": "dates.end",
+     "label": "Fecha de finalización",
+     "from": "2027-07-20",
+     "to": "2027-01-22"
+    },
+    {
+     "at": "2026-12-27T00:58:18-05:00",
+     "field": "status",
+     "label": "Estado",
+     "from": "proxima",
+     "to": "activa"
+    },
+    {
+     "at": "2027-01-01T18:51:56-05:00",
+     "field": "dates.end",
+     "label": "Fecha de finalización",
+     "from": "2027-01-22",
+     "to": "2027-12-23"
+    }
+   ],
+   "priority": {
+    "score": 72,
+    "level": "alta",
+    "breakdown": {
+     "valor": {
+      "points": 16,
+      "max": 25,
+      "note": "valor no publicado (estimado por tipo de premio)"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 5,
+      "max": 15,
+      "note": "registro, actividad, redes sociales"
+     },
+     "vigencia": {
+      "points": 8,
+      "max": 10,
+      "note": "vigente (356 días restantes)"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "bogota"
+     },
+     "credibilidad": {
+      "points": 10,
+      "max": 10,
+      "note": "verificada"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
    "id": "op_ce29934d32a1",
    "title": "Cursos gratis con certificado en 2027: opciones del SENA, Atenea y AvanzaTEC y cómo inscribirse",
    "summary": "Cursos gratis con certificado en 2027: qué ofrecen el SENA, Atenea y AvanzaTEC, hasta cuándo son las inscripciones y cómo sacar el certificado.",
@@ -20080,8 +20251,8 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-29T21:47:30-05:00",
-    "link_ok": null,
+    "checked_at": "2027-01-01T18:51:31-05:00",
+    "link_ok": true,
     "official_domain": false,
     "terms_found": false,
     "link_failures": 0
@@ -20115,8 +20286,8 @@
    },
    "discovered_at": "2026-12-29T21:47:30-05:00",
    "updated_at": "2026-12-29T21:47:30-05:00",
-   "last_verified": "2026-12-29T21:47:30-05:00",
-   "last_seen": "2027-01-01T11:48:34-05:00",
+   "last_verified": "2027-01-01T18:51:31-05:00",
+   "last_seen": "2027-01-01T18:51:23-05:00",
    "history": [],
    "priority": {
     "score": 72,
@@ -20392,7 +20563,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-29T21:49:04-05:00",
+    "checked_at": "2027-01-01T18:51:57-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -20427,7 +20598,7 @@
    },
    "discovered_at": "2026-12-18T17:10:06-05:00",
    "updated_at": "2026-12-18T17:10:06-05:00",
-   "last_verified": "2026-12-29T21:49:04-05:00",
+   "last_verified": "2027-01-01T18:51:57-05:00",
    "last_seen": "2026-12-22T11:00:15-05:00",
    "history": [],
    "priority": {
@@ -20548,7 +20719,7 @@
      "Proviene de una fuente oficial configurada.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-29T21:48:54-05:00",
+    "checked_at": "2027-01-01T18:51:48-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": false,
@@ -20583,7 +20754,7 @@
    },
    "discovered_at": "2026-12-22T16:32:24-05:00",
    "updated_at": "2026-12-22T16:32:24-05:00",
-   "last_verified": "2026-12-29T21:48:54-05:00",
+   "last_verified": "2027-01-01T18:51:48-05:00",
    "last_seen": "2026-12-24T12:23:23-05:00",
    "history": [],
    "priority": {
@@ -21680,7 +21851,7 @@
    "discovered_at": "2026-11-26T18:06:33-05:00",
    "updated_at": "2026-11-26T18:06:33-05:00",
    "last_verified": "2026-12-30T20:09:35-05:00",
-   "last_seen": "2026-12-31T12:59:52-05:00",
+   "last_seen": "2027-01-01T18:51:23-05:00",
    "history": [],
    "priority": {
     "score": 72,
@@ -22836,8 +23007,8 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-29T21:47:31-05:00",
-    "link_ok": null,
+    "checked_at": "2027-01-01T18:51:32-05:00",
+    "link_ok": true,
     "official_domain": false,
     "terms_found": false,
     "link_failures": 0
@@ -22871,7 +23042,7 @@
    },
    "discovered_at": "2026-12-29T21:47:31-05:00",
    "updated_at": "2026-12-29T21:47:31-05:00",
-   "last_verified": "2026-12-29T21:47:31-05:00",
+   "last_verified": "2027-01-01T18:51:32-05:00",
    "last_seen": "2027-01-01T11:48:34-05:00",
    "history": [],
    "priority": {
@@ -25216,7 +25387,7 @@
    "discovered_at": "2026-11-27T03:47:03-05:00",
    "updated_at": "2026-11-27T03:47:03-05:00",
    "last_verified": "2026-12-31T13:00:06-05:00",
-   "last_seen": "2026-12-31T12:59:52-05:00",
+   "last_seen": "2027-01-01T18:51:23-05:00",
    "history": [],
    "priority": {
     "score": 70,
@@ -27871,7 +28042,7 @@
    "discovered_at": "2026-11-18T17:21:45-05:00",
    "updated_at": "2026-11-18T17:21:45-05:00",
    "last_verified": "2027-01-01T11:48:55-05:00",
-   "last_seen": "2027-01-01T11:48:34-05:00",
+   "last_seen": "2027-01-01T18:51:23-05:00",
    "history": [],
    "priority": {
     "score": 68,
@@ -28981,7 +29152,7 @@
    "discovered_at": "2026-12-16T02:04:23-05:00",
    "updated_at": "2026-12-16T02:04:23-05:00",
    "last_verified": "2026-12-31T18:45:14-05:00",
-   "last_seen": "2026-12-31T12:59:52-05:00",
+   "last_seen": "2027-01-01T18:51:23-05:00",
    "history": [],
    "priority": {
     "score": 68,
@@ -29249,8 +29420,8 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-29T21:47:29-05:00",
-    "link_ok": null,
+    "checked_at": "2027-01-01T18:51:31-05:00",
+    "link_ok": true,
     "official_domain": false,
     "terms_found": false,
     "link_failures": 0
@@ -29284,7 +29455,7 @@
    },
    "discovered_at": "2026-12-29T21:47:29-05:00",
    "updated_at": "2026-12-29T21:47:29-05:00",
-   "last_verified": "2026-12-29T21:47:29-05:00",
+   "last_verified": "2027-01-01T18:51:31-05:00",
    "last_seen": "2026-12-29T21:47:29-05:00",
    "history": [],
    "priority": {
@@ -30461,7 +30632,7 @@
    "discovered_at": "2026-11-29T16:51:06-05:00",
    "updated_at": "2026-12-25T09:08:18-05:00",
    "last_verified": "2026-12-30T07:03:07-05:00",
-   "last_seen": "2027-01-01T11:48:34-05:00",
+   "last_seen": "2027-01-01T18:51:23-05:00",
    "history": [
     {
      "at": "2026-12-02T00:56:35-05:00",
@@ -30773,7 +30944,7 @@
    "discovered_at": "2026-12-17T20:35:27-05:00",
    "updated_at": "2026-12-17T20:35:27-05:00",
    "last_verified": "2026-12-31T13:00:12-05:00",
-   "last_seen": "2027-01-01T11:48:34-05:00",
+   "last_seen": "2027-01-01T18:51:23-05:00",
    "history": [],
    "priority": {
     "score": 67,
@@ -32065,6 +32236,162 @@
    }
   },
   {
+   "id": "op_97f55c500807",
+   "title": "Concursos públicos que abren inscripciones en 2027 en CNSC: Docentes, magisterio y más",
+   "summary": "CNSC abrió más de 2.200 vacantes para docentes con discapacidad: así puede inscribirse gratis",
+   "section": "estado",
+   "category": "convocatorias",
+   "tags": [
+    "Convocatorias públicas",
+    "Empleo"
+   ],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Organizador no identificado",
+    "type": "desconocido",
+    "domain": null,
+    "known": false
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "explicito",
+    "requires_purchase": false,
+    "requires_registration": true,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "La fuente lo indica: «inscripción gratuita»."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "bogota",
+    "cities": [
+     "Bogotá"
+    ]
+   },
+   "requirements": [
+    "¿Quiénes pueden participar y cómo inscribirse? Las personas interesadas deben contar con un certificado de discapacidad vigente y cumplir con los requisitos académicos y de experiencia exigidos para el empleo al que…",
+    "Por otra parte, las personas interesadas en las vacantes sin reserva podrán participar en la etapa dirigida a la ciudadanía general, prevista para febrero de 2027.",
+    "La CNSC recomienda consultar previamente los requisitos de cada cargo y realizar el trámite únicamente por los canales oficiales para evitar intermediarios o posibles cobros fraudulentos."
+   ],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2027-01-01T13:53:16-05:00",
+    "start": "2027-01-15",
+    "end": "2027-01-15",
+    "draw": null
+   },
+   "status": "proxima",
+   "gov": {
+    "program_status": "proxima",
+    "entity": "Organizador no identificado"
+   },
+   "offer": null,
+   "verification": {
+    "status": "pendiente",
+    "reasons": [
+     "Organizador no identificado con certeza."
+    ],
+    "checked_at": "2027-01-01T18:51:23-05:00",
+    "link_ok": null,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://caracol.com.co/2027/01/01/concursos-publicos-que-abren-inscripciones-en-2027-en-cnsc-docentes-magisterio-y-mas/",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://caracol.com.co/resizer/v2/4QQ76MJGYBESNL7EWUQNPWAFFQ.jpg?auth=ea9df7147c432d711d734dc6cb7e1a65245cd65e5a0b313a8a359361323b3010&quality=70&width=1200&height=675&smart=true"
+   },
+   "sources": [
+    {
+     "url": "https://caracol.com.co/2027/01/01/concursos-publicos-que-abren-inscripciones-en-2027-en-cnsc-docentes-magisterio-y-mas/",
+     "name": "Caracol Radio (feed)",
+     "type": "news",
+     "seen_at": "2027-01-01T18:51:23-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2027-01-01T18:51:23-05:00",
+   "updated_at": "2027-01-01T18:51:23-05:00",
+   "last_verified": "2027-01-01T18:51:23-05:00",
+   "last_seen": "2027-01-01T18:51:23-05:00",
+   "history": [],
+   "priority": {
+    "score": 66,
+    "level": "media",
+    "breakdown": {
+     "valor": {
+      "points": 9,
+      "max": 25,
+      "note": "valor no publicado"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 12,
+      "max": 15,
+      "note": "registro"
+     },
+     "vigencia": {
+      "points": 6,
+      "max": 10,
+      "note": "abre próximamente"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "bogota"
+     },
+     "credibilidad": {
+      "points": 6,
+      "max": 10,
+      "note": "pendiente"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
    "id": "op_9776b41a92c4",
    "title": "Jóvenes a la E: 1.000 cupos para formación técnica en Bogotá desde el 29 de diciembre",
    "summary": "Jóvenes a la E, Formación para el Trabajo: más de 1.000 cupos en Bogotá. Fechas, requisitos, qué cubre la beca y cómo prepararse para inscribirse.",
@@ -32140,7 +32467,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-29T21:48:52-05:00",
+    "checked_at": "2027-01-01T18:51:46-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -32175,7 +32502,7 @@
    },
    "discovered_at": "2026-12-25T01:20:00-05:00",
    "updated_at": "2026-12-25T01:20:00-05:00",
-   "last_verified": "2026-12-29T21:48:52-05:00",
+   "last_verified": "2027-01-01T18:51:46-05:00",
    "last_seen": "2026-12-27T08:32:49-05:00",
    "history": [
     {
@@ -32621,7 +32948,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-29T21:48:41-05:00",
+    "checked_at": "2027-01-01T18:51:40-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -32656,7 +32983,7 @@
    },
    "discovered_at": "2026-12-20T07:33:20-05:00",
    "updated_at": "2026-12-20T07:33:20-05:00",
-   "last_verified": "2026-12-29T21:48:41-05:00",
+   "last_verified": "2027-01-01T18:51:40-05:00",
    "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [],
    "priority": {
@@ -33763,7 +34090,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-29T21:49:01-05:00",
+    "checked_at": "2027-01-01T18:51:56-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -33804,8 +34131,8 @@
    },
    "discovered_at": "2026-12-22T16:32:27-05:00",
    "updated_at": "2026-12-22T16:32:28-05:00",
-   "last_verified": "2026-12-29T21:49:01-05:00",
-   "last_seen": "2026-12-31T12:59:52-05:00",
+   "last_verified": "2027-01-01T18:51:56-05:00",
+   "last_seen": "2027-01-01T18:51:23-05:00",
    "history": [
     {
      "at": "2026-12-22T16:32:28-05:00",
@@ -34103,7 +34430,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-29T16:20:30-05:00",
+    "checked_at": "2027-01-01T18:51:26-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -34138,7 +34465,7 @@
    },
    "discovered_at": "2026-12-20T07:33:12-05:00",
    "updated_at": "2026-12-20T07:33:12-05:00",
-   "last_verified": "2026-12-29T16:20:30-05:00",
+   "last_verified": "2027-01-01T18:51:26-05:00",
    "last_seen": "2026-12-20T07:33:12-05:00",
    "history": [],
    "priority": {
@@ -34452,7 +34779,7 @@
    "discovered_at": "2026-12-31T04:36:13-05:00",
    "updated_at": "2026-12-31T04:36:13-05:00",
    "last_verified": "2026-12-31T04:36:13-05:00",
-   "last_seen": "2026-12-31T12:59:52-05:00",
+   "last_seen": "2027-01-01T18:51:23-05:00",
    "history": [],
    "priority": {
     "score": 64,
@@ -34651,6 +34978,162 @@
       "points": 6,
       "max": 10,
       "note": "pendiente"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_8f5aa8351c4c",
+   "title": "Google y Microsoft ofrecen cursos gratis de inteligencia artificial para quienes quieren aprender desde cero. Algunas opciones tienen…",
+   "summary": "Google y Microsoft ofrecen cursos gratis de inteligencia artificial para quienes quieren aprender desde cero. Algunas opciones tienen certificados.",
+   "section": "estado",
+   "category": "formacion",
+   "tags": [
+    "Becas y educación",
+    "Formación gratuita (SENA y otros)"
+   ],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Organizador no identificado",
+    "type": "desconocido",
+    "domain": null,
+    "known": false
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "explicito",
+    "requires_purchase": false,
+    "requires_registration": true,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "La fuente lo indica: «sin costo»."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": 15,
+    "age_text": "entre 15 y 64 años",
+    "coverage": "bogota",
+    "cities": [
+     "Bogotá"
+    ]
+   },
+   "requirements": [
+    "Reúne cursos en línea sin requisitos previos como AI Essentials, enfocado en fundamentos de inteligencia artificial generativa y productividad diaria, y el Curso de Introducción a la IA generativa."
+   ],
+   "documents": [
+    "Diploma o acta de grado"
+   ],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2027-01-01T12:41:16-05:00",
+    "start": null,
+    "end": null,
+    "draw": null
+   },
+   "status": "sin_confirmar",
+   "gov": {
+    "program_status": "sin_confirmar",
+    "entity": "Organizador no identificado"
+   },
+   "offer": null,
+   "verification": {
+    "status": "no_verificable",
+    "reasons": [
+     "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
+    ],
+    "checked_at": "2027-01-01T18:51:23-05:00",
+    "link_ok": null,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://www.colombia.com/tecnologia/noticias/cursos-gratis-de-inteligencia-artificial-618944",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://cdn.colombia.com/sdi/2027/01/01/cursos-gratis-de-inteligencia-artificial-1372052.jpg"
+   },
+   "sources": [
+    {
+     "url": "https://www.colombia.com/tecnologia/noticias/cursos-gratis-de-inteligencia-artificial-618944",
+     "name": "Noticias · cursos gratis",
+     "type": "news",
+     "seen_at": "2027-01-01T18:51:23-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 1.0,
+    "model": null
+   },
+   "discovered_at": "2027-01-01T18:51:23-05:00",
+   "updated_at": "2027-01-01T18:51:23-05:00",
+   "last_verified": "2027-01-01T18:51:23-05:00",
+   "last_seen": "2027-01-01T18:51:23-05:00",
+   "history": [],
+   "priority": {
+    "score": 64,
+    "level": "media",
+    "breakdown": {
+     "valor": {
+      "points": 11,
+      "max": 25,
+      "note": "valor no publicado (estimado por tipo de premio)"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 13,
+      "max": 15,
+      "note": "registro"
+     },
+     "vigencia": {
+      "points": 5,
+      "max": 10,
+      "note": "sin fecha límite publicada"
+     },
+     "cobertura": {
+      "points": 10,
+      "max": 10,
+      "note": "bogota"
+     },
+     "credibilidad": {
+      "points": 2,
+      "max": 10,
+      "note": "no_verificable"
      },
      "claridad": {
       "points": 1,
@@ -36071,6 +36554,172 @@
    }
   },
   {
+   "id": "op_eb57e1343de2",
+   "title": "Gobierno Nacional activa 9.302 cupos para acceder al subsidio de mejoramiento de vivienda para los damnificados por el terremoto: Estos…",
+   "summary": "El Gobierno asignó 9.302 cupos para mejorar viviendas afectadas por el terremoto. Conoce los requisitos, montos y cómo acceder a este beneficio. Ver más.",
+   "section": "estado",
+   "category": "vivienda",
+   "tags": [
+    "Dinero en efectivo",
+    "Vivienda"
+   ],
+   "mechanics": [],
+   "kind": "Programa público",
+   "organizer": {
+    "name": "Gobierno Nacional",
+    "type": "desconocido",
+    "domain": null,
+    "known": false
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": 302,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "gratis_registro",
+    "label": "Gratis con registro",
+    "free": true,
+    "certainty": "inferido",
+    "requires_purchase": null,
+    "requires_registration": false,
+    "requires_social": true,
+    "requires_activity": true,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": [
+     "Pide interactuar en redes sociales (seguir, comentar o etiquetar).",
+     "No se encontró ninguna condición de compra en la fuente oficial (inferido, confírmalo en los términos)."
+    ]
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": 18,
+    "age_text": "mayor de edad",
+    "coverage": "regional",
+    "cities": [
+     "Bogotá",
+     "Medellín",
+     "Pereira",
+     "Manizales",
+     "Bello"
+    ]
+   },
+   "requirements": [
+    "El jefe del hogar debe ser mayor de edad.",
+    "Los ingresos familiares no pueden superar los cuatro salarios mínimos legales mensuales vigentes.",
+    "Al menos uno de los integrantes debe figurar como damnificado por el terremoto o acreditar esa condición mediante registros oficiales y mecanismos complementarios autorizados.",
+    "La vivienda debe presentar daños directamente relacionados con el sismo o sus réplicas.",
+    "Al momento de la emergencia, por lo menos un integrante del hogar debía ser propietario o poseedor del inmueble. En este último caso, debe demostrar que ha ejercido la posesión pública, pacífica e ininterrumpida…",
+    "Ningún integrante del hogar puede ser propietario de otra vivienda diferente a la afectada.",
+    "No debe haber recibido otro subsidio de vivienda aplicado después del terremoto, salvo el destinado al arrendamiento.",
+    "El inmueble no puede haber recibido una reparación definitiva que cubra los mismos daños."
+   ],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2027-01-01T12:00:00-05:00",
+    "start": "2026-12-24",
+    "end": null,
+    "draw": null
+   },
+   "status": "activa",
+   "gov": {
+    "program_status": "abierta",
+    "entity": "Gobierno Nacional"
+   },
+   "offer": null,
+   "verification": {
+    "status": "pendiente",
+    "reasons": [
+     "Organizador no identificado con certeza."
+    ],
+    "checked_at": "2027-01-01T18:51:23-05:00",
+    "link_ok": null,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://newsroom.rcnradio.com/colombia/gobierno-nacional-activa-9-302-cupos-para-acceder-al-subsidio-de-mejoramiento-de-vivienda-para-los-damnificados-por-el-terremoto-estos-son-los-requisitos",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://assets.rcnradio.com/assets/cms/subsidios_damnificados_359b77c28c.webp"
+   },
+   "sources": [
+    {
+     "url": "https://newsroom.rcnradio.com/colombia/gobierno-nacional-activa-9-302-cupos-para-acceder-al-subsidio-de-mejoramiento-de-vivienda-para-los-damnificados-por-el-terremoto-estos-son-los-requisitos",
+     "name": "Noticias · subsidios de vivienda",
+     "type": "news",
+     "seen_at": "2027-01-01T18:51:23-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 0.85,
+    "model": null
+   },
+   "discovered_at": "2027-01-01T18:51:23-05:00",
+   "updated_at": "2027-01-01T18:51:23-05:00",
+   "last_verified": "2027-01-01T18:51:23-05:00",
+   "last_seen": "2027-01-01T18:51:23-05:00",
+   "history": [],
+   "priority": {
+    "score": 63,
+    "level": "media",
+    "breakdown": {
+     "valor": {
+      "points": 18,
+      "max": 25,
+      "note": "valor no publicado (estimado por tipo de premio)"
+     },
+     "gratuidad": {
+      "points": 22,
+      "max": 25,
+      "note": "gratis_registro"
+     },
+     "facilidad": {
+      "points": 6,
+      "max": 15,
+      "note": "actividad, redes sociales"
+     },
+     "vigencia": {
+      "points": 5,
+      "max": 10,
+      "note": "sin fecha límite publicada"
+     },
+     "cobertura": {
+      "points": 5,
+      "max": 10,
+      "note": "regional"
+     },
+     "credibilidad": {
+      "points": 6,
+      "max": 10,
+      "note": "pendiente"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
    "id": "op_dd37181fa005",
    "title": "Subsidios ya se pueden pagar por Bre-B: caja de compensación habilitó esta opción",
    "summary": "Conozca cómo puede acceder a este beneficio.",
@@ -37258,7 +37907,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-29T21:48:35-05:00",
+    "checked_at": "2027-01-01T18:51:35-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -37293,7 +37942,7 @@
    },
    "discovered_at": "2026-12-20T07:33:13-05:00",
    "updated_at": "2026-12-20T07:33:13-05:00",
-   "last_verified": "2026-12-29T21:48:35-05:00",
+   "last_verified": "2027-01-01T18:51:35-05:00",
    "last_seen": "2026-12-20T07:33:13-05:00",
    "history": [],
    "priority": {
@@ -37742,7 +38391,7 @@
      "Tiene términos y condiciones consultables.",
      "El enlace respondió correctamente en la última verificación."
     ],
-    "checked_at": "2026-12-29T21:48:38-05:00",
+    "checked_at": "2027-01-01T18:51:38-05:00",
     "link_ok": true,
     "official_domain": true,
     "terms_found": true,
@@ -37777,7 +38426,7 @@
    },
    "discovered_at": "2026-12-20T07:33:14-05:00",
    "updated_at": "2026-12-20T07:33:14-05:00",
-   "last_verified": "2026-12-29T21:48:38-05:00",
+   "last_verified": "2027-01-01T18:51:38-05:00",
    "last_seen": "2026-12-21T10:41:10-05:00",
    "history": [],
    "priority": {
@@ -37948,7 +38597,7 @@
    "discovered_at": "2026-12-21T18:10:43-05:00",
    "updated_at": "2026-12-21T18:10:43-05:00",
    "last_verified": "2026-12-31T13:00:21-05:00",
-   "last_seen": "2027-01-01T11:48:34-05:00",
+   "last_seen": "2027-01-01T18:51:23-05:00",
    "history": [],
    "priority": {
     "score": 62,
@@ -38061,7 +38710,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-29T16:20:31-05:00",
+    "checked_at": "2027-01-01T18:51:28-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -38096,7 +38745,7 @@
    },
    "discovered_at": "2026-11-18T17:21:34-05:00",
    "updated_at": "2026-11-18T17:21:34-05:00",
-   "last_verified": "2026-12-29T16:20:31-05:00",
+   "last_verified": "2027-01-01T18:51:28-05:00",
    "last_seen": "2026-11-19T08:25:49-05:00",
    "history": [],
    "priority": {
@@ -39451,7 +40100,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-29T21:48:44-05:00",
+    "checked_at": "2027-01-01T18:51:42-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -39486,7 +40135,7 @@
    },
    "discovered_at": "2026-12-16T20:30:20-05:00",
    "updated_at": "2026-12-16T20:30:20-05:00",
-   "last_verified": "2026-12-29T21:48:44-05:00",
+   "last_verified": "2027-01-01T18:51:42-05:00",
    "last_seen": "2026-12-18T20:24:26-05:00",
    "history": [],
    "priority": {
@@ -40113,7 +40762,7 @@
    "discovered_at": "2026-11-18T16:18:58-05:00",
    "updated_at": "2026-12-04T20:06:29-05:00",
    "last_verified": "2026-12-30T07:02:58-05:00",
-   "last_seen": "2027-01-01T11:48:34-05:00",
+   "last_seen": "2027-01-01T18:51:23-05:00",
    "history": [
     {
      "at": "2026-12-04T20:06:29-05:00",
@@ -41322,7 +41971,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-29T16:20:36-05:00",
+    "checked_at": "2027-01-01T18:51:28-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -41357,7 +42006,7 @@
    },
    "discovered_at": "2026-11-18T17:21:46-05:00",
    "updated_at": "2026-11-18T17:21:46-05:00",
-   "last_verified": "2026-12-29T16:20:36-05:00",
+   "last_verified": "2027-01-01T18:51:28-05:00",
    "last_seen": "2026-12-18T17:10:06-05:00",
    "history": [],
    "priority": {
@@ -41632,7 +42281,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-29T21:48:46-05:00",
+    "checked_at": "2027-01-01T18:51:43-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -41667,7 +42316,7 @@
    },
    "discovered_at": "2026-12-16T20:30:21-05:00",
    "updated_at": "2026-12-16T20:30:21-05:00",
-   "last_verified": "2026-12-29T21:48:46-05:00",
+   "last_verified": "2027-01-01T18:51:43-05:00",
    "last_seen": "2026-12-17T11:43:57-05:00",
    "history": [],
    "priority": {
@@ -44070,7 +44719,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-29T16:20:30-05:00",
+    "checked_at": "2027-01-01T18:51:26-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -44105,7 +44754,7 @@
    },
    "discovered_at": "2026-12-01T02:02:05-05:00",
    "updated_at": "2026-12-01T02:02:05-05:00",
-   "last_verified": "2026-12-29T16:20:30-05:00",
+   "last_verified": "2027-01-01T18:51:26-05:00",
    "last_seen": "2026-12-01T02:02:05-05:00",
    "history": [],
    "priority": {
@@ -44220,7 +44869,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-29T21:48:47-05:00",
+    "checked_at": "2027-01-01T18:51:44-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -44273,7 +44922,7 @@
    },
    "discovered_at": "2026-11-24T19:52:52-05:00",
    "updated_at": "2026-11-26T09:00:44-05:00",
-   "last_verified": "2026-12-29T21:48:47-05:00",
+   "last_verified": "2027-01-01T18:51:44-05:00",
    "last_seen": "2026-11-26T09:00:46-05:00",
    "history": [
     {
@@ -45320,7 +45969,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-29T21:48:48-05:00",
+    "checked_at": "2027-01-01T18:51:44-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -45355,7 +46004,7 @@
    },
    "discovered_at": "2026-11-18T17:21:48-05:00",
    "updated_at": "2026-11-18T17:21:48-05:00",
-   "last_verified": "2026-12-29T21:48:48-05:00",
+   "last_verified": "2027-01-01T18:51:44-05:00",
    "last_seen": "2026-12-23T06:38:11-05:00",
    "history": [],
    "priority": {
@@ -46637,7 +47286,7 @@
    "discovered_at": "2026-12-31T04:36:13-05:00",
    "updated_at": "2026-12-31T04:36:13-05:00",
    "last_verified": "2026-12-31T04:36:13-05:00",
-   "last_seen": "2027-01-01T11:48:34-05:00",
+   "last_seen": "2027-01-01T18:51:23-05:00",
    "history": [],
    "priority": {
     "score": 53,
@@ -46802,7 +47451,7 @@
    "discovered_at": "2026-11-18T16:18:37-05:00",
    "updated_at": "2026-11-18T16:18:37-05:00",
    "last_verified": "2026-12-30T20:09:42-05:00",
-   "last_seen": "2027-01-01T11:48:34-05:00",
+   "last_seen": "2027-01-01T18:51:23-05:00",
    "history": [],
    "priority": {
     "score": 53,
@@ -47071,7 +47720,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-29T21:48:45-05:00",
+    "checked_at": "2027-01-01T18:51:42-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -47106,7 +47755,7 @@
    },
    "discovered_at": "2026-12-16T20:30:20-05:00",
    "updated_at": "2026-12-16T20:30:20-05:00",
-   "last_verified": "2026-12-29T21:48:45-05:00",
+   "last_verified": "2027-01-01T18:51:42-05:00",
    "last_seen": "2026-12-17T17:12:37-05:00",
    "history": [
     {
@@ -47710,7 +48359,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-29T21:48:45-05:00",
+    "checked_at": "2027-01-01T18:51:43-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -47745,7 +48394,7 @@
    },
    "discovered_at": "2026-12-16T20:30:20-05:00",
    "updated_at": "2026-12-16T20:30:20-05:00",
-   "last_verified": "2026-12-29T21:48:45-05:00",
+   "last_verified": "2027-01-01T18:51:43-05:00",
    "last_seen": "2026-12-31T12:59:52-05:00",
    "history": [],
    "priority": {
@@ -48504,7 +49153,7 @@
    "discovered_at": "2026-12-16T02:04:21-05:00",
    "updated_at": "2026-12-16T02:04:21-05:00",
    "last_verified": "2026-12-31T18:45:13-05:00",
-   "last_seen": "2027-01-01T11:48:34-05:00",
+   "last_seen": "2027-01-01T18:51:23-05:00",
    "history": [],
    "priority": {
     "score": 51,
@@ -49363,7 +50012,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-29T21:48:58-05:00",
+    "checked_at": "2027-01-01T18:51:52-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -49398,7 +50047,7 @@
    },
    "discovered_at": "2026-12-22T16:32:27-05:00",
    "updated_at": "2026-12-22T16:32:27-05:00",
-   "last_verified": "2026-12-29T21:48:58-05:00",
+   "last_verified": "2027-01-01T18:51:52-05:00",
    "last_seen": "2026-12-22T21:34:37-05:00",
    "history": [],
    "priority": {
@@ -51304,7 +51953,7 @@
    "discovered_at": "2026-12-16T14:02:39-05:00",
    "updated_at": "2026-12-16T14:02:39-05:00",
    "last_verified": "2027-01-01T02:11:00-05:00",
-   "last_seen": "2027-01-01T11:48:34-05:00",
+   "last_seen": "2027-01-01T18:51:23-05:00",
    "history": [],
    "priority": {
     "score": 47,
@@ -51491,6 +52140,150 @@
       "points": 6,
       "max": 10,
       "note": "pendiente"
+     },
+     "claridad": {
+      "points": 1,
+      "max": 5,
+      "note": "sin términos enlazados"
+     }
+    }
+   }
+  },
+  {
+   "id": "op_ea1585a6e6df",
+   "title": "Concurso docente 2027: 2.255 vacantes para personas con discapacidad en SIMO",
+   "summary": "Concurso docente: 2.255 vacantes reservadas a personas con discapacidad. Inscripción gratis en SIMO hasta el 15 de enero de 2027.",
+   "section": "concursos",
+   "category": "otros_premios",
+   "tags": [
+    "Empleo"
+   ],
+   "mechanics": [],
+   "kind": "Concurso",
+   "organizer": {
+    "name": "Organizador no identificado",
+    "type": "desconocido",
+    "domain": null,
+    "known": false
+   },
+   "prize": {
+    "description": null,
+    "value_cop": null,
+    "value_text": null,
+    "value_source": null,
+    "winners": null,
+    "odds_text": null
+   },
+   "cost": {
+    "type": "desconocido",
+    "label": "Costo sin confirmar",
+    "free": false,
+    "certainty": "desconocido",
+    "requires_purchase": null,
+    "requires_registration": false,
+    "requires_social": false,
+    "requires_activity": false,
+    "requires_subscription": false,
+    "requires_deposit": false,
+    "purchase_threshold_text": null,
+    "notes": []
+   },
+   "eligibility": {
+    "who": null,
+    "min_age": null,
+    "age_text": null,
+    "coverage": "desconocida",
+    "cities": []
+   },
+   "requirements": [],
+   "documents": [],
+   "steps": [],
+   "steps_source": null,
+   "dates": {
+    "published": "2026-12-31T10:12:08-05:00",
+    "start": null,
+    "end": null,
+    "draw": null
+   },
+   "status": "sin_confirmar",
+   "gov": null,
+   "offer": null,
+   "verification": {
+    "status": "no_verificable",
+    "reasons": [
+     "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
+    ],
+    "checked_at": "2027-01-01T18:51:24-05:00",
+    "link_ok": null,
+    "official_domain": false,
+    "terms_found": false,
+    "link_failures": 0
+   },
+   "risk": {
+    "level": "bajo",
+    "flags": [],
+    "sensitive_data_warning": false
+   },
+   "urls": {
+    "source": "https://canaltrece.com.co/noticias/concurso-docente/",
+    "participate": null,
+    "terms": null,
+    "official": null,
+    "image": "https://canaltrece.com.co/wp-content/uploads/2026/12/aula-colegio-publico-bogota-jornada-unica.webp"
+   },
+   "sources": [
+    {
+     "url": "https://canaltrece.com.co/noticias/concurso-docente/",
+     "name": "Noticias · Familia concursos",
+     "type": "news",
+     "seen_at": "2027-01-01T18:51:24-05:00"
+    }
+   ],
+   "language": "es",
+   "translated": false,
+   "extraction": {
+    "method": "heuristica",
+    "relevance": 0.33,
+    "model": null
+   },
+   "discovered_at": "2027-01-01T18:51:24-05:00",
+   "updated_at": "2027-01-01T18:51:24-05:00",
+   "last_verified": "2027-01-01T18:51:24-05:00",
+   "last_seen": "2027-01-01T18:51:24-05:00",
+   "history": [],
+   "priority": {
+    "score": 47,
+    "level": "media",
+    "breakdown": {
+     "valor": {
+      "points": 9,
+      "max": 25,
+      "note": "valor no publicado"
+     },
+     "gratuidad": {
+      "points": 9,
+      "max": 25,
+      "note": "desconocido"
+     },
+     "facilidad": {
+      "points": 15,
+      "max": 15,
+      "note": "pocos requisitos"
+     },
+     "vigencia": {
+      "points": 5,
+      "max": 10,
+      "note": "sin fecha límite publicada"
+     },
+     "cobertura": {
+      "points": 6,
+      "max": 10,
+      "note": "desconocida"
+     },
+     "credibilidad": {
+      "points": 2,
+      "max": 10,
+      "note": "no_verificable"
      },
      "claridad": {
       "points": 1,
@@ -51994,8 +52787,8 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-29T21:47:28-05:00",
-    "link_ok": null,
+    "checked_at": "2027-01-01T18:51:28-05:00",
+    "link_ok": true,
     "official_domain": false,
     "terms_found": false,
     "link_failures": 0
@@ -52029,7 +52822,7 @@
    },
    "discovered_at": "2026-12-29T21:47:28-05:00",
    "updated_at": "2026-12-29T21:47:28-05:00",
-   "last_verified": "2026-12-29T21:47:28-05:00",
+   "last_verified": "2027-01-01T18:51:28-05:00",
    "last_seen": "2026-12-30T07:02:50-05:00",
    "history": [],
    "priority": {
@@ -53998,7 +54791,7 @@
    "discovered_at": "2026-12-06T08:42:00-05:00",
    "updated_at": "2026-12-06T08:42:00-05:00",
    "last_verified": "2027-01-01T11:48:43-05:00",
-   "last_seen": "2027-01-01T11:48:34-05:00",
+   "last_seen": "2027-01-01T18:51:23-05:00",
    "history": [
     {
      "at": "2026-12-06T08:42:00-05:00",
@@ -54477,7 +55270,7 @@
    "discovered_at": "2026-12-16T02:04:22-05:00",
    "updated_at": "2026-12-16T02:04:22-05:00",
    "last_verified": "2026-12-31T18:45:16-05:00",
-   "last_seen": "2026-12-31T12:59:52-05:00",
+   "last_seen": "2027-01-01T18:51:23-05:00",
    "history": [],
    "priority": {
     "score": 44,
@@ -54634,7 +55427,7 @@
    "discovered_at": "2026-11-28T08:12:55-05:00",
    "updated_at": "2026-11-28T08:12:55-05:00",
    "last_verified": "2026-12-30T20:09:42-05:00",
-   "last_seen": "2026-12-31T12:59:52-05:00",
+   "last_seen": "2027-01-01T18:51:23-05:00",
    "history": [
     {
      "at": "2026-12-10T05:33:27-05:00",
@@ -54767,7 +55560,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-29T21:48:42-05:00",
+    "checked_at": "2027-01-01T18:51:41-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -54802,7 +55595,7 @@
    },
    "discovered_at": "2026-12-16T20:30:19-05:00",
    "updated_at": "2026-12-16T20:30:19-05:00",
-   "last_verified": "2026-12-29T21:48:42-05:00",
+   "last_verified": "2027-01-01T18:51:41-05:00",
    "last_seen": "2026-12-17T03:35:44-05:00",
    "history": [],
    "priority": {
@@ -55082,7 +55875,7 @@
     "reasons": [
      "Falta confirmar condiciones en la página oficial."
     ],
-    "checked_at": "2026-12-29T21:48:36-05:00",
+    "checked_at": "2027-01-01T18:51:35-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -55117,7 +55910,7 @@
    },
    "discovered_at": "2026-11-26T09:00:43-05:00",
    "updated_at": "2026-11-26T09:00:43-05:00",
-   "last_verified": "2026-12-29T21:48:36-05:00",
+   "last_verified": "2027-01-01T18:51:35-05:00",
    "last_seen": "2026-11-26T09:00:43-05:00",
    "history": [],
    "priority": {
@@ -56175,7 +56968,7 @@
     "reasons": [
      "Organizador no identificado con certeza."
     ],
-    "checked_at": "2026-12-29T21:48:53-05:00",
+    "checked_at": "2027-01-01T18:51:47-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -56210,7 +57003,7 @@
    },
    "discovered_at": "2026-12-25T01:20:03-05:00",
    "updated_at": "2026-12-25T01:20:03-05:00",
-   "last_verified": "2026-12-29T21:48:53-05:00",
+   "last_verified": "2027-01-01T18:51:47-05:00",
    "last_seen": "2026-12-27T08:32:49-05:00",
    "history": [],
    "priority": {
@@ -58560,7 +59353,7 @@
     "reasons": [
      "Información insuficiente: sin organizador identificado, fechas ni enlace oficial."
     ],
-    "checked_at": "2026-12-29T21:48:46-05:00",
+    "checked_at": "2027-01-01T18:51:43-05:00",
     "link_ok": true,
     "official_domain": false,
     "terms_found": false,
@@ -58595,7 +59388,7 @@
    },
    "discovered_at": "2026-11-26T09:00:43-05:00",
    "updated_at": "2026-11-26T09:00:43-05:00",
-   "last_verified": "2026-12-29T21:48:46-05:00",
+   "last_verified": "2027-01-01T18:51:43-05:00",
    "last_seen": "2026-11-26T09:00:43-05:00",
    "history": [],
    "priority": {
@@ -60357,7 +61150,7 @@
    "discovered_at": "2026-12-08T00:11:10-05:00",
    "updated_at": "2026-12-08T00:11:10-05:00",
    "last_verified": "2026-12-15T07:51:45-05:00",
-   "last_seen": "2027-01-01T11:48:34-05:00",
+   "last_seen": "2027-01-01T18:51:23-05:00",
    "history": [
     {
      "at": "2026-12-15T07:51:45-05:00",
@@ -60534,7 +61327,7 @@
    "discovered_at": "2026-12-15T07:51:23-05:00",
    "updated_at": "2026-12-15T07:51:23-05:00",
    "last_verified": "2026-12-31T04:36:50-05:00",
-   "last_seen": "2027-01-01T11:48:34-05:00",
+   "last_seen": "2027-01-01T18:51:23-05:00",
    "history": [
     {
      "at": "2027-01-01T02:11:07-05:00",
@@ -63032,7 +63825,7 @@
    "discovered_at": "2026-11-18T16:18:40-05:00",
    "updated_at": "2026-11-18T16:18:40-05:00",
    "last_verified": "2026-12-30T20:09:50-05:00",
-   "last_seen": "2027-01-01T11:48:34-05:00",
+   "last_seen": "2027-01-01T18:51:23-05:00",
    "history": [
     {
      "at": "2027-01-01T02:11:07-05:00",
@@ -64065,7 +64858,7 @@
    "discovered_at": "2026-11-28T22:06:21-05:00",
    "updated_at": "2026-12-02T00:56:37-05:00",
    "last_verified": "2026-12-09T16:24:02-05:00",
-   "last_seen": "2026-12-31T12:59:52-05:00",
+   "last_seen": "2027-01-01T18:51:23-05:00",
    "history": [
     {
      "at": "2026-12-02T00:56:36-05:00",
@@ -68645,7 +69438,7 @@
    "discovered_at": "2026-12-04T20:06:32-05:00",
    "updated_at": "2026-12-04T20:06:32-05:00",
    "last_verified": "2026-12-22T16:33:01-05:00",
-   "last_seen": "2026-12-31T12:59:52-05:00",
+   "last_seen": "2027-01-01T18:51:23-05:00",
    "history": [
     {
      "at": "2026-12-18T03:31:46-05:00",
@@ -68825,7 +69618,7 @@
    "discovered_at": "2026-12-17T11:43:57-05:00",
    "updated_at": "2026-12-17T11:43:57-05:00",
    "last_verified": "2026-12-27T19:04:03-05:00",
-   "last_seen": "2027-01-01T11:48:34-05:00",
+   "last_seen": "2027-01-01T18:51:23-05:00",
    "history": [
     {
      "at": "2026-12-30T07:03:23-05:00",
@@ -69010,7 +69803,7 @@
    "discovered_at": "2026-11-18T16:18:36-05:00",
    "updated_at": "2026-11-28T16:49:59-05:00",
    "last_verified": "2026-12-31T13:00:14-05:00",
-   "last_seen": "2027-01-01T11:48:34-05:00",
+   "last_seen": "2027-01-01T18:51:23-05:00",
    "history": [
     {
      "at": "2026-11-28T16:49:59-05:00",
@@ -70763,7 +71556,7 @@
    "discovered_at": "2026-12-21T10:41:10-05:00",
    "updated_at": "2026-12-21T10:41:10-05:00",
    "last_verified": "2026-12-23T14:08:26-05:00",
-   "last_seen": "2027-01-01T11:48:34-05:00",
+   "last_seen": "2027-01-01T18:51:23-05:00",
    "history": [
     {
      "at": "2026-12-25T01:20:35-05:00",
@@ -71449,7 +72242,7 @@
    "discovered_at": "2026-12-17T11:44:00-05:00",
    "updated_at": "2026-12-17T11:44:00-05:00",
    "last_verified": "2026-12-30T20:09:29-05:00",
-   "last_seen": "2027-01-01T11:48:34-05:00",
+   "last_seen": "2027-01-01T18:51:23-05:00",
    "history": [
     {
      "at": "2027-01-01T02:11:07-05:00",
@@ -71641,7 +72434,7 @@
    "discovered_at": "2026-11-27T21:48:13-05:00",
    "updated_at": "2026-12-21T10:41:11-05:00",
    "last_verified": "2026-12-21T10:41:11-05:00",
-   "last_seen": "2026-12-31T12:59:52-05:00",
+   "last_seen": "2027-01-01T18:51:23-05:00",
    "history": [
     {
      "at": "2026-12-05T05:55:10-05:00",
@@ -71906,7 +72699,7 @@
    "discovered_at": "2026-11-18T16:18:38-05:00",
    "updated_at": "2026-11-18T16:18:38-05:00",
    "last_verified": "2026-12-30T20:09:43-05:00",
-   "last_seen": "2027-01-01T11:48:34-05:00",
+   "last_seen": "2027-01-01T18:51:23-05:00",
    "history": [
     {
      "at": "2027-01-01T02:11:07-05:00",
@@ -72085,7 +72878,7 @@
    "discovered_at": "2026-11-18T16:18:39-05:00",
    "updated_at": "2026-11-18T16:18:39-05:00",
    "last_verified": "2026-12-30T20:09:47-05:00",
-   "last_seen": "2027-01-01T11:48:34-05:00",
+   "last_seen": "2027-01-01T18:51:23-05:00",
    "history": [
     {
      "at": "2027-01-01T02:11:07-05:00",
