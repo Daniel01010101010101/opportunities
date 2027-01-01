@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T18:45:25-05:00",
+ "generated_at": "2027-01-01T02:11:07-05:00",
  "changes": [
   {
    "at": "2026-11-18T17:21:56-05:00",
@@ -2718,6 +2718,114 @@
    "to": "activa",
    "id": "op_05a80977bd2f",
    "title": "Cartagena tiene una pista de patinaje gratis hasta el 10 de enero: dónde queda y el turno que debe pedir antes"
+  },
+  {
+   "at": "2027-01-01T02:11:07-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_d0f6f2ec45e7",
+   "title": "FAO 2027: gana 10.000 dólares con innovaciones agroalimentarias desde Bogotá"
+  },
+  {
+   "at": "2027-01-01T02:11:07-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_69958052fdc3",
+   "title": "Colpensiones sorteará 1.002 bonos de hasta $217 millones: así puede participar y estos son los requisitos"
+  },
+  {
+   "at": "2027-01-01T02:11:07-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_4cf03edf6dd5",
+   "title": "Global Citizen y Cisco: premios de USD 250.000 para jóvenes de Bogotá"
+  },
+  {
+   "at": "2027-01-01T02:11:07-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_106112106c95",
+   "title": "Conoce las convocatorias con financiación que trae la Oferta Internacional de Bogotá"
+  },
+  {
+   "at": "2027-01-01T02:11:07-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_e01fa95f1816",
+   "title": "Burger King y Nequi"
+  },
+  {
+   "at": "2027-01-01T02:11:07-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_66707f9a4159",
+   "title": "Tu crédito paga: Nequi. Descuento Lanzamiento 20% en Cruz Verde"
+  },
+  {
+   "at": "2027-01-01T02:11:07-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_bb73071db761",
+   "title": "il Forno"
+  },
+  {
+   "at": "2027-01-01T02:11:07-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_d7ffb4553fb5",
+   "title": "Nequi x Farmatodo"
+  },
+  {
+   "at": "2027-01-01T02:11:07-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_90e204e8297c",
+   "title": "Wajaca"
+  },
+  {
+   "at": "2027-01-01T02:11:07-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_b03dd5f15b2e",
+   "title": "1, 2, 3, por los Negocios Nequi"
+  },
+  {
+   "at": "2027-01-01T02:11:07-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_cd67cd8b28f8",
+   "title": "Barranquilla ofrece 90 % de descuento en intereses de multas de tránsito: el beneficio estará hasta el 31 de diciembre"
+  },
+  {
+   "at": "2027-01-01T02:11:07-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_9f3fcffa7270",
+   "title": "Hasta el 31 de diciembre, Alcaldía ofrece 60 % de descuento en intereses de impuestos"
   }
  ]
 }
