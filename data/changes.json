@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T18:51:57-05:00",
+ "generated_at": "2027-01-02T01:41:08-05:00",
  "changes": [
   {
    "at": "2026-11-18T17:21:56-05:00",
@@ -2844,6 +2844,15 @@
    "to": "2027-12-23",
    "id": "op_eb2acfb7477d",
    "title": "Conoce seis oportunidades con becas y financiación: revisa el Boletín de Oferta Internacional de Bogotá"
+  },
+  {
+   "at": "2027-01-02T01:41:08-05:00",
+   "field": "status",
+   "label": "Estado",
+   "from": "activa",
+   "to": "vencida",
+   "id": "op_3f2f7ada41d1",
+   "title": "Policía abrió convocatoria para recibir patrulleros en el 2027: estos son los requisitos"
   }
  ]
 }
